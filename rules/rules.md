@@ -123,6 +123,10 @@
 - Any project that ships quantitative claims should keep at least one version-controlled numerical baseline or reference fixture for verifier checks.
 - A numerical witness SKIP because the baseline is missing is not a release pass and does not justify promoting the project status.
 
+### Scientific code: the tests come from somewhere else (added 2026-12-10)
+- **The tests for a statistical or scientific function are not written by the agent that wrote the function.** Use a separate session or lane, and take the expected values from the method itself (the paper's equation or worked example, or the R package's output), never from running the new code. In failed agent runs on finite-element code, tests shared the implementation's own error 28.5% of the time and leaned on generic consistency checks 70.3% of the time. Splitting coder and tester raised all-3-attempts success from 77.1% to 88.8% in an exploratory comparison: [arXiv:2611.21176](https://arxiv.org/abs/2611.21176).
+- **"Passes the tests" is not "correct on every valid input".** Add at least one edge-case input chosen to separate a right method from a near miss (zero events, a single study, tau-squared at the boundary, ties). Fifteen agent-written programs passed every hidden test and were still wrong on some valid input: [arXiv:2612.05893](https://arxiv.org/abs/2612.05893). Pair this with `scripts/blank-and-rerun.py` before any "matches R" claim.
+
 ### Browser testing
 - Use `python` not `python3`. Set UTF-8 stdout.
 - Chrome: `--headless=new`, `goog:loggingPrefs` for console capture.
