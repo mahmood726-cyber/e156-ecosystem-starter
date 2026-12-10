@@ -337,6 +337,24 @@
       }
     },
     {
+      "id": "scripts/check-new-deps.py",
+      "kind": "script",
+      "name": "check-new-deps",
+      "stops": "A package name added to requirements*.txt / requirements*.in / pyproject.toml (PyPI) or an R DESCRIPTION (CRAN) since a git ref, or typed with `names`, that the registry does not know (MISSING), that has nothing published (NO-RELEASES), or that was first published fewer than --min-age-days ago (TOO-NEW): DEFECTS-FOUND, exit 1. An unreachable registry, unknown git ref or unreadable dependency file is INCONCLUSIVE (exit 2), never a pass.",
+      "would_not_stop": [
+        "An old, real package that is the wrong one or malicious, including a typo of a popular name registered long ago: it checks existence and age, not trustworthiness.",
+        "A package installed from the shell without being written to a dependency file (unless someone runs `names` first).",
+        "Direct URL / path / VCS requirements: listed as not checked.",
+        "Transitive dependencies, lock files, conda, npm, and Bioconductor (not on CRAN; shows as MISSING until --allow).",
+        "Any name a human passes with --allow: accepted on their word.",
+        "Anything, unless someone runs it: no CI job or hook calls it, and it needs the network."
+      ],
+      "source": "scripts/check-new-deps.py docstring 'WHAT IT DOES NOT CHECK'; docs/AGENT-DEPENDENCY-CHECK.md 'Limits'.",
+      "seal": {
+        "scripts/check-new-deps.py": "9327aba7bbacf415cf98f3542440ca8b094469e2c6a357ff35352ce335c84c7f"
+      }
+    },
+    {
       "id": "scripts/check-i18n-parity.sh",
       "kind": "script",
       "name": "check-i18n-parity",
