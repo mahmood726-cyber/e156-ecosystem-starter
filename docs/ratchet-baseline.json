@@ -21,6 +21,7 @@
   "pytest:tests/test_aact_component.py": 12,
   "pytest:tests/test_blank_and_rerun.py": 10,
   "pytest:tests/test_bootstrap_effective_ref.py": 3,
+  "pytest:tests/test_check_new_deps.py": 15,
   "pytest:tests/test_checkout_action_pin.py": 4,
   "pytest:tests/test_ci_lock.py": 22,
   "pytest:tests/test_component_install.py": 19,
@@ -254,6 +255,7 @@
   "guard-scripts": [
    "scripts/blank-and-rerun.py",
    "scripts/check-i18n-parity.sh",
+   "scripts/check-new-deps.py",
    "scripts/check-overmind-canary.py",
    "scripts/check-research-upgrade.py",
    "scripts/check-synthesis-rocrate.py",
@@ -594,6 +596,23 @@
    "test_help_does_not_warn_or_fetch",
    "test_missing_curl_stub_refuses_before_bootstrap",
    "test_release_warning_matches_requested_download"
+  ],
+  "pytest-names:tests/test_check_new_deps.py": [
+   "test_a_flagged_name_outranks_an_unreachable_one",
+   "test_a_freshly_registered_name_is_flagged",
+   "test_a_name_with_no_releases_is_flagged",
+   "test_a_real_old_package_is_clean",
+   "test_allow_covers_pep503_spellings",
+   "test_an_invented_name_is_flagged",
+   "test_an_unreachable_registry_is_inconclusive_not_a_pass",
+   "test_description_parsing_skips_base_r",
+   "test_diff_mode_finds_only_added_names",
+   "test_diff_mode_unknown_ref_is_inconclusive",
+   "test_no_new_names_is_clean",
+   "test_pyproject_parsing",
+   "test_requirements_parsing",
+   "test_selftest_passes",
+   "test_the_age_threshold_is_respected"
   ],
   "pytest-names:tests/test_checkout_action_pin.py": [
    "test_live_workflow_has_exact_checkout_sha_in_every_job",
