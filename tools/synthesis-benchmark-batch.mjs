@@ -190,6 +190,32 @@ function correctValueRecovery(correct,omitted,incorrect,{substitutionsMin=0,subs
     note:"Conditional single-value field scoring. Incorrect substitutions for present reference values must count as unrecovered values; unsupported outputs for absent fields do not. Bounds are not confidence intervals."};
 }
 
+// Count reviewer-record assignments, including all calibration reviewers.
+function reviewerWorkload(baselineRecords,baselineReviewers,stages){
+  if(![baselineRecords,baselineReviewers].every(x=>Number.isSafeInteger(x)&&x>0)||!Array.isArray(stages)||!stages.length)throw Error("Invalid workload inputs");
+  const baseline=baselineRecords*baselineReviewers;
+  const counts=stages.map(s=>{
+    if(!s||typeof s.name!=="string"||!s.name.trim()||!Number.isSafeInteger(s.records)||s.records<0||!Number.isSafeInteger(s.reviewers)||s.reviewers<1||!Number.isSafeInteger(s.records*s.reviewers))throw Error("Invalid reviewer stage");
+    return {name:s.name,assignments:s.records*s.reviewers};
+  });
+  const actual=counts.reduce((a,b)=>a+b.assignments,0);
+  if(!Number.isSafeInteger(baseline)||!Number.isSafeInteger(actual))throw Error("Unsafe assignment count");
+  return {status:"CONTEXT_ONLY",baseline,actual,stages:counts,reduction:1-actual/baseline,
+    note:"Reviewer-record assignments, not elapsed time or person-hours. Count repeated assignments explicitly; adjudication and calibration costs may remain unmeasured."};
+}
+// Two complete binary raters only: Cohen's kappa uses separate marginals;
+// nominal Krippendorff alpha uses pooled marginals and finite-sample correction.
+function binaryAgreement(cells){
+  if(!Array.isArray(cells)||cells.length!==4||!cells.every(x=>Number.isSafeInteger(x)&&x>=0))throw Error("Invalid paired counts");
+  const [tp,fp,fn,tn]=cells,n=tp+fp+fn+tn;
+  if(!Number.isSafeInteger(2*n)||n===0)throw Error("Invalid paired sample size");
+  const a=(tp+fp)/n,b=(tp+fn)/n,disagreement=(fp+fn)/n,p=(a+b)/2;
+  const dK=a*(1-b)+(1-a)*b,dA=2*p*(1-p)*(2*n/(2*n-1));
+  return {status:"CONTEXT_ONLY",observedAgreement:1-disagreement,cohenKappa:dK?1-disagreement/dK:null,
+    nominalKrippendorffAlpha:dA?1-disagreement/dA:null,
+    note:"Two complete binary raters only; not a multi-rater or missing-rating implementation. Undefined chance correction returned as null."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -246,6 +272,10 @@ function auditRows(rows){
         result=errorDifference(row.baseline,row.comparison);
       }else if(kind==="correctValueRecovery"){
         result=correctValueRecovery(row.correct,row.omitted,row.incorrect,{substitutionsMin:row.substitutionsMin,substitutionsMax:row.substitutionsMax});
+      }else if(kind==="reviewerWorkload"){
+        result=reviewerWorkload(row.baselineRecords,row.baselineReviewers,row.stages);
+      }else if(kind==="binaryAgreement"){
+        result=binaryAgreement(row.cells);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -357,6 +387,18 @@ function selfTest(){
   let invalidSub=false;try{correctValueRecovery(10,2,5,{substitutionsMax:6})}catch{invalidSub=true}
   assert(invalidSub,"invalid substitution bounds");
   assert(auditRows([{id:"rec",source:"synthetic",locator:"fixture",kind:"correctValueRecovery",correct:10,omitted:2,incorrect:5}]).results[0].status==="CONTEXT_ONLY","batch route");
-  return {passed:77};
+  const workloadStages=[{name:"calibration",records:471,reviewers:3},{name:"discordant",records:396,reviewers:1},{name:"expert",records:120,reviewers:1}];
+  const wr=reviewerWorkload(2514,2,workloadStages);
+  assert(wr.actual===1929&&wr.baseline===5028,"three reviewer assignments");
+  assert(Math.abs(wr.reduction-.6163484486873508)<1e-12,"adjusted workload");
+  assert(reviewerWorkload(2514,2,[{...workloadStages[0],reviewers:2},...workloadStages.slice(1)]).actual===1458,"published workload scenario");
+  assert(reviewerWorkload(10,1,[{name:"double",records:10,reviewers:2}]).reduction===-1,"negative workload saving");
+  const agreeFixture=binaryAgreement([10,40,0,50]);
+  assert(Math.abs(agreeFixture.cohenKappa-.2)<1e-12,"kappa separate marginals");
+  assert(Math.abs(agreeFixture.nominalKrippendorffAlpha-(1-.4/(.42*200/199)))<1e-12,"alpha pooled finite correction");
+  assert(binaryAgreement([10,0,0,10]).cohenKappa===1&&binaryAgreement([10,0,0,10]).nominalKrippendorffAlpha===1,"perfect agreement");
+  assert(binaryAgreement([0,0,0,10]).cohenKappa===null&&binaryAgreement([0,0,0,10]).nominalKrippendorffAlpha===null,"constant agreement undefined");
+  assert(auditRows([{id:"agr",source:"synthetic",locator:"fixture",kind:"binaryAgreement",cells:[0,-1,0,10]}]).results[0].status==="HOLD_INVALID_INPUT","invalid paired counts");
+  return {passed:86};
 }
-export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,correctValueRecovery,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,correctValueRecovery,reviewerWorkload,binaryAgreement,selfTest};
