@@ -56,6 +56,27 @@ function metricDefinitionCheck(metric,numerator,denominator){
     note:"For literal sums of distinct cells and conventional definitions only; inspect original equation and code separately."};
 }
 
+// One-to-one matching of unique extracted and reference units; no true-negative
+// universe is assumed. Do not use for graded or many-to-one matching.
+function extractionMetrics(reference,extracted,matched){
+  if(![reference,extracted,matched].every(Number.isSafeInteger)||reference<0||extracted<0||matched<0||matched>Math.min(reference,extracted)||!Number.isSafeInteger(reference+extracted))
+    throw Error("Invalid one-to-one extraction counts");
+  return {precision:extracted?matched/extracted:null,recall:reference?matched/reference:null,
+    f1:reference+extracted?2*matched/(reference+extracted):null,
+    omitted:reference-matched,unmatchedOutput:extracted-matched};
+}
+// Necessary bounds for equally defined weighted means over identical units.
+// Harmonic mean is concave on the nonnegative quadrant; Jensen gives upper bound.
+// Lower bound follows F1 >= max(0, p+r-1). Passing does not prove realizability.
+function macroF1Bounds(precision,recall,reported){
+  const p=decimalInterval(precision),r=decimalInterval(recall),f=decimalInterval(reported);
+  const harmonic=(x,y)=>x+y?2*x*y/(x+y):0;
+  const lo=Math.max(0,p[0]+r[0]-1),hi=harmonic(p[1],r[1]);
+  return {necessaryInterval:[lo,hi],reportedInterval:f,
+    status:hi+1e-12>=f[0]&&lo-1e-12<=f[1]?"NOT_RULED_OUT":"INCOMPATIBLE_UNDER_ASSUMPTIONS",
+    note:"Necessary bounds only; same nonnegative normalized weights, identical defined units, conventional F1, consistent zero/zero policy."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -88,6 +109,12 @@ function auditRows(rows){
         result=complementCheck(row.rate,row.reported);
       }else if(kind==="definition"){
         result=metricDefinitionCheck(row.metric,row.numerator,row.denominator);
+      }else if(kind==="extraction"){
+        const m=extractionMetrics(row.reference,row.extracted,row.matched);
+        if(!["precision","recall","f1"].includes(row.metric))throw Error("Unsupported extraction metric");
+        result={...m,...match(m[row.metric],row.reported)};
+      }else if(kind==="macroF1"){
+        result=macroF1Bounds(row.precision,row.recall,row.reported);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -124,6 +151,16 @@ function selfTest(){
   assert(metricDefinitionCheck("sensitivity",["TP"],["TP","FN"]).status==="COMPATIBLE","sensitivity control");
   assert(auditRows([{id:"formula",source:"synthetic",locator:"equation",kind:"definition",metric:"specificity",numerator:["TN"],denominator:["TN","TN"]}]).results[0].status==="HOLD_INVALID_INPUT","duplicate cell hold");
   assert(auditRows([{id:"formula",source:"synthetic",locator:"equation",kind:"definition",metric:"f1",numerator:["TP"],denominator:["TP","FN"]}]).results[0].status==="HOLD_INVALID_INPUT","unsupported formula hold");
-  return {passed:20};
+  const ex=extractionMetrics(240,225,189);
+  assert(Math.abs(ex.precision-.84)<1e-12,"pooled extraction precision");
+  assert(Math.abs(ex.recall-.7875)<1e-12,"pooled extraction recall");
+  assert(Math.abs(ex.f1-378/465)<1e-12&&ex.omitted===51&&ex.unmatchedOutput===36,"pooled extraction F1 and omissions");
+  assert(extractionMetrics(0,0,0).f1===null,"empty extraction undefined");
+  let badMatch=false;try{extractionMetrics(2,3,3)}catch{badMatch=true}assert(badMatch,"impossible matching count");
+  assert(macroF1Bounds("0.800","0.600","0.700").status==="INCOMPATIBLE_UNDER_ASSUMPTIONS","Jensen upper bound");
+  assert(macroF1Bounds("0.800","0.600","0.500").status==="NOT_RULED_OUT","macro mean not pooled identity");
+  assert(macroF1Bounds("0.900","0.900","0.700").status==="INCOMPATIBLE_UNDER_ASSUMPTIONS","macro lower bound");
+  assert(macroF1Bounds("0.800","0.800","0.800").status==="NOT_RULED_OUT","constant metrics");
+  return {passed:29};
 }
-export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,selfTest};
