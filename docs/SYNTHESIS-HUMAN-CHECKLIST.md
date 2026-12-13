@@ -92,6 +92,7 @@ Apply these supplemental, experimental checks to quantitative syntheses alongsid
 | MA10 | Check equivalence/noninferiority margins and predictive claims; nonsignificance or an interval crossing the null does not establish equivalence. | Prespecified margin, test and appropriate interval. |
 | MA11 | Recalculate absolute effects and NNT/NNH with explicit comparator and time horizon; if the RD interval crosses zero, do not present a single bounded benefit interval or treat the point estimate as established benefit. | RD, interval, reciprocal calculation, simulation/observed distinction and decision rule. |
 | MA12 | Compare narrative descriptions of included studies against their actual results, including clinically important adverse or inconclusive outcomes. | Primary-source passage and full context; distinguish selective summary from demonstrated misstatement. |
+| MA13 | Reconcile each eligible study against each outcome-specific synthesis, including studies used for other outcomes but omitted from the primary analysis. | Study-by-outcome matrix; eligibility, availability, analysis population and reason for every omission; assess effect of plausible inclusion separately. |
 
 For each reconstruction, retain results that agree, unresolved mismatches and checks that could not be completed. Verify the rendered forest plot and supplementary tables when available before asserting a published analysis is incorrect. Consolidate independently verified questions and respect contact permissions; an observation is not an author-confirmed error.
 
