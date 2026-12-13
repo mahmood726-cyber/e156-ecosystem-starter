@@ -74,6 +74,27 @@ Use the same four results as the core. Apply the relevant study-type checks even
 | 26 | For a numerical claim, are the inputs, formula and actual working saved; if code was run, are its script, versions and raw output saved? | | |
 | 27 | If there is a reply, have I compared it with the original question and rechecked its explanation and counterevidence for each separate point? | | |
 
+## Additional meta-analysis verification checks (13 December 2026)
+
+Apply these supplemental, experimental checks to quantitative syntheses alongside the six core and 27 detailed checks. They are not an independently validated detection instrument. Record the precise source, analysis and disposition for each applicable item.
+
+| ID | Check | Evidence to preserve |
+|---|---|---|
+| MA01 | Verify first online publication, version, corrections, retractions and expressions of concern for the review and its included studies. | Publisher/registry notices and dates; distinguish acceptance, indexing and issue dates. |
+| MA02 | Map each report to its trial or cohort family; check registrations, recruitment periods, centres and numerical fingerprints for possible overlap. | Trial IDs and adjudicated overlap; matching numbers alone are not proof of duplication. |
+| MA03 | Reconcile total enrolment, eligible arms, randomized, safety, full-analysis, per-protocol and outcome-specific denominators. | Participant flow and exact analysis populations. |
+| MA04 | Verify intervention dose, schedule, comparator, outcome definition and assessment time against eligibility and source. | Source-defined arm/outcome/timepoint; document protocol amendments and justified differences. |
+| MA05 | Distinguish confirmed zero events from missing, unreported, inaccessible or differently defined outcomes. | Source evidence for zero; never impute zero from silence. |
+| MA06 | Harmonize safety and efficacy endpoints before pooling (e.g., all adverse events, treatment-emergent, treatment-related and serious events). | Endpoint definitions, ascertainment windows and denominators. |
+| MA07 | Check individual effect estimates, pooled estimates, Q/df/I², interval methods and weights against exact inputs; account for shared controls, clustered designs and dependent outcomes. | Model, estimator, covariance/adjustment, source data and reproducible working; abstain if inputs are unavailable. |
+| MA08 | Test the influence of justified alternative doses, analysis populations, missing-data scenarios and corrected extractions. | Original reconstruction and clearly labelled counterfactuals; do not equate sensitivity with error. |
+| MA09 | Verify simulation assumptions against cited sources and observed subgroup data; distinguish indirect predictions from randomized comparisons. | Assumptions, priors, baseline risk, uncertainty, estimand and sensitivity analysis. |
+| MA10 | Check equivalence/noninferiority margins and predictive claims; nonsignificance or an interval crossing the null does not establish equivalence. | Prespecified margin, test and appropriate interval. |
+| MA11 | Recalculate absolute effects and NNT/NNH with explicit comparator and time horizon; if the RD interval crosses zero, do not present a single bounded benefit interval or treat the point estimate as established benefit. | RD, interval, reciprocal calculation, simulation/observed distinction and decision rule. |
+| MA12 | Compare narrative descriptions of included studies against their actual results, including clinically important adverse or inconclusive outcomes. | Primary-source passage and full context; distinguish selective summary from demonstrated misstatement. |
+
+For each reconstruction, retain results that agree, unresolved mismatches and checks that could not be completed. Verify the rendered forest plot and supplementary tables when available before asserting a published analysis is incorrect. Consolidate independently verified questions and respect contact permissions; an observation is not an author-confirmed error.
+
 ## Review record (copy once for each possible discrepancy)
 
 - **Paper and version / DOI:**
