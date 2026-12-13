@@ -53,6 +53,28 @@ function enumerateMatrices(n,p,reported,{maxCandidates=100,maxEvaluations=100000
   return {status:count===0?"INCOMPATIBLE_UNDER_ASSUMPTIONS":count===1?"UNIQUE":"MULTIPLE",
     count,examples,examplesTruncated:count>examples.length};
 }
+// Rank-based screening: distinguish the raw unscreened fraction from WSS
+// adjusted against the specified target-recall random-sampling baseline.
+// Use actual recall as the target only if that is the reported definition.
+function screeningSavings(n,p,screened,found,targetRecall=0.95) {
+  cohort(n,p);
+  if(p===0||!Number.isSafeInteger(screened)||screened<0||screened>n||
+     !Number.isSafeInteger(found)||found<0||found>p||found>screened||
+     screened-found>n-p||!Number.isFinite(targetRecall)||targetRecall<=0||targetRecall>1)
+    throw new Error("Invalid ranking counts or recall target");
+  const actualRecall=found/p, rawSavings=(n-screened)/n;
+  return {actualRecall,targetRecall,targetReached:actualRecall+1e-12>=targetRecall,
+    rawSavings,adjustedWSS:rawSavings-(1-targetRecall),
+    maximumRawSavings:1-Math.ceil(p*targetRecall-1e-12)/n};
+}
+// Reported savings may be a mean across runs: continuous interval, not
+// a demand for an integer number of screened records in each run.
+function screenedCountInterval(n,rawSavings) {
+  if(!Number.isSafeInteger(n)||n<=0)throw new Error("Require integer n>0");
+  const [lo,hi]=interval(rawSavings);
+  return {expected:n*(1-Number(rawSavings)),range:[n*(1-hi),n*(1-lo)]};
+}
+
 function selfTest(){
   const assert=(x,msg)=>{if(!x)throw new Error(msg)};
   const m=enumerateMatrices(182,69,{accuracy:"0.808",precision:"0.707",sensitivity:"0.841",f1:"0.768"});
@@ -63,7 +85,15 @@ function selfTest(){
   assert(enumerateMatrices(100,20,{sensitivity:"0.900"},{maxCandidates:1}).count===81,"multiple matches retained");
   assert(enumerateMatrices(100000,50000,{accuracy:"0.900"}).status==="HOLD_SEARCH_LIMIT","large search hold");
   assert(metrics(0,0,1,1).precision===null,"undefined precision");
-  return {passed:7};
+  const rank=screeningSavings(1000,100,200,95,.95);
+  assert(rank.targetReached&&Math.abs(rank.rawSavings-.8)<1e-12&&Math.abs(rank.adjustedWSS-.75)<1e-12,"raw vs adjusted WSS");
+  assert(!screeningSavings(1000,100,100,90,.95).targetReached,"target not reached");
+  assert(Math.abs(screeningSavings(1000,100,95,95,.95).maximumRawSavings-.905)<1e-12,"ranking ceiling");
+  const ci=screenedCountInterval(16660,"0.8767");
+  assert(Math.abs(ci.expected-2054.178)<1e-8&&ci.range[0]<ci.expected&&ci.range[1]>ci.expected,"screened count interval");
+  let invalid=false;try{screeningSavings(100,90,30,10)}catch{invalid=true}
+  assert(invalid,"infeasible ranking counts");
+  return {passed:12};
 }
 
-export {metrics, workloadCheck, enumerateMatrices, selfTest};
+export {metrics, workloadCheck, enumerateMatrices, screeningSavings, screenedCountInterval, selfTest};
