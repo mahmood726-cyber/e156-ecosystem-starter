@@ -153,6 +153,30 @@ function predictionStratifiedMetrics(populationIncluded,populationExcluded,cells
     note:"Conditional post-stratified point estimates; representative within-stratum sampling and fixed reference labels required. No design-based uncertainty calculated; not observed population counts."};
 }
 
+// Bounds over independent reported speed ranges, not a probability interval.
+// Report matched-extreme scenarios separately; account for any justified pairing.
+function timeSavingBounds(n,humanMin,humanMax,aiMin,aiMax){
+  if(!Number.isSafeInteger(n)||n<1||![humanMin,humanMax,aiMin,aiMax].every(x=>Number.isFinite(x)&&x>0)||humanMin>humanMax||aiMin>aiMax)throw Error("Invalid workload or screening speed range");
+  const human=[n/humanMax,n/humanMin],ai=[n/aiMax,n/aiMin];
+  return {status:"CONTEXT_ONLY",humanHours:human,aiHours:ai,
+    independentBounds:[human[0]-ai[1],human[1]-ai[0]],
+    matchedFast:human[0]-ai[0],matchedSlow:human[1]-ai[1],
+    note:"Hours for the specified workload. Independent endpoint combinations are not confidence intervals; actual pairing, setup and adjudication costs may change the comparison."};
+}
+// Decompose an accuracy difference on a common fixed reference cohort.
+function errorDifference(baseline,comparison){
+  for(const c of [baseline,comparison]){
+    if(!Array.isArray(c)||c.length!==4||!c.every(x=>Number.isSafeInteger(x)&&x>=0)||!Number.isSafeInteger(c.reduce((s,x)=>s+x,0)))throw Error("Invalid confusion matrix");
+  }
+  const p=baseline[0]+baseline[2],q=baseline[1]+baseline[3],n=p+q;
+  if(!n||comparison[0]+comparison[2]!==p||comparison[1]+comparison[3]!==q)throw Error("Reference class counts must match");
+  const extraFN=comparison[2]-baseline[2],extraFP=comparison[1]-baseline[1];
+  return {status:"CONTEXT_ONLY",extraFN,extraFP,extraErrors:extraFN+extraFP,
+    differenceMissesPerAll:extraFN/n,differenceFalseNegativeRate:p?extraFN/p:null,
+    accuracyDeficit:(extraFN+extraFP)/n,
+    note:"Marginal count decomposition only; paired inference requires record-level discordance data."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -203,6 +227,10 @@ function auditRows(rows){
         result=unknownPrevalenceMatrices(row.n,row.errors,row.reported);
       }else if(kind==="predictionStratified"){
         result=predictionStratifiedMetrics(row.populationIncluded,row.populationExcluded,row.cells);
+      }else if(kind==="timeSavingBounds"){
+        result=timeSavingBounds(row.n,row.humanMin,row.humanMax,row.aiMin,row.aiMax);
+      }else if(kind==="errorDifference"){
+        result=errorDifference(row.baseline,row.comparison);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -290,6 +318,18 @@ function selfTest(){
   assert(Math.abs(equal.weighted.sensitivity-equal.unweighted.sensitivity)<1e-12,"equal sampling fractions");
   assert(auditRows([{id:"strat",source:"synthetic",locator:"fixture",kind:"predictionStratified",populationIncluded:10,populationExcluded:20,cells:[0,0,3,7]}]).results[0].status==="HOLD_INVALID_INPUT","missing stratum held");
   let tooLarge=false;try{predictionStratifiedMetrics(10,20,[11,0,3,7])}catch{tooLarge=true}assert(tooLarge,"sample larger than population held");
-  return {passed:60};
+  const times=timeSavingBounds(1057,9,31,32,44);
+  assert(Math.abs(times.independentBounds[0]-1.0655241935483843)<1e-10,"minimum time savings");
+  assert(Math.abs(times.independentBounds[1]-93.42171717171718)<1e-10,"maximum time savings");
+  assert(times.matchedFast>times.independentBounds[0]&&times.matchedSlow<times.independentBounds[1],"matched extremes not full bounds");
+  assert(timeSavingBounds(100,20,20,10,10).independentBounds[0]===-5,"negative savings allowed");
+  const err=errorDifference([63,2,0,173],[55,18,8,157]);
+  assert(err.extraFN===8&&err.extraFP===16&&err.extraErrors===24,"error decomposition");
+  assert(Math.abs(err.accuracyDeficit-24/238)<1e-12&&Math.abs(err.differenceMissesPerAll-8/238)<1e-12,"misses differ from disagreement");
+  assert(errorDifference([0,2,0,3],[0,1,0,4]).differenceFalseNegativeRate===null,"empty reference positive class");
+  assert(auditRows([{id:"err",source:"synthetic",locator:"fixture",kind:"errorDifference",baseline:[63,2,0,173],comparison:[54,18,8,158]}]).results[0].status==="HOLD_INVALID_INPUT","unmatched reference classes");
+  let invalidSpeed=false;try{timeSavingBounds(100,30,20,10,20)}catch{invalidSpeed=true}
+  assert(invalidSpeed,"invalid speed held");
+  return {passed:69};
 }
-export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,selfTest};
