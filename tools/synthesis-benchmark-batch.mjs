@@ -13,6 +13,26 @@ function match(value,reported){
   if(value===null)return {status:"HOLD_UNDEFINED",value,reported,range};
   return {status:value>=range[0]-1e-12&&value<=range[1]+1e-12?"COMPATIBLE":"INCOMPATIBLE_UNDER_ASSUMPTIONS",value,reported,range};
 }
+// Complement identity, applicable only to rates with the same denominator.
+function complementCheck(rate,reported){
+  const r=decimalInterval(rate), a=decimalInterval(reported);
+  const lo=1-r[1],hi=1-r[0];
+  return {expected:1-Number(rate),feasibleInterval:[lo,hi],reportedInterval:a,
+    status:hi+1e-12>=a[0]&&lo-1e-12<=a[1]?"COMPATIBLE":"INCOMPATIBLE_UNDER_ASSUMPTIONS"};
+}
+// Source provenance is deliberately separate from arithmetic compatibility.
+function sourceEvidence(row){
+  const e=row.evidence;
+  if(e===undefined)return {status:"NOT_RECORDED"};
+  if(!e||typeof e!=="object"||!["TEXT_INSPECTED","RENDER_INSPECTED","SOURCE_UNAVAILABLE","UNVERIFIED"].includes(e.status))
+    throw Error("Invalid evidence status");
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(e.accessDate||""))throw Error("Evidence requires accessDate YYYY-MM-DD");
+  if(typeof e.version!=="string"||!e.version.trim())throw Error("Evidence requires version");
+  if(e.status==="RENDER_INSPECTED"&&(!Number.isSafeInteger(e.page)||e.page<1))
+    throw Error("Rendered evidence requires a 1-based page");
+  if(e.cropSha256!==undefined&&!/^[a-f0-9]{64}$/i.test(e.cropSha256))throw Error("Invalid crop SHA256");
+  return {...e,verification:"DECLARED_BY_REVIEWER_NOT_INDEPENDENTLY_VERIFIED"};
+}
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -25,8 +45,9 @@ function auditRows(rows){
     const {id,source,locator,kind}=row??{};
     if(![id,source,locator,kind].every(v=>typeof v==="string"&&v.trim())||ids.has(id))throw Error("Unique id, source, locator and kind required");
     ids.add(id);
-    let result;
+    let result,evidence;
     try{
+      evidence=sourceEvidence(row);
       if(kind==="counts"){
         const cells=row.cells;
         if(!Array.isArray(cells)||cells.length!==4||!cells.every(x=>Number.isSafeInteger(x)&&x>=0)||!Number.isSafeInteger(cells.reduce((s,x)=>s+x,0))||cells.every(x=>x===0))throw Error("Invalid confusion matrix");
@@ -40,12 +61,14 @@ function auditRows(rows){
         result=balancedAccuracyCheck(row.sensitivity,row.specificity,row.reported);
       }else if(kind==="workload"){
         result=workloadCheck(row.n,row.p,row.sensitivity,row.specificity,row.reported);
+      }else if(kind==="complement"){
+        result=complementCheck(row.rate,row.reported);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
       }else throw Error("Unsupported check kind");
     }catch(e){result={status:"HOLD_INVALID_INPUT",reason:String(e.message||e)}}
-    return {id,source,locator,kind,assumptions:row.assumptions??"Same cohort, definitions and conventional rounding; verify against source.",input:row,...result};
+    return {id,source,locator,kind,assumptions:row.assumptions??"Same cohort, definitions and conventional rounding; verify against source.",input:row,evidenceStatus:evidence??{status:"INVALID"},...result};
   });
   const counts={};for(const r of results)counts[r.status]=(counts[r.status]||0)+1;
   return {total:results.length,counts,results};
@@ -61,6 +84,14 @@ function selfTest(){
   assert(r.counts.HOLD_UNDEFINED===1,"undefined hold");
   assert(r.results[0].union===135,"union");
   let dup=false;try{auditRows([{...base,id:"x",reported:"0.696"},{...base,id:"x",reported:"0.696"}])}catch{dup=true}assert(dup,"duplicate ID rejected");
-  return {passed:7};
+  assert(complementCheck("0.86","0.01").status==="INCOMPATIBLE_UNDER_ASSUMPTIONS","FNR denominator");
+  assert(complementCheck("0.86","0.14").status==="COMPATIBLE","complement control");
+  assert(complementCheck("0.93","0.07").status==="COMPATIBLE","topic one control");
+  assert(complementCheck("1.00","0.00").status==="COMPATIBLE","boundary complement");
+  const e={status:"TEXT_INSPECTED",accessDate:"2026-12-13",version:"HTML"};
+  assert(auditRows([{...base,id:"e",reported:"0.696",evidence:e}]).results[0].evidenceStatus.status==="TEXT_INSPECTED","provenance preserved");
+  assert(auditRows([{...base,id:"e",reported:"0.696",evidence:{...e,status:"RENDER_INSPECTED"}}]).results[0].status==="HOLD_INVALID_INPUT","render page required");
+  assert(auditRows([{...base,id:"e",reported:"0.696",evidence:{...e,cropSha256:"bad"}}]).results[0].status==="HOLD_INVALID_INPUT","hash format");
+  return {passed:14};
 }
-export {auditRows,setOverlap,selfTest};
+export {auditRows,setOverlap,complementCheck,selfTest};
