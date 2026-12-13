@@ -4,7 +4,7 @@
 
 **Before starting:** Confirm that you are permitted to access and process each source. Respect publisher terms, requests not to contact authors and any research-ethics requirements. Do not upload restricted manuscripts or personal data into external AI systems without permission.
 
-**Study-type extension (13 December 2026):** For AI-assisted systematic reviews, meta-analysis tools, validation studies, benchmark datasets and performance claims, apply the [AI evidence-synthesis validation checklist v1.11](SYNTHESIS-AI-EVIDENCE-SYNTHESIS-CHECKLIST-v1.11.md) alongside this general checklist. The extension adds 100 checks across eight domains; it is experimental and has not been independently prospectively validated.
+**Study-type extension (13 December 2026):** For AI-assisted systematic reviews, meta-analysis tools, validation studies, benchmark datasets and performance claims, apply the [AI evidence-synthesis validation checklist v1.16](SYNTHESIS-AI-EVIDENCE-SYNTHESIS-CHECKLIST-v1.16.md) alongside this general checklist. The extension adds 107 checks across eight domains; it is experimental and has not been independently prospectively validated.
 
 ## Start with six core checks
 
@@ -76,6 +76,31 @@ Use the same four results as the core. Apply the relevant study-type checks even
 | 25 | Have I distinguished observed counts, respondent-specific denominators, exposure-adjusted rates, weighted estimates and marginal standardisation? | | |
 | 26 | For a numerical claim, are the inputs, formula and actual working saved; if code was run, are its script, versions and raw output saved? | | |
 | 27 | If there is a reply, have I compared it with the original question and rechecked its explanation and counterevidence for each separate point? | | |
+
+## Additional meta-analysis verification checks (13 December 2026)
+
+Apply these supplemental, experimental checks to quantitative syntheses alongside the six core and 27 detailed checks. They are not an independently validated detection instrument. Record the precise source, analysis and disposition for each applicable item.
+
+| ID | Check | Evidence to preserve |
+|---|---|---|
+| MA01 | Verify first online publication, version, corrections, retractions and expressions of concern for the review and its included studies. | Publisher/registry notices and dates; distinguish acceptance, indexing and issue dates. |
+| MA02 | Map each report to its trial or cohort family; check registrations, recruitment periods, centres and numerical fingerprints for possible overlap. | Trial IDs and adjudicated overlap; matching numbers alone are not proof of duplication. |
+| MA03 | Reconcile total enrolment, eligible arms, randomized, safety, full-analysis, per-protocol and outcome-specific denominators. | Participant flow and exact analysis populations. |
+| MA04 | Verify intervention dose, schedule, comparator, outcome definition and assessment time against eligibility and source. | Source-defined arm/outcome/timepoint; document protocol amendments and justified differences. |
+| MA05 | Distinguish confirmed zero events from missing, unreported, inaccessible or differently defined outcomes. | Source evidence for zero; never impute zero from silence. |
+| MA06 | Harmonize safety and efficacy endpoints before pooling (e.g., all adverse events, treatment-emergent, treatment-related and serious events). | Endpoint definitions, ascertainment windows and denominators. |
+| MA07 | Check individual effect estimates, pooled estimates, Q/df/I², interval methods and weights against exact inputs; account for shared controls, clustered designs and dependent outcomes. | Model, estimator, covariance/adjustment, source data and reproducible working; abstain if inputs are unavailable. |
+| MA08 | Test the influence of justified alternative doses, analysis populations, missing-data scenarios and corrected extractions. | Original reconstruction and clearly labelled counterfactuals; do not equate sensitivity with error. |
+| MA09 | Verify simulation assumptions against cited sources and observed subgroup data; distinguish indirect predictions from randomized comparisons. | Assumptions, priors, baseline risk, uncertainty, estimand and sensitivity analysis. |
+| MA10 | Check equivalence/noninferiority margins and predictive claims; nonsignificance or an interval crossing the null does not establish equivalence. | Prespecified margin, test and appropriate interval. |
+| MA11 | Recalculate absolute effects and NNT/NNH with explicit comparator and time horizon; if the RD interval crosses zero, do not present a single bounded benefit interval or treat the point estimate as established benefit. | RD, interval, reciprocal calculation, simulation/observed distinction and decision rule. |
+| MA12 | Compare narrative descriptions of included studies against their actual results, including clinically important adverse or inconclusive outcomes. | Primary-source passage and full context; distinguish selective summary from demonstrated misstatement. |
+| MA13 | Reconcile each eligible study against each outcome-specific synthesis, including studies used for other outcomes but omitted from the primary analysis. | Study-by-outcome matrix; eligibility, availability, analysis population and reason for every omission; assess effect of plausible inclusion separately. |
+| MA14 | For indirect and simulated head-to-head comparisons, separate within-study randomized relative effects from between-study differences in absolute control risk. Check whether a common comparator is sufficiently comparable, effect modifiers are balanced, and target-population baseline risks and uncertainty are justified. | Control risks by comparison, anchored indirect estimate if defensible, transitivity assessment and sensitivity to alternative baseline risks; do not infer comparative superiority from crude arm rates. |
+| MA15 | Check that the named risk-of-bias tool and version match the actual domains, judgement categories, unit of assessment, signalling questions and design-specific variant. For RoB 2, assess a specific result using the appropriate trial-design version; distinguish older RoB 1 categories from RoB 2, and do not infer high risk solely from lack of blinding. | Tool version, domain-level supporting passages and outcome-specific judgements; reconcile protocol, methods, graphics and sensitivity exclusions. See [Cochrane Handbook chapter 8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08). |
+| MA16 | For a composite or diagnostically defined endpoint, reconcile the exact components, testing method, thresholds, specimens and timepoints; distinguish active from historical disease, and overlapping component counts from unique composite events. Check prespecified outcome-selection hierarchy and do not combine correlated alternative measurements as independent studies. | Source-defined case definition, assay and specimen, component and composite denominators, joint counts if needed, and sensitivity to alternative definitions; when overlap is unknown, do not derive composite events by addition. |
+
+For each reconstruction, retain results that agree, unresolved mismatches and checks that could not be completed. Verify the rendered forest plot and supplementary tables when available before asserting a published analysis is incorrect. Consolidate independently verified questions and respect contact permissions; an observation is not an author-confirmed error.
 
 ## Review record (copy once for each possible discrepancy)
 

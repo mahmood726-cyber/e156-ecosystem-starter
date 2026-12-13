@@ -13,6 +13,103 @@ function match(value,reported){
   if(value===null)return {status:"HOLD_UNDEFINED",value,reported,range};
   return {status:value>=range[0]-1e-12&&value<=range[1]+1e-12?"COMPATIBLE":"INCOMPATIBLE_UNDER_ASSUMPTIONS",value,reported,range};
 }
+// Complement identity, applicable only to rates with the same denominator.
+function complementCheck(rate,reported){
+  const r=decimalInterval(rate), a=decimalInterval(reported);
+  const lo=1-r[1],hi=1-r[0];
+  return {expected:1-Number(rate),feasibleInterval:[lo,hi],reportedInterval:a,
+    status:hi+1e-12>=a[0]&&lo-1e-12<=a[1]?"COMPATIBLE":"INCOMPATIBLE_UNDER_ASSUMPTIONS"};
+}
+// Source provenance is deliberately separate from arithmetic compatibility.
+function sourceEvidence(row){
+  const e=row.evidence;
+  if(e===undefined)return {status:"NOT_RECORDED"};
+  if(!e||typeof e!=="object"||!["TEXT_INSPECTED","RENDER_INSPECTED","SOURCE_UNAVAILABLE","UNVERIFIED"].includes(e.status))
+    throw Error("Invalid evidence status");
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(e.accessDate||""))throw Error("Evidence requires accessDate YYYY-MM-DD");
+  if(typeof e.version!=="string"||!e.version.trim())throw Error("Evidence requires version");
+  if(e.status==="RENDER_INSPECTED"&&(!Number.isSafeInteger(e.page)||e.page<1))
+    throw Error("Rendered evidence requires a 1-based page");
+  if(e.cropSha256!==undefined&&!/^[a-f0-9]{64}$/i.test(e.cropSha256))throw Error("Invalid crop SHA256");
+  return {...e,verification:"DECLARED_BY_REVIEWER_NOT_INDEPENDENTLY_VERIFIED"};
+}
+// Check explicitly transcribed simple cell-sum ratios. Not a symbolic algebra parser.
+function metricDefinitionCheck(metric,numerator,denominator){
+  const definitions={
+    sensitivity:[["TP"],["TP","FN"]],
+    specificity:[["TN"],["TN","FP"]],
+    precision:[["TP"],["TP","FP"]],
+    npv:[["TN"],["TN","FN"]],
+    accuracy:[["TP","TN"],["TP","TN","FP","FN"]],
+    workloadReduction:[["TN","FN"],["TP","TN","FP","FN"]]
+  };
+  const normal=a=>{
+    if(!Array.isArray(a)||!a.length||a.some(x=>!["TP","TN","FP","FN"].includes(x))||new Set(a).size!==a.length)
+      throw Error("Use distinct confusion-matrix cell labels for each sum");
+    return [...a].sort().join("+");
+  };
+  if(!Object.hasOwn(definitions,metric))throw Error("Unsupported simple metric; review manually");
+  const n=normal(numerator),d=normal(denominator);
+  const matches=Object.entries(definitions).filter(([k,[a,b]])=>normal(a)===n&&normal(b)===d).map(([k])=>k);
+  return {status:matches.includes(metric)?"COMPATIBLE":"INCOMPATIBLE_UNDER_ASSUMPTIONS",
+    claimedMetric:metric,transcribedFormula:n+"/("+d+")",expectedFormula:normal(definitions[metric][0])+"/("+normal(definitions[metric][1])+")",matches,
+    note:"For literal sums of distinct cells and conventional definitions only; inspect original equation and code separately."};
+}
+
+// One-to-one matching of unique extracted and reference units; no true-negative
+// universe is assumed. Do not use for graded or many-to-one matching.
+function extractionMetrics(reference,extracted,matched){
+  if(![reference,extracted,matched].every(Number.isSafeInteger)||reference<0||extracted<0||matched<0||matched>Math.min(reference,extracted)||!Number.isSafeInteger(reference+extracted))
+    throw Error("Invalid one-to-one extraction counts");
+  return {precision:extracted?matched/extracted:null,recall:reference?matched/reference:null,
+    f1:reference+extracted?2*matched/(reference+extracted):null,
+    omitted:reference-matched,unmatchedOutput:extracted-matched};
+}
+// Necessary bounds for equally defined weighted means over identical units.
+// Harmonic mean is concave on the nonnegative quadrant; Jensen gives upper bound.
+// Lower bound follows F1 >= max(0, p+r-1). Passing does not prove realizability.
+function macroF1Bounds(precision,recall,reported){
+  const p=decimalInterval(precision),r=decimalInterval(recall),f=decimalInterval(reported);
+  const harmonic=(x,y)=>x+y?2*x*y/(x+y):0;
+  const lo=Math.max(0,p[0]+r[0]-1),hi=harmonic(p[1],r[1]);
+  return {necessaryInterval:[lo,hi],reportedInterval:f,
+    status:hi+1e-12>=f[0]&&lo-1e-12<=f[1]?"NOT_RULED_OUT":"INCOMPATIBLE_UNDER_ASSUMPTIONS",
+    note:"Necessary bounds only; same nonnegative normalized weights, identical defined units, conventional F1, consistent zero/zero policy."};
+}
+
+// Strict sequential subset: one fixed reference, no rescue or relabeling.
+function sequentialMetrics(stages){
+  if(!Array.isArray(stages)||stages.length<2)throw Error("Need initial and subsequent stage counts");
+  for(const [i,s] of stages.entries()){
+    if(!s||typeof s.name!=="string"||!s.name.trim()||![s.total,s.positive].every(Number.isSafeInteger)||s.total<0||s.positive<0||s.positive>s.total)
+      throw Error("Invalid stage counts");
+    if(i){const p=stages[i-1];if(s.positive>p.positive||s.total-s.positive>p.total-p.positive)
+      throw Error("Not a strict sequential subset: check rescues, reference labels and counting units");}
+  }
+  const step=(a,b)=>({...metrics(b.positive,b.total-b.positive,a.positive-b.positive,(a.total-a.positive)-(b.total-b.positive)),input:a.total,advanced:b.total,referencePositive:a.positive});
+  return {stages:stages.slice(1).map((s,i)=>({name:s.name,conditional:step(stages[i],s),cumulative:step(stages[0],s)})),
+    note:"Strict subset only; counts do not verify record identities."};
+}
+function zeroMissUpper(n,alpha=.05){
+  if(!Number.isSafeInteger(n)||n<1||!Number.isFinite(alpha)||alpha<=0||alpha>=1)throw Error("Positive independent eligible count and 0<alpha<1 required");
+  return -Math.expm1(Math.log(alpha)/n);
+}
+
+// Context only: a majority-class baseline is not a safe screening policy.
+// For binary PABAK with ordinary observed agreement A, PABAK = 2A - 1.
+function imbalanceContext(n,positive,correct){
+  if(![n,positive,correct].every(Number.isSafeInteger)||n<=0||positive<0||positive>n||correct<0||correct>n)
+    throw Error("Invalid cohort or agreement counts");
+  const prevalence=positive/n,accuracy=correct/n;
+  const excludeAllAccuracy=(n-positive)/n,includeAllAccuracy=prevalence;
+  return {accuracy,prevalence,excludeAllAccuracy,includeAllAccuracy,
+    majorityBaseline:Math.max(excludeAllAccuracy,includeAllAccuracy),
+    accuracyDifferenceVsExcludeAll:accuracy-excludeAllAccuracy,
+    excludeAllRecall:positive?0:null,pabak:2*accuracy-1,
+    status:"CONTEXT_ONLY",
+    note:"A high majority-class baseline does not imply useful screening; compare recall, false negatives and workload separately. Binary PABAK is a linear transformation of ordinary agreement."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -25,8 +122,9 @@ function auditRows(rows){
     const {id,source,locator,kind}=row??{};
     if(![id,source,locator,kind].every(v=>typeof v==="string"&&v.trim())||ids.has(id))throw Error("Unique id, source, locator and kind required");
     ids.add(id);
-    let result;
+    let result,evidence;
     try{
+      evidence=sourceEvidence(row);
       if(kind==="counts"){
         const cells=row.cells;
         if(!Array.isArray(cells)||cells.length!==4||!cells.every(x=>Number.isSafeInteger(x)&&x>=0)||!Number.isSafeInteger(cells.reduce((s,x)=>s+x,0))||cells.every(x=>x===0))throw Error("Invalid confusion matrix");
@@ -40,12 +138,30 @@ function auditRows(rows){
         result=balancedAccuracyCheck(row.sensitivity,row.specificity,row.reported);
       }else if(kind==="workload"){
         result=workloadCheck(row.n,row.p,row.sensitivity,row.specificity,row.reported);
+      }else if(kind==="complement"){
+        result=complementCheck(row.rate,row.reported);
+      }else if(kind==="definition"){
+        result=metricDefinitionCheck(row.metric,row.numerator,row.denominator);
+      }else if(kind==="extraction"){
+        const m=extractionMetrics(row.reference,row.extracted,row.matched);
+        if(!["precision","recall","f1"].includes(row.metric))throw Error("Unsupported extraction metric");
+        result={...m,...match(m[row.metric],row.reported)};
+      }else if(kind==="macroF1"){
+        result=macroF1Bounds(row.precision,row.recall,row.reported);
+      }else if(kind==="sequential"){
+        const m=sequentialMetrics(row.stages);
+        if(!Number.isSafeInteger(row.stage)||row.stage<1||row.stage>m.stages.length||!["conditional","cumulative"].includes(row.scope))throw Error("Explicit stage and scope required");
+        const s=m.stages[row.stage-1][row.scope];
+        if(!Object.hasOwn(metrics(1,1,1,1),row.metric))throw Error("Unsupported sequential metric");
+        result={...m,stage:row.stage,scope:row.scope,...match(s[row.metric],row.reported)};
+      }else if(kind==="imbalanceContext"){
+        result=imbalanceContext(row.n,row.positive,row.correct);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
       }else throw Error("Unsupported check kind");
     }catch(e){result={status:"HOLD_INVALID_INPUT",reason:String(e.message||e)}}
-    return {id,source,locator,kind,assumptions:row.assumptions??"Same cohort, definitions and conventional rounding; verify against source.",input:row,...result};
+    return {id,source,locator,kind,assumptions:row.assumptions??"Same cohort, definitions and conventional rounding; verify against source.",input:row,evidenceStatus:evidence??{status:"INVALID"},...result};
   });
   const counts={};for(const r of results)counts[r.status]=(counts[r.status]||0)+1;
   return {total:results.length,counts,results};
@@ -61,6 +177,51 @@ function selfTest(){
   assert(r.counts.HOLD_UNDEFINED===1,"undefined hold");
   assert(r.results[0].union===135,"union");
   let dup=false;try{auditRows([{...base,id:"x",reported:"0.696"},{...base,id:"x",reported:"0.696"}])}catch{dup=true}assert(dup,"duplicate ID rejected");
-  return {passed:7};
+  assert(complementCheck("0.86","0.01").status==="INCOMPATIBLE_UNDER_ASSUMPTIONS","FNR denominator");
+  assert(complementCheck("0.86","0.14").status==="COMPATIBLE","complement control");
+  assert(complementCheck("0.93","0.07").status==="COMPATIBLE","topic one control");
+  assert(complementCheck("1.00","0.00").status==="COMPATIBLE","boundary complement");
+  const e={status:"TEXT_INSPECTED",accessDate:"2026-12-13",version:"HTML"};
+  assert(auditRows([{...base,id:"e",reported:"0.696",evidence:e}]).results[0].evidenceStatus.status==="TEXT_INSPECTED","provenance preserved");
+  assert(auditRows([{...base,id:"e",reported:"0.696",evidence:{...e,status:"RENDER_INSPECTED"}}]).results[0].status==="HOLD_INVALID_INPUT","render page required");
+  assert(auditRows([{...base,id:"e",reported:"0.696",evidence:{...e,cropSha256:"bad"}}]).results[0].status==="HOLD_INVALID_INPUT","hash format");
+  const wrong=metricDefinitionCheck("specificity",["TN"],["FN","TN"]);
+  assert(wrong.status==="INCOMPATIBLE_UNDER_ASSUMPTIONS"&&wrong.matches[0]==="npv","specificity vs NPV");
+  assert(metricDefinitionCheck("specificity",["TN"],["FP","TN"]).status==="COMPATIBLE","specificity control");
+  assert(metricDefinitionCheck("accuracy",["TN","TP"],["FN","TN","TP","FP"]).status==="COMPATIBLE","sum order invariant");
+  assert(metricDefinitionCheck("sensitivity",["TP"],["TP","FN"]).status==="COMPATIBLE","sensitivity control");
+  assert(auditRows([{id:"formula",source:"synthetic",locator:"equation",kind:"definition",metric:"specificity",numerator:["TN"],denominator:["TN","TN"]}]).results[0].status==="HOLD_INVALID_INPUT","duplicate cell hold");
+  assert(auditRows([{id:"formula",source:"synthetic",locator:"equation",kind:"definition",metric:"f1",numerator:["TP"],denominator:["TP","FN"]}]).results[0].status==="HOLD_INVALID_INPUT","unsupported formula hold");
+  const ex=extractionMetrics(240,225,189);
+  assert(Math.abs(ex.precision-.84)<1e-12,"pooled extraction precision");
+  assert(Math.abs(ex.recall-.7875)<1e-12,"pooled extraction recall");
+  assert(Math.abs(ex.f1-378/465)<1e-12&&ex.omitted===51&&ex.unmatchedOutput===36,"pooled extraction F1 and omissions");
+  assert(extractionMetrics(0,0,0).f1===null,"empty extraction undefined");
+  let badMatch=false;try{extractionMetrics(2,3,3)}catch{badMatch=true}assert(badMatch,"impossible matching count");
+  assert(macroF1Bounds("0.800","0.600","0.700").status==="INCOMPATIBLE_UNDER_ASSUMPTIONS","Jensen upper bound");
+  assert(macroF1Bounds("0.800","0.600","0.500").status==="NOT_RULED_OUT","macro mean not pooled identity");
+  assert(macroF1Bounds("0.900","0.900","0.700").status==="INCOMPATIBLE_UNDER_ASSUMPTIONS","macro lower bound");
+  assert(macroF1Bounds("0.800","0.800","0.800").status==="NOT_RULED_OUT","constant metrics");
+  const stages=[{name:"start",total:14439,positive:20},{name:"abstract",total:3298,positive:20},{name:"full text",total:78,positive:20}];
+  const seq=sequentialMetrics(stages);
+  assert(Math.abs(seq.stages[1].conditional.specificity-3220/3278)<1e-12,"conditional specificity");
+  assert(Math.abs(seq.stages[1].cumulative.specificity-14361/14419)<1e-12,"cumulative specificity");
+  const row={id:"seq",source:"synthetic",locator:"fixture",kind:"sequential",stages,stage:2,metric:"specificity",reported:"0.996"};
+  assert(auditRows([{...row,scope:"conditional"}]).results[0].status==="INCOMPATIBLE_UNDER_ASSUMPTIONS","stage-specific mismatch");
+  assert(auditRows([{...row,scope:"cumulative"}]).results[0].status==="COMPATIBLE","cumulative control");
+  assert(auditRows([row]).results[0].status==="HOLD_INVALID_INPUT","scope required");
+  let rescue=false;try{sequentialMetrics([{name:"start",total:100,positive:10},{name:"one",total:20,positive:8},{name:"two",total:15,positive:9}])}catch{rescue=true}assert(rescue,"rescued positive requires different model");
+  assert(Math.abs(zeroMissUpper(20)-.13910834066826516)<1e-12,"zero miss upper bound");
+  assert(zeroMissUpper(299)<.01&&zeroMissUpper(298)>.01,"one-percent threshold");
+  let noPos=false;try{zeroMissUpper(0)}catch{noPos=true}assert(noPos,"no eligible cases hold");
+  const im=imbalanceContext(27982,129,26735);
+  assert(Math.abs(im.accuracy-26735/27982)<1e-12,"observed accuracy");
+  assert(Math.abs(im.excludeAllAccuracy-27853/27982)<1e-12&&im.excludeAllRecall===0,"exclude-all control");
+  assert(im.accuracyDifferenceVsExcludeAll<0&&im.status==="CONTEXT_ONLY","baseline comparison not error flag");
+  assert(Math.abs(im.pabak-(2*26735/27982-1))<1e-12,"PABAK identity");
+  assert(imbalanceContext(100,80,75).majorityBaseline===.8,"positive majority");
+  assert(imbalanceContext(100,0,100).excludeAllRecall===null,"undefined recall");
+  assert(auditRows([{id:"imb",source:"synthetic",locator:"fixture",kind:"imbalanceContext",n:100,positive:101,correct:90}]).results[0].status==="HOLD_INVALID_INPUT","invalid counts hold");
+  return {passed:45};
 }
-export {auditRows,setOverlap,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,selfTest};
