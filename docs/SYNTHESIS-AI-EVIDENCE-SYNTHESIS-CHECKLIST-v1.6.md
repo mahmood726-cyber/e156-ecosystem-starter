@@ -1,0 +1,271 @@
+# Synthesis — AI evidence-synthesis validation checklist v1.6
+
+**Release:** 13 December 2026 · Supersedes [v1.5](SYNTHESIS-AI-EVIDENCE-SYNTHESIS-CHECKLIST-v1.5.md) for new AI validation audits · Experimental study-type extension to Synthesis v1.3 · MIT (see repository licence).
+**Scope:** AI-assisted or automated systematic review, screening, extraction, risk-of-bias assessment, GRADE, pairwise/network meta-analysis, benchmark/reference datasets, validation papers and product claims. Applies equally to commercial, academic and Synthesis's own systems. This is a candidate checklist, not a certification, regulatory standard or independently validated accuracy instrument.
+
+Use alongside the [six core and 27 detailed general checks](SYNTHESIS-HUMAN-CHECKLIST.md), not instead of them. Preserve the [methods guide](SYNTHESIS-METHODS.md) and [response-review procedure](SYNTHESIS-RESPONSE-REVIEW.md). Respect source access permissions, confidentiality and contact restrictions. Do not upload restricted material without permission.
+
+## How to apply
+
+Define the tool version, evaluation cohort, intended use, human supervision, primary outcomes, reference standard and audit scope before reviewing. Record Pass / Review needed / Insufficient evidence / N/A for each applicable check with a source locator. Pass is limited to the material tested. Unavailable sources are Insufficient evidence, not N/A. N/A requires a reason. Record correct results and abstentions as well as discrepancies; never target a fixed number of errors.
+
+Three distinct verification levels:
+- L1: reporting/internal consistency and source-supported claims.
+- L2: independent primary-source verification of individual benchmark labels or extracted fields.
+- L3: executed reproduction of analysis, ideally including end-to-end tool output on a fixed dataset. Distinguish rerunning supplied code from independently implementing the method and from a fresh tool run.
+
+Do not claim L2 or L3 from reading a paper alone. Each check can be assigned its own level. Save exact versions, inputs, commands, environment, outputs and authorized source crops where available.
+
+## A. Benchmark integrity and dataset versioning
+
+| ID | Check |
+|---|---|
+| A01 | Reconcile paper, abstract, supplement, repository, dataset card and live dashboard versions, dates, sample counts, split sizes, metrics and model identifiers. Legitimate revisions are not errors. |
+| A02 | Reconcile unique articles, review–article links, trial families, records, outcomes, fields, prompts, responses and repeated assessments; do not interchange them. Unique entities cannot exceed corresponding links within an identical cohort. |
+| A03 | Trace exclusions, failed parses, inaccessible full texts, missing outputs and eligibility changes through each evaluation denominator. |
+| A04 | Check training/development/test separation at trial, article and review-family level, including near duplicates, temporal leakage and pretraining overlap where assessable. Distinguish demonstrated leakage from unassessable contamination risk. |
+| A05 | Independently verify a prespecified sample of reference answers against primary sources, including apparently unanimous human/AI answers, negatives, difficult cases and omissions. |
+| A06 | Verify that benchmark labels and adjudication rules are versioned, auditable and aligned with the intended clinical outcome or task; record disagreements and uncertain reference answers. |
+| A07 | Freeze a manifest of data, code, prompts, model/build identifiers, source retrieval dates and split hashes before evaluation. Report mutable APIs and unavailable artefacts explicitly. |
+| A08 | Prespecify the sampling frame, sample size, sampling probabilities, strata and stopping rule. Separate randomly sampled estimates from targeted error-finding and convenience samples. |
+| A09 | Verify the benchmark's stated positive-reference count and total sample across configurations; record any model-dependent exclusions or aggregation before comparing performance. |
+
+## B. Search, screening and eligibility
+
+| ID | Check |
+|---|---|
+| B01 | Match PICO, study design, outcome/timepoint requirements, search dates, database coverage and eligibility criteria to the protocol and actual outputs. |
+| B02 | Verify identifiers (PMID/DOI/registry), titles and citations against real records; distinguish explicitly fictional demonstrations from actual outputs. |
+| B03 | Check eligible-study recovery against a complete or clearly sampled reference set; account for incomplete positive lists, AI-filtered reference sets and selection bias. |
+| B04 | Distinguish retrieval recall, screening recall, inclusion recall and quantitative-synthesis recall; specify K and its definition for recall@K. |
+| B05 | Reconstruct screening counts including false positives, false negatives, abstentions, manual rescues and records without definitive decisions. Use eligible records for sensitivity/false-negative rate, not all screened records. |
+| B06 | Check stopping thresholds, validation of missed-study risk, workload savings, update-search coverage and handling of duplicate reports or trial families. Distinguish prospective testing from simulations. |
+| B07 | Reconcile end-to-end record flow from retrieval to pooling, including de-duplication, unavailable records, abstentions, human rescue and outcome-level exclusions. Count eligible studies missed before screening separately from screening misses. |
+| B08 | When claiming a maximum acceptable miss rate, report one-sided uncertainty at the correct independent unit; zero observed misses in a small or selected sample does not establish near-perfect sensitivity. |
+| B09 | Distinguish exclusion for protocol-defined eligibility from quality or statistical-significance filtering; evaluate the risk of selecting studies on observed results. |
+| B10 | For strictly sequential screening with no rescue, verify that final eligible-study recall cannot exceed earlier-stage recall on the same reference-positive population. Report reference-assisted reintroduction, manual rescue and stage-controlled full-text evaluations separately. |
+| B11 | Audit pre-screening filters and deduplication for lost eligible studies, using an independently adjudicated sample of excluded records. Workload reduction alone does not demonstrate safe filtering. |
+| B12 | Reconcile database-only retrieval totals, supplementary-source totals and each PRISMA transition using the corresponding unit (records, reports, studies). Distinguish missing prose detail from an error in the flow diagram. |
+
+## C. Numerical extraction and source fidelity
+
+| ID | Check |
+|---|---|
+| C01 | Verify extracted events, denominators, means, SD/SE, effect estimates, CIs, units, treatment direction and timepoints against original RCT papers, supplements or registries. |
+| C02 | Verify that the correct arm, population, analysis set, endpoint and data cutoff are linked to each value; distinguish randomized, treated, observed and analysed participants. |
+| C03 | Flag inferred or imputed quantities separately. Do not assume equal arm sizes from total enrolment or infer outcome denominators without evidence. Check assumptions and sensitivity. |
+| C04 | Include absent information, omissions, unsupported answers and partial matches in explicitly defined denominators. Distinguish no hallucination from correct and complete extraction. |
+| C05 | Compare AI-provided source quotations and locators with the exact original passage/table cell; verify crop context, row/column headings and footnotes. Source links alone do not prove correctness. |
+| C06 | Check all outcome-specific inputs used in pooling, not merely descriptive fields; report field-, outcome-, study- and review-level errors separately when feasible. |
+| C07 | Test shared errors across models and human reviewers; independently adjudicate a random subset of agreements and disagreements, blinded to extractor identity where feasible. |
+| C08 | Test numerical transformations explicitly: SD versus SE, change versus final value, percentage versus fraction, rate versus risk, log versus natural scale, and reported versus derived values. Preserve full precision before display rounding. |
+| C09 | Test cross-source conflicts and source precedence (registry, supplement, publication, correction); never silently choose a value solely because it improves agreement with the reference synthesis. |
+| C10 | Assign a stable study–comparison–population–outcome–timepoint–analysis key to every numerical result and propagate it through extraction, risk-of-bias, synthesis, certainty and reporting. Test for swapped, duplicated or silently dropped keys. |
+| C11 | Separate technical source-link validity, reference evidence recovery, semantic support and numerical correctness. Score each separately, including omitted outputs; a retrievable link is not proof of accuracy. |
+
+## D. Statistical reproduction and clinical impact
+
+| ID | Check |
+|---|---|
+| D01 | Independently recompute study effects and variances with the specified estimator, scale, adjustment, continuity correction, arm handling and missing-data rules. |
+| D02 | Independently reproduce pooled point estimates, CIs, weights, heterogeneity and prediction intervals when applicable; compare fixed/random-effects choices, heterogeneity estimators and interval methods. |
+| D03 | Check multi-arm dependence, shared comparators, repeated outcomes, overlapping populations, zero events and unit-of-analysis issues. For NMA, examine node definitions, transitivity and consistency. |
+| D04 | Check survival estimates, KM reconstruction and censoring where relevant; distinguish HR, risk ratio and odds ratio and their assumptions. |
+| D05 | Run matched-evidence comparisons first: same studies, extracted inputs and statistical settings. Separately quantify effects of search/eligibility changes and extraction/calculation errors. |
+| D06 | Quantify effects of verified corrections on pooled effects, precision, heterogeneity, prediction intervals, conclusions and clinical thresholds; report uncertainty and do not assume a change in significance means an error or clinical change. |
+| D07 | Investigate data-dependent selection, mathematical coupling, observed-effect power, multiplicity and other statistical artefacts where relevant. Test plausible benign explanations and disclose assumptions. |
+| D08 | Check forest-plot direction, reference group, benefit/harm labels, interval and significance claims against numeric results; reproduce a known-control analysis before diagnosing the audited tool. |
+| D09 | Where feasible, separate study-set, extraction and estimator contributions using fixed inputs and sequential counterfactual analyses. Record interactions and order dependence; do not attribute the whole difference to one stage without evidence. |
+| D10 | Reconcile deterministic tool outputs with subsequent generated text, tables and structured files. Detect overwritten calculations, changed judgments and loss of unresolved/missing status at stage transitions. |
+| D11 | Before reproducing unadjusted binary effects, verify the four cells, arm order, analyzed denominators and definition of the event. Match continuity correction, double-zero handling, effect measure, and variance estimator explicitly; hold unsupported cases. |
+| D12 | Match inverse-variance versus Mantel–Haenszel or other pooling, heterogeneity estimator and CI method before checking pooled ratios, weights and heterogeneity. Do not infer a software defect from estimator differences. |
+| D13 | For explicitly reversed comparisons, transform ratios and both confidence limits as (1/effect, 1/upper, 1/lower). Compare unrounded values against reported rounding intervals; verify orientation and benefit/harm labels independently. |
+
+## E. Validation metrics and uncertainty
+
+| ID | Check |
+|---|---|
+| E01 | Recompute confusion matrices and accuracy, sensitivity, specificity, PPV, NPV, precision, recall and F1 from stated counts; specify positive class and unit. |
+| E02 | Distinguish ordinary accuracy from adjusted accuracy, acceptability, workload metrics or custom loss functions. Report conventional metrics alongside custom metrics when reconstructible. |
+| E03 | Verify relative percentage change versus absolute percentage-point difference, means versus maxima, macro versus micro averaging, weighted versus unweighted estimates and range claims. |
+| E04 | Reconcile partial-match credit (TP/FP/FN/TN or graded scoring) between protocol, paper, poster, code and product documentation; recompute where possible. |
+| E05 | Check CI endpoints, order, scale, containment where expected, boundary handling and computation method. An interval outside a natural bound may reflect an explicitly chosen approximation rather than arithmetic error. |
+| E06 | Account for repeated prompts, multiple fields per study, paired model comparisons, clustered observations, adjudication and uncertainty in reference labels. |
+| E07 | Report failure modes, abstentions, missingness, subgroup performance and clinical-outcome-specific accuracy; avoid claiming autonomous reliability from a high aggregate score. |
+| E08 | Report coverage and conditional performance jointly; specify whether abstentions are routed to humans, excluded, or scored as misses. For unequal strata report weighting and distinguish pooled from review-level estimates. |
+| E09 | Check that confidence intervals and tests support performance thresholds and superiority/noninferiority claims; distinguish point estimates from lower confidence bounds and planned from post-hoc thresholds. |
+| E10 | For conventional pooled classification metrics, enumerate feasible integer confusion matrices within stated rounding intervals and known sample/positive counts; report zero, one or multiple solutions. Do not assume pooled metrics when macro averaging or variable cohorts are documented. |
+| E11 | Check the direction of comparisons in prose against each metric and comparator in tables; gains in F1 or precision may coexist with reduced recall. |
+| E12 | Recompute precision and false-positive or unsupported-output rates separately from reference hit rate. Recall alone cannot establish reduction of hallucinations or unsupported additions. |
+| E13 | For paired model decisions on identical records, use paired comparisons or appropriate cluster-aware resampling; do not treat model outcomes as independent samples without justification. Preserve record-level discordances. |
+| E14 | Reconcile multiclass-to-binary label mappings, including uncertain/maybe labels, with original and adjudicated reference counts. Report metrics before and after adjudication separately. |
+| E15 | Do not infer recall from precision or infer safety from high negative predictive value without prevalence and error counts. Report both false-negative and false-positive burdens. |
+| E16 | Reconcile workload reduction defined as the fraction classified negative with sensitivity, specificity and reference prevalence: WR = (1−prevalence) × specificity + prevalence × (1−sensitivity). Check rounding, common cohorts and aggregation; distinguish this from workload saved at a target recall. |
+| E17 | Distinguish the raw unscreened fraction from random-sampling-adjusted work saved over sampling (WSS). At a fixed 95% recall target, conventional adjusted WSS subtracts 0.05 from raw savings. Record the precise definition, target and actual recall before comparing tools. |
+| E18 | Reconcile workload fractions with screened counts, cohort sizes, rounding and aggregation across repeated runs. For ranked screening, the number screened must be at least the number of eligible records needed to meet the stated recall target. |
+
+## F. Human versus AI comparisons, time and cost
+
+| ID | Check |
+|---|---|
+| F01 | Compare identical tasks, scoring units, evidence access, eligibility criteria and reference standards. Keyword precision is not human study-screening sensitivity. |
+| F02 | Distinguish standalone AI, AI-assisted humans, multiple models and fully manual workflows; attribute results only to the actual evaluated system. |
+| F03 | Verify human benchmark citations against completed studies rather than protocols or unrelated metrics; check that the cited source supports the claim. |
+| F04 | Recalculate person-hours, costs and percentage savings with reviewer counts, hourly rates, AI costs, setup, verification, adjudication and failed runs; separate elapsed time and person-time. |
+| F05 | Check randomisation or allocation claims, blinding, reviewer expertise, learning effects, paired designs and fairness of the comparison. |
+| F06 | Distinguish measured performance from adjusted, extrapolated or simulated performance; qualify superiority/noninferiority claims unless supported by comparable evidence and appropriate uncertainty. |
+| F07 | Include human correction, oversight, duplicate review, exception handling, failed runs, ingestion and amortised setup in end-to-end cost/time where applicable; report scope and any omitted components. |
+
+## G. Bias, independence and benchmark governance
+
+| ID | Check |
+|---|---|
+| G01 | Describe developer roles, funding, affiliations, evaluator independence, competing interests and involvement of Synthesis itself; affiliation alone does not invalidate a study. |
+| G02 | Verify LLM-judge prompts, calibration sets, human adjudication, holdout independence and agreement measures. Report fully human-adjudicated subsets separately where available. |
+| G03 | Verify risk-of-bias and certainty rules against the exact standard/version (e.g., RoB 2, AMSTAR 2, GRADE); distinguish reporting deviations from demonstrated software implementation errors. |
+| G04 | Test robustness across model versions, prompt variants, seeds, languages, domains, access conditions and difficult cases; report scope rather than generalising beyond evaluation. |
+| G05 | Check that model identity, parameter claims, version and date are supported by official documentation; distinguish total from active parameters and proprietary unknowns. |
+| G06 | Verify availability, permissions, dataset provenance, consent/ethics where applicable and reproducibility commitments; record access blockers rather than inferring findings. |
+| G07 | Test changes in evidence availability (abstract-only, full text, supplemental tables, images) using matched cases; report model/provider changes, context truncation and access failures separately from reasoning failures. |
+| G08 | Evaluate both stage-controlled performance with frozen correct upstream inputs and actual sequential performance. Distinguish downstream-only pipelines from full retrieval-to-report tests, and identify any unscored stages. |
+| G09 | Check whether only selected disagreement categories were re-adjudicated; distinguish verified corrections from unchecked uncertain/excluded cases and assess asymmetric reference-standard review. |
+| G10 | For multilingual validation, separate paired original-versus-translated tests on the same records from unpaired comparisons across different language cohorts. Report language-specific reference counts and annotation quality, and avoid attributing cohort differences solely to language. |
+| G11 | Reconcile claims of optimal model configurations with all reported comparators and the stated optimization objective. A different selected model may be justified by cost, runtime, stability or another prespecified criterion; do not assume maximization of a single metric. |
+
+## H. Reporting, reproduction and correction
+
+| ID | Check |
+|---|---|
+| H01 | Reconcile abstract, results, tables, figures, supplements, code, posters and marketing summaries; qualify claims beyond the evidence. |
+| H02 | Record specific evidence for each concern: exact location, version/date, primary source, observed and expected values, worked calculation and uncertainty. |
+| H03 | Independently challenge each potential discrepancy: alternative denominators, rounding, revised versions, subgroup vs overall results, distinct estimands, legitimate methods and strongest benign explanation. |
+| H04 | Check prior correspondence, corrections and author responses; classify each point separately and avoid duplicate or unwanted contact. No automated author contact. |
+| H05 | After a correction, rerun affected checks, including nearby unaffected controls and every downstream occurrence; distinguish author acknowledgement, confirmation and verified published correction. |
+| H06 | Report the denominator of checks attempted, passed, flagged, held, reconciled and not applicable, review coverage, sample design and actual verification level; do not describe partial audits as comprehensive. |
+| H07 | Require independent challenge or second-person review for high-impact outward-facing claims where feasible; otherwise label the review as single-reviewer and explicitly request clarification. Archive withdrawals and corrections as prominently as original flags. |
+| H08 | Before contacting authors about inconsistent renderings, compare the authoritative version with the rendered original and distinguish mirror/parser transcription errors from publication errors. |
+| H09 | For citations about bias, distinguish differences between study subgroups from changes in pooled estimates after excluding a subgroup; verify direction, estimand and denominator against the cited source. |
+
+## Operational audit gates
+
+1. **Scope gate:** freeze the publication/tool versions, access permissions, task, population, primary metric, verification level, and sampling plan. For a focused case audit use an explicitly targeted sample; do not estimate prevalence from it.
+2. **Source gate:** verify the exact claim in the rendered source where ambiguity matters. Locate independent primary evidence or record Insufficient evidence. Keep separate IDs for repeated claims and distinct errors.
+3. **Calculation gate:** reproduce a known control and the disputed result using transparent inputs. Record the counting unit, formula, rounding tolerance and plausible alternate specifications. Do not compare estimates until their estimands and evidence sets match.
+4. **Challenge gate:** test the strongest benign explanation, including source revision, subgroup, different averaging convention, exclusions and legitimate method differences. Seek independent review for potentially consequential findings.
+5. **Communication gate:** only communicate supported, actionable observations; distinguish reproducible discrepancy, clarification request, methodological suggestion and verified software defect. Avoid repeated contact, claims of misconduct or unsupported severity. Record any permissions, replies and counterevidence.
+6. **Closure gate:** retain correct results and blocked checks, track each issue through correction or reconciliation, and re-run affected analyses. An acknowledgment is not confirmation and a confirmation is not a published correction.
+
+### Minimum quantitative reporting
+
+For binary screening with a complete adjudicated reference, report TP, FP, FN, TN plus abstentions (by eligible/ineligible status) and human-rescued records separately. For definitive decisions, sensitivity = TP/(TP+FN), specificity = TN/(TN+FP), precision = TP/(TP+FP), accuracy = (TP+TN)/(TP+FP+FN+TN), and F1 = 2TP/(2TP+FP+FN). Report undefined denominators as undefined. Report coverage = definitive decisions / all eligible-for-evaluation records, and final workflow sensitivity separately after human escalation. Never mix a conditional classifier score with end-to-end performance.
+
+For field extraction, declare the reference unit, tolerance, exact versus partial match scoring, unsupported additions, omissions, reference missingness and denominator. Retain all attempted items. Report clinically critical numerical fields separately from descriptive metadata and state how ambiguous reference labels were handled.
+
+For a simple independent binomial sample with zero observed misses, the exact one-sided 95% upper bound on the miss probability is 1 - 0.05^(1/n). For example, 0/100 misses gives approximately 2.95%, and at least 299 independent eligible cases with zero misses are needed for an upper bound below 1%. Clustering, selection, imperfect labels and review-level dependence can invalidate this calculation; use appropriate cluster-aware methods or state limitations. This is a planning illustration, not a required universal sample size.
+
+### Evidence matrix for end-to-end reproduction
+
+| Run | Evidence set | Inputs | Estimator | Purpose |
+|---|---|---|---|---|
+| R0 | Reference | Source-verified | Prespecified | Independent baseline |
+| R1 | Reference | AI-extracted | Prespecified | Extraction effect on matched studies |
+| R2 | AI-selected | Source-verified | Prespecified | Selection effect, where feasible |
+| R3 | AI-selected | AI-extracted | Prespecified | Combined upstream effect |
+| R4 | AI-selected | AI-extracted | AI-reported | Full workflow comparison, if executable |
+
+Mark unavailable runs as blocked, document common-support limitations, and report differences with uncertainty. The matrix is diagnostic, not a unique causal decomposition. No clinically important difference threshold should be chosen after observing the results.
+
+### Integer metric consistency test (E10)
+
+Given a fixed N and known P, enumerate TP from 0 to P and FP from 0 to N−P. Derive FN=P−TP and TN=N−P−FP. Recompute each defined metric and accept a candidate only when all values lie within the stated rounding interval (treat exact boundary ties cautiously; check truncation or other rounding if documented). If P is unknown, enumerate plausible P as well or solve constrained integer inequalities. Record every compatible candidate, not just the closest. A zero-solution result is a reporting clarification under the stated assumptions, not proof of fabricated data. Macro-averaged results, cross-validation, missing predictions and varying test populations can legitimately fail this pooled-count test. For recall=100%, test whether the stated precision and accuracy are jointly possible at the known sample size. Report any ambiguity explicitly.
+
+### Cross-stage integrity record (C10, C11, D10, G08)
+
+For each audited result save its stable identity key, source anchor, value/units, extraction status, human adjudication status, analysis input, deterministic output, downstream risk-of-bias/certainty judgments and final reporting locator. At each boundary compare identity, value and status; record additions, omissions, duplicated keys, overrides and intentional changes with justification. Treat a numerically correct value attached to a different timepoint as incorrect for the target result. Keep a distinct count of technically accessible citations and citations that actually support the claim. Report stage-specific and sequential evaluation scores separately.
+
+### Sequential screening and adjudication ledger (B10, E14, G09)
+
+For every record keep the initial independent reference label, uncertainty/maybe status, model decision at each stage, route into the next stage (ordinary pass, human rescue, reference-assisted reintroduction or stage-controlled evaluation), adjudication status and final reference label. Report initial and final confusion matrices on clearly defined cohorts; do not substitute selected adjudicated labels into an otherwise unchanged denominator without recording the update. For a strict sequential workflow, the set of eligible records recovered at the last stage is a subset of those recovered at each preceding stage. Compute final sensitivity from the original eligible cohort, not only from records reaching the final stage. If record-level pairing is available, report discordance counts and use an appropriate paired comparison, with review-level clustering accounted for when relevant.
+
+### Optional executable screening benchmark checker
+
+The [dependency-free JavaScript checker](../tools/synthesis-ai-benchmark-checker.mjs) implements E10, E16, E17 and E18 for a fixed cohort with conventional pooled binary metrics rounded to nearest. In a Node.js environment from the repository root:
+
+```js
+import {selfTest, workloadCheck, enumerateMatrices} from "./tools/synthesis-ai-benchmark-checker.mjs";
+console.log(selfTest());
+console.log(workloadCheck(2911, 91, "0.939", "0.888", "0.847"));
+console.log(enumerateMatrices(182, 69, {accuracy:"0.808", precision:"0.707", sensitivity:"0.841", f1:"0.768"}));
+```
+
+Inputs are decimal fractions as strings, retaining reported precision. Reported rounding intervals are conservatively inclusive; undefined ratios do not match finite reported metrics. The workload test uses interval propagation, and matrix enumeration reports compatible counts, a capped example list, and an explicit search-limit hold. Compatibility does not prove data accuracy. Incompatibility is conditional on the pooled-cohort and rounding assumptions; do not apply directly to unweighted means across folds or variable cohorts. The twelve embedded self-tests are development checks, not independent validation or CI certification.
+
+### Ranked screening metrics (E17–E18)
+
+For a fixed dataset with N records, P eligible records and S screened records, raw workload savings = 1 − S/N. At a prespecified recall target R, the conventional random-sampling-adjusted WSS@R = raw savings − (1 − R). Some publications explicitly define WSS differently; a different definition is not by itself a calculation error, but cross-tool comparisons require harmonization. Check that the observed recall reaches R. The maximum raw saving at that target is 1 − ceil(R × P)/N under perfect ranking. Record any batch-size constraints and model-training labels counted in S. For averages across runs, use a continuous rounding interval rather than requiring a single integer count.
+
+The executable checker now exports `screeningSavings(n,p,screened,found,targetRecall)` and `screenedCountInterval(n,rawSavings)`. The latter takes the reported decimal fraction as a string. The former reports actual recall and whether the target is achieved; an adjusted score below target must not be presented as achieved WSS at that target.
+
+Reference for conventional adjusted WSS: https://pmc.ncbi.nlm.nih.gov/articles/PMC9292892/. Example of an explicitly different definition: Mena et al., 2026, doi:10.1038/s44387-026-00080-8.
+
+### Optional executable binary-effect arithmetic checker (D11–D13)
+
+The [binary-effect checker](../tools/synthesis-binary-effect-checker.mjs) reproduces unadjusted odds and risk ratios and their log-Wald 95% intervals from positive two-arm 2×2 counts, plus inverse-variance common-effect and DerSimonian–Laird random-effects pooling with normal intervals, Q, I², tau² (DL model) and normalized weights. Example in Node.js from the repository root:
+
+```js
+import {binaryEffect,pool,compareRatio,reverseRatio,selfTest} from "./tools/synthesis-binary-effect-checker.mjs";
+console.log(selfTest());
+const rows=[binaryEffect(20,80,40,60,"OR"),binaryEffect(25,75,35,65,"OR")];
+console.log(pool(rows,"IV_FIXED"));
+```
+
+This is a limited independent arithmetic reference, not a general meta-analysis package. It holds zero-cell cases, mixed measures and unsupported rows rather than inventing corrections. It does not implement Mantel–Haenszel, adjusted estimates, shared-arm dependence, REML, Hartung–Knapp or exact confidence intervals. Use only when the target estimand and methods match, with independent source-verified counts. Reversal is explicit; never silently choose the direction that matches a published estimate. The 16 embedded development tests check known controls and invariants, not independent validation.
+
+## Reporting record (one per claim)
+
+Use the general checklist review record plus:
+- Tool / model / version / prompt / date:
+- Benchmark version / split / record ID / unit of analysis:
+- Task / human involvement / reference standard:
+- Check ID and L1/L2/L3 actually achieved:
+- Exact reported claim and locator:
+- Primary source and authorized source evidence:
+- Observed numerator / denominator / metric or original vs extracted value:
+- Calculation or reproducible command, raw output and assumptions:
+- Alternative explanation tested / remaining uncertainty:
+- Result: Pass / Review needed / Insufficient evidence / N/A:
+- Evidence maturity: SCREENED / SOURCE_BACKED / REPRODUCED / INDEPENDENTLY_ADJUDICATED:
+- Source-support: SUPPORTED / CONTRADICTED / OVERGENERALIZED / UNSUPPORTED_CITATION / SOURCE_UNAVAILABLE / NOT_ENOUGH_INFO:
+- Disposition: FLAG / RECONCILED / DISCUSSION / HOLD / NO_FLAG:
+- Impact: display only / numerical result / interpretation or conclusion / undetermined:
+- Software implementation verified? yes / no / not applicable:
+- Correspondence and subsequent point-level disposition:
+
+### Worked illustrative checks (synthetic, not claims about named tools)
+
+1. 22 missed eligible studies among 103 eligible records and 989 total records: conventional FNR = 22/103 = 21.36%; 22/989 = 2.22% of all records. Both calculations are valid with different labels (B05, E01).
+2. Accuracy increases from 52% to 65%: 13 percentage points or 25% relative increase (E03).
+3. 156 extraction tasks × 3 hours × $20/hour = $9,360 under those assumptions; a different cost may include additional staff or tasks (F04).
+4. A tool reproduces a published pooled estimate despite incorrect individual event counts: do not conclude extraction accuracy; independently check inputs and replicate the effect of corrections (C01, D02, D06).
+5. A benchmark reports 400 reviews averaging 15 positive article links, but 7,000 unique positive articles: reconcile cohort/version and counting units before alleging a discrepancy (A02).
+6. An evaluation has one critical AMSTAR 2 flaw and reports moderate confidence: check the standard's classification, whether a modification was declared and whether the actual implementation follows it (G03).
+
+## Validation plan for this extension
+
+Preregister a representative, versioned set of AI validation papers, benchmark records and tool outputs. Include negative controls, naturally occurring errors and separately labelled seeded challenges; avoid only sampling known mistakes. Have at least two independent reviewers assess a subset blinded to tool and prior flags where feasible, with independent adjudication against original sources. Measure precision, sensitivity where reference truth is ascertainable, abstention, coverage, time, inter-reviewer agreement, severity and downstream impact with appropriate uncertainty. Report results for each verification level and audit Synthesis using the same rules. No prospective independent validation of this extension has yet been completed.
+
+## Version history
+
+- v1.6 (2026-12-13): adds four checks (90 total) on PRISMA count reconciliation, binary effect inputs, pooling specifications and reciprocal confidence intervals; introduces a separate binary-effect arithmetic checker (16 development self-tests). All v1.5 checks preserved; no independent validation or change to core Synthesis software.
+
+- v1.5 (2026-12-13): adds three checks (86 total) for WSS definitions, screened-count and rank feasibility, and optimal-configuration claims. Extends the optional checker with five additional development self-tests (12 total). All v1.4 checks preserved. No independent validation or change to core Synthesis software.
+
+- v1.4 (2026-12-13): adds three checks (83 total), on workload/prevalence consistency, language-cohort comparability and citation estimands; introduces the optional experimental screening benchmark checker with seven development self-tests. Preserves all v1.3 checks. No independent validation or change to core Synthesis software.
+
+- v1.3 (2026-12-13): adds six checks (80 total) on sequential recall ceilings, pre-screen filtering losses, paired model comparisons, uncertain-label mappings, precision/recall interpretation and asymmetric adjudication; adds a sequential screening ledger. Preserves all v1.2 checks. No independent validation or software change.
+
+- v1.2 (2026-12-13): adds ten checks (74 total), including integer feasibility of reported metrics, cross-stage result identity, deterministic output preservation, semantic source support, and distinctions between stage-controlled and end-to-end evaluation. All v1.1 checks preserved. Informed by review of Manalyzer (arXiv:2505.20310v2) and MetaRigor (arXiv:2611.27713v1); neither tool independently executed. No software change or independent validation.
+
+- v1.1 (2026-12-13): adds 13 specialised checks, six operational gates, explicit metric/coverage formulas, sample-size illustration, and a five-run reproduction matrix. Preserves all v1.0 identifiers and rules; no independent validation or software change.
+
+- v1.0 (2026-12-13): initial AI evidence-synthesis study-type module, 51 detailed checks in eight domains. Retains v1.3 general checklist and evidence/disposition vocabulary; no change to the core methodology or software version.
