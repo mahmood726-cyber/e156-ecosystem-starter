@@ -136,6 +136,23 @@ function unknownPrevalenceMatrices(n,errors,reported,{maxEvaluations=10000000,ma
     note:"Conditional on exact error count, common cohort, pooled definitions and rounding; reconstructed counts are not observed data."};
 }
 
+// Post-stratification on predicted class, not on reference class.
+// Assumes representative samples within each prediction stratum and a fixed
+// population. Weighted cells are estimates, not observed counts.
+function predictionStratifiedMetrics(populationIncluded,populationExcluded,cells){
+  if(![populationIncluded,populationExcluded].every(x=>Number.isSafeInteger(x)&&x>0)||!Number.isSafeInteger(populationIncluded+populationExcluded)||
+    !Array.isArray(cells)||cells.length!==4||!cells.every(x=>Number.isSafeInteger(x)&&x>=0)||!Number.isSafeInteger(cells.reduce((s,x)=>s+x,0)))throw Error("Invalid stratum populations or sample cells");
+  const [tp,fp,fn,tn]=cells,ni=tp+fp,ne=fn+tn;
+  if(ni===0||ne===0||ni>populationIncluded||ne>populationExcluded)throw Error("Both prediction strata must have feasible nonempty samples");
+  const wi=populationIncluded/ni,we=populationExcluded/ne;
+  const weighted=[tp*wi,fp*wi,fn*we,tn*we];
+  return {status:"CONTEXT_ONLY",populationIncluded,populationExcluded,
+    sampleIncluded:ni,sampleExcluded:ne,weights:[wi,we],
+    estimatedCells:{tp:weighted[0],fp:weighted[1],fn:weighted[2],tn:weighted[3]},
+    unweighted:metrics(...cells),weighted:metrics(...weighted),
+    note:"Conditional post-stratified point estimates; representative within-stratum sampling and fixed reference labels required. No design-based uncertainty calculated; not observed population counts."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -184,6 +201,8 @@ function auditRows(rows){
         result=imbalanceContext(row.n,row.positive,row.correct);
       }else if(kind==="unknownPrevalence"){
         result=unknownPrevalenceMatrices(row.n,row.errors,row.reported);
+      }else if(kind==="predictionStratified"){
+        result=predictionStratifiedMetrics(row.populationIncluded,row.populationExcluded,row.cells);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -261,6 +280,16 @@ function selfTest(){
   assert(unknownPrevalenceMatrices(4,1,{accuracy:"0.75",sensitivity:"0.00"}).count===1,"zero sensitivity defined");
   let invalidUnknown=false;try{unknownPrevalenceMatrices(10,11,{accuracy:"0.10"})}catch{invalidUnknown=true}
   assert(invalidUnknown,"invalid error count");
-  return {passed:52};
+  const strat=predictionStratifiedMetrics(144,2572,[74,1,8,67]);
+  assert(Math.abs(strat.weighted.sensitivity-.3411885245901639)<1e-12,"weighted sensitivity");
+  assert(Math.abs(strat.weighted.f1-.5070422535211268)<1e-12,"weighted F1");
+  assert(Math.abs(strat.unweighted.sensitivity-74/82)<1e-12,"sample recall");
+  assert(Math.abs(strat.weighted.precision-strat.unweighted.precision)<1e-12&&Math.abs(strat.weighted.npv-strat.unweighted.npv)<1e-12,"within-prediction-stratum metrics invariant");
+  assert(Math.abs(Object.values(strat.estimatedCells).reduce((a,b)=>a+b,0)-2716)<1e-10,"estimated cells reconcile");
+  const equal=predictionStratifiedMetrics(150,150,[74,1,8,67]);
+  assert(Math.abs(equal.weighted.sensitivity-equal.unweighted.sensitivity)<1e-12,"equal sampling fractions");
+  assert(auditRows([{id:"strat",source:"synthetic",locator:"fixture",kind:"predictionStratified",populationIncluded:10,populationExcluded:20,cells:[0,0,3,7]}]).results[0].status==="HOLD_INVALID_INPUT","missing stratum held");
+  let tooLarge=false;try{predictionStratifiedMetrics(10,20,[11,0,3,7])}catch{tooLarge=true}assert(tooLarge,"sample larger than population held");
+  return {passed:60};
 }
-export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,selfTest};
