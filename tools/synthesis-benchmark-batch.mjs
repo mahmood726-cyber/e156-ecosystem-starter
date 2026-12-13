@@ -314,6 +314,20 @@ function screeningCoverage(reference,predictions){
     note:"Unresolved positives are retained only if routed to human review; routing does not establish final recovery. Extra prediction IDs are not evaluated. Reference labels and actual human decisions require verification."};
 }
 
+// Compare raw-retrieval and deduplicated screening denominators explicitly.
+// Neither denominator establishes a comparable workload unless the actual
+// screening population and manual comparator have been confirmed.
+function dedupWorkload(retrieved,duplicates,screened){
+  if(![retrieved,duplicates,screened].every(Number.isSafeInteger)||retrieved<=0||duplicates<0||duplicates>=retrieved||screened<0||screened>retrieved)throw Error("Invalid retrieved, duplicate or screened counts");
+  const unique=retrieved-duplicates;
+  const raw=1-screened/retrieved;
+  const deduplicated=screened<=unique?1-screened/unique:null;
+  return {status:"CONTEXT_ONLY",retrieved,duplicates,unique,screened,
+    rawDenominatorSaving:raw,deduplicatedDenominatorSaving:deduplicated,
+    difference:deduplicated===null?null:raw-deduplicated,
+    note:"Raw-retrieval savings may credit deduplication as if it were screening automation. Use the confirmed matched manual comparator. If screened exceeds unique, the deduplicated fraction is withheld. These are record-count scenarios, not time savings."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -382,6 +396,8 @@ function auditRows(rows){
         result=lockedThresholdMetrics(row.reviews,row.threshold);
       }else if(kind==="screeningCoverage"){
         result=screeningCoverage(row.reference,row.predictions);
+      }else if(kind==="dedupWorkload"){
+        result=dedupWorkload(row.retrieved,row.duplicates,row.screened);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -550,6 +566,15 @@ function selfTest(){
   assert(auditRows([{id:"cov",source:"synthetic",locator:"fixture",kind:"screeningCoverage",reference:coverageRef,predictions:[...coveragePred,coveragePred[0]]}]).results[0].status==="HOLD_INVALID_INPUT","duplicate predictions held");
   assert(auditRows([{id:"cov",source:"synthetic",locator:"fixture",kind:"screeningCoverage",reference:[{id:"a",label:2}],predictions:[]}]).results[0].status==="HOLD_INVALID_INPUT","invalid reference held");
   assert(screeningCoverage([{id:"a",label:0}],[]).positiveCoverage===null,"undefined positive coverage");
-  return {passed:120};
+  const dedupAudit=dedupWorkload(3837,335,766);
+  assert(dedupAudit.unique===3502,"deduplicated denominator");
+  assert(Math.abs(dedupAudit.rawDenominatorSaving-.8003648683867605)<1e-12,"raw denominator scenario");
+  assert(Math.abs(dedupAudit.deduplicatedDenominatorSaving-.781267846944603)<1e-12,"matched denominator scenario");
+  assert(dedupAudit.difference>0&&dedupAudit.status==="CONTEXT_ONLY","context not defect flag");
+  assert(dedupWorkload(100,0,20).difference===0,"no duplicates control");
+  assert(dedupWorkload(100,20,90).deduplicatedDenominatorSaving===null,"incompatible screened count withheld");
+  assert(dedupWorkload(100,20,80).deduplicatedDenominatorSaving===0,"all unique screened");
+  assert(auditRows([{id:"dedup",source:"synthetic",locator:"fixture",kind:"dedupWorkload",retrieved:100,duplicates:101,screened:10}]).results[0].status==="HOLD_INVALID_INPUT","invalid denominator held");
+  return {passed:128};
 }
-export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,correctValueRecovery,reviewerWorkload,binaryAgreement,exactMcNemar,pairedMcNemarBounds,referenceStratifiedMetrics,lockedThresholdMetrics,screeningCoverage,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,correctValueRecovery,reviewerWorkload,binaryAgreement,exactMcNemar,pairedMcNemarBounds,referenceStratifiedMetrics,lockedThresholdMetrics,screeningCoverage,dedupWorkload,selfTest};
