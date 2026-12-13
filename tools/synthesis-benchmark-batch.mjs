@@ -77,6 +77,24 @@ function macroF1Bounds(precision,recall,reported){
     note:"Necessary bounds only; same nonnegative normalized weights, identical defined units, conventional F1, consistent zero/zero policy."};
 }
 
+// Strict sequential subset: one fixed reference, no rescue or relabeling.
+function sequentialMetrics(stages){
+  if(!Array.isArray(stages)||stages.length<2)throw Error("Need initial and subsequent stage counts");
+  for(const [i,s] of stages.entries()){
+    if(!s||typeof s.name!=="string"||!s.name.trim()||![s.total,s.positive].every(Number.isSafeInteger)||s.total<0||s.positive<0||s.positive>s.total)
+      throw Error("Invalid stage counts");
+    if(i){const p=stages[i-1];if(s.positive>p.positive||s.total-s.positive>p.total-p.positive)
+      throw Error("Not a strict sequential subset: check rescues, reference labels and counting units");}
+  }
+  const step=(a,b)=>({...metrics(b.positive,b.total-b.positive,a.positive-b.positive,(a.total-a.positive)-(b.total-b.positive)),input:a.total,advanced:b.total,referencePositive:a.positive});
+  return {stages:stages.slice(1).map((s,i)=>({name:s.name,conditional:step(stages[i],s),cumulative:step(stages[0],s)})),
+    note:"Strict subset only; counts do not verify record identities."};
+}
+function zeroMissUpper(n,alpha=.05){
+  if(!Number.isSafeInteger(n)||n<1||!Number.isFinite(alpha)||alpha<=0||alpha>=1)throw Error("Positive independent eligible count and 0<alpha<1 required");
+  return -Math.expm1(Math.log(alpha)/n);
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -115,6 +133,12 @@ function auditRows(rows){
         result={...m,...match(m[row.metric],row.reported)};
       }else if(kind==="macroF1"){
         result=macroF1Bounds(row.precision,row.recall,row.reported);
+      }else if(kind==="sequential"){
+        const m=sequentialMetrics(row.stages);
+        if(!Number.isSafeInteger(row.stage)||row.stage<1||row.stage>m.stages.length||!["conditional","cumulative"].includes(row.scope))throw Error("Explicit stage and scope required");
+        const s=m.stages[row.stage-1][row.scope];
+        if(!Object.hasOwn(metrics(1,1,1,1),row.metric))throw Error("Unsupported sequential metric");
+        result={...m,stage:row.stage,scope:row.scope,...match(s[row.metric],row.reported)};
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -161,6 +185,18 @@ function selfTest(){
   assert(macroF1Bounds("0.800","0.600","0.500").status==="NOT_RULED_OUT","macro mean not pooled identity");
   assert(macroF1Bounds("0.900","0.900","0.700").status==="INCOMPATIBLE_UNDER_ASSUMPTIONS","macro lower bound");
   assert(macroF1Bounds("0.800","0.800","0.800").status==="NOT_RULED_OUT","constant metrics");
-  return {passed:29};
+  const stages=[{name:"start",total:14439,positive:20},{name:"abstract",total:3298,positive:20},{name:"full text",total:78,positive:20}];
+  const seq=sequentialMetrics(stages);
+  assert(Math.abs(seq.stages[1].conditional.specificity-3220/3278)<1e-12,"conditional specificity");
+  assert(Math.abs(seq.stages[1].cumulative.specificity-14361/14419)<1e-12,"cumulative specificity");
+  const row={id:"seq",source:"synthetic",locator:"fixture",kind:"sequential",stages,stage:2,metric:"specificity",reported:"0.996"};
+  assert(auditRows([{...row,scope:"conditional"}]).results[0].status==="INCOMPATIBLE_UNDER_ASSUMPTIONS","stage-specific mismatch");
+  assert(auditRows([{...row,scope:"cumulative"}]).results[0].status==="COMPATIBLE","cumulative control");
+  assert(auditRows([row]).results[0].status==="HOLD_INVALID_INPUT","scope required");
+  let rescue=false;try{sequentialMetrics([{name:"start",total:100,positive:10},{name:"one",total:20,positive:8},{name:"two",total:15,positive:9}])}catch{rescue=true}assert(rescue,"rescued positive requires different model");
+  assert(Math.abs(zeroMissUpper(20)-.13910834066826516)<1e-12,"zero miss upper bound");
+  assert(zeroMissUpper(299)<.01&&zeroMissUpper(298)>.01,"one-percent threshold");
+  let noPos=false;try{zeroMissUpper(0)}catch{noPos=true}assert(noPos,"no eligible cases hold");
+  return {passed:38};
 }
-export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,selfTest};
