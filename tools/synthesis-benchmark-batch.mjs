@@ -241,6 +241,21 @@ function pairedMcNemarBounds(n,a,b){
     note:"Same paired records, fixed binary marginals, exact two-sided conditional test only. Not a confidence interval; other test variants require separate checks."};
 }
 
+// Reference-class stratified sampling: reweight the positive and negative
+// reference strata, not the prediction strata. Conditional point estimates.
+function referenceStratifiedMetrics(populationPositive,populationNegative,cells){
+  if(![populationPositive,populationNegative].every(x=>Number.isSafeInteger(x)&&x>0)||!Number.isSafeInteger(populationPositive+populationNegative)||
+     !Array.isArray(cells)||cells.length!==4||!cells.every(x=>Number.isSafeInteger(x)&&x>=0)||!Number.isSafeInteger(cells.reduce((s,x)=>s+x,0)))throw Error("Invalid reference strata or sample cells");
+  const [tp,fp,fn,tn]=cells,np=tp+fn,nn=fp+tn;
+  if(np===0||nn===0||np>populationPositive||nn>populationNegative)throw Error("Both reference strata must have feasible nonempty samples");
+  const wp=populationPositive/np,wn=populationNegative/nn;
+  const weighted=[tp*wp,fp*wn,fn*wp,tn*wn];
+  return {status:"CONTEXT_ONLY",populationPositive,populationNegative,samplePositive:np,sampleNegative:nn,weights:[wp,wn],
+    estimatedCells:{tp:weighted[0],fp:weighted[1],fn:weighted[2],tn:weighted[3]},
+    unweighted:metrics(...cells),weighted:metrics(...weighted),
+    note:"Conditional post-stratified estimates assuming representative sampling within fixed reference strata. No sampling uncertainty computed; weighted cells are not observed counts. Sensitivity and specificity remain unchanged; predictive values and ordinary accuracy depend on prevalence."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -303,6 +318,8 @@ function auditRows(rows){
         result=binaryAgreement(row.cells);
       }else if(kind==="pairedMcNemar"){
         result=pairedMcNemarBounds(row.n,row.a,row.b);
+      }else if(kind==="referenceStratified"){
+        result=referenceStratifiedMetrics(row.populationPositive,row.populationNegative,row.cells);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -434,6 +451,15 @@ function selfTest(){
   assert(exactMcNemar(0,0)===1&&exactMcNemar(6,6)===1,"no directional discordance");
   assert(pairedMcNemarBounds(3000,2000,2500).status==="HOLD_SEARCH_LIMIT","large cohort hold");
   assert(auditRows([{id:"pair",source:"synthetic",locator:"fixture",kind:"pairedMcNemar",n:20,a:21,b:10}]).results[0].status==="HOLD_INVALID_INPUT","invalid marginals held");
-  return {passed:92};
+  const refStrat=referenceStratifiedMetrics(21,1165,[20,34,1,66]);
+  assert(Math.abs(refStrat.unweighted.accuracy-86/121)<1e-12,"sample accuracy");
+  assert(Math.abs(refStrat.weighted.accuracy-(20+1165*.66)/1186)<1e-12,"population weighted accuracy");
+  assert(Math.abs(refStrat.weighted.sensitivity-refStrat.unweighted.sensitivity)<1e-12&&Math.abs(refStrat.weighted.specificity-refStrat.unweighted.specificity)<1e-12,"reference class rates invariant");
+  assert(refStrat.weighted.precision<refStrat.unweighted.precision,"enriched sample precision");
+  assert(Math.abs(Object.values(refStrat.estimatedCells).reduce((a,b)=>a+b,0)-1186)<1e-10,"weighted total");
+  assert(referenceStratifiedMetrics(21,100,[20,34,1,66]).weighted.accuracy===refStrat.unweighted.accuracy,"census control");
+  assert(auditRows([{id:"ref",source:"synthetic",locator:"fixture",kind:"referenceStratified",populationPositive:21,populationNegative:1165,cells:[0,34,0,66]}]).results[0].status==="HOLD_INVALID_INPUT","empty positive stratum held");
+  assert(auditRows([{id:"ref",source:"synthetic",locator:"fixture",kind:"referenceStratified",populationPositive:20,populationNegative:1165,cells:[20,34,1,66]}]).results[0].status==="HOLD_INVALID_INPUT","sample exceeds population");
+  return {passed:100};
 }
-export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,correctValueRecovery,reviewerWorkload,binaryAgreement,exactMcNemar,pairedMcNemarBounds,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,correctValueRecovery,reviewerWorkload,binaryAgreement,exactMcNemar,pairedMcNemarBounds,referenceStratifiedMetrics,selfTest};
