@@ -20,9 +20,20 @@ function cohort(n,p) {
 function metrics(tp,fp,fn,tn) {
   const div=(a,b)=>b===0?null:a/b;
   return {sensitivity:div(tp,tp+fn),specificity:div(tn,tn+fp),precision:div(tp,tp+fp),
-    accuracy:div(tp+tn,tp+fp+fn+tn),f1:div(2*tp,2*tp+fp+fn),
+    accuracy:div(tp+tn,tp+fp+fn+tn),balancedAccuracy:(tp+fn===0||tn+fp===0)?null:.5*(tp/(tp+fn)+tn/(tn+fp)),f1:div(2*tp,2*tp+fp+fn),
     workloadReduction:div(tn+fn,tp+fp+fn+tn),npv:div(tn,tn+fn)};
 }
+// This linear identity also holds for means when all three metrics use
+// exactly the same cases and weights. Unlike F1, averaging is not itself
+// a sufficient explanation for breaking the identity.
+function balancedAccuracyCheck(sensitivity,specificity,reported) {
+  const s=interval(sensitivity),t=interval(specificity),a=interval(reported);
+  const lo=(s[0]+t[0])/2,hi=(s[1]+t[1])/2;
+  return {expected:(Number(sensitivity)+Number(specificity))/2,
+    feasibleInterval:[lo,hi],reportedInterval:a,
+    status:hi+1e-12>=a[0]&&lo-1e-12<=a[1]?"COMPATIBLE":"INCOMPATIBLE_UNDER_ASSUMPTIONS"};
+}
+
 function workloadCheck(n,p,sensitivity,specificity,reported) {
   cohort(n,p);
   if(p===0 || p===n) throw new Error("Both reference classes required");
@@ -93,7 +104,18 @@ function selfTest(){
   assert(Math.abs(ci.expected-2054.178)<1e-8&&ci.range[0]<ci.expected&&ci.range[1]>ci.expected,"screened count interval");
   let invalid=false;try{screeningSavings(100,90,30,10)}catch{invalid=true}
   assert(invalid,"infeasible ranking counts");
-  return {passed:12};
+  assert(balancedAccuracyCheck("0.836","0.386","0.611").status==="COMPATIBLE","balanced accuracy control");
+  assert(balancedAccuracyCheck("0.722","0.661","0.670").status==="INCOMPATIBLE_UNDER_ASSUMPTIONS","balanced accuracy discrepancy");
+  assert(balancedAccuracyCheck("0.767","0.622","0.640").status==="INCOMPATIBLE_UNDER_ASSUMPTIONS","balanced accuracy discrepancy 2");
+  assert(balancedAccuracyCheck("0.756","0.596","0.618").status==="INCOMPATIBLE_UNDER_ASSUMPTIONS","balanced accuracy discrepancy 3");
+  assert(balancedAccuracyCheck("0.800","0.801","0.801").status==="COMPATIBLE","balanced accuracy rounding");
+  assert(metrics(0,0,0,10).balancedAccuracy===null,"undefined class");
+  const distinct=metrics(8,18,2,72);
+  assert(Math.abs(distinct.balancedAccuracy-.8)<1e-12&&Math.abs(distinct.accuracy-.8)<1e-12,"equal class recalls");
+  const unequal=metrics(9,18,1,72);
+  assert(Math.abs(unequal.balancedAccuracy-.85)<1e-12&&Math.abs(unequal.accuracy-.81)<1e-12,"ordinary versus balanced accuracy");
+  assert(enumerateMatrices(10,2,{sensitivity:"0.500",specificity:"0.875",balancedAccuracy:"0.688"}).count===1,"balanced accuracy enumeration");
+  return {passed:21};
 }
 
-export {metrics, workloadCheck, enumerateMatrices, screeningSavings, screenedCountInterval, selfTest};
+export {metrics, balancedAccuracyCheck, workloadCheck, enumerateMatrices, screeningSavings, screenedCountInterval, selfTest};
