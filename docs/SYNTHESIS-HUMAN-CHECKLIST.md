@@ -4,6 +4,8 @@
 
 **Before starting:** Confirm that you are permitted to access and process each source. Respect publisher terms, requests not to contact authors and any research-ethics requirements. Do not upload restricted manuscripts or personal data into external AI systems without permission.
 
+**Study-type extension (13 December 2026):** For AI-assisted systematic reviews, meta-analysis tools, validation studies, benchmark datasets and performance claims, apply the [AI evidence-synthesis validation checklist v1.0](SYNTHESIS-AI-EVIDENCE-SYNTHESIS-CHECKLIST-v1.0.md) alongside this general checklist. The extension adds 51 checks across eight domains; it is experimental and has not been independently prospectively validated.
+
 ## Start with six core checks
 
 For each claim record **Pass / Review needed / Insufficient evidence / N/A** and a source locator. **Pass** applies only to the stated check and material reviewed. **Review needed** is not confirmation of an error. Give a reason for **N/A**. Missing or inaccessible evidence is **Insufficient evidence**, never N/A or Pass.
