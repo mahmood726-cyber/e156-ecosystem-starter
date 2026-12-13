@@ -42,6 +42,9 @@ Copy one row per affected occurrence. Keep this log private when it concerns a m
 
 ## Detailed checks when relevant
 
+Use the [applied audit companion](SYNTHESIS-APPLIED-AUDIT-CHECKS.md) for outcome harmonisation, cluster trials, revised eligibility, health-economic scenarios and AI benchmark claims. It gives examples of when to hold rather than flag.
+
+
 Use the same four results as the core. Apply the relevant study-type checks even when simple arithmetic agrees.
 
 | Item | Human-readable question | Result | Evidence or notes |

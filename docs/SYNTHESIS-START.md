@@ -23,7 +23,10 @@ The Python intake does not call an LLM or send emails. Its local receipts can co
 
 For statistical and source-specific checks, add the detailed prompt module and [methods guide](SYNTHESIS-METHODS.md). Read the [public worked examples](SYNTHESIS-WORKED-EXAMPLES.md) as teaching material, not measured validation.
 
+For pooled safety outcomes, revised cohorts, assessment models or benchmark claims, use the [applied audit companion](SYNTHESIS-APPLIED-AUDIT-CHECKS.md). It includes a small offline checker for clearly comparable relative changes and a worked exercise where a correct pooled estimate hides mislabelled study rows.
+
 ## Try the local workflow
+
 
 Python 3.10 or later is required by the intake scripts. From the repository root, the following commands replay an explicitly synthetic example without network access:
 
