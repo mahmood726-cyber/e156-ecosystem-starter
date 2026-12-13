@@ -177,6 +177,19 @@ function errorDifference(baseline,comparison){
     note:"Marginal count decomposition only; paired inference requires record-level discordance data."};
 }
 
+// Bounds when an incorrect nonblank field is recorded as FP whether or not
+// the reference field exists. Assumes mutually exclusive single-value fields.
+function correctValueRecovery(correct,omitted,incorrect,{substitutionsMin=0,substitutionsMax=incorrect}={}){
+  if(![correct,omitted,incorrect,substitutionsMin,substitutionsMax].every(x=>Number.isSafeInteger(x)&&x>=0)||
+     !Number.isSafeInteger(correct+omitted+incorrect)||substitutionsMin>substitutionsMax||substitutionsMax>incorrect)
+    throw Error("Invalid field counts or substitution bounds");
+  const lowN=correct+omitted+substitutionsMin,highN=correct+omitted+substitutionsMax;
+  const lower=highN?correct/highN:null,upper=lowN?correct/lowN:highN?0:null;
+  return {status:highN?"CONTEXT_ONLY":"HOLD_UNDEFINED",reportedStyleRecall:correct+omitted?correct/(correct+omitted):null,
+    recoveryBounds:[lower,upper],referenceCountBounds:[lowN,highN],undefinedPossible:lowN===0,
+    note:"Conditional single-value field scoring. Incorrect substitutions for present reference values must count as unrecovered values; unsupported outputs for absent fields do not. Bounds are not confidence intervals."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -231,6 +244,8 @@ function auditRows(rows){
         result=timeSavingBounds(row.n,row.humanMin,row.humanMax,row.aiMin,row.aiMax);
       }else if(kind==="errorDifference"){
         result=errorDifference(row.baseline,row.comparison);
+      }else if(kind==="correctValueRecovery"){
+        result=correctValueRecovery(row.correct,row.omitted,row.incorrect,{substitutionsMin:row.substitutionsMin,substitutionsMax:row.substitutionsMax});
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -330,6 +345,18 @@ function selfTest(){
   assert(auditRows([{id:"err",source:"synthetic",locator:"fixture",kind:"errorDifference",baseline:[63,2,0,173],comparison:[54,18,8,158]}]).results[0].status==="HOLD_INVALID_INPUT","unmatched reference classes");
   let invalidSpeed=false;try{timeSavingBounds(100,30,20,10,20)}catch{invalidSpeed=true}
   assert(invalidSpeed,"invalid speed held");
-  return {passed:69};
+  const txt=correctValueRecovery(236,6,37);
+  assert(Math.abs(txt.recoveryBounds[0]-236/279)<1e-12&&Math.abs(txt.recoveryBounds[1]-236/242)<1e-12,"text recovery bounds");
+  const tbl=correctValueRecovery(201,117,132);
+  assert(Math.abs(tbl.recoveryBounds[0]-201/450)<1e-12&&Math.abs(tbl.recoveryBounds[1]-201/318)<1e-12,"table recovery bounds");
+  const exact=correctValueRecovery(10,2,5,{substitutionsMin:3,substitutionsMax:3});
+  assert(exact.recoveryBounds.every(x=>Math.abs(x-10/15)<1e-12),"known substitution count");
+  assert(correctValueRecovery(10,2,0).recoveryBounds.every(x=>Math.abs(x-10/12)<1e-12),"no incorrect outputs");
+  assert(correctValueRecovery(0,0,0).status==="HOLD_UNDEFINED","empty reference");
+  assert(correctValueRecovery(0,0,5).undefinedPossible&&correctValueRecovery(0,0,5).recoveryBounds.every(x=>x===0),"conditional zero recovery");
+  let invalidSub=false;try{correctValueRecovery(10,2,5,{substitutionsMax:6})}catch{invalidSub=true}
+  assert(invalidSub,"invalid substitution bounds");
+  assert(auditRows([{id:"rec",source:"synthetic",locator:"fixture",kind:"correctValueRecovery",correct:10,omitted:2,incorrect:5}]).results[0].status==="CONTEXT_ONLY","batch route");
+  return {passed:77};
 }
-export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,correctValueRecovery,selfTest};
