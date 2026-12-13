@@ -95,6 +95,21 @@ function zeroMissUpper(n,alpha=.05){
   return -Math.expm1(Math.log(alpha)/n);
 }
 
+// Context only: a majority-class baseline is not a safe screening policy.
+// For binary PABAK with ordinary observed agreement A, PABAK = 2A - 1.
+function imbalanceContext(n,positive,correct){
+  if(![n,positive,correct].every(Number.isSafeInteger)||n<=0||positive<0||positive>n||correct<0||correct>n)
+    throw Error("Invalid cohort or agreement counts");
+  const prevalence=positive/n,accuracy=correct/n;
+  const excludeAllAccuracy=(n-positive)/n,includeAllAccuracy=prevalence;
+  return {accuracy,prevalence,excludeAllAccuracy,includeAllAccuracy,
+    majorityBaseline:Math.max(excludeAllAccuracy,includeAllAccuracy),
+    accuracyDifferenceVsExcludeAll:accuracy-excludeAllAccuracy,
+    excludeAllRecall:positive?0:null,pabak:2*accuracy-1,
+    status:"CONTEXT_ONLY",
+    note:"A high majority-class baseline does not imply useful screening; compare recall, false negatives and workload separately. Binary PABAK is a linear transformation of ordinary agreement."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -139,6 +154,8 @@ function auditRows(rows){
         const s=m.stages[row.stage-1][row.scope];
         if(!Object.hasOwn(metrics(1,1,1,1),row.metric))throw Error("Unsupported sequential metric");
         result={...m,stage:row.stage,scope:row.scope,...match(s[row.metric],row.reported)};
+      }else if(kind==="imbalanceContext"){
+        result=imbalanceContext(row.n,row.positive,row.correct);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -197,6 +214,14 @@ function selfTest(){
   assert(Math.abs(zeroMissUpper(20)-.13910834066826516)<1e-12,"zero miss upper bound");
   assert(zeroMissUpper(299)<.01&&zeroMissUpper(298)>.01,"one-percent threshold");
   let noPos=false;try{zeroMissUpper(0)}catch{noPos=true}assert(noPos,"no eligible cases hold");
-  return {passed:38};
+  const im=imbalanceContext(27982,129,26735);
+  assert(Math.abs(im.accuracy-26735/27982)<1e-12,"observed accuracy");
+  assert(Math.abs(im.excludeAllAccuracy-27853/27982)<1e-12&&im.excludeAllRecall===0,"exclude-all control");
+  assert(im.accuracyDifferenceVsExcludeAll<0&&im.status==="CONTEXT_ONLY","baseline comparison not error flag");
+  assert(Math.abs(im.pabak-(2*26735/27982-1))<1e-12,"PABAK identity");
+  assert(imbalanceContext(100,80,75).majorityBaseline===.8,"positive majority");
+  assert(imbalanceContext(100,0,100).excludeAllRecall===null,"undefined recall");
+  assert(auditRows([{id:"imb",source:"synthetic",locator:"fixture",kind:"imbalanceContext",n:100,positive:101,correct:90}]).results[0].status==="HOLD_INVALID_INPUT","invalid counts hold");
+  return {passed:45};
 }
-export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,selfTest};
