@@ -33,6 +33,29 @@ function sourceEvidence(row){
   if(e.cropSha256!==undefined&&!/^[a-f0-9]{64}$/i.test(e.cropSha256))throw Error("Invalid crop SHA256");
   return {...e,verification:"DECLARED_BY_REVIEWER_NOT_INDEPENDENTLY_VERIFIED"};
 }
+// Check explicitly transcribed simple cell-sum ratios. Not a symbolic algebra parser.
+function metricDefinitionCheck(metric,numerator,denominator){
+  const definitions={
+    sensitivity:[["TP"],["TP","FN"]],
+    specificity:[["TN"],["TN","FP"]],
+    precision:[["TP"],["TP","FP"]],
+    npv:[["TN"],["TN","FN"]],
+    accuracy:[["TP","TN"],["TP","TN","FP","FN"]],
+    workloadReduction:[["TN","FN"],["TP","TN","FP","FN"]]
+  };
+  const normal=a=>{
+    if(!Array.isArray(a)||!a.length||a.some(x=>!["TP","TN","FP","FN"].includes(x))||new Set(a).size!==a.length)
+      throw Error("Use distinct confusion-matrix cell labels for each sum");
+    return [...a].sort().join("+");
+  };
+  if(!Object.hasOwn(definitions,metric))throw Error("Unsupported simple metric; review manually");
+  const n=normal(numerator),d=normal(denominator);
+  const matches=Object.entries(definitions).filter(([k,[a,b]])=>normal(a)===n&&normal(b)===d).map(([k])=>k);
+  return {status:matches.includes(metric)?"COMPATIBLE":"INCOMPATIBLE_UNDER_ASSUMPTIONS",
+    claimedMetric:metric,transcribedFormula:n+"/("+d+")",expectedFormula:normal(definitions[metric][0])+"/("+normal(definitions[metric][1])+")",matches,
+    note:"For literal sums of distinct cells and conventional definitions only; inspect original equation and code separately."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -63,6 +86,8 @@ function auditRows(rows){
         result=workloadCheck(row.n,row.p,row.sensitivity,row.specificity,row.reported);
       }else if(kind==="complement"){
         result=complementCheck(row.rate,row.reported);
+      }else if(kind==="definition"){
+        result=metricDefinitionCheck(row.metric,row.numerator,row.denominator);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -92,6 +117,13 @@ function selfTest(){
   assert(auditRows([{...base,id:"e",reported:"0.696",evidence:e}]).results[0].evidenceStatus.status==="TEXT_INSPECTED","provenance preserved");
   assert(auditRows([{...base,id:"e",reported:"0.696",evidence:{...e,status:"RENDER_INSPECTED"}}]).results[0].status==="HOLD_INVALID_INPUT","render page required");
   assert(auditRows([{...base,id:"e",reported:"0.696",evidence:{...e,cropSha256:"bad"}}]).results[0].status==="HOLD_INVALID_INPUT","hash format");
-  return {passed:14};
+  const wrong=metricDefinitionCheck("specificity",["TN"],["FN","TN"]);
+  assert(wrong.status==="INCOMPATIBLE_UNDER_ASSUMPTIONS"&&wrong.matches[0]==="npv","specificity vs NPV");
+  assert(metricDefinitionCheck("specificity",["TN"],["FP","TN"]).status==="COMPATIBLE","specificity control");
+  assert(metricDefinitionCheck("accuracy",["TN","TP"],["FN","TN","TP","FP"]).status==="COMPATIBLE","sum order invariant");
+  assert(metricDefinitionCheck("sensitivity",["TP"],["TP","FN"]).status==="COMPATIBLE","sensitivity control");
+  assert(auditRows([{id:"formula",source:"synthetic",locator:"equation",kind:"definition",metric:"specificity",numerator:["TN"],denominator:["TN","TN"]}]).results[0].status==="HOLD_INVALID_INPUT","duplicate cell hold");
+  assert(auditRows([{id:"formula",source:"synthetic",locator:"equation",kind:"definition",metric:"f1",numerator:["TP"],denominator:["TP","FN"]}]).results[0].status==="HOLD_INVALID_INPUT","unsupported formula hold");
+  return {passed:20};
 }
-export {auditRows,setOverlap,complementCheck,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,selfTest};
