@@ -1,0 +1,69 @@
+// Synthesis experimental benchmark checker. No dependencies.
+// Metrics are fractions, supplied as decimal strings to retain reported precision.
+// For example "0.939" represents an interval of +/- 0.0005 (ties allowed).
+// Assumes one fixed cohort, conventional pooled binary metrics and rounding to nearest.
+// Do not apply as a definitive error test to macro averages, varying cohorts or truncation.
+
+function interval(s) {
+  if (typeof s !== "string" || !/^(?:0(?:\.\d+)?|1(?:\.0+)?)$/.test(s))
+    throw new Error("Use a decimal string in [0,1], e.g. '0.939'");
+  const digits = (s.split(".")[1] || "").length;
+  if (digits > 12) throw new Error("At most 12 decimal places");
+  const half = 0.5 * 10 ** (-digits);
+  return [Math.max(0, Number(s)-half), Math.min(1, Number(s)+half)];
+}
+function boundsCheck(v, [lo,hi]) { return v >= lo-1e-12 && v <= hi+1e-12; }
+function cohort(n,p) {
+  if (!Number.isSafeInteger(n) || !Number.isSafeInteger(p) || n <= 0 || p < 0 || p > n)
+    throw new Error("Require integer n>0 and 0<=p<=n");
+}
+function metrics(tp,fp,fn,tn) {
+  const div=(a,b)=>b===0?null:a/b;
+  return {sensitivity:div(tp,tp+fn),specificity:div(tn,tn+fp),precision:div(tp,tp+fp),
+    accuracy:div(tp+tn,tp+fp+fn+tn),f1:div(2*tp,2*tp+fp+fn),
+    workloadReduction:div(tn+fn,tp+fp+fn+tn),npv:div(tn,tn+fn)};
+}
+function workloadCheck(n,p,sensitivity,specificity,reported) {
+  cohort(n,p);
+  if(p===0 || p===n) throw new Error("Both reference classes required");
+  const s=interval(sensitivity),t=interval(specificity),w=interval(reported);
+  const lo=((n-p)*t[0]+p*(1-s[1]))/n;
+  const hi=((n-p)*t[1]+p*(1-s[0]))/n;
+  return {expected:((n-p)*Number(specificity)+p*(1-Number(sensitivity)))/n,
+    feasibleInterval:[lo,hi],reportedInterval:w,
+    status:hi+1e-12>=w[0]&&lo-1e-12<=w[1]?"COMPATIBLE":"INCOMPATIBLE_UNDER_ASSUMPTIONS"};
+}
+function enumerateMatrices(n,p,reported,{maxCandidates=100,maxEvaluations=10000000}={}) {
+  cohort(n,p);
+  if(!Number.isSafeInteger(maxCandidates)||maxCandidates<0||!Number.isSafeInteger(maxEvaluations)||maxEvaluations<1)
+    throw new Error("Invalid limits");
+  const allowed=Object.keys(metrics(1,1,1,1));
+  const entries=Object.entries(reported);
+  if(!entries.length||entries.some(([k])=>!allowed.includes(k))) throw new Error("Supply supported metric keys");
+  const ranges=entries.map(([k,v])=>[k,interval(v)]);
+  // Reject oversized exhaustive searches, rather than silently sampling.
+  if((p+1)*(n-p+1)>maxEvaluations) return {status:"HOLD_SEARCH_LIMIT",count:null,examples:[]};
+  let count=0;const examples=[];
+  for(let tp=0;tp<=p;tp++)for(let fp=0;fp<=n-p;fp++){
+    const fn=p-tp,tn=n-p-fp,m=metrics(tp,fp,fn,tn);
+    if(ranges.every(([k,b])=>m[k]!==null&&boundsCheck(m[k],b))){
+      count++;if(examples.length<maxCandidates)examples.push({tp,fp,fn,tn,metrics:m});
+    }
+  }
+  return {status:count===0?"INCOMPATIBLE_UNDER_ASSUMPTIONS":count===1?"UNIQUE":"MULTIPLE",
+    count,examples,examplesTruncated:count>examples.length};
+}
+function selfTest(){
+  const assert=(x,msg)=>{if(!x)throw new Error(msg)};
+  const m=enumerateMatrices(182,69,{accuracy:"0.808",precision:"0.707",sensitivity:"0.841",f1:"0.768"});
+  assert(m.count===1&&m.examples[0].tp===58&&m.examples[0].fp===24,"known feasible matrix");
+  assert(enumerateMatrices(182,69,{accuracy:"0.474",precision:"0.475",sensitivity:"1.000",f1:"0.643"}).count===0,"incompatible metrics");
+  assert(workloadCheck(2911,91,"0.939","0.888","0.847").status==="INCOMPATIBLE_UNDER_ASSUMPTIONS","workload mismatch");
+  assert(workloadCheck(2911,91,"0.939","0.888","0.862").status==="COMPATIBLE","workload control");
+  assert(enumerateMatrices(100,20,{sensitivity:"0.900"},{maxCandidates:1}).count===81,"multiple matches retained");
+  assert(enumerateMatrices(100000,50000,{accuracy:"0.900"}).status==="HOLD_SEARCH_LIMIT","large search hold");
+  assert(metrics(0,0,1,1).precision===null,"undefined precision");
+  return {passed:7};
+}
+
+export {metrics, workloadCheck, enumerateMatrices, selfTest};
