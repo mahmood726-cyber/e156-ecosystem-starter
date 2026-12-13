@@ -256,6 +256,30 @@ function referenceStratifiedMetrics(populationPositive,populationNegative,cells)
     note:"Conditional post-stratified estimates assuming representative sampling within fixed reference strata. No sampling uncertainty computed; weighted cells are not observed counts. Sensitivity and specificity remain unchanged; predictive values and ordinary accuracy depend on prevalence."};
 }
 
+// Evaluate one unchanged, explicitly supplied decision threshold on holdout
+// reviews. Strictly reject malformed inputs instead of treating them as misses.
+function lockedThresholdMetrics(reviews,threshold){
+  if(!Array.isArray(reviews)||reviews.length===0||!Number.isFinite(threshold))throw Error("Nonempty review list and finite locked threshold required");
+  const ids=new Set(),pooled=[0,0,0,0],perReview=[];
+  for(const r of reviews){
+    if(!r||typeof r.id!=="string"||!r.id.trim()||ids.has(r.id)||!Array.isArray(r.labels)||!Array.isArray(r.scores)||r.labels.length===0||r.labels.length!==r.scores.length)
+      throw Error("Unique review ID and equally sized nonempty label/score arrays required");
+    ids.add(r.id);
+    const cells=[0,0,0,0];
+    for(let i=0;i<r.labels.length;i++){
+      const label=r.labels[i],score=r.scores[i];
+      if((label!==0&&label!==1)||!Number.isFinite(score))throw Error("Nonbinary label or nonfinite score in "+r.id+" at index "+i);
+      const predicted=score>=threshold;
+      cells[label===1?(predicted?0:2):(predicted?1:3)]++;
+    }
+    cells.forEach((v,i)=>pooled[i]+=v);
+    perReview.push({id:r.id,cells,metrics:metrics(...cells)});
+  }
+  if(!Number.isSafeInteger(pooled.reduce((a,b)=>a+b,0)))throw Error("Unsafe pooled count");
+  return {status:"CONTEXT_ONLY",threshold,comparator:">=",pooledCells:pooled,pooledMetrics:metrics(...pooled),perReview,
+    note:"Fixed-threshold descriptive evaluation only. Caller must establish validation/holdout separation, record identity and fixed threshold provenance; no design-aware confidence intervals calculated."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -320,6 +344,8 @@ function auditRows(rows){
         result=pairedMcNemarBounds(row.n,row.a,row.b);
       }else if(kind==="referenceStratified"){
         result=referenceStratifiedMetrics(row.populationPositive,row.populationNegative,row.cells);
+      }else if(kind==="lockedThreshold"){
+        result=lockedThresholdMetrics(row.reviews,row.threshold);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -460,6 +486,19 @@ function selfTest(){
   assert(referenceStratifiedMetrics(21,100,[20,34,1,66]).weighted.accuracy===refStrat.unweighted.accuracy,"census control");
   assert(auditRows([{id:"ref",source:"synthetic",locator:"fixture",kind:"referenceStratified",populationPositive:21,populationNegative:1165,cells:[0,34,0,66]}]).results[0].status==="HOLD_INVALID_INPUT","empty positive stratum held");
   assert(auditRows([{id:"ref",source:"synthetic",locator:"fixture",kind:"referenceStratified",populationPositive:20,populationNegative:1165,cells:[20,34,1,66]}]).results[0].status==="HOLD_INVALID_INPUT","sample exceeds population");
-  return {passed:100};
+  const fixed=lockedThresholdMetrics([{id:"a",labels:[1,0,1,0],scores:[.9,.5,.4,.2]},{id:"b",labels:[0,0],scores:[.6,.1]}],.5);
+  assert(fixed.pooledCells.join(",")==="1,2,1,2","fixed threshold including ties");
+  assert(fixed.pooledMetrics.sensitivity===.5&&fixed.pooledMetrics.specificity===.5,"pooled holdout metrics");
+  assert(fixed.perReview[1].metrics.sensitivity===null,"no-positive review retained");
+  assert(lockedThresholdMetrics([{id:"a",labels:[1,0],scores:[.9,.1]}],.5).pooledCells.join(",")==="1,0,0,1","valid input control");
+  const malformed=(labels,scores)=>auditRows([{id:"lock",source:"synthetic",locator:"fixture",kind:"lockedThreshold",reviews:[{id:"r",labels,scores}],threshold:.5}]).results[0].status;
+  assert(malformed([1,2],[.9,.1])==="HOLD_INVALID_INPUT","nonbinary label rejected");
+  assert(malformed([1,0],[NaN,.1])==="HOLD_INVALID_INPUT","nonfinite score rejected");
+  assert(malformed([1,0],[null,.1])==="HOLD_INVALID_INPUT","JSON null score rejected");
+  assert(malformed([1,0],[.9])==="HOLD_INVALID_INPUT","shape mismatch rejected");
+  assert(malformed([[1],[0]],[[.9],[.1]])==="HOLD_INVALID_INPUT","nested arrays rejected");
+  let duplicateReview=false;try{lockedThresholdMetrics([{id:"a",labels:[1],scores:[1]},{id:"a",labels:[0],scores:[0]}],.5)}catch{duplicateReview=true}
+  assert(duplicateReview,"duplicate review rejected");
+  return {passed:110};
 }
-export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,correctValueRecovery,reviewerWorkload,binaryAgreement,exactMcNemar,pairedMcNemarBounds,referenceStratifiedMetrics,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,correctValueRecovery,reviewerWorkload,binaryAgreement,exactMcNemar,pairedMcNemarBounds,referenceStratifiedMetrics,lockedThresholdMetrics,selfTest};
