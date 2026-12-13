@@ -216,6 +216,31 @@ function binaryAgreement(cells){
     note:"Two complete binary raters only; not a multi-rater or missing-rating implementation. Undefined chance correction returned as null."};
 }
 
+// Exact, two-sided conditional McNemar test. Marginal counts do not
+// identify pairing: enumerate every feasible overlap, rather than guessing.
+function exactMcNemar(b,c){
+  if(![b,c].every(x=>Number.isSafeInteger(x)&&x>=0)||!Number.isSafeInteger(b+c)||b+c>2000)throw Error("Exact test supports up to 2000 discordances");
+  const n=b+c,k=Math.min(b,c);
+  if(n===0||b===c)return 1;
+  let lp=-n*Math.log(2);
+  for(let j=1;j<=k;j++)lp+=Math.log(n-j+1)-Math.log(j);
+  let term=1,sum=1;
+  for(let j=k;j>0;j--){term*=j/(n-j+1);sum+=term;}
+  return Math.min(1,2*Math.exp(lp+Math.log(sum)));
+}
+function pairedMcNemarBounds(n,a,b){
+  if(![n,a,b].every(Number.isSafeInteger)||n<1||a<0||b<0||a>n||b>n)throw Error("Invalid common cohort or marginal counts");
+  if(n>2000)return {status:"HOLD_SEARCH_LIMIT"};
+  const low=Math.max(0,a+b-n),high=Math.min(a,b);
+  let min=1,max=0;
+  for(let both=low;both<=high;both++){
+    const p=exactMcNemar(a-both,b-both);
+    min=Math.min(min,p);max=Math.max(max,p);
+  }
+  return {status:"CONTEXT_ONLY",possiblePairings:high-low+1,overlapBounds:[low,high],discordanceBounds:[a+b-2*high,a+b-2*low],exactPBounds:[min,max],
+    note:"Same paired records, fixed binary marginals, exact two-sided conditional test only. Not a confidence interval; other test variants require separate checks."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -276,6 +301,8 @@ function auditRows(rows){
         result=reviewerWorkload(row.baselineRecords,row.baselineReviewers,row.stages);
       }else if(kind==="binaryAgreement"){
         result=binaryAgreement(row.cells);
+      }else if(kind==="pairedMcNemar"){
+        result=pairedMcNemarBounds(row.n,row.a,row.b);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -399,6 +426,14 @@ function selfTest(){
   assert(binaryAgreement([10,0,0,10]).cohenKappa===1&&binaryAgreement([10,0,0,10]).nominalKrippendorffAlpha===1,"perfect agreement");
   assert(binaryAgreement([0,0,0,10]).cohenKappa===null&&binaryAgreement([0,0,0,10]).nominalKrippendorffAlpha===null,"constant agreement undefined");
   assert(auditRows([{id:"agr",source:"synthetic",locator:"fixture",kind:"binaryAgreement",cells:[0,-1,0,10]}]).results[0].status==="HOLD_INVALID_INPUT","invalid paired counts");
-  return {passed:86};
+  const mcn=pairedMcNemarBounds(32,26,32);
+  assert(mcn.possiblePairings===1&&mcn.exactPBounds.every(x=>Math.abs(x-.03125)<1e-12),"fixed discordances");
+  const mcn2=pairedMcNemarBounds(100,86,63);
+  assert(mcn2.discordanceBounds.join(",")==="23,51"&&mcn2.exactPBounds[1]<.01,"specificity bounds");
+  assert(Math.abs(exactMcNemar(1,4)-.375)<1e-12,"exact binomial control");
+  assert(exactMcNemar(0,0)===1&&exactMcNemar(6,6)===1,"no directional discordance");
+  assert(pairedMcNemarBounds(3000,2000,2500).status==="HOLD_SEARCH_LIMIT","large cohort hold");
+  assert(auditRows([{id:"pair",source:"synthetic",locator:"fixture",kind:"pairedMcNemar",n:20,a:21,b:10}]).results[0].status==="HOLD_INVALID_INPUT","invalid marginals held");
+  return {passed:92};
 }
-export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,correctValueRecovery,reviewerWorkload,binaryAgreement,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,correctValueRecovery,reviewerWorkload,binaryAgreement,exactMcNemar,pairedMcNemarBounds,selfTest};
