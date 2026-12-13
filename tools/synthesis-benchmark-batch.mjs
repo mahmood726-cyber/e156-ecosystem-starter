@@ -110,6 +110,32 @@ function imbalanceContext(n,positive,correct){
     note:"A high majority-class baseline does not imply useful screening; compare recall, false negatives and workload separately. Binary PABAK is a linear transformation of ordinary agreement."};
 }
 
+// Enumerate all binary matrices with a fixed total and exact total errors,
+// when the positive-reference count is unknown. Error count fixes FP+FN.
+function unknownPrevalenceMatrices(n,errors,reported,{maxEvaluations=10000000,maxExamples=100}={}){
+  if(!Number.isSafeInteger(n)||n<1||!Number.isSafeInteger(errors)||errors<0||errors>n||!Number.isSafeInteger(maxEvaluations)||maxEvaluations<1||!Number.isSafeInteger(maxExamples)||maxExamples<0)
+    throw Error("Invalid total, errors or search limits");
+  const entries=Object.entries(reported);
+  if(!entries.length||entries.some(([k])=>!Object.hasOwn(metrics(1,1,1,1),k)))throw Error("Unsupported or missing metrics");
+  const ranges=entries.map(([k,v])=>[k,decimalInterval(v)]);
+  // Each FP/FN split has n-errors+1 possible correct-class splits.
+  if((errors+1)*(n-errors+1)>maxEvaluations)return {status:"HOLD_SEARCH_LIMIT",count:null,examples:[]};
+  let count=0;const examples=[],positiveCounts=new Set();
+  for(let fn=0;fn<=errors;fn++){
+    const fp=errors-fn;
+    for(let tp=0;tp<=n-errors;tp++){
+      const tn=n-errors-tp,m=metrics(tp,fp,fn,tn);
+      if(ranges.every(([k,[lo,hi]])=>m[k]!==null&&m[k]>=lo-1e-12&&m[k]<=hi+1e-12)){
+        count++;positiveCounts.add(tp+fn);
+        if(examples.length<maxExamples)examples.push({tp,fp,fn,tn,positive:tp+fn});
+      }
+    }
+  }
+  return {status:count?"COMPATIBLE":"INCOMPATIBLE_UNDER_ASSUMPTIONS",count,examples,
+    examplesTruncated:count>examples.length,positiveCounts:[...positiveCounts].sort((a,b)=>a-b),
+    note:"Conditional on exact error count, common cohort, pooled definitions and rounding; reconstructed counts are not observed data."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -156,6 +182,8 @@ function auditRows(rows){
         result={...m,stage:row.stage,scope:row.scope,...match(s[row.metric],row.reported)};
       }else if(kind==="imbalanceContext"){
         result=imbalanceContext(row.n,row.positive,row.correct);
+      }else if(kind==="unknownPrevalence"){
+        result=unknownPrevalenceMatrices(row.n,row.errors,row.reported);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -222,6 +250,17 @@ function selfTest(){
   assert(imbalanceContext(100,80,75).majorityBaseline===.8,"positive majority");
   assert(imbalanceContext(100,0,100).excludeAllRecall===null,"undefined recall");
   assert(auditRows([{id:"imb",source:"synthetic",locator:"fixture",kind:"imbalanceContext",n:100,positive:101,correct:90}]).results[0].status==="HOLD_INVALID_INPUT","invalid counts hold");
-  return {passed:45};
+  const g=unknownPrevalenceMatrices(1133,7,{accuracy:"0.9938",sensitivity:"1.0000",precision:"0.9801"});
+  assert(g.count===2&&g.positiveCounts.join(",")==="344,345","GPT alternative denominators");
+  assert(unknownPrevalenceMatrices(1133,12,{accuracy:"0.9894",sensitivity:"0.9913",precision:"0.9688"}).count===0,"Kimi no solution");
+  const ds=unknownPrevalenceMatrices(1133,13,{accuracy:"0.9885",sensitivity:"0.9826",precision:"0.9798"});
+  assert(ds.count===1&&ds.examples[0].positive===345&&ds.examples[0].fn===6,"DeepSeek unique matrix");
+  assert(unknownPrevalenceMatrices(100,50,{accuracy:"0.50"},{maxEvaluations:10}).status==="HOLD_SEARCH_LIMIT","search hold");
+  const many=unknownPrevalenceMatrices(10,0,{accuracy:"1.00"},{maxExamples:1});
+  assert(many.count===11&&many.examplesTruncated&&many.positiveCounts.length===11,"complete candidate count despite cap");
+  assert(unknownPrevalenceMatrices(4,1,{accuracy:"0.75",sensitivity:"0.00"}).count===1,"zero sensitivity defined");
+  let invalidUnknown=false;try{unknownPrevalenceMatrices(10,11,{accuracy:"0.10"})}catch{invalidUnknown=true}
+  assert(invalidUnknown,"invalid error count");
+  return {passed:52};
 }
-export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,selfTest};
