@@ -1,7 +1,7 @@
 // Experimental Synthesis independent arithmetic reference, NOT a clinical analysis engine.
 // Independent two-arm binary outcomes only. Wald intervals on log scale.
 // No automatic zero-cell corrections, imputed data, shared controls, adjusted effects,
-// Mantel-Haenszel, REML or Hartung-Knapp. Use the exact declared model before comparison.
+// REML or Hartung-Knapp. Use the exact declared model before comparison.
 const Z95=1.959963984540054;
 const finite=x=>typeof x==="number"&&Number.isFinite(x);
 function ratio(log,variance){
@@ -53,6 +53,24 @@ function reverseRatio(r){
   if(![r.estimate,r.lower,r.upper].every(x=>finite(x)&&x>0)||r.lower>r.estimate||r.estimate>r.upper)throw Error("Invalid ratio interval");
   return {estimate:1/r.estimate,lower:1/r.upper,upper:1/r.lower};
 }
+// Mantel-Haenszel common odds ratio with Robins–Breslow–Greenland
+// large-sample log variance. No continuity correction. Independent strata only.
+function mantelHaenszelOR(tables){
+  if(!Array.isArray(tables)||tables.length<2)throw Error("At least two strata required");
+  let R=0,S=0,PR=0,PSQR=0,QS=0,informative=0;
+  for(const t of tables){
+    if(!Array.isArray(t)||t.length!==4||!t.every(x=>Number.isSafeInteger(x)&&x>=0))throw Error("Invalid 2x2 cells");
+    const [a,b,c,d]=t,n=a+b+c+d;
+    if(!Number.isSafeInteger(n)||a+b===0||c+d===0)throw Error("Invalid arm totals");
+    const r=a*d/n,s=b*c/n,p=(a+d)/n,q=(b+c)/n;
+    R+=r;S+=s;PR+=p*r;PSQR+=p*s+q*r;QS+=q*s;
+    if(r+s>0)informative++;
+  }
+  if(R===0||S===0||informative===0)return {status:"HOLD_NONFINITE_MH_OR",informative};
+  const variance=.5*(PR/(R*R)+PSQR/(R*S)+QS/(S*S));
+  return {status:"CALCULATED",method:"MH_OR_RBG",measure:"OR",informative,strata:tables.length,...ratio(Math.log(R)-Math.log(S),variance)};
+}
+
 function selfTest(){
   let count=0;const assert=(v,m)=>{if(!v)throw Error(m);count++};
   const close=(a,b)=>Math.abs(a-b)<1e-10;
@@ -78,7 +96,24 @@ function selfTest(){
   assert(pool([or,rr],"IV_FIXED").status==="HOLD_INVALID_OR_UNSUPPORTED_ROW","mixed measures held");
   assert(compareRatio(.375,"0.38").status==="COMPATIBLE_WITH_ROUNDING","rounding tie");
   assert(compareRatio(.375,"0.40").status==="MISMATCH_UNDER_ASSUMPTIONS","rounding discrepancy");
+  // Cross-package reference fixtures generated with Python statsmodels StratifiedTable
+  // (shift_zeros=False, default); independently check point and interval.
+  const fixtures=[
+    [[[20,80,40,60],[25,75,35,65]],.48497854077253216,.3130870406019387,.7512421611499887],
+    [[[0,100,20,80],[25,75,35,65]],.35135135135135137,.20302482026083107,.608042760179885],
+    [[[20,80,40,60],[0,50,0,60]],.375,.19920817232354643,.7059198343108242],
+    [[[12,28,8,42],[10,50,20,60],[3,17,11,29]],.8891863288302309,.504304758613852,1.5678065968518624]
+  ];
+  for(const [tables,est,lo,hi] of fixtures){
+    const m=mantelHaenszelOR(tables);
+    assert(close(m.estimate,est),"MH statsmodels point");
+    assert(close(m.lower,lo)&&close(m.upper,hi),"MH statsmodels CI");
+  }
+  const mh=mantelHaenszelOR(fixtures[0][0]);
+  const mhRev=mantelHaenszelOR(fixtures[0][0].map(([a,b,c,d])=>[c,d,a,b]));
+  assert(close(mhRev.estimate,1/mh.estimate)&&close(mhRev.lower,1/mh.upper),"MH reversal");
+  assert(mantelHaenszelOR([[0,20,0,30],[0,10,0,20]]).status==="HOLD_NONFINITE_MH_OR","non-estimable MH held");
   return {passed:count};
 }
 
-export {binaryEffect,pool,compareRatio,reverseRatio,selfTest};
+export {binaryEffect,pool,compareRatio,reverseRatio,mantelHaenszelOR,selfTest};
