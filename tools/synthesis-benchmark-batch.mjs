@@ -280,6 +280,40 @@ function lockedThresholdMetrics(reviews,threshold){
     note:"Fixed-threshold descriptive evaluation only. Caller must establish validation/holdout separation, record identity and fixed threshold provenance; no design-aware confidence intervals calculated."};
 }
 
+// Evaluate coverage by stable record ID. Unscreened records require an
+// explicit human-review route; they do not disappear from the denominator.
+function screeningCoverage(reference,predictions){
+  if(!Array.isArray(reference)||!reference.length||!Array.isArray(predictions))throw Error("Require reference and prediction arrays");
+  const ref=new Map(),pred=new Map();
+  for(const r of reference){
+    if(!r||typeof r.id!=="string"||!r.id.trim()||ref.has(r.id)||(r.label!==0&&r.label!==1))throw Error("Invalid or duplicate reference ID/label");
+    ref.set(r.id,r.label);
+  }
+  for(const p of predictions){
+    if(!p||typeof p.id!=="string"||!p.id.trim()||pred.has(p.id)||!["include","exclude","abstain"].includes(p.decision))throw Error("Invalid or duplicate prediction ID/decision");
+    pred.set(p.id,p.decision);
+  }
+  const cells=[0,0,0,0],unresolved={missing:[0,0],abstain:[0,0]};
+  let positive=0,negative=0;
+  for(const [id,label] of ref){
+    if(label===1)positive++;else negative++;
+    if(!pred.has(id)){unresolved.missing[label]++;continue;}
+    const d=pred.get(id);
+    if(d==="abstain"){unresolved.abstain[label]++;continue;}
+    cells[label===1?(d==="include"?0:2):(d==="include"?1:3)]++;
+  }
+  const [tp,fp,fn,tn]=cells,decided=tp+fp+fn+tn;
+  const extraIds=[...pred.keys()].filter(id=>!ref.has(id));
+  const div=(a,b)=>b?a/b:null;
+  const unresolvedPositive=unresolved.missing[1]+unresolved.abstain[1];
+  return {status:"CONTEXT_ONLY",referenceCount:ref.size,positive,negative,cells,decided,unresolved,extraIds,
+    conditionalMetrics:metrics(...cells),coverage:decided/ref.size,positiveCoverage:div(tp+fn,positive),
+    automaticPositiveRecovery:div(tp,positive),
+    retainedOrRoutedPositiveFraction:div(tp+unresolvedPositive,positive),
+    autoExclusionFraction:(tn+fn)/ref.size,correctAutoExclusionFraction:tn/ref.size,
+    note:"Unresolved positives are retained only if routed to human review; routing does not establish final recovery. Extra prediction IDs are not evaluated. Reference labels and actual human decisions require verification."};
+}
+
 function setOverlap(n,a,b,intersection){
   if(![n,a,b,intersection].every(Number.isSafeInteger)||n<=0||a<0||b<0||a>n||b>n||intersection<Math.max(0,a+b-n)||intersection>Math.min(a,b))throw Error("Infeasible set cardinalities");
   const union=a+b-intersection;
@@ -346,6 +380,8 @@ function auditRows(rows){
         result=referenceStratifiedMetrics(row.populationPositive,row.populationNegative,row.cells);
       }else if(kind==="lockedThreshold"){
         result=lockedThresholdMetrics(row.reviews,row.threshold);
+      }else if(kind==="screeningCoverage"){
+        result=screeningCoverage(row.reference,row.predictions);
       }else if(kind==="overlap"){
         const s=setOverlap(row.n,row.a,row.b,row.intersection);
         result={...s,...match(s.overlap,row.reported)};
@@ -499,6 +535,21 @@ function selfTest(){
   assert(malformed([[1],[0]],[[.9],[.1]])==="HOLD_INVALID_INPUT","nested arrays rejected");
   let duplicateReview=false;try{lockedThresholdMetrics([{id:"a",labels:[1],scores:[1]},{id:"a",labels:[0],scores:[0]}],.5)}catch{duplicateReview=true}
   assert(duplicateReview,"duplicate review rejected");
-  return {passed:110};
+  const coverageRef=[{id:"a",label:1},{id:"b",label:1},{id:"c",label:0}];
+  const coveragePred=[{id:"a",decision:"include"},{id:"c",decision:"exclude"}];
+  const cov=screeningCoverage(coverageRef,coveragePred);
+  assert(cov.conditionalMetrics.sensitivity===1&&cov.automaticPositiveRecovery===.5,"conditional versus automatic recovery");
+  assert(cov.positiveCoverage===.5&&cov.coverage===2/3,"reference coverage");
+  assert(cov.unresolved.missing[1]===1&&cov.retainedOrRoutedPositiveFraction===1,"missing positive routing conditional");
+  assert(cov.correctAutoExclusionFraction===1/3,"full-corpus workload denominator");
+  const abst=screeningCoverage(coverageRef,[...coveragePred,{id:"b",decision:"abstain"}]);
+  assert(abst.unresolved.abstain[1]===1&&abst.unresolved.missing[1]===0,"abstention distinct");
+  const full=screeningCoverage(coverageRef,[...coveragePred,{id:"b",decision:"exclude"}]);
+  assert(full.conditionalMetrics.sensitivity===.5&&full.automaticPositiveRecovery===.5&&full.retainedOrRoutedPositiveFraction===.5,"actual false negative");
+  assert(screeningCoverage(coverageRef,[...coveragePred,{id:"other",decision:"include"}]).extraIds.join(",")==="other","unmatched predictions logged");
+  assert(auditRows([{id:"cov",source:"synthetic",locator:"fixture",kind:"screeningCoverage",reference:coverageRef,predictions:[...coveragePred,coveragePred[0]]}]).results[0].status==="HOLD_INVALID_INPUT","duplicate predictions held");
+  assert(auditRows([{id:"cov",source:"synthetic",locator:"fixture",kind:"screeningCoverage",reference:[{id:"a",label:2}],predictions:[]}]).results[0].status==="HOLD_INVALID_INPUT","invalid reference held");
+  assert(screeningCoverage([{id:"a",label:0}],[]).positiveCoverage===null,"undefined positive coverage");
+  return {passed:120};
 }
-export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,correctValueRecovery,reviewerWorkload,binaryAgreement,exactMcNemar,pairedMcNemarBounds,referenceStratifiedMetrics,lockedThresholdMetrics,selfTest};
+export {auditRows,setOverlap,complementCheck,metricDefinitionCheck,extractionMetrics,macroF1Bounds,sequentialMetrics,zeroMissUpper,imbalanceContext,unknownPrevalenceMatrices,predictionStratifiedMetrics,timeSavingBounds,errorDifference,correctValueRecovery,reviewerWorkload,binaryAgreement,exactMcNemar,pairedMcNemarBounds,referenceStratifiedMetrics,lockedThresholdMetrics,screeningCoverage,selfTest};
