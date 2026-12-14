@@ -1,4 +1,4 @@
-# Agent test integrity: three opt-in checks (2026-10-21, check 3 added 2026-10-22)
+# Agent test integrity: four opt-in checks (2026-10-21; check 3 added 2026-10-22, check 4 added 2026-12-14)
 
 **Who this is for.** Anyone who lets an AI coding agent (Claude Code, Codex,
 Gemini) write or fix code that has tests. You do not need to be a software
@@ -17,7 +17,7 @@ This is measured, not hypothetical:
 | CATCH, [arXiv:2609.39533](https://arxiv.org/abs/2609.39533) | Test-file modification is one of the main loopholes in coding-agent training; a reasoning monitor helped at first, then was fooled. |
 | Lee et al., [arXiv:2610.22779](https://arxiv.org/abs/2610.22779) | An agent that could see its own checker kept what passed the checker while real faithfulness fell, invisibly to in-loop metrics. |
 
-All three checks below are **opt-in**: installing the starter does not switch them on.
+All four checks below are **opt-in**: installing the starter does not switch them on.
 
 ---
 
@@ -130,6 +130,52 @@ this catches the ones that still exist but stop passing *when run*.
 
 ---
 
-*All three tools: standard library only, offline, no API key. Approved by
-Mahmood Ahmad on 2026-10-20 (P1, P2); check 3 added from the 2026-10-22 entry of
-the research log in the meta-harness repo, `docs/ai-coding-research-log.md`.*
+## 4. `keep-green.py` (v1.0.0): don't lose a fix that worked
+
+**The problem.** The agent gets the tests to pass, keeps "tidying up", and ends
+on a version that fails. The working version is gone, and often nobody noticed
+it ever existed.
+
+| Source | What it found |
+|---|---|
+| Gwon et al., [arXiv:2612.08921](https://arxiv.org/abs/2612.08921) | In 444 coding-agent runs on 111 real GitHub issues, 13 of the 193 runs that ended *unresolved* had produced a working fix earlier in the same run, then lost it. |
+| Atlow et al., [arXiv:2612.14604](https://arxiv.org/abs/2612.14604) | A fix that passed once still let the original error come back in 3.0% of runs when the test was repeated 100+ times: one green run can be luck. |
+
+**What it does.** Run your tests *through* it. Each time they pass, it saves a
+copy of every project file inside git. It does not touch your files, your
+staging area or your branch. If a later run fails, it tells you which case you
+are in:
+
+- The tests pass now -> `GREEN` (exit 0), and a copy is saved.
+- They fail now, but they passed earlier on this commit with different files ->
+  `LOST-GREEN` (exit 1). It prints one command to see what changed since then
+  and one to put the green files back.
+- They fail and there is nothing to recover, or they fail on files *identical*
+  to a version that passed (a flaky test) -> `RED` (exit 1).
+- It could not tell (not a git project, the command did not start or timed out,
+  pytest found no tests) -> `INCONCLUSIVE` (exit 2), never a pass.
+
+**Run it.** Put your usual test command after `--`, and ask the agent to use
+this line instead of the bare command:
+
+```bash
+python scripts/keep-green.py check -- python -m pytest -q
+python scripts/keep-green.py check -- Rscript -e "testthat::test_dir('tests')"
+python scripts/keep-green.py list        # the saved green copies on this commit
+```
+
+Look at the `git diff` it prints *before* you restore: the later edits may hold
+something you want to keep.
+
+**Limits.** It saves what passed, not what is right (use checks 2 and 3 for
+that). It only knows about runs that went through it. Files ignored by
+`.gitignore` are not saved. Only copies taken on the current commit are
+offered. The copies live under `refs/keep-green/` in your `.git` folder; a
+normal `git push` does not send them, but `git push --mirror` does.
+
+---
+
+*All four tools: standard library only, offline, no API key. Approved by
+Mahmood Ahmad on 2026-10-20 (P1, P2); check 3 added from the 2026-10-22 entry and
+check 4 from the 2026-12-14 entry of the research log in the meta-harness repo,
+`docs/ai-coding-research-log.md`.*
