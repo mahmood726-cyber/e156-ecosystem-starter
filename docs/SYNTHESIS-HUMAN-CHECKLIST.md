@@ -4,7 +4,7 @@
 
 **Before starting:** Confirm that you are permitted to access and process each source. Respect publisher terms, requests not to contact authors and any research-ethics requirements. Do not upload restricted manuscripts or personal data into external AI systems without permission.
 
-**Study-type extension (14 December 2026):** For AI-assisted systematic reviews, meta-analysis tools, validation studies, benchmark datasets and performance claims, apply the [AI evidence-synthesis validation checklist v1.31](SYNTHESIS-AI-EVIDENCE-SYNTHESIS-CHECKLIST-v1.31.md) alongside this general checklist. The extension adds 115 checks across eight domains; it is experimental and has not been independently prospectively validated.
+**Study-type extension (14 December 2026):** For AI-assisted systematic reviews, meta-analysis tools, validation studies, benchmark datasets and performance claims, apply the [AI evidence-synthesis validation checklist v1.32](SYNTHESIS-AI-EVIDENCE-SYNTHESIS-CHECKLIST-v1.32.md) alongside this general checklist. The extension adds 116 checks across eight domains; it is experimental and has not been independently prospectively validated.
 
 ## Start with six core checks
 
