@@ -1,0 +1,10 @@
+id,source,locator,inputs,result,status,limitation
+P01,design paper and Lancet,design sec 2.6 and 2.14; Lancet p5,control KM 6.4%; threshold 9%,99% CI branch consistent,scoped pass,exact SAFE frontier table and amendment dates unavailable
+P02,design paper and Lancet,design sec 2.14; Lancet p5-6,2/940 and 26/964 scheduled VL absent,28/1904 = 1.4706% below 5% threshold,scoped pass,source appendix 3 p17 not obtained
+P03,design paper and Lancet,design sec 2.14; Lancet p6,all raised VL had a corresponding repeat,0% missing confirmatory reported; below 10% threshold,scoped pass,not raw participant data
+P04,Lancet,p8 Table 2 footnote,2/235 vs 15/241,crude RD -5.3730 pp; Wald 95% -8.6415 to -2.1045; Wald 99% -9.6685 to -1.0775,scoped pass,not adjusted KM
+P05,Lancet,p8 Table 2 footnote,2/235 vs 15/241,Fisher p=0.0020035 consistent with printed 0.002,compatible not method identification,test identity not established; Pearson p=0.0015878 also rounds 0.002
+P06,registry and design paper and Lancet,NCT05154747 primary outcome; design sec 2.14; Lancet p1 p5,confirmed RNA >=50 twice by week 96,endpoint matches,scoped pass,registry historical revisions not fetched
+P07,Lancet,p5,centre adjustment; 98% vertically infected; 10000 stratified bootstrap samples,model specification documented,insufficient evidence,need event/censor times and site strata
+P08,Lancet,p7 injection timing,2264/2282 in window; 12 stated outside; 5 bridged,2282-2264=18; possible eligibility or counting difference,unresolved review only,appendix 3 p60 required; no error asserted
+P09,Lancet,p9 Figure 2B,control total 241 at time zero and 239 later,baseline censoring plausible,previously logged hold,not new observation

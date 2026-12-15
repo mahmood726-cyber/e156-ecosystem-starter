@@ -1,0 +1,38 @@
+outcome,report,a,n,b,m,figure,phase,status
+SAE,Bejon 2008,47,447,82,447,2,II,unverified_primary
+SAE,Owusu-Agyei 2009,13,90,6,45,2,II,unverified_primary
+SAE,Lusingu 2010,51,447,88,447,2,II,unverified_primary
+SAE,Olotu 2011,51,447,88,447,2,II,unverified_primary
+SAE,Agnandji 2011,1048,5949,642,2974,2,III,unverified_primary
+SAE,Minsoko 2014,1108,5949,676,2974,2,III,unverified_primary
+SAE,Olotu 2016,40,223,57,224,2,II,unverified_primary
+SAE,Otieno 2020,47,51,42,48,2,III,unverified_primary
+SAE,Mendoza 2019,721,2976,845,2974,2,III,unverified_primary
+SAE,Otieno 2016,41,99,37,101,2,III,unverified_primary
+SAE,Samuels 2022,48,298,71,292,2,II,unverified_primary
+Death,Owusu-Agyei 2009,0,90,1,45,3,II,unverified_primary
+Death,Samuels 2022,1,298,0,293,3,II,unverified_primary
+Death,Lusingu 2010,1,447,0,447,3,II,unverified_primary
+Death,Bejon 2008,1,447,1,447,3,II,unverified_primary
+Death,Minsoko 2014,4,5949,4,2974,3,III,unverified_primary
+Death,Otieno 2016,5,99,4,101,3,III,unverified_primary
+Death,Otieno 2020,15,51,15,48,3,III,unverified_primary
+Death,Agnandji 2011,56,5949,28,2974,3,III,unverified_primary
+Death,Mendoza 2019,56,2976,45,2974,3,III,unverified_primary
+Convulsion,Mendoza 2019,7,2976,2,2974,3,III,unverified_primary
+Convulsion,Otieno 2016,10,99,13,101,3,III,unverified_primary
+Convulsion,Olotu 2016,15,40,20,57,3,II,unverified_primary
+Convulsion,Lusingu 2010,14,447,20,447,3,II,unverified_primary
+Convulsion,Minsoko 2014,224,1108,112,676,3,III,unverified_primary
+Convulsion,Agnandji 2011,211,5949,106,2974,3,III,unverified_primary
+Severe malaria,Owusu-Agyei 2009,0,90,1,45,3,II,unverified_primary
+Severe malaria,Otieno 2020,7,51,10,48,3,III,unverified_primary
+Severe malaria,Lusingu 2010,9,51,31,88,3,II,unverified_primary
+Severe malaria,Olotu 2016,14,40,30,57,3,II,unverified_primary
+Severe malaria,Samuels 2022,13,298,31,293,3,II,unverified_primary
+Severe malaria,Minsoko 2014,400,1108,313,676,3,III,unverified_primary
+Pneumonia,Olotu 2016,9,40,10,57,3,II,unverified_primary
+Pneumonia,Otieno 2020,14,51,22,48,3,III,unverified_primary
+Pneumonia,Lusingu 2010,16,447,26,447,3,II,unverified_primary
+Pneumonia,Bejon 2008,18,447,26,447,3,II,unverified_primary
+Pneumonia,Minsoko 2014,353,1108,189,676,3,III,unverified_primary

@@ -1,0 +1,12 @@
+review_reference,report,PMID,trial_id,source,status,notes
+16,Guerra Mendoza 2019,31012786,NCT00866619,https://pubmed.ncbi.nlm.nih.gov/31012786/,ID verified,In-depth safety report; two age strata; verify extracted cohort and window
+30,Bejon 2008,19064627,NCT00380393,https://pubmed.ncbi.nlm.nih.gov/19064627/,ID verified,894 randomized; earlier follow-up
+31,Owusu-Agyei 2009,19806184,NCT00360230,https://pubmed.ncbi.nlm.nih.gov/19806184/,ID verified,Two centres and multiple schedules; direct eligible comparison needs arm-level verification; primary correction listed
+32,Lusingu 2010,21124768,NCT00380393,https://pubmed.ncbi.nlm.nih.gov/21124768/,ID verified,Same registration as Bejon; erratum listed
+33,Olotu 2011,21237715,NCT00380393,https://pubmed.ncbi.nlm.nih.gov/21237715/,ID verified,894 randomized; later follow-up
+34,RTS S Partnership 2011,22007715,NCT00866619,https://pubmed.ncbi.nlm.nih.gov/22007715/,ID verified,Early phase 3 results; check age and time
+35,RTS S Partnership 2014,25072396,NCT00866619,https://pubmed.ncbi.nlm.nih.gov/25072396/,ID verified,18 month efficacy and safety; check age and time
+36,Olotu 2016,27355532,,https://pubmed.ncbi.nlm.nih.gov/27355532/,parent cohort linked; ID pending direct confirmation,Seven-year extension of original Kilifi 447-child cohort; likely NCT00380393 family; original trial cited. Do not treat as independent.
+37,Otieno 2020,31708182,NCT00866619,https://pubmed.ncbi.nlm.nih.gov/31708182/,ID verified,HIV-positive subset; both age strata
+38,Otieno 2016,27394191,NCT01148459,https://pubmed.ncbi.nlm.nih.gov/27394191/,ID verified,Separate HIV trial; age and formulation eligibility pending
+39,Samuels 2022,35753316,NCT03276962,https://pubmed.ncbi.nlm.nih.gov/35753316/,ID verified,Five arms; check shared comparator and time

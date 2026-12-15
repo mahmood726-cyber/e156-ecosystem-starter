@@ -1,0 +1,9 @@
+IV-DL log effect, Wald interval; 0.5 to all cells of any zero-containing row. Not exact RevMan MH; no corrected pooling.
+SAE: k=11, RR=0.79798 (0.72058, 0.88371); Q=33.234; tau2=0.01499; I2=69.91%; raw sums=[3215, 16976, 2634, 10973]
+Death: k=9, OR=1.08260 (0.82913, 1.41357); Q=4.111; tau2=0.00000; I2=0.00%; raw sums=[139, 16306, 98, 10303]
+Convulsion: k=6, OR=1.07491 (0.86444, 1.33661); Q=6.514; tau2=0.01640; I2=23.25%; raw sums=[481, 10619, 273, 7229]
+Severe malaria: k=6, OR=0.60587 (0.50835, 0.72209); Q=4.288; tau2=0.00000; I2=0.00%; raw sums=[443, 1638, 416, 1207]
+Pneumonia: k=5, OR=0.81482 (0.52861, 1.25599); Q=10.745; tau2=0.13913; I2=62.77%; raw sums=[410, 2093, 273, 1675]
+SAE phase II: k=6, RR=0.62354 (0.53880, 0.72162); Q=2.678; tau2=0.00000; I2=0.00%; raw sums=[250, 1952, 392, 1902]
+SAE phase III: k=5, RR=0.88469 (0.80486, 0.97244); Q=13.870; tau2=0.00742; I2=71.16%; raw sums=[2965, 15024, 2242, 9071]
+Figure 3 all outcomes (dependent; replay only): k=26, OR=0.83959 (0.70002, 1.00699); Q=54.752; tau2=0.07800; I2=54.34%; raw sums=[1473, 30656, 1060, 20414]

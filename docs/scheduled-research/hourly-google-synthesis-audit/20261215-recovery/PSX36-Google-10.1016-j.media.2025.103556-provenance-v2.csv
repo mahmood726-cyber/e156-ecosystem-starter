@@ -1,0 +1,14 @@
+field,published_or_released_value,source,exact_location,status,limitation
+training cases,12335,https://arxiv.org/html/2307.02191v2,Appendix D,transcribed unconfirmed,individual training data unavailable
+validation cases,1951,https://arxiv.org/html/2307.02191v2,Appendix D,transcribed unconfirmed,individual validation data unavailable
+test cases,1939,https://arxiv.org/html/2307.02191v2,Appendix D,transcribed unconfirmed,release differs by eight
+minimum annotations,3,https://arxiv.org/html/2307.02191v2,Appendix D,transcribed unconfirmed,release has 157 below threshold
+released cases,1947,https://github.com/google-deepmind/uncertain_ground_truth/tree/98349d8fefc5b45f0a2fa5f28fed98ded4225368/data,selector outer list,machine counted,human unconfirmed
+annotations,9602,https://github.com/google-deepmind/uncertain_ground_truth/tree/98349d8fefc5b45f0a2fa5f28fed98ded4225368/data,reader lists,machine counted,reader identities unavailable
+published IRN weighting,1/(rank*block size),https://arxiv.org/html/2307.02191v2,Eq 3,transcribed unconfirmed,paper definition
+released IRN weighting,1/rank per label,https://github.com/google-deepmind/uncertain_ground_truth/blob/98349d8fefc5b45f0a2fa5f28fed98ded4225368/irn.py,aggregate_irn,machine checked,not JAX execution
+prediction arrays,4 x 1947 x 419,https://github.com/google-deepmind/uncertain_ground_truth/tree/98349d8fefc5b45f0a2fa5f28fed98ded4225368/data,predictions0-3,machine checked,case IDs unavailable
+paper draws,1000,https://arxiv.org/html/2307.02191v2,Fig 6,transcribed unconfirmed,full run timed out
+paper PrIRN grid,10;20;30;50;100,https://arxiv.org/html/2307.02191v2,Appendix D.3,transcribed unconfirmed,one pilot temperature
+notebook draws,100,https://github.com/google-deepmind/uncertain_ground_truth/blob/98349d8fefc5b45f0a2fa5f28fed98ded4225368/colab_ua_accuracy.ipynb,raw lines 144-153,transcribed unconfirmed,not original paper execution
+notebook alpha,0.01,https://github.com/google-deepmind/uncertain_ground_truth/blob/98349d8fefc5b45f0a2fa5f28fed98ded4225368/colab_ua_accuracy.ipynb,raw lines 144-153,transcribed unconfirmed,used in pilot

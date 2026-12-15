@@ -1,0 +1,9 @@
+model,aggregation,n,top3_accuracy_n,top2_set_accuracy_n,top3_set_accuracy_n,average_overlap_times18_sum,top3_accuracy_pct,top2_set_accuracy_pct,top3_set_accuracy_pct,average_overlap_pct,human_review
+A,code_formula,1947,1413,445,181,17539,72.573190,22.855675,9.296353,50.045654,unconfirmed
+A,paper_eq3,1947,1409,449,185,17545,72.367745,23.061120,9.501798,50.062775,unconfirmed
+B,code_formula,1947,1410,463,179,17591,72.419106,23.780175,9.193631,50.194031,unconfirmed
+B,paper_eq3,1947,1413,461,185,17638,72.573190,23.677452,9.501798,50.328140,unconfirmed
+C,code_formula,1947,1351,401,164,16539,69.388803,20.595788,8.423215,47.192262,unconfirmed
+C,paper_eq3,1947,1353,408,166,16534,69.491525,20.955316,8.525937,47.177995,unconfirmed
+D,code_formula,1947,1325,395,168,16532,68.053416,20.287622,8.628659,47.172288,unconfirmed
+D,paper_eq3,1947,1320,396,176,16541,67.796610,20.338983,9.039548,47.197968,unconfirmed
