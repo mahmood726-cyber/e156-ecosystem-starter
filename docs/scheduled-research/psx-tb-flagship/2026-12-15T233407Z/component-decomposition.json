@@ -1,0 +1,52 @@
+{
+  "source": "Nyang'wa et al., online 2023-11-16, DOI 10.1016/S2213-2600(23)00389-2, PDF p7 Table 2; visually checked 2026-12-15",
+  "status": "AI transcription; human review pending; arithmetic decomposition not mediation",
+  "denominators": {
+    "experimentalAssessable": 137,
+    "controlAssessable": 137,
+    "experimentalTablePopulation": 138,
+    "controlTablePopulation": 137
+  },
+  "components": [
+    {
+      "label": "Death",
+      "experimental": 0,
+      "control": 5,
+      "countDifference": -5,
+      "contributionToCrudeRD": -0.0364963503649635
+    },
+    {
+      "label": "Early discontinuation",
+      "experimental": 11,
+      "control": 50,
+      "countDifference": -39,
+      "contributionToCrudeRD": -0.2846715328467153
+    },
+    {
+      "label": "Treatment failure",
+      "experimental": 0,
+      "control": 0,
+      "countDifference": 0,
+      "contributionToCrudeRD": 0
+    },
+    {
+      "label": "Loss to follow-up at 72 weeks",
+      "experimental": 4,
+      "control": 1,
+      "countDifference": 3,
+      "contributionToCrudeRD": 0.021897810218978103
+    },
+    {
+      "label": "Disease recurrence",
+      "experimental": 1,
+      "control": 0,
+      "countDifference": 1,
+      "contributionToCrudeRD": 0.0072992700729927005
+    }
+  ],
+  "observedTotal": {
+    "experimental": 16,
+    "control": 56
+  },
+  "release": false
+}
