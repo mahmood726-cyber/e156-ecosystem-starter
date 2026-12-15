@@ -1,0 +1,1390 @@
+{
+  "status": "AI-only scenario analysis; not human verified; no pooling or clinical transfer",
+  "source": {
+    "doi": "10.1016/S2213-2600(23)00389-2",
+    "url": "https://discovery.ucl.ac.uk/id/eprint/10182010/1/1-s2.0-S2213260023003892-main.pdf",
+    "publishedOnline": "2023-11-16",
+    "locators": [
+      "PDF p6 Table 1 and Results",
+      "PDF p7 Table 2",
+      "PDF p9 Results",
+      "PDF p11 Discussion"
+    ],
+    "accessDate": "2026-12-15",
+    "sourceType": "visually inspected rendered PDF; numerical transcription only; CC BY 4.0; no source bytes archived"
+  },
+  "inputs": {
+    "experimental": {
+      "randomized": 151,
+      "mITT": 138,
+      "assessable": 137,
+      "unfavorable": 16
+    },
+    "control": {
+      "randomized": 152,
+      "mITTIncludingSwitches": 143,
+      "assessable": 137,
+      "unfavorable": 56
+    }
+  },
+  "assumptions": [
+    "Assume each non-assessable or excluded participant could be classified either way for the same composite; fixed known outcomes unchanged.",
+    "Full randomized scenario additionally treats eligibility exclusions as hypothetical outcomes; not a valid estimate in microbiologically eligible population.",
+    "Switches deliberately excluded rather than proven missing; no actual outcome assignments inferred.",
+    "No confidence intervals or inferential noninferiority claims."
+  ],
+  "tests": [
+    {
+      "name": "mITT min enumeration",
+      "pass": true
+    },
+    {
+      "name": "mITT max enumeration",
+      "pass": true
+    },
+    {
+      "name": "mITT bounds ordered",
+      "pass": true
+    },
+    {
+      "name": "mITT all scenarios negative",
+      "pass": true
+    },
+    {
+      "name": "randomized min enumeration",
+      "pass": true
+    },
+    {
+      "name": "randomized max enumeration",
+      "pass": true
+    },
+    {
+      "name": "randomized bounds ordered",
+      "pass": true
+    },
+    {
+      "name": "randomized all scenarios negative",
+      "pass": true
+    },
+    {
+      "name": "mITT 14 scenarios",
+      "pass": true
+    },
+    {
+      "name": "randomized 240 scenarios",
+      "pass": true
+    },
+    {
+      "name": "no missing returns observed",
+      "pass": true
+    },
+    {
+      "name": "reject -1,10,1,10,0,0",
+      "pass": true
+    },
+    {
+      "name": "reject 11,10,1,10,0,0",
+      "pass": true
+    },
+    {
+      "name": "reject 1,0,1,10,0,0",
+      "pass": true
+    },
+    {
+      "name": "reject 1,10,1,10,0.5,0",
+      "pass": true
+    },
+    {
+      "name": "reject 1,10,1,10,0,-1",
+      "pass": true
+    }
+  ],
+  "mITT": {
+    "r": {
+      "min": -0.3176244045809263,
+      "max": -0.2684199858112902,
+      "observed": -0.291970802919708
+    },
+    "rows": [
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 0,
+        "rd": -0.27566636262288435
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 1,
+        "rd": -0.28265936961589133
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 2,
+        "rd": -0.2896523766088983
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 3,
+        "rd": -0.29664538360190534
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 4,
+        "rd": -0.3036383905949123
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 5,
+        "rd": -0.3106313975879193
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 6,
+        "rd": -0.3176244045809263
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 0,
+        "rd": -0.2684199858112902
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 1,
+        "rd": -0.27541299280429715
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 2,
+        "rd": -0.28240599979730413
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 3,
+        "rd": -0.28939900679031116
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 4,
+        "rd": -0.29639201378331814
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 5,
+        "rd": -0.3033850207763251
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 6,
+        "rd": -0.3103780277693321
+      }
+    ]
+  },
+  "randomized": {
+    "r": {
+      "min": -0.3611449982572325,
+      "max": -0.16974555594283722,
+      "observed": -0.291970802919708
+    },
+    "rows": [
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 0,
+        "rd": -0.2624607877309167
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 1,
+        "rd": -0.26903973509933776
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 2,
+        "rd": -0.27561868246775884
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 3,
+        "rd": -0.28219762983617985
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 4,
+        "rd": -0.2887765772046009
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 5,
+        "rd": -0.295355524573022
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 6,
+        "rd": -0.301934471941443
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 7,
+        "rd": -0.3085134193098641
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 8,
+        "rd": -0.3150923666782851
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 9,
+        "rd": -0.3216713140467062
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 10,
+        "rd": -0.32825026141512725
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 11,
+        "rd": -0.33482920878354827
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 12,
+        "rd": -0.34140815615196934
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 13,
+        "rd": -0.3479871035203904
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 14,
+        "rd": -0.35456605088881143
+      },
+      {
+        "experimentalAssumedEvents": 0,
+        "controlAssumedEvents": 15,
+        "rd": -0.3611449982572325
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 0,
+        "rd": -0.25583827117462526
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 1,
+        "rd": -0.26241721854304634
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 2,
+        "rd": -0.2689961659114674
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 3,
+        "rd": -0.27557511327988843
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 4,
+        "rd": -0.2821540606483095
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 5,
+        "rd": -0.2887330080167306
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 6,
+        "rd": -0.2953119553851516
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 7,
+        "rd": -0.30189090275357267
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 8,
+        "rd": -0.3084698501219937
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 9,
+        "rd": -0.31504879749041476
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 10,
+        "rd": -0.32162774485883583
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 11,
+        "rd": -0.32820669222725685
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 12,
+        "rd": -0.3347856395956779
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 13,
+        "rd": -0.341364586964099
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 14,
+        "rd": -0.34794353433252
+      },
+      {
+        "experimentalAssumedEvents": 1,
+        "controlAssumedEvents": 15,
+        "rd": -0.3545224817009411
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 0,
+        "rd": -0.2492157546183339
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 1,
+        "rd": -0.25579470198675497
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 2,
+        "rd": -0.26237364935517604
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 3,
+        "rd": -0.26895259672359706
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 4,
+        "rd": -0.27553154409201813
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 5,
+        "rd": -0.2821104914604392
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 6,
+        "rd": -0.2886894388288602
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 7,
+        "rd": -0.2952683861972813
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 8,
+        "rd": -0.3018473335657023
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 9,
+        "rd": -0.3084262809341234
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 10,
+        "rd": -0.31500522830254446
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 11,
+        "rd": -0.3215841756709655
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 12,
+        "rd": -0.32816312303938655
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 13,
+        "rd": -0.3347420704078076
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 14,
+        "rd": -0.34132101777622864
+      },
+      {
+        "experimentalAssumedEvents": 2,
+        "controlAssumedEvents": 15,
+        "rd": -0.3478999651446497
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 0,
+        "rd": -0.2425932380620425
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 1,
+        "rd": -0.24917218543046357
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 2,
+        "rd": -0.2557511327988846
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 3,
+        "rd": -0.26233008016730563
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 4,
+        "rd": -0.26890902753572676
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 5,
+        "rd": -0.2754879749041478
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 6,
+        "rd": -0.2820669222725688
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 7,
+        "rd": -0.2886458696409899
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 8,
+        "rd": -0.29522481700941094
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 9,
+        "rd": -0.30180376437783196
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 10,
+        "rd": -0.3083827117462531
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 11,
+        "rd": -0.3149616591146741
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 12,
+        "rd": -0.3215406064830951
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 13,
+        "rd": -0.32811955385151625
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 14,
+        "rd": -0.33469850121993727
+      },
+      {
+        "experimentalAssumedEvents": 3,
+        "controlAssumedEvents": 15,
+        "rd": -0.3412774485883583
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 0,
+        "rd": -0.2359707215057511
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 1,
+        "rd": -0.24254966887417218
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 2,
+        "rd": -0.24912861624259325
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 3,
+        "rd": -0.25570756361101427
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 4,
+        "rd": -0.26228651097943534
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 5,
+        "rd": -0.2688654583478564
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 6,
+        "rd": -0.27544440571627743
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 7,
+        "rd": -0.2820233530846985
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 8,
+        "rd": -0.2886023004531195
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 9,
+        "rd": -0.2951812478215406
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 10,
+        "rd": -0.30176019518996167
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 11,
+        "rd": -0.3083391425583827
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 12,
+        "rd": -0.31491808992680376
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 13,
+        "rd": -0.32149703729522483
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 14,
+        "rd": -0.32807598466364585
+      },
+      {
+        "experimentalAssumedEvents": 4,
+        "controlAssumedEvents": 15,
+        "rd": -0.3346549320320669
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 0,
+        "rd": -0.22934820494945973
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 1,
+        "rd": -0.2359271523178808
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 2,
+        "rd": -0.24250609968630188
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 3,
+        "rd": -0.2490850470547229
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 4,
+        "rd": -0.25566399442314397
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 5,
+        "rd": -0.26224294179156504
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 6,
+        "rd": -0.26882188915998606
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 7,
+        "rd": -0.27540083652840713
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 8,
+        "rd": -0.28197978389682815
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 9,
+        "rd": -0.2885587312652492
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 10,
+        "rd": -0.2951376786336703
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 11,
+        "rd": -0.3017166260020913
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 12,
+        "rd": -0.3082955733705124
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 13,
+        "rd": -0.31487452073893346
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 14,
+        "rd": -0.3214534681073545
+      },
+      {
+        "experimentalAssumedEvents": 5,
+        "controlAssumedEvents": 15,
+        "rd": -0.32803241547577555
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 0,
+        "rd": -0.22272568839316834
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 1,
+        "rd": -0.2293046357615894
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 2,
+        "rd": -0.23588358313001048
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 3,
+        "rd": -0.2424625304984315
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 4,
+        "rd": -0.24904147786685257
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 5,
+        "rd": -0.2556204252352736
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 6,
+        "rd": -0.26219937260369464
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 7,
+        "rd": -0.26877831997211576
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 8,
+        "rd": -0.2753572673405368
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 9,
+        "rd": -0.2819362147089578
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 10,
+        "rd": -0.28851516207737893
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 11,
+        "rd": -0.29509410944579995
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 12,
+        "rd": -0.30167305681422096
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 13,
+        "rd": -0.3082520041826421
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 14,
+        "rd": -0.3148309515510631
+      },
+      {
+        "experimentalAssumedEvents": 6,
+        "controlAssumedEvents": 15,
+        "rd": -0.3214098989194841
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 0,
+        "rd": -0.21610317183687694
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 1,
+        "rd": -0.222682119205298
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 2,
+        "rd": -0.22926106657371909
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 3,
+        "rd": -0.2358400139421401
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 4,
+        "rd": -0.24241896131056118
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 5,
+        "rd": -0.24899790867898225
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 6,
+        "rd": -0.25557685604740327
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 7,
+        "rd": -0.26215580341582434
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 8,
+        "rd": -0.26873475078424536
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 9,
+        "rd": -0.27531369815266643
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 10,
+        "rd": -0.2818926455210875
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 11,
+        "rd": -0.2884715928895085
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 12,
+        "rd": -0.2950505402579296
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 13,
+        "rd": -0.30162948762635067
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 14,
+        "rd": -0.3082084349947717
+      },
+      {
+        "experimentalAssumedEvents": 7,
+        "controlAssumedEvents": 15,
+        "rd": -0.31478738236319276
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 0,
+        "rd": -0.20948065528058554
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 1,
+        "rd": -0.21605960264900662
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 2,
+        "rd": -0.2226385500174277
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 3,
+        "rd": -0.2292174973858487
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 4,
+        "rd": -0.23579644475426978
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 5,
+        "rd": -0.24237539212269085
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 6,
+        "rd": -0.24895433949111187
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 7,
+        "rd": -0.2555332868595329
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 8,
+        "rd": -0.26211223422795393
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 9,
+        "rd": -0.26869118159637506
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 10,
+        "rd": -0.2752701289647961
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 11,
+        "rd": -0.2818490763332171
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 12,
+        "rd": -0.2884280237016382
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 13,
+        "rd": -0.29500697107005924
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 14,
+        "rd": -0.30158591843848026
+      },
+      {
+        "experimentalAssumedEvents": 8,
+        "controlAssumedEvents": 15,
+        "rd": -0.3081648658069014
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 0,
+        "rd": -0.20285813872429415
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 1,
+        "rd": -0.20943708609271522
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 2,
+        "rd": -0.2160160334611363
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 3,
+        "rd": -0.2225949808295573
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 4,
+        "rd": -0.22917392819797838
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 5,
+        "rd": -0.23575287556639946
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 6,
+        "rd": -0.24233182293482047
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 7,
+        "rd": -0.24891077030324155
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 8,
+        "rd": -0.25548971767166256
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 9,
+        "rd": -0.26206866504008364
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 10,
+        "rd": -0.2686476124085047
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 11,
+        "rd": -0.2752265597769257
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 12,
+        "rd": -0.2818055071453468
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 13,
+        "rd": -0.2883844545137679
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 14,
+        "rd": -0.2949634018821889
+      },
+      {
+        "experimentalAssumedEvents": 9,
+        "controlAssumedEvents": 15,
+        "rd": -0.30154234925060996
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 0,
+        "rd": -0.19623562216800278
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 1,
+        "rd": -0.20281456953642385
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 2,
+        "rd": -0.20939351690484492
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 3,
+        "rd": -0.21597246427326594
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 4,
+        "rd": -0.222551411641687
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 5,
+        "rd": -0.2291303590101081
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 6,
+        "rd": -0.2357093063785291
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 7,
+        "rd": -0.24228825374695018
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 8,
+        "rd": -0.2488672011153712
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 9,
+        "rd": -0.25544614848379227
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 10,
+        "rd": -0.26202509585221334
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 11,
+        "rd": -0.26860404322063436
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 12,
+        "rd": -0.27518299058905543
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 13,
+        "rd": -0.2817619379574765
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 14,
+        "rd": -0.2883408853258975
+      },
+      {
+        "experimentalAssumedEvents": 10,
+        "controlAssumedEvents": 15,
+        "rd": -0.2949198326943186
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 0,
+        "rd": -0.18961310561171138
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 1,
+        "rd": -0.19619205298013245
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 2,
+        "rd": -0.20277100034855353
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 3,
+        "rd": -0.20934994771697454
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 4,
+        "rd": -0.21592889508539562
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 5,
+        "rd": -0.2225078424538167
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 6,
+        "rd": -0.2290867898222377
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 7,
+        "rd": -0.23566573719065878
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 8,
+        "rd": -0.2422446845590798
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 9,
+        "rd": -0.24882363192750087
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 10,
+        "rd": -0.2554025792959219
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 11,
+        "rd": -0.26198152666434293
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 12,
+        "rd": -0.26856047403276406
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 13,
+        "rd": -0.2751394214011851
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 14,
+        "rd": -0.2817183687696061
+      },
+      {
+        "experimentalAssumedEvents": 11,
+        "controlAssumedEvents": 15,
+        "rd": -0.2882973161380272
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 0,
+        "rd": -0.18299058905541998
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 1,
+        "rd": -0.18956953642384106
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 2,
+        "rd": -0.19614848379226213
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 3,
+        "rd": -0.20272743116068315
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 4,
+        "rd": -0.20930637852910422
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 5,
+        "rd": -0.2158853258975253
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 6,
+        "rd": -0.2224642732659463
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 7,
+        "rd": -0.22904322063436738
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 8,
+        "rd": -0.2356221680027884
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 9,
+        "rd": -0.24220111537120947
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 10,
+        "rd": -0.24878006273963055
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 11,
+        "rd": -0.25535901010805157
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 12,
+        "rd": -0.26193795747647264
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 13,
+        "rd": -0.2685169048448937
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 14,
+        "rd": -0.27509585221331473
+      },
+      {
+        "experimentalAssumedEvents": 12,
+        "controlAssumedEvents": 15,
+        "rd": -0.2816747995817358
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 0,
+        "rd": -0.1763680724991286
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 1,
+        "rd": -0.18294701986754966
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 2,
+        "rd": -0.18952596723597073
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 3,
+        "rd": -0.19610491460439175
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 4,
+        "rd": -0.20268386197281282
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 5,
+        "rd": -0.2092628093412339
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 6,
+        "rd": -0.21584175670965491
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 7,
+        "rd": -0.222420704078076
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 8,
+        "rd": -0.228999651446497
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 9,
+        "rd": -0.23557859881491808
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 10,
+        "rd": -0.24215754618333915
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 11,
+        "rd": -0.24873649355176017
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 12,
+        "rd": -0.2553154409201812
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 13,
+        "rd": -0.26189438828860234
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 14,
+        "rd": -0.26847333565702336
+      },
+      {
+        "experimentalAssumedEvents": 13,
+        "controlAssumedEvents": 15,
+        "rd": -0.2750522830254444
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 0,
+        "rd": -0.16974555594283722
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 1,
+        "rd": -0.1763245033112583
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 2,
+        "rd": -0.18290345067967936
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 3,
+        "rd": -0.18948239804810038
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 4,
+        "rd": -0.19606134541652145
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 5,
+        "rd": -0.20264029278494253
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 6,
+        "rd": -0.20921924015336354
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 7,
+        "rd": -0.21579818752178462
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 8,
+        "rd": -0.22237713489020564
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 9,
+        "rd": -0.2289560822586267
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 10,
+        "rd": -0.23553502962704778
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 11,
+        "rd": -0.2421139769954688
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 12,
+        "rd": -0.24869292436388987
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 13,
+        "rd": -0.2552718717323109
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 14,
+        "rd": -0.26185081910073194
+      },
+      {
+        "experimentalAssumedEvents": 14,
+        "controlAssumedEvents": 15,
+        "rd": -0.26842976646915306
+      }
+    ]
+  }
+}
