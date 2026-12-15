@@ -1,0 +1,47 @@
+[
+  {
+    "id": "s25-flow",
+    "trial": "COAPT",
+    "label": "COAPT randomized disposition",
+    "candidate": "302 device; 312 control. Registry 314 narrative inconsistent.",
+    "source_data": "FDA labeling Figure 17.1: 302 and 312 randomized; stage counts reconcile to 209 and 165 active subjects at the reported cutoff.",
+    "locator": "Figure 17.1; printed page 40 of 87, PDF page 125",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028D.pdf#page=125",
+    "note": "Confirm counts and keep continued-access participants separate. No new trial.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "b859df1f475108a2c86daecdeb26bc37b2fd0f5d62012c14c8c17e4e065f16ca"
+  },
+  {
+    "id": "s25-withdraw",
+    "trial": "COAPT",
+    "label": "Disposition versus outcome missingness",
+    "candidate": "12/29 withdrawals and 3/3 losses; not missing mortality rates.",
+    "source_data": "Figure 17.1 cumulative non-death early terminations: 15/302 and 32/312; visit boxes include visits not yet due.",
+    "locator": "Figure 17.1, early termination and 24-month visit boxes",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028D.pdf#page=125",
+    "note": "Recalculate stage sums. Establish vital status and censoring at 24 months separately.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "7272c94ced586b33fbcea89479563c1cd0105be48bf986ba916a111ff6e4d724"
+  },
+  {
+    "id": "s25-deaths",
+    "trial": "COAPT",
+    "label": "Mortality ascertainment",
+    "candidate": "78/115 disposition deaths versus 80/121 endpoint deaths.",
+    "source_data": "FDA SSED Table 8 lists 80 and 121 deaths; page 29 footnote documents death-registry ascertainment for withdrawn or lost participants.",
+    "locator": "Table 8, pages 28–29",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=28",
+    "note": "Difference 2/6 is consistent with extra ascertainment but not proven linkage. Keep RoB 2 D3 open.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "2b2e1e57e17c2df3d01c8b7409a7334695184885b521b5c76b0527b6ab8484b9"
+  }
+]
