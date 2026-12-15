@@ -1,0 +1,8 @@
+outcome,trial,nct,events_t,n_t,events_c,n_c,source,human_status
+Hypotension (symptomatic),VICTORIA,NCT02861534,229,2519,198,2515,https://thecvc.ca/wp-content/uploads/2017/01/VICTORIA-Lay-Summary-22-May-2020_FINAL.pdf#page=5,pending
+Hypotension (symptomatic),VICTOR,NCT05093933,345,3049,281,3049,https://publicatio.bibl.u-szeged.hu/38376/1/Butler.pdf#page=7,pending
+Anaemia,VICTORIA,NCT02861534,192,2519,143,2515,https://thecvc.ca/wp-content/uploads/2017/01/VICTORIA-Lay-Summary-22-May-2020_FINAL.pdf#page=5,pending
+Anaemia,VICTOR,NCT05093933,233,3049,193,3049,https://publicatio.bibl.u-szeged.hu/38376/1/Butler.pdf#page=7,pending
+Serious adverse events,VICTORIA,NCT02861534,826,2519,876,2515,https://thecvc.ca/wp-content/uploads/2017/01/VICTORIA-Lay-Summary-22-May-2020_FINAL.pdf#page=5,pending
+Serious adverse events,VICTOR,NCT05093933,717,3049,751,3049,https://publicatio.bibl.u-szeged.hu/38376/1/Butler.pdf#page=7,pending
+Broad anaemia query (not interchangeable),VICTORIA,NCT02861534,243,2519,185,2515,https://www.accessdata.fda.gov/drugsatfda_docs/nda/2021/214377Orig1s000IntegratedR.pdf#page=82,pending
