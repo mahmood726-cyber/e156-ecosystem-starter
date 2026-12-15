@@ -1,0 +1,24 @@
+{
+  "doi": "10.24911/amem.15-3231",
+  "stream": "Gulf",
+  "stage": "Working preview 0.1. Not ready for author contact.",
+  "date": "2026-12-15",
+  "repo": "mahmood726-cyber/mahmood726-cyber.github.io",
+  "path": "reconstructions/vericiguat/",
+  "commit": "07c3bf9aee450500315d9b2d8aed7d26d4ef3c9f",
+  "protocol": "9712c7200d559579f00693fd96fb62368ed8b1dd",
+  "searches": [
+    "site:pubmed.ncbi.nlm.nih.gov vericiguat VICTORIA 897 414 441 691",
+    "site:clinicaltrials.gov vericiguat heart failure reduced ejection fraction randomized placebo trials BAY 1021189 SOCRATES VICTOR VICTORIA other trials",
+    "site:pubmed.ncbi.nlm.nih.gov vericiguat randomized HFrEF placebo trials other VICTOR VICTORIA SOCRATES REDUCED phase trials 2026",
+    "site:clinicaltrials.gov NCT01951625 91 92 vericiguat cardiovascular death hospitalization week 12"
+  ],
+  "searchScope": "Web discovery only, no complete database export. No JAMA Network automated processing.",
+  "updateCandidate": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13107246/",
+    "id": "PMID41765262",
+    "status": "potentially eligible post-cutoff, check first available dates, supplement and denominator. Full text eligibility and adverse events sections reviewed. 12 weeks, no reported deaths both arms. 3 vs 1 all-cause admissions cannot be used as HF-specific. Avoid continuity-correcting double-zero for RR."
+  },
+  "results": "Four figures 3-6 visually read on pp1114–15. Model outputs match 2dp. JS / Python cross-check. Full browser testing still needed.",
+  "next": "Recover PROSPERO and supplement. Execute native search and screen with trial families, include candidate above for adjudication. Reconcile phase 2 arms/time from registry or non-JAMA sources. Rebuild recurrent and safety outcomes and audit regression. RoB and GRADE. Recheck anonymous hosting. Append amendments."
+}

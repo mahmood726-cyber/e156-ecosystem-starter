@@ -11,6 +11,7 @@ This snapshot preserves work in progress. Review decisions, source checks and re
 | [Cardiology](../../psx36/cardiology/C048/) | Reconstructed conditional protocol and state on hold |
 | [Gulf](gulf/) | Vericiguat working previews, model scripts and tables |
 | [Observatory](observatory/) | Ulcerative colitis network data, adapted replay and output |
+| [NIHR RSS](nihr/rss-research-register.html) | Public research extract with 100 counted observations and three excluded records |
 | [Other research notes](research-notes.md) | Partial results from the African, AI, Google, regulatory, Lancet, Gulf and UKLFI projects |
 
 The file inventory below records this snapshot only. Some historical scripts refer to dependencies or earlier inputs outside this collection. For HTML workspaces download the file and open it locally. Keep reviewer exports private.
@@ -164,3 +165,21 @@ The file inventory below records this snapshot only. Some historical scripts ref
 - [replay.py](observatory/replay.py)
 - [rows.csv](observatory/rows.csv)
 
+
+## Additional archived files
+
+- [nihr/rss-research-register.html](nihr/rss-research-register.html)
+- [gulf/development/qa.py](gulf/development/qa.py)
+- [gulf/development/chart.py](gulf/development/chart.py)
+- [gulf/development/assemble.py](gulf/development/assemble.py)
+- [gulf/development/make.py](gulf/development/make.py)
+- [gulf/development/revise.py](gulf/development/revise.py)
+- [gulf/development/build.py](gulf/development/build.py)
+- [gulf/development/edit.py](gulf/development/edit.py)
+- [gulf/development/check.js](gulf/development/check.js)
+- [gulf/development/test.js](gulf/development/test.js)
+- [gulf/development/full.js](gulf/development/full.js)
+- [gulf/development/verify.js](gulf/development/verify.js)
+- [gulf/registry.csv](gulf/registry.csv)
+- [gulf/state-01.json](gulf/state-01.json)
+- [gulf/development/README.md](gulf/development/README.md)
