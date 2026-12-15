@@ -1,0 +1,187 @@
+{
+  "tests": [
+    {
+      "name": "eligible rows",
+      "pass": true
+    },
+    {
+      "name": "eligible min",
+      "pass": true
+    },
+    {
+      "name": "eligible max",
+      "pass": true
+    },
+    {
+      "name": "eligible all scenario JSON payloads match grid",
+      "pass": true
+    },
+    {
+      "name": "eligible CSV field order and numeric values",
+      "pass": true
+    },
+    {
+      "name": "randomized rows",
+      "pass": true
+    },
+    {
+      "name": "randomized min",
+      "pass": true
+    },
+    {
+      "name": "randomized max",
+      "pass": true
+    },
+    {
+      "name": "randomized all scenario JSON payloads match grid",
+      "pass": true
+    },
+    {
+      "name": "randomized CSV field order and numeric values",
+      "pass": true
+    },
+    {
+      "name": "invalid input \"\"",
+      "pass": true
+    },
+    {
+      "name": "invalid export \"\"",
+      "pass": true
+    },
+    {
+      "name": "invalid input \" \"",
+      "pass": true
+    },
+    {
+      "name": "invalid export \" \"",
+      "pass": true
+    },
+    {
+      "name": "invalid input \"-1\"",
+      "pass": true
+    },
+    {
+      "name": "invalid export \"-1\"",
+      "pass": true
+    },
+    {
+      "name": "invalid input \"1.0\"",
+      "pass": true
+    },
+    {
+      "name": "invalid export \"1.0\"",
+      "pass": true
+    },
+    {
+      "name": "invalid input \"1e0\"",
+      "pass": true
+    },
+    {
+      "name": "invalid export \"1e0\"",
+      "pass": true
+    },
+    {
+      "name": "invalid input \"0x1\"",
+      "pass": true
+    },
+    {
+      "name": "invalid export \"0x1\"",
+      "pass": true
+    },
+    {
+      "name": "invalid input \"NaN\"",
+      "pass": true
+    },
+    {
+      "name": "invalid export \"NaN\"",
+      "pass": true
+    },
+    {
+      "name": "invalid input \"Infinity\"",
+      "pass": true
+    },
+    {
+      "name": "invalid export \"Infinity\"",
+      "pass": true
+    },
+    {
+      "name": "invalid input \"01\"",
+      "pass": true
+    },
+    {
+      "name": "invalid export \"01\"",
+      "pass": true
+    },
+    {
+      "name": "invalid input \"2\"",
+      "pass": true
+    },
+    {
+      "name": "invalid export \"2\"",
+      "pass": true
+    },
+    {
+      "name": "invalid input \"9007199254740992\"",
+      "pass": true
+    },
+    {
+      "name": "invalid export \"9007199254740992\"",
+      "pass": true
+    },
+    {
+      "name": "bad mode",
+      "pass": true
+    },
+    {
+      "name": "zero dimension grid cap",
+      "pass": true
+    },
+    {
+      "name": "product grid cap",
+      "pass": true
+    },
+    {
+      "name": "exact grid cap",
+      "pass": true
+    },
+    {
+      "name": "analytic large bounds independent of grid",
+      "pass": true
+    },
+    {
+      "name": "invalid numerator",
+      "pass": true
+    },
+    {
+      "name": "source immutable",
+      "pass": true
+    },
+    {
+      "name": "source not altered by edit",
+      "pass": true
+    },
+    {
+      "name": "review not scenario",
+      "pass": true
+    },
+    {
+      "name": "review not verification",
+      "pass": true
+    },
+    {
+      "name": "reject empty reviewer",
+      "pass": true
+    },
+    {
+      "name": "reject unknown decision",
+      "pass": true
+    },
+    {
+      "name": "reject empty observation",
+      "pass": true
+    }
+  ],
+  "passed": 45,
+  "scope": "V8 actual function execution; synthetic reviewer only; no browser or human decisions",
+  "scenarioPayloadsChecked": 254
+}
