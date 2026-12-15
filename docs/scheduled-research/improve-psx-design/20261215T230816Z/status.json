@@ -1,0 +1,42 @@
+{
+  "task": "improve-psx-design",
+  "version": "20261215T230816Z",
+  "status": "committed_with_deployment_hold",
+  "canonical": {
+    "repo": "mahmood726-cyber/mahmood726-cyber.github.io",
+    "branch": "master",
+    "source_commit": "3b9967dd8d0aa284fafedd7c16bb2afe37abf7be",
+    "build_commit_detected": "8560e4fd8ec983b84737813b704dbd322fb6afb5",
+    "path": "reconstructions/vericiguat/index.html",
+    "blob": "142a9d28a25e3eab5b57d5d7a721fe2228245c07",
+    "edition": "0.3",
+    "remote_source_verified": true
+  },
+  "public_archive": {
+    "repo": "mahmood726-cyber/e156-ecosystem-starter",
+    "root": "docs/scheduled-research/improve-psx-design/20261215T230816Z/",
+    "checkpoint_commit": "4bd15933ed3a60907ee4a66acd483c9fcea84ac9",
+    "files_verified_by_blob_sha": true
+  },
+  "change": "Added an immediate accessible answer deck showing the event-definition change, crude risk ratios and complete 95% intervals.",
+  "checks": {
+    "independent_recalculation_matches": true,
+    "existing_scripts_identical": true,
+    "source_data_unchanged": true,
+    "desktop_before_inspected": true,
+    "remote_source_after_verified": true,
+    "live_page_after_verified": false,
+    "narrow_render_after_verified": false
+  },
+  "holds": [
+    "The live GitHub Pages response still served edition 0.2 during this run despite the source and subsequent build commit containing edition 0.3",
+    "Rendered desktop and narrow-screen checks for edition 0.3 remain pending",
+    "Independent human scientific verification remains pending"
+  ],
+  "gmail_fallback": {
+    "required": false,
+    "sent": false,
+    "reason": "All required GitHub saves succeeded; the remaining issue is deployment propagation, not upload failure"
+  },
+  "next_action": "Recheck the live response after propagation, then inspect the deck at desktop and narrow widths and rerun keyboard, edit/restore and download checks."
+}
