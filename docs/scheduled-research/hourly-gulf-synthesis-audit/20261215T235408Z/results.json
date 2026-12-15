@@ -1,0 +1,91 @@
+{
+  "method": "crude log-Wald; not meta-analysis",
+  "human_status": "pending",
+  "scenarios": [
+    {
+      "label": "Any dose: nonserious hypotension, people",
+      "a": 28,
+      "n": 363,
+      "b": 6,
+      "m": 92,
+      "valid": true,
+      "values": [
+        1.1827364554637283,
+        0.5047471879635997,
+        2.7714181603004473,
+        1.1917594921547494
+      ]
+    },
+    {
+      "label": "Invalid: occurrences as people",
+      "a": 32,
+      "n": 363,
+      "b": 6,
+      "m": 92,
+      "valid": false,
+      "values": [
+        1.351698806244261,
+        0.5827271646010431,
+        3.1354118596016614,
+        2.293687866810397
+      ]
+    },
+    {
+      "label": "Invalid: randomized denominator",
+      "a": 28,
+      "n": 364,
+      "b": 6,
+      "m": 92,
+      "valid": false,
+      "values": [
+        1.1794871794871795,
+        0.5033519271550528,
+        2.7638515549898326,
+        1.1705685618729103
+      ]
+    },
+    {
+      "label": "Any dose: serious adverse event, people",
+      "a": 97,
+      "n": 363,
+      "b": 30,
+      "m": 92,
+      "valid": true,
+      "values": [
+        0.819467401285583,
+        0.5835182892581249,
+        1.1508239486777945,
+        -5.886932566774466
+      ]
+    },
+    {
+      "label": "10 mg target: nonserious hypotension, people",
+      "a": 14,
+      "n": 91,
+      "b": 6,
+      "m": 92,
+      "valid": true,
+      "values": [
+        2.358974358974359,
+        0.9482084671425551,
+        5.868709486499316,
+        8.862876254180604
+      ]
+    },
+    {
+      "label": "Invalid: 10 mg occurrences as people",
+      "a": 17,
+      "n": 91,
+      "b": 6,
+      "m": 92,
+      "valid": false,
+      "values": [
+        2.8644688644688645,
+        1.1828635243196217,
+        6.936710539139443,
+        12.1595795508839
+      ]
+    }
+  ],
+  "checks": "24 Python/JS values agree within 1e-12, five sums passed; no browser test"
+}
