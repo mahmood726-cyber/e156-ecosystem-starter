@@ -1,0 +1,30 @@
+{
+  "_schema": "ma-studies-v1",
+  "_savedAt": "2026-12-15T15:25:51.223992+00:00",
+  "studies": [
+    {
+      "label": "COAPT [PROVISIONAL]",
+      "est": -0.4780358009429998,
+      "se": 0.14747154930778383,
+      "moderator": null,
+      "group": null,
+      "year": 2018
+    },
+    {
+      "label": "MITRA-FR [PROVISIONAL]",
+      "est": 0.01980262729617973,
+      "se": 0.19442705530779142,
+      "moderator": null,
+      "group": null,
+      "year": 2019
+    },
+    {
+      "label": "RESHAPE-HF2 [PROVISIONAL]",
+      "est": -0.31471074483970024,
+      "se": 0.18422142527344998,
+      "moderator": null,
+      "group": null,
+      "year": 2024
+    }
+  ]
+}

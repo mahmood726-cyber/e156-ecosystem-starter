@@ -1,0 +1,4 @@
+study,nct,analysis_intervention,analysis_control,hr,ci_lower,ci_upper,time_months,metric,endpoint,direction,human_verified,source_url,source_limitation
+COAPT,NCT01626079,302,312,0.62,0.46,0.82,24,HR,all-cause mortality,TEER vs medical therapy,false,https://doi.org/10.1056/NEJMoa1806640,Prior extraction; human pending
+MITRA-FR,NCT01920698,152,152,1.02,0.70,1.50,24,HR,all-cause mortality,TEER vs medical therapy,false,https://doi.org/10.1002/ejhf.1616,307 allocated; 304 analysed; human pending
+RESHAPE-HF2,NCT02444338,250,255,0.73,0.51,1.05,24,HR,all-cause mortality,TEER vs medical therapy,false,https://doi.org/10.1056/NEJMoa2314328,October Table 3 previously checked; November update unverified; 506 vs 505 unresolved
