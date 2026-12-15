@@ -1,0 +1,7 @@
+trial,endpoint,week,ea,na,eb,nb,population,source,locator,status,human_review
+Rossen,clinical SCCAI remission,12,7,23,8,25,reported denominators,https://academic.oup.com/view-large/369574057,ECCO Table 1,secondary only,pending
+Costello,steroid-free combined remission,8,12,38,3,35,reported denominators,https://academic.oup.com/view-large/369574057,ECCO Table 1,secondary only no JAMA processing,pending
+Haifer,steroid-free clinical plus endoscopic remission or response,8,8,15,3,20,mITT,https://pubmed.ncbi.nlm.nih.gov/34863330/,abstract findings,abstract-level,pending
+Paramsothy,steroid-free clinical plus endoscopic improvement,8,11,41,3,40,mITT,https://pubmed.ncbi.nlm.nih.gov/28214091/,abstract findings,abstract-level,pending
+FACTU,total Mayo <=2 no subscore >1,12,12,21,8,22,mITT,https://pmc.ncbi.nlm.nih.gov/articles/PMC8268406/,abstract and Methods 2.5,primary open text candidate only,pending
+FACTU,total Mayo <=2 no subscore >1,12,12,23,8,22,hypothetical randomized missing=failure,https://pmc.ncbi.nlm.nih.gov/articles/PMC8268406/,abstract randomized denominators,assumption not observed result,pending
