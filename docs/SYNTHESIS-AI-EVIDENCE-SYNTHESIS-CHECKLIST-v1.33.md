@@ -46,7 +46,6 @@ Do not claim L2 or L3 from reading a paper alone. Each check can be assigned its
 | B10 | For strictly sequential screening with no rescue, verify that final eligible-study recall cannot exceed earlier-stage recall on the same reference-positive population. Report reference-assisted reintroduction, manual rescue and stage-controlled full-text evaluations separately. |
 | B11 | Audit pre-screening filters and deduplication for lost eligible studies, using an independently adjudicated sample of excluded records. Workload reduction alone does not demonstrate safe filtering. |
 | B12 | Reconcile database-only retrieval totals, supplementary-source totals and each PRISMA transition using the corresponding unit (records, reports, studies). Distinguish missing prose detail from an error in the flow diagram. |
-
 | B13 | When multiple screening stopping criteria are recommended, explicitly define and evaluate the deployed policy: first-trigger OR, AND, or one prespecified rule. On identical nondecreasing recall trajectories, first-trigger recall cannot exceed recall under any individual criterion; its failure set contains the union of separate-rule failure sets at matched thresholds and runs. Test the combined policy directly, preserve review/project clusters and per-run versus averaged outcomes, and distinguish rounded operational thresholds from derivation thresholds. Separate conditional logical bounds from observed rerun results. |
 
 ## C. Numerical extraction and source fidelity
