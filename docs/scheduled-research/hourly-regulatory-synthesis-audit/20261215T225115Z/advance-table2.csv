@@ -1,0 +1,8 @@
+scenario,active_events,active_n,placebo_events,placebo_n,published_rd_pp,published_ci_lo_pp,published_ci_hi_pp,published_p,source_doi,location,human_status
+MITT missing=no relapse,6,62,22,70,-21.8,-34.5,-7.9,0.0045,10.1111/jns.12573,Table 2 p442,pending
+MITT missing=relapse,12,62,24,70,-14.9,-29,0.33,0.0842,10.1111/jns.12573,Table 2 p442,pending
+MITT observed cases,6,56,22,68,-21.6,-34.8,-7,0.008,10.1111/jns.12573,Table 2 p442,pending
+PP missing=no relapse,3,50,14,59,-17.7,-30.6,-4.1,0.0228,10.1111/jns.12573,Table 2 p442,pending
+MITT single assessment,10,62,24,70,-18.2,-31.8,-3.2,0.0292,10.1111/jns.12573,Table 2 p442,pending
+MITT clinical deterioration imputation,9,62,22,70,-16.9,-30.3,-2.4,0.0373,10.1111/jns.12573,Table 2 p442,pending
+Composite functional worsening observed cases,21,56,37,68,-16.9,-33.02,0.69,0.09,10.1111/jns.12573,Table 2 p442,pending

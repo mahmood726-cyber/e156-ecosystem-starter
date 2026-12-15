@@ -1,0 +1,11 @@
+Independent Python/scipy/statsmodels execution on 15 December 2026, prior to this archive. Values in percentage points.
+scenario | RD | lower | upper | p
+Primary | -21.75115 | -34.4483 | -7.9352 | 0.00454636
+All missing relapse | -14.93088 | -29.0391 | 0.3327 | 0.08424918
+Observed cases | -21.63866 | -34.7500 | -7.0111 | 0.00799743
+Per protocol | -17.72881 | -30.5926 | -4.0904 | 0.02277670
+Single assessment | -18.15668 | -31.8338 | -3.2067 | 0.02915700
+Clinical deterioration | -16.91244 | -30.3005 | -2.3981 | 0.03734409
+Composite | -16.91176 | -33.0155 | 0.6852 | 0.08960984
+Primary arm Wilson CIs: active 4.5112–19.5488%; placebo 21.7623–43.0271%.
+The primary p-value and all deterministic sensitivity results reconcile at the stated precision (rounding tolerances). The published composite p=.09 is reported to two decimals.
