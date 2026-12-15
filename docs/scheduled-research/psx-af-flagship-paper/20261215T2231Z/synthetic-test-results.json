@@ -1,0 +1,66 @@
+{
+  "status": "draft; synthetic tests only",
+  "runtime": "tool V8 JavaScript; injected JSON serialization comparator, NOT SHA256; Node crypto wrapper not executed",
+  "tests": [
+    {
+      "name": "concordant remains held",
+      "pass": true
+    },
+    {
+      "name": "reverse input order pairs by name",
+      "pass": true
+    },
+    {
+      "name": "discordance held",
+      "pass": true
+    },
+    {
+      "name": "duplicate reviewer",
+      "pass": true
+    },
+    {
+      "name": "mismatched stage names",
+      "pass": true
+    },
+    {
+      "name": "stale hash",
+      "pass": true
+    },
+    {
+      "name": "candidate sets differ",
+      "pass": true
+    },
+    {
+      "name": "chronology conflict",
+      "pass": true
+    },
+    {
+      "name": "unverified definite source",
+      "pass": true
+    },
+    {
+      "name": "pending",
+      "pass": true
+    },
+    {
+      "name": "third reviewer held",
+      "pass": true
+    },
+    {
+      "name": "same reviewer prohibited",
+      "pass": true
+    },
+    {
+      "name": "tampered chain rejected",
+      "pass": true
+    },
+    {
+      "name": "cannot adjudicate pending",
+      "pass": true
+    }
+  ],
+  "passed": 14,
+  "total": 14,
+  "human_reviews": 0,
+  "release": false
+}
