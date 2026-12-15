@@ -1,0 +1,33 @@
+{
+  "task": "improve-psx-design",
+  "version": "20261215T220457Z",
+  "status": "HOLD",
+  "public_safe": true,
+  "canonical_repo": "mahmood726-cyber/mahmood726-cyber.github.io",
+  "canonical_commit": "c067a2f6388973c9a7f56f805071fcdee83e14e1",
+  "canonical_page_path": "reconstructions/vericiguat/index.html",
+  "canonical_page_blob": "aef8d11f74a1cd2b681f0ed4bd6b7475323c1bf5",
+  "canonical_artifacts": {
+    "README.md": "bb9e11652b1a0d28a9b16fb43a837bec1e896c9f",
+    "inputs.csv": "45676f9ef5076eb5925f70decf57ee3f628a63ac",
+    "extraction.csv": "24698ecbcf70d5ba33e778c4fb84d00928dedbb3",
+    "screening.csv": "d45aac97ea0fcd38249b50834b0e9d080a2c055c",
+    "model.py": "840d210eda50b022552dc6807a6d544ff2ef5ea6",
+    "advanced.py": "0dceadbe27b07d5118b9923286d0be0e88f58b4c",
+    "advanced.json": "4b6a58d8df28752186a8bc7a328783e69db11fb7",
+    "amendment.md": "a1c2a6c91ea489daba0e9c1bab3b9ed016a519e0",
+    "results.json": "d0a4e8a007b93443fa249a445b6d92171e901c6e"
+  },
+  "human_status": {
+    "independent_screening": "pending",
+    "independent_extraction": "pending",
+    "statistical_signoff": "pending",
+    "author_adjudication": "pending"
+  },
+  "holds": [
+    "public deployment stale",
+    "rendered mobile check pending"
+  ],
+  "restricted_material_included": false,
+  "outreach_authorized": false
+}

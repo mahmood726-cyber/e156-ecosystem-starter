@@ -1,0 +1,21 @@
+Validation checkpoint 2026-12-15T22:04:57Z
+
+PASS — canonical GitHub page blob aef8d11f74a1cd2b681f0ed4bd6b7475323c1bf5 matches tested index.html
+PASS — embedded evidence and analytical payload unchanged by design transformation
+PASS — 24 estimate/method combinations equal results.json
+PASS — all 38 editable event fields have unique context-rich accessible labels
+PASS — invalid values clear all self-reported checks and block recalculation
+PASS — restore returns all fields to source state
+PASS — 12 generated download payloads equal the embedded files or valid local-review JSON
+PASS — two headline sums reconcile to source scenario counts
+PASS — all internal fragment targets resolve
+PASS — VICTOR PubMed and VICTORIA DOI destinations opened
+PASS — keyboard edit and restore worked in the deployed prior edition
+PASS — estimated text-width clearance at 320, 360, 390, 600, 601, 720, 721, 768, 1024, 1280 and 1440 CSS px
+
+HOLD — rendered mobile viewport check has not been completed
+HOLD — GitHub Pages served working edition 0.1 although the repository held the improved source
+HOLD — independent human source verification, screening and extraction remain pending
+
+Important interpretation boundary:
+The crude risk-ratio demonstrations do not replace the published time-to-event analyses and do not establish a treatment recommendation.
