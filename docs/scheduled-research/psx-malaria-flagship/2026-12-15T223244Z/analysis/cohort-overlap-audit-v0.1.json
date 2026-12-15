@@ -1,0 +1,36 @@
+{
+  "passed": 16,
+  "cases": [
+    "single EFFORT remains held",
+    "same record twice",
+    "whole and country",
+    "two countries",
+    "sensitivity overlap",
+    "preprint wrong contrast",
+    "preprint plus final",
+    "pooled GATHER with DETECTIVE",
+    "pooled safety overlap",
+    "distinct DETECTIVE stages",
+    "INSPECTOR invalid HR",
+    "OR and HR mixed",
+    "wrong CI level",
+    "unknown record retained for mapping",
+    "prototype key not accepted",
+    "no empty selection"
+  ],
+  "runtime": "V8 connector JavaScript executed using injected CommonJS dependencies; not Node CLI or browser",
+  "release_allowed": false,
+  "source_access": {
+    "appendix": "not retrieved",
+    "pubmed_api": "inaccessible",
+    "ctgov_api": "inaccessible",
+    "queries": [
+      "EFFORT tafenoquine primaquine trial supplementary appendix Ethiopia Pakistan hazard ratio PMC13215974",
+      "tafenoquine primaquine vivax Commons systematic review SSRN 7517049 trial chloroquine",
+      "GATHER tafenoquine primaquine pooled DETECTIVE per protocol noninferiority 2019 phase 2b phase 3 NCT01376167",
+      "INSPECTOR tafenoquine dihydroartemisinin piperaquine primaquine odds ratio 4.57 proportional hazards",
+      "EFFORT tafenoquine 2026 recurrence Ethiopia Pakistan appendix 1 54 56"
+    ]
+  },
+  "limitations": "Fixed catalog, not a trusted importer or proof of participant independence. Unknown items stay held for mapping. No effect pooling, no new clinical approval."
+}
