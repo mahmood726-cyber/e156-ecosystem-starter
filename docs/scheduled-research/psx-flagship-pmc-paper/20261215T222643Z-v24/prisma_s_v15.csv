@@ -1,0 +1,17 @@
+item,topic,status,local_evidence,gap_or_limitation
+1,Databases,partial,search.py,PubMed and registry planned; no successful complete export; CENTRAL/Embase/Scopus/WoS not directly searched.
+2,Multi-database search,documented limitation,search.py,Separate platforms planned; no integrated multi-database run.
+3,Registries,partial,discovery.csv; search.py,CT.gov query and targeted records; DRKS lead only; consider WHO ICTRP and EU registry coverage.
+4,Web browsing,partial,source_audit_v11.md; discovery.csv,Targeted built-in search and source pages; no exhaustive enumeration.
+5,Citation search,partial,prior_review_crosswalk_v11.csv; nhs_reference_crosswalk_v15.csv,"Prior review references mapped; forward/backward citation search not complete.; nine historical NHS references mapped, not a full citation search."
+6,Contacts,documented limitation,source_audit_v11.md,No contacts made; author queries require explicit approval.
+7,Other methods,partial,source_audit_v06.md,FDA source corroboration; not comprehensive regulatory search.
+8,Exact strategies,partial,search.py; search/ receipts,Exact API queries and failure receipts; operator exports missing; supplementary query log incomplete.
+9,Restrictions,documented limitation,protocol/; search.py,No language/date filter; CT.gov interventional restriction; report actual executed settings when available.
+10,Filters,documented limitation,search.py,No PubMed RCT filter; CT.gov intervention filter explicit.
+11,Prior work,partial,prior_review_crosswalk_v11.csv,Reviews used as evidence maps; not as search boundary. Full search-strategy comparison pending.
+12,Updates,partial,protocol/AMENDMENT-v0.2.md; search/,Additive expanded queries and retries; successful update absent.
+13,Dates,partial,search/ receipts; source_audit_v11.md,Attempt dates recorded; no final successful database search date.
+14,Search peer review,blocked,none,Independent librarian/PRESS review not completed.
+15,Record totals,blocked,search_retry_v11.txt,No complete IDs/counts; exploratory counts and prior review counts cannot be imported.
+16,Deduplication,blocked,search_intake_v08.py; discovery.csv,Intake rejects duplicate IDs within export; cross-source record/report linkage and deduplication not complete.

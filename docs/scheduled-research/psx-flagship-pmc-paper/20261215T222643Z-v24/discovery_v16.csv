@@ -1,0 +1,54 @@
+trial_family,record,disposition,reason,source
+COAPT,NCT01626079,candidate,randomized cohort only; continued access is not randomized,https://clinicaltrials.gov/study/NCT01626079
+COAPT,PMID30280640,candidate,primary report,https://pubmed.ncbi.nlm.nih.gov/30280640/
+MITRA-FR,NCT01920698,candidate,primary randomized trial,https://clinicaltrials.gov/study/NCT01920698
+MITRA-FR,DOI10.1056/NEJMoa1805374,candidate,primary report with 307 randomizations,https://www.nejm.org/doi/full/10.1056/NEJMoa1805374
+MITRA-FR,PMID31476260,candidate,24-month follow-up same trial,https://pubmed.ncbi.nlm.nih.gov/31476260/
+RESHAPE-HF2,NCT02444338,candidate,randomized comparison,https://clinicaltrials.gov/study/NCT02444338
+RESHAPE-HF2,PMID39216092,candidate,"primary report Table 3 visually checked from public PDF, 24-month adjusted mortality HR",https://pubmed.ncbi.nlm.nih.gov/39216092/
+RESHAPE-HF2,PMID38654139,candidate,design paper and 506 randomizations,https://pubmed.ncbi.nlm.nih.gov/38654139/
+RESHAPE-HF2,PMID38847420,candidate,baseline report same trial,https://pubmed.ncbi.nlm.nih.gov/38847420/
+RESHAPE-HF2,DOI10.1016/j.jacc.2024.08.027,candidate,secondary report; prior registration mentioned; table header discrepancy,https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027
+RESHAPE-HF-legacy,NCT01772108,awaiting classification,"earlier registration explicitly linked by JACC authors; 42 enrolled per mirrors, not necessarily randomized; overlap and missing outcomes unresolved",https://clinicaltrials.gov/study/NCT01772108
+MATTERHORN,NCT02371512,provisional exclusion,surgical comparator,https://clinicaltrials.gov/study/NCT02371512
+CLASP-IID,NCT03706833,provisional exclusion,device vs device,https://clinicaltrials.gov/study/NCT03706833
+prior review,PMID39918181,map only,2026 published review; three trial benchmark,https://pubmed.ncbi.nlm.nih.gov/39918181/
+prior review,PMID41549691,map only,2026 published review; different population total needs explanation,https://pubmed.ncbi.nlm.nih.gov/41549691/
+prior review,DOI10.1016/j.jacc.2024.08.026,map only,prior DL/HK synthesis; some endpoint data supplied by investigators; do not treat secondary data as original trial source,https://doi.org/10.1016/j.jacc.2024.08.026
+prior review,DOI10.1016/j.jacadv.2026.103078,map only,2026 Bayesian analysis; three-trial benchmark; methodological novelty must be provenance and audit workflow,https://doi.org/10.1016/j.jacadv.2026.103078
+prior review,PMID42723699,map only,"three-trial risk-ratio synthesis, distinguish from HR and time horizon",https://pubmed.ncbi.nlm.nih.gov/42723699/
+MITRADVANCE-HF,NCT05292716,awaiting classification / no pool input,"Official indexed registry supports PICO candidate; unknown status, last verified Aug 2024; estimated completion Apr 2026; scheduled follow-up through 12 months. No compatible 24-month mortality estimate identified. Actual enrolment/status/results unresolved; outcome availability not eligibility.",https://clinicaltrials.gov/study/NCT05292716
+EDGEFIRM,DRKS00039479,awaiting classification / no pool input,"PICO-compatible candidate; verify exact MR grades; Design report; recruitment status unverified; Check DRKS primary record and enrolment. Published protocol only; atrial MR is secondary MR, not a reason for automatic exclusion.",https://pmc.ncbi.nlm.nih.gov/articles/PMC13412382/
+TIMER,NCT07197021,awaiting classification / no pool input,Awaiting severity scope adjudication; Design report; mirror lists not yet recruiting; Do not interpret article title as completed RCT. Review protocol criterion of moderate-to-severe/severe MR and clarify stress-only disease without post hoc outcome-driven exclusions. Official registry page CAPTCHA.,https://doi.org/10.1093/ehjvshd/xwag090
+STAR,NCT07414225,awaiting classification / no pool input,PICO-compatible candidate; Recruiting per registry mirror; Verify against primary registry; no results posted per mirror. Do not treat planned N as actual enrolment.,https://starfile.org/trials/trial/NCT07414225
+ACHILLES-HF,NCT07758023,awaiting classification / no pool input,Awaiting strategy and MR severity adjudication; Recruiting per newer mirror; older mirror not yet recruiting; Check official record; distinguish early-vs-deferred TEER strategy from a sustained medical-only comparator. Newer status mirror: https://cardio.openmedicalatlas.org/studies/nct07758023/ .,https://trial.medpath.com/clinical-trial/883a0eb6e6a8ce45/nct07758023-percutaneous-treatment-secondary-mitral-regurgitation-hfref
+MARCER,NCT07709208,awaiting classification / no pool input,"Awaiting severity scope adjudication; Recruiting per registry mirror; Verify official registry and stress-only severity criterion; estimated primary completion June 2029, not a result report.",https://trials.publicdato.com/study/NCT07709208
+MITRA-FR,DOI10.1002/ejhf.1616,candidate,"Full 24-month report Table 1, cohort disposition and stratified Cox model verified in HTML",https://doi.org/10.1002/ejhf.1616
+COAPT,FDA P100009/S028 SSED,candidate corroboration,"Same 614 randomized subjects; regulatory source for mortality precision, populations and ascertainment; not an independent trial",https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf
+RESHAPE-HF2,PMID41416702,candidate secondary report,2026 baseline health-status subgroup analysis of same randomized cohort; no independent trial,https://pubmed.ncbi.nlm.nih.gov/41416702/
+RESHAPE-HF-legacy,Cardiac Interventions Today 2017;11(2):82,corroboration; awaiting classification,Investigator interview confirms 42 recruited before sponsorship conversion; no randomized count or cohort linkage established,https://assets.bmctoday.net/citoday/pdfs/cit0317_5Q_vonBardeleben.pdf
+RESHAPE-HF2,NEJM Figure S1 p7,awaiting primary confirmation,Indexed reproduction suggests one erroneous allocation after death before randomization; publisher supplement inaccessible,https://www.nejm.org/doi/suppl/10.1056/NEJMoa2314328/suppl_file/nejmoa2314328_appendix.pdf
+RESHAPE-HF2,trial website Status,corroboration,2015 recruitment start; 2019 first target; May 2021 extension; no proof of legacy participant linkage,https://reshapehf2.org/status/
+prior review,PMID42657844,map only,Different horizons and estimand of uncertainty; not evidence of a 24-month discrepancy or directly comparable to a frequentist CI.,https://pubmed.ncbi.nlm.nih.gov/42657844/
+prior review,PMID42723699,map only,"Abstract-level map only; verify dates, model, horizon and treatment of censoring before comparing results.",https://pubmed.ncbi.nlm.nih.gov/42723699/
+SECONDARY REVIEW,PMID42617485,supplementary review; not primary study,Zuin et al. 2026; three known trials; secondary source audit only,https://pubmed.ncbi.nlm.nih.gov/42617485/
+RESHAPE-HF-legacy,IRAS129375,design corroboration; awaiting cohort classification,HRA original study administrative summary; 1:1 randomized comparator; not separate trial,https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/the-reshape-hf-trial-mitraclip/
+RESHAPE-HF-legacy,NCT02444286,provisional exclusion as independent RCT; linked planned follow-up,Observational former participant cohort; registry mirrors report withdrawn and zero actual enrollment; official record not readable; does not resolve missing original trial results,https://clinicaltrials.gov/study/NCT02444286
+prior review,PMID31109777,supplementary citation map only,mixed randomized and observational synthesis; map only,https://pubmed.ncbi.nlm.nih.gov/31109777/
+COAPT,PMID35078867,supplementary citation map only,economic analysis of COAPT; no independent randomized cohort,https://pubmed.ncbi.nlm.nih.gov/35078867/
+COAPT,PMID33092705,supplementary citation map only,NYHA subgroup analysis; not an independent randomized cohort,https://pubmed.ncbi.nlm.nih.gov/33092705/
+MITRA-FR,PMID31476260,supplementary citation map only,24-month report already mapped,https://pubmed.ncbi.nlm.nih.gov/31476260/
+prior review,PMID31772521,supplementary citation map only,secondary synthesis; map only,https://pubmed.ncbi.nlm.nih.gov/31772521/
+MITRA-FR,PMID30145927,supplementary citation map only,primary report already mapped by DOI,https://pubmed.ncbi.nlm.nih.gov/30145927/
+economic model,PMID33236939,supplementary citation map only,economic model; not independent randomized outcome evidence,https://pubmed.ncbi.nlm.nih.gov/33236939/
+COAPT,PMID30280640,supplementary citation map only,primary report already mapped,https://pubmed.ncbi.nlm.nih.gov/30280640/
+prior review,PMID31761640,supplementary citation map only,mixed randomized and observational synthesis; map only,https://pubmed.ncbi.nlm.nih.gov/31761640/
+MITRA-FR; RESHAPE-HF-legacy,PMID25798568,design report; legacy corroboration,MITRA-FR protocol paper Table 3 describes legacy trial as terminated January 2015; not a separate MITRA-FR cohort or legacy results report,https://pubmed.ncbi.nlm.nih.gov/25798568/
+prior review,NHS England URN 2254,supplementary map only,Completed Jan 2023; search 28 Oct 2022; excludes conference abstracts and non-English; historical results not current search,https://www.england.nhs.uk/wp-content/uploads/2026/01/2254-transcatheter-edge-to-edge-repair-evidence-review.pdf
+RESHAPE-HF2,IRAS220456,corroboration; same trial,"HRA research summary: NCT02444338, University of Gottingen, REC 17/WS/0187, favourable opinion 13 Oct 2017, 250 device/255 control. Separate administrative ID from legacy IRAS129375 does not establish unique participants.",https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/reshape-hf2-v-34-dated-15032017/
+EDGEFIRM,PMID42503500,awaiting classification; design report,Grade >II or grade II with hemodynamic relevance; grade II stratum may extend beyond protocol; no completed trial results in this publication.,https://pubmed.ncbi.nlm.nih.gov/42503500/
+TIMER,DOI10.1093/ehjvshd/xwag090,awaiting severity adjudication; design report,"Moderate 2+ at rest, stress-induced 3+ or 4+; no efficacy result; do not silently broaden original criterion.",https://doi.org/10.1093/ehjvshd/xwag090
+OCEAN-Mitral / REVEAL-AFMR,PMID40629531,provisional exclusion,"Propensity score registry comparison, not randomized.",https://pubmed.ncbi.nlm.nih.gov/40629531/
+MATTERHORN,PMID39216093,provisional exclusion; same trial as NCT02371512,"Surgical comparator, not medical therapy alone.",https://pubmed.ncbi.nlm.nih.gov/39216093/
+PRIMARY,NCT05051033,provisional exclusion,Primary degenerative MR and surgical comparator.,https://clinicaltrials.gov/study/NCT05051033
+prior review,PMID41868764,supplementary map only,Includes three RCTs and five propensity matched studies; 12-month mixed-design synthesis not a compatible 24-month randomized HR.,https://pubmed.ncbi.nlm.nih.gov/41868764/

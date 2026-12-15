@@ -1,0 +1,4 @@
+trial,severity_evidence,design_evidence,candidate_disposition,reviewer_task,source,human_verified
+EDGEFIRM,> grade II or grade II with hemodynamic relevance,2:1 TEER+GDMT vs GDMT; HFpEF; design paper,awaiting classification,Confirm grade-specific eligible stratum and separate randomized estimates; do not exclude atrial phenotype alone,https://pubmed.ncbi.nlm.nih.gov/42503500/,False
+TIMER,"2+ rest, 3+/4+ at handgrip stress",1:1 TEER+GDMT vs GDMT; design paper,awaiting classification,Adjudicate whether stress-only severity qualifies before seeing results; dated clarification if needed,https://doi.org/10.1093/ehjvshd/xwag090,False
+MARCER,"nonsevere at rest, exercise-induced severe",parallel randomized; registry mirror,awaiting classification,Verify official registry; same severity rule as TIMER,https://trials.publicdato.com/study/NCT07709208,False
