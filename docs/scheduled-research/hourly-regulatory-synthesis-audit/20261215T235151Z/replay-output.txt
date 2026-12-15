@@ -1,0 +1,9 @@
+ADVANCE-CIDP 1: p from rounded inputs=0.04004026; compatible symmetric-Wald witness=(-0.8836995, -1.724999, -0.0424, 0.03951527)
+ICE: p from rounded inputs=0.29889776; compatible symmetric-Wald witness=(-0.5334495, -1.534999, 0.4681, 0.29651156)
+PATH low dose: p from rounded inputs=0.01606694; compatible symmetric-Wald witness=(-1.1300995, -2.0452, -0.214999, 0.01549945)
+PATH high dose: p from rounded inputs=0.19132594; compatible symmetric-Wald witness=(-0.5802495, -1.454999, 0.2945, 0.19355604)
+stable=0.608; remission=0.085192960; return to active (published linear conversion)=0.1031
+baseline displayed total=100.0% (compatible with 0.1 pp rounding)
+Ig-refractory displayed total=100.0% (compatible with 0.1 pp rounding)
+post-response displayed total=100.1% (compatible with 0.1 pp rounding)
+45 years = 90 six-month cycles. No transition matrices or hidden inputs inferred.
