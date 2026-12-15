@@ -1,0 +1,2100 @@
+{
+  "schema": "psx-malaria-rob2-v0.2",
+  "protocol": "v1.0",
+  "protocol_commit": "fd2a75413090c1fc84503e6073864f13b6356fe5",
+  "date": "2026-12-15",
+  "ledger_blob": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b",
+  "method": "RoB 2 22 Aug 2019 parallel individual RCT; abbreviated question labels, not full tool or algorithm implementation",
+  "guidance": "https://www.riskofbias.info/welcome/rob-2-0-tool/current-version-of-rob-2",
+  "status": "AI proposals only; source summaries, no original source bytes, algorithm or human sign-off. Prior 44 proposals unchanged and originally bound to earlier ledger; new proposals bind current ledger.",
+  "results": [
+    {
+      "trial": "INS",
+      "result_id": "INS-counts",
+      "contrast": "TQ 300 mg vs 14-day low-dose PQ",
+      "effect_of_interest": "assignment",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "registry": "NCT02802501"
+      },
+      "questions": [
+        {
+          "id": "INS-counts-1.1",
+          "question_id": "1.1",
+          "question": "Random sequence generation",
+          "ai_answer": "Y",
+          "source_key": "I1",
+          "locator": "Methods: Randomisation and masking; Results: Table 1",
+          "evidence": "Computer-generated schedule supplied by sponsor; matched placebos; baseline table shows similar groups. Concealment mechanics before enrollment not described in this passage.",
+          "rationale": "Computer schedule supports random sequence.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-1.2",
+          "question_id": "1.2",
+          "question": "Concealment until assignment",
+          "ai_answer": "NI",
+          "source_key": "I1",
+          "locator": "Methods: Randomisation and masking; Results: Table 1",
+          "evidence": "Computer-generated schedule supplied by sponsor; matched placebos; baseline table shows similar groups. Concealment mechanics before enrollment not described in this passage.",
+          "rationale": "Masking after assignment is not evidence of concealment before assignment.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-1.3",
+          "question_id": "1.3",
+          "question": "Baseline imbalance suggesting randomization defect",
+          "ai_answer": "PN",
+          "source_key": "I1",
+          "locator": "Methods: Randomisation and masking; Results: Table 1",
+          "evidence": "Computer-generated schedule supplied by sponsor; matched placebos; baseline table shows similar groups. Concealment mechanics before enrollment not described in this passage.",
+          "rationale": "No apparent baseline pattern indicating defective allocation; review exact table.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-2.1",
+          "question_id": "2.1",
+          "question": "Participants aware of assignment",
+          "ai_answer": "PN",
+          "source_key": "I2",
+          "locator": "Methods: Procedures and masking; Results: trial profile, paragraphs before Figure 1",
+          "evidence": "Double-dummy, clinic supervision intended. Ten TQ and eight PQ patients excluded from PP; off-base duties explain most PP exclusions overall. All 150 in mITT.",
+          "rationale": "Matching placebo supports participant masking.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-2.2",
+          "question_id": "2.2",
+          "question": "Intervention staff aware of assignment",
+          "ai_answer": "PN",
+          "source_key": "I2",
+          "locator": "Methods: Procedures and masking; Results: trial profile, paragraphs before Figure 1",
+          "evidence": "Double-dummy, clinic supervision intended. Ten TQ and eight PQ patients excluded from PP; off-base duties explain most PP exclusions overall. All 150 in mITT.",
+          "rationale": "Staff masking reported.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-2.3",
+          "question_id": "2.3",
+          "question": "Trial-context departures from intended intervention",
+          "ai_answer": "NA",
+          "source_key": "I2",
+          "locator": "Methods: Procedures and masking; Results: trial profile, paragraphs before Figure 1",
+          "evidence": "Double-dummy, clinic supervision intended. Ten TQ and eight PQ patients excluded from PP; off-base duties explain most PP exclusions overall. All 150 in mITT.",
+          "rationale": "Conditional on awareness questions; not triggered by proposed PN/PN.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-2.4",
+          "question_id": "2.4",
+          "question": "Such departures could affect outcome",
+          "ai_answer": "NA",
+          "source_key": "I2",
+          "locator": "Methods: Procedures and masking; Results: trial profile, paragraphs before Figure 1",
+          "evidence": "Double-dummy, clinic supervision intended. Ten TQ and eight PQ patients excluded from PP; off-base duties explain most PP exclusions overall. All 150 in mITT.",
+          "rationale": "Not triggered.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-2.5",
+          "question_id": "2.5",
+          "question": "Departures balanced across groups",
+          "ai_answer": "NA",
+          "source_key": "I2",
+          "locator": "Methods: Procedures and masking; Results: trial profile, paragraphs before Figure 1",
+          "evidence": "Double-dummy, clinic supervision intended. Ten TQ and eight PQ patients excluded from PP; off-base duties explain most PP exclusions overall. All 150 in mITT.",
+          "rationale": "Not triggered.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-2.6",
+          "question_id": "2.6",
+          "question": "Analysis appropriate for effect of assignment",
+          "ai_answer": "Y",
+          "source_key": "I3",
+          "locator": "Results: Figure 1 and Figure 2 caption; Table 2",
+          "evidence": "All 150 completed study and entered mITT. No censoring criteria met; direct comparison recurrence counts 39/50 and 24/50.",
+          "rationale": "All randomized included in the count result by assigned group.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-2.7",
+          "question_id": "2.7",
+          "question": "Potential substantial effect of not analyzing as assigned",
+          "ai_answer": "NA",
+          "source_key": "I3",
+          "locator": "Results: Figure 1 and Figure 2 caption; Table 2",
+          "evidence": "All 150 completed study and entered mITT. No censoring criteria met; direct comparison recurrence counts 39/50 and 24/50.",
+          "rationale": "Not triggered by proposed Y to 2.6.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-3.1",
+          "question_id": "3.1",
+          "question": "Outcome available for all or nearly all",
+          "ai_answer": "Y",
+          "source_key": "I3",
+          "locator": "Results: Figure 1 and Figure 2 caption; Table 2",
+          "evidence": "All 150 completed study and entered mITT. No censoring criteria met; direct comparison recurrence counts 39/50 and 24/50.",
+          "rationale": "Complete follow-up and no censoring reported.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-3.2",
+          "question_id": "3.2",
+          "question": "Evidence estimate robust to missingness",
+          "ai_answer": "NA",
+          "source_key": "I3",
+          "locator": "Results: Figure 1 and Figure 2 caption; Table 2",
+          "evidence": "All 150 completed study and entered mITT. No censoring criteria met; direct comparison recurrence counts 39/50 and 24/50.",
+          "rationale": "Not triggered.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-3.3",
+          "question_id": "3.3",
+          "question": "Missingness could depend on actual outcome",
+          "ai_answer": "NA",
+          "source_key": "I3",
+          "locator": "Results: Figure 1 and Figure 2 caption; Table 2",
+          "evidence": "All 150 completed study and entered mITT. No censoring criteria met; direct comparison recurrence counts 39/50 and 24/50.",
+          "rationale": "Not triggered.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-3.4",
+          "question_id": "3.4",
+          "question": "Missingness likely depends on actual outcome",
+          "ai_answer": "NA",
+          "source_key": "I3",
+          "locator": "Results: Figure 1 and Figure 2 caption; Table 2",
+          "evidence": "All 150 completed study and entered mITT. No censoring criteria met; direct comparison recurrence counts 39/50 and 24/50.",
+          "rationale": "Not triggered.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-4.1",
+          "question_id": "4.1",
+          "question": "Inappropriate measurement method",
+          "ai_answer": "N",
+          "source_key": "I4",
+          "locator": "Methods: Procedures, masking, Outcomes",
+          "evidence": "Microscopy with uniform scheduled visits, matched placebo masking and masked external film quality assurance.",
+          "rationale": "Microscopy suitable for parasitaemia outcome.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-4.2",
+          "question_id": "4.2",
+          "question": "Measurement could differ by group",
+          "ai_answer": "PN",
+          "source_key": "I4",
+          "locator": "Methods: Procedures, masking, Outcomes",
+          "evidence": "Microscopy with uniform scheduled visits, matched placebo masking and masked external film quality assurance.",
+          "rationale": "Same scheduled visits and methods; confirm unscheduled attendance.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-4.3",
+          "question_id": "4.3",
+          "question": "Assessors aware of assignment",
+          "ai_answer": "PN",
+          "source_key": "I4",
+          "locator": "Methods: Procedures, masking, Outcomes",
+          "evidence": "Microscopy with uniform scheduled visits, matched placebo masking and masked external film quality assurance.",
+          "rationale": "Masking and QA support unaware assessors; confirm laboratory roles.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-4.4",
+          "question_id": "4.4",
+          "question": "Knowledge could influence assessment",
+          "ai_answer": "NA",
+          "source_key": "I4",
+          "locator": "Methods: Procedures, masking, Outcomes",
+          "evidence": "Microscopy with uniform scheduled visits, matched placebo masking and masked external film quality assurance.",
+          "rationale": "Not triggered.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-4.5",
+          "question_id": "4.5",
+          "question": "Knowledge likely influenced assessment",
+          "ai_answer": "NA",
+          "source_key": "I4",
+          "locator": "Methods: Procedures, masking, Outcomes",
+          "evidence": "Microscopy with uniform scheduled visits, matched placebo masking and masked external film quality assurance.",
+          "rationale": "Not triggered.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-5.1",
+          "question_id": "5.1",
+          "question": "Analysis plan finalized before unmasked outcome data, analysis followed plan",
+          "ai_answer": "NI",
+          "source_key": "I5",
+          "locator": "Methods: Outcomes and Statistical methods; Results: Table 2 and paragraph after",
+          "evidence": "Plan changed log-rank to Cox before unmasking according to authors; logistic regression described as post hoc; direct HR unreliable after proportional hazards violation. Dated SAP not checked.",
+          "rationale": "Need dated SAP to verify selection of raw six-month counts, not just Cox plan.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-5.2",
+          "question_id": "5.2",
+          "question": "Selection based on results among eligible outcome measurements",
+          "ai_answer": "PN",
+          "source_key": "I5",
+          "locator": "Methods: Outcomes and Statistical methods; Results: Table 2 and paragraph after",
+          "evidence": "Plan changed log-rank to Cox before unmasking according to authors; logistic regression described as post hoc; direct HR unreliable after proportional hazards violation. Dated SAP not checked.",
+          "rationale": "Six-month outcome was prespecified; alternative times are not same target.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "INS-counts-5.3",
+          "question_id": "5.3",
+          "question": "Selection based on results among eligible analyses",
+          "ai_answer": "NI",
+          "source_key": "I5",
+          "locator": "Methods: Outcomes and Statistical methods; Results: Table 2 and paragraph after",
+          "evidence": "Plan changed log-rank to Cox before unmasking according to authors; logistic regression described as post hoc; direct HR unreliable after proportional hazards violation. Dated SAP not checked.",
+          "rationale": "Raw counts reported alongside alternative models; selection based on results not established.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        }
+      ],
+      "domain_proposals": [
+        {
+          "domain": "D1",
+          "ai_judgement": "Some concerns",
+          "rationale": "Allocation concealment not independently established.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D2",
+          "ai_judgement": "Low",
+          "rationale": "Masked assignment and all-randomized count result; provisional.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D3",
+          "ai_judgement": "Low",
+          "rationale": "No censoring or loss reported; verify source.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D4",
+          "ai_judgement": "Low",
+          "rationale": "Masked uniform microscopy; provisional.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D5",
+          "ai_judgement": "Some concerns",
+          "rationale": "Dated SAP and selection of count result not established.",
+          "human_judgement": null
+        }
+      ],
+      "overall_proposal": "Some concerns (provisional; not algorithm-derived)",
+      "human_overall": null,
+      "release_allowed": false
+    },
+    {
+      "trial": "EFF",
+      "result_id": "EFF-hr",
+      "contrast": "TQ 300 mg vs 14-day low-dose PQ",
+      "effect_of_interest": "assignment",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "registry": "NCT04411836"
+      },
+      "questions": [
+        {
+          "id": "EFF-hr-1.1",
+          "question_id": "1.1",
+          "question": "Random sequence generation",
+          "ai_answer": "Y",
+          "source_key": "E1",
+          "locator": "Methods: Randomisation and masking; Results: Table 1",
+          "evidence": "Site-stratified varying permuted blocks, independently prepared list, opaque sealed envelopes opened after screening; baseline characteristics reported similar.",
+          "rationale": "Random permuted blocks described.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-1.2",
+          "question_id": "1.2",
+          "question": "Concealment until assignment",
+          "ai_answer": "PY",
+          "source_key": "E1",
+          "locator": "Methods: Randomisation and masking; Results: Table 1",
+          "evidence": "Site-stratified varying permuted blocks, independently prepared list, opaque sealed envelopes opened after screening; baseline characteristics reported similar.",
+          "rationale": "Opaque sealed envelopes reported; sequential numbering and tamper safeguards not verified.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-1.3",
+          "question_id": "1.3",
+          "question": "Baseline imbalance suggesting randomization defect",
+          "ai_answer": "PN",
+          "source_key": "E1",
+          "locator": "Methods: Randomisation and masking; Results: Table 1",
+          "evidence": "Site-stratified varying permuted blocks, independently prepared list, opaque sealed envelopes opened after screening; baseline characteristics reported similar.",
+          "rationale": "No reported imbalance indicating compromised randomization.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-2.1",
+          "question_id": "2.1",
+          "question": "Participants aware of assignment",
+          "ai_answer": "Y",
+          "source_key": "E2",
+          "locator": "Methods: Procedures, Statistical analysis; Results before Figure 2",
+          "evidence": "Open label; first doses supervised, remaining PQ at home by design. All randomized received study drug; effectiveness analyzed by assigned group.",
+          "rationale": "Open-label trial.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-2.2",
+          "question_id": "2.2",
+          "question": "Intervention staff aware of assignment",
+          "ai_answer": "Y",
+          "source_key": "E2",
+          "locator": "Methods: Procedures, Statistical analysis; Results before Figure 2",
+          "evidence": "Open label; first doses supervised, remaining PQ at home by design. All randomized received study drug; effectiveness analyzed by assigned group.",
+          "rationale": "Delivery staff aware.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-2.3",
+          "question_id": "2.3",
+          "question": "Trial-context departures from intended intervention",
+          "ai_answer": "NI",
+          "source_key": "E2",
+          "locator": "Methods: Procedures, Statistical analysis; Results before Figure 2",
+          "evidence": "Open label; first doses supervised, remaining PQ at home by design. All randomized received study drug; effectiveness analyzed by assigned group.",
+          "rationale": "Home PQ is assigned treatment strategy, not itself a departure; verify deviation appendix.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-2.4",
+          "question_id": "2.4",
+          "question": "Such departures could affect outcome",
+          "ai_answer": "NI",
+          "source_key": "E2",
+          "locator": "Methods: Procedures, Statistical analysis; Results before Figure 2",
+          "evidence": "Open label; first doses supervised, remaining PQ at home by design. All randomized received study drug; effectiveness analyzed by assigned group.",
+          "rationale": "Effect of any unplanned departures not established.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-2.5",
+          "question_id": "2.5",
+          "question": "Departures balanced across groups",
+          "ai_answer": "NI",
+          "source_key": "E2",
+          "locator": "Methods: Procedures, Statistical analysis; Results before Figure 2",
+          "evidence": "Open label; first doses supervised, remaining PQ at home by design. All randomized received study drug; effectiveness analyzed by assigned group.",
+          "rationale": "Balance of unplanned deviations not established.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-2.6",
+          "question_id": "2.6",
+          "question": "Analysis appropriate for effect of assignment",
+          "ai_answer": "PY",
+          "source_key": "E2",
+          "locator": "Methods: Procedures, Statistical analysis; Results before Figure 2",
+          "evidence": "Open label; first doses supervised, remaining PQ at home by design. All randomized received study drug; effectiveness analyzed by assigned group.",
+          "rationale": "Effectiveness follows assignment; early missing data considered in D3, not automatically D2. Check nonmissing exclusions.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-2.7",
+          "question_id": "2.7",
+          "question": "Potential substantial effect of not analyzing as assigned",
+          "ai_answer": "NA",
+          "source_key": "E2",
+          "locator": "Methods: Procedures, Statistical analysis; Results before Figure 2",
+          "evidence": "Open label; first doses supervised, remaining PQ at home by design. All randomized received study drug; effectiveness analyzed by assigned group.",
+          "rationale": "Conditional on proposed PY at 2.6.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-3.1",
+          "question_id": "3.1",
+          "question": "Outcome available for all or nearly all",
+          "ai_answer": "PN",
+          "source_key": "E3",
+          "locator": "Results: Figure 1 and paragraph before Figure 2; Methods: Statistical analysis; Discussion limitations",
+          "evidence": "Day-15 exclusions: 15/320 TQ, 19/320 PQ lost; later attrition peaks in months 5–6. Non-vivax infection censoring; Indonesia substantial losses. Reasons by arm and missingness analyses not verified.",
+          "rationale": "Early exclusions and later attrition; event rate low enough that loss could matter.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-3.2",
+          "question_id": "3.2",
+          "question": "Evidence estimate robust to missingness",
+          "ai_answer": "NI",
+          "source_key": "E3",
+          "locator": "Results: Figure 1 and paragraph before Figure 2; Methods: Statistical analysis; Discussion limitations",
+          "evidence": "Day-15 exclusions: 15/320 TQ, 19/320 PQ lost; later attrition peaks in months 5–6. Non-vivax infection censoring; Indonesia substantial losses. Reasons by arm and missingness analyses not verified.",
+          "rationale": "No verified missingness sensitivity for this exact HR.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-3.3",
+          "question_id": "3.3",
+          "question": "Missingness could depend on actual outcome",
+          "ai_answer": "PY",
+          "source_key": "E3",
+          "locator": "Results: Figure 1 and paragraph before Figure 2; Methods: Statistical analysis; Discussion limitations",
+          "evidence": "Day-15 exclusions: 15/320 TQ, 19/320 PQ lost; later attrition peaks in months 5–6. Non-vivax infection censoring; Indonesia substantial losses. Reasons by arm and missingness analyses not verified.",
+          "rationale": "Symptomatic participants may be more likely to return; competing infection censoring may be informative.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-3.4",
+          "question_id": "3.4",
+          "question": "Missingness likely depends on actual outcome",
+          "ai_answer": "NI",
+          "source_key": "E3",
+          "locator": "Results: Figure 1 and paragraph before Figure 2; Methods: Statistical analysis; Discussion limitations",
+          "evidence": "Day-15 exclusions: 15/320 TQ, 19/320 PQ lost; later attrition peaks in months 5–6. Non-vivax infection censoring; Indonesia substantial losses. Reasons by arm and missingness analyses not verified.",
+          "rationale": "No adequate arm-specific reasons or sensitivity to infer likely dependence.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-4.1",
+          "question_id": "4.1",
+          "question": "Inappropriate measurement method",
+          "ai_answer": "N",
+          "source_key": "E4",
+          "locator": "Methods: Procedures and Outcomes; Figure 2",
+          "evidence": "Microscopy used for scheduled assessments; open-label trial, extra TQ safety visits on days 7 and 14. Primary recurrence window begins day 15.",
+          "rationale": "Microscopy is an appropriate measurement.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-4.2",
+          "question_id": "4.2",
+          "question": "Measurement could differ by group",
+          "ai_answer": "NI",
+          "source_key": "E4",
+          "locator": "Methods: Procedures and Outcomes; Figure 2",
+          "evidence": "Microscopy used for scheduled assessments; open-label trial, extra TQ safety visits on days 7 and 14. Primary recurrence window begins day 15.",
+          "rationale": "Main scheduled visits common after day 15; unscheduled symptom-triggered testing and assessor masking need checking.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-4.3",
+          "question_id": "4.3",
+          "question": "Assessors aware of assignment",
+          "ai_answer": "NI",
+          "source_key": "E4",
+          "locator": "Methods: Procedures and Outcomes; Figure 2",
+          "evidence": "Microscopy used for scheduled assessments; open-label trial, extra TQ safety visits on days 7 and 14. Primary recurrence window begins day 15.",
+          "rationale": "Open label does not prove microscopy readers knew assignments.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-4.4",
+          "question_id": "4.4",
+          "question": "Knowledge could influence assessment",
+          "ai_answer": "PY",
+          "source_key": "E4",
+          "locator": "Methods: Procedures and Outcomes; Figure 2",
+          "evidence": "Microscopy used for scheduled assessments; open-label trial, extra TQ safety visits on days 7 and 14. Primary recurrence window begins day 15.",
+          "rationale": "Knowledge may alter care-seeking, sampling or interpretation despite objective endpoint.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-4.5",
+          "question_id": "4.5",
+          "question": "Knowledge likely influenced assessment",
+          "ai_answer": "NI",
+          "source_key": "E4",
+          "locator": "Methods: Procedures and Outcomes; Figure 2",
+          "evidence": "Microscopy used for scheduled assessments; open-label trial, extra TQ safety visits on days 7 and 14. Primary recurrence window begins day 15.",
+          "rationale": "Magnitude/direction of any differential detection not demonstrated.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-5.1",
+          "question_id": "5.1",
+          "question": "Analysis plan finalized before unmasked outcome data, analysis followed plan",
+          "ai_answer": "NI",
+          "source_key": "E5",
+          "locator": "Methods: Outcomes, Statistical analysis; Results: Table 2; appendix 1 pp 34–35, 47–48 cited",
+          "evidence": "Direct TQ–low PQ contrast designated secondary. Authors report site-stratified Cox SAP, unplanned independent interim analysis and adjusted 97.55% intervals; PCR sensitivity post hoc. Dated SAP not yet inspected.",
+          "rationale": "Authors describe a priori SAP but date and exact secondary contrast need verification.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-5.2",
+          "question_id": "5.2",
+          "question": "Selection based on results among eligible outcome measurements",
+          "ai_answer": "PN",
+          "source_key": "E5",
+          "locator": "Methods: Outcomes, Statistical analysis; Results: Table 2; appendix 1 pp 34–35, 47–48 cited",
+          "evidence": "Direct TQ–low PQ contrast designated secondary. Authors report site-stratified Cox SAP, unplanned independent interim analysis and adjusted 97.55% intervals; PCR sensitivity post hoc. Dated SAP not yet inspected.",
+          "rationale": "Reported any parasitaemia matches prespecified time window.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "EFF-hr-5.3",
+          "question_id": "5.3",
+          "question": "Selection based on results among eligible analyses",
+          "ai_answer": "NI",
+          "source_key": "E5",
+          "locator": "Methods: Outcomes, Statistical analysis; Results: Table 2; appendix 1 pp 34–35, 47–48 cited",
+          "evidence": "Direct TQ–low PQ contrast designated secondary. Authors report site-stratified Cox SAP, unplanned independent interim analysis and adjusted 97.55% intervals; PCR sensitivity post hoc. Dated SAP not yet inspected.",
+          "rationale": "Cox estimate and PCR sensitivity disclosed; interim adjustment alone does not establish selective analysis; compare dated plans.",
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        }
+      ],
+      "domain_proposals": [
+        {
+          "domain": "D1",
+          "ai_judgement": "Low",
+          "rationale": "Reported random allocation and opaque envelopes; check safeguards.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D2",
+          "ai_judgement": "Some concerns",
+          "rationale": "Open-label context deviations not fully characterized; adherence intended in strategy.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D3",
+          "ai_judgement": "Some concerns",
+          "rationale": "Early and late missingness; informativeness not established; could become high after review.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D4",
+          "ai_judgement": "Some concerns",
+          "rationale": "Differential detection uncertain despite objective microscopy.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D5",
+          "ai_judgement": "Some concerns",
+          "rationale": "Dated plan and exact secondary analysis not independently verified.",
+          "human_judgement": null
+        }
+      ],
+      "overall_proposal": "High risk is possible given cumulative concerns; overall judgement withheld pending formal algorithm and human review",
+      "human_overall": null,
+      "release_allowed": false
+    },
+    {
+      "trial": "D2",
+      "result_id": "D2-km-efficacy",
+      "estimand": "Six-month arm-specific trial-defined relapse-free efficacy (ITT, reported KM); not pure recurrence risk",
+      "contrast": "TQ 300 mg vs 14-day low-dose PQ",
+      "effect_of_interest": "assignment",
+      "source": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+        "registry": "NCT01376167"
+      },
+      "questions": [
+        {
+          "id": "D2-km-efficacy-1.1",
+          "question_id": "1.1",
+          "question": "Random sequence generation",
+          "ai_answer": "Y",
+          "source_key": "csr",
+          "source_url": "https://s3.amazonaws.com/ctr-gsk-7381/112582/c7108c92-504e-4833-8bdc-8332c1afbba6/999881fe-c29f-4d77-992b-e89770dad389/gsk-112582-clinical-study-report-redact-v1.pdf#page=36",
+          "locator": "Part 1 CSR 2013N160035_00, §4.5.2, indexed PDF page 36, printed page 35",
+          "evidence": "Sponsor reports computer allocation using Randall, site/parasitaemia stratification and central interactive voice assignment; assigned numbers cannot be reused. Matched tablet/capsule counts across arms. Indexed text only, no original file.",
+          "rationale": "Computer-generated allocation documented in trial source or protocol; execution details for GATHER remain incomplete.",
+          "related_extraction_ids": [
+            "D2-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-1.2",
+          "question_id": "1.2",
+          "question": "Concealment until assignment",
+          "ai_answer": "PY",
+          "source_key": "csr",
+          "source_url": "https://s3.amazonaws.com/ctr-gsk-7381/112582/c7108c92-504e-4833-8bdc-8332c1afbba6/999881fe-c29f-4d77-992b-e89770dad389/gsk-112582-clinical-study-report-redact-v1.pdf#page=36",
+          "locator": "Part 1 CSR 2013N160035_00, §4.5.2, indexed PDF page 36, printed page 35",
+          "evidence": "Sponsor reports computer allocation using Randall, site/parasitaemia stratification and central interactive voice assignment; assigned numbers cannot be reused. Matched tablet/capsule counts across arms. Indexed text only, no original file.",
+          "rationale": "Central interactive voice assignment in Part 1 CSR supports concealment, pending full document and baseline assessment.",
+          "related_extraction_ids": [
+            "D2-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-1.3",
+          "question_id": "1.3",
+          "question": "Baseline imbalance suggesting randomization defect",
+          "ai_answer": "NI",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Baseline group-level table not inspected in this iteration; no inference from similar arm sizes.",
+          "related_extraction_ids": [
+            "D2-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-2.1",
+          "question_id": "2.1",
+          "question": "Participants aware of assignment",
+          "ai_answer": "PN",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Matching treatment schedules and double blinding support masking; not proof that no participant guessed treatment.",
+          "related_extraction_ids": [
+            "D2-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-2.2",
+          "question_id": "2.2",
+          "question": "Intervention staff aware of assignment",
+          "ai_answer": "PN",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Matching treatment schedules and double blinding support masking; not proof that no participant guessed treatment.",
+          "related_extraction_ids": [
+            "D2-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-2.3",
+          "question_id": "2.3",
+          "question": "Trial-context departures from intended intervention",
+          "ai_answer": "NA",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Conditional on awareness; not triggered under provisional masking answers.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-2.4",
+          "question_id": "2.4",
+          "question": "Such departures could affect outcome",
+          "ai_answer": "NA",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Conditional branch not triggered.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-2.5",
+          "question_id": "2.5",
+          "question": "Departures balanced across groups",
+          "ai_answer": "NA",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Conditional branch not triggered.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-2.6",
+          "question_id": "2.6",
+          "question": "Analysis appropriate for effect of assignment",
+          "ai_answer": "PY",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Reported ITT arm estimates support assignment; confirm randomized versus treated/microbiological denominators and exclusions.",
+          "related_extraction_ids": [
+            "D2-km",
+            "FDA-D2-tq-kmFree",
+            "FDA-D2-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-2.7",
+          "question_id": "2.7",
+          "question": "Potential substantial effect of not analyzing as assigned",
+          "ai_answer": "NA",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Not triggered by provisional probably-yes to 2.6; reconsider if exclusions identified.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-3.1",
+          "question_id": "3.1",
+          "question": "Outcome available for all or nearly all",
+          "ai_answer": "PN",
+          "source_key": "fda",
+          "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+          "locator": "Tables 23, 30, 40–41; previously extracted v0.3 ledger",
+          "evidence": "Regulatory numeric transcriptions retained from prior iteration, not newly rechecked from source bytes. Censored categories distinguish no visit confirmation, other antimalarials and, in D3, initial clearance failure. 3/57 TQ and 4/50 PQ censored; 6 and 12 observed recurrences respectively. Censoring can affect a small trial.",
+          "rationale": "Nonzero censoring, possible missing endpoint; conservatively not nearly all until consequence assessed.",
+          "related_extraction_ids": [
+            "FDA-D2-tq-censored",
+            "FDA-D2-tq-otherAntimalarial",
+            "FDA-D2-tq-noAssessment",
+            "FDA-D2-pq-censored",
+            "FDA-D2-pq-otherAntimalarial",
+            "FDA-D2-pq-noAssessment"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-3.2",
+          "question_id": "3.2",
+          "question": "Evidence estimate robust to missingness",
+          "ai_answer": "NI",
+          "source_key": "fda",
+          "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+          "locator": "Tables 23, 30, 40–41; previously extracted v0.3 ledger",
+          "evidence": "Regulatory numeric transcriptions retained from prior iteration, not newly rechecked from source bytes. Censored categories distinguish no visit confirmation, other antimalarials and, in D3, initial clearance failure. 3/57 TQ and 4/50 PQ censored; 6 and 12 observed recurrences respectively. Censoring can affect a small trial.",
+          "rationale": "Observed censoring is non-negligible given the small event count; cannot assume independent censoring.",
+          "related_extraction_ids": [
+            "FDA-D2-tq-censored",
+            "FDA-D2-tq-otherAntimalarial",
+            "FDA-D2-tq-noAssessment",
+            "FDA-D2-pq-censored",
+            "FDA-D2-pq-otherAntimalarial",
+            "FDA-D2-pq-noAssessment"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-3.3",
+          "question_id": "3.3",
+          "question": "Missingness could depend on actual outcome",
+          "ai_answer": "PY",
+          "source_key": "fda",
+          "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+          "locator": "Tables 23, 30, 40–41; previously extracted v0.3 ledger",
+          "evidence": "Regulatory numeric transcriptions retained from prior iteration, not newly rechecked from source bytes. Censored categories distinguish no visit confirmation, other antimalarials and, in D3, initial clearance failure. 3/57 TQ and 4/50 PQ censored; 6 and 12 observed recurrences respectively. Censoring can affect a small trial.",
+          "rationale": "Unobserved recurrence and treatment-seeking may relate to censoring; reasons require case-level verification.",
+          "related_extraction_ids": [
+            "FDA-D2-tq-censored",
+            "FDA-D2-tq-otherAntimalarial",
+            "FDA-D2-tq-noAssessment",
+            "FDA-D2-pq-censored",
+            "FDA-D2-pq-otherAntimalarial",
+            "FDA-D2-pq-noAssessment"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-3.4",
+          "question_id": "3.4",
+          "question": "Missingness likely depends on actual outcome",
+          "ai_answer": "NI",
+          "source_key": "fda",
+          "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+          "locator": "Tables 23, 30, 40–41; previously extracted v0.3 ledger",
+          "evidence": "Regulatory numeric transcriptions retained from prior iteration, not newly rechecked from source bytes. Censored categories distinguish no visit confirmation, other antimalarials and, in D3, initial clearance failure. 3/57 TQ and 4/50 PQ censored; 6 and 12 observed recurrences respectively. Censoring can affect a small trial.",
+          "rationale": "Likelihood of outcome-dependent missingness cannot be established from aggregate counts.",
+          "related_extraction_ids": [
+            "FDA-D2-tq-censored",
+            "FDA-D2-tq-otherAntimalarial",
+            "FDA-D2-tq-noAssessment",
+            "FDA-D2-pq-censored",
+            "FDA-D2-pq-otherAntimalarial",
+            "FDA-D2-pq-noAssessment"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-4.1",
+          "question_id": "4.1",
+          "question": "Inappropriate measurement method",
+          "ai_answer": "PN",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Microscopy or parasitaemia-based endpoint clinically meaningful; composite definition must remain explicit.",
+          "related_extraction_ids": [
+            "D2-km",
+            "FDA-D2-tq-kmFree",
+            "FDA-D2-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-4.2",
+          "question_id": "4.2",
+          "question": "Measurement could differ by group",
+          "ai_answer": "PN",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Common intended follow-up across arms; verify actual visit completion and laboratory workflow.",
+          "related_extraction_ids": [
+            "D2-km",
+            "FDA-D2-tq-kmFree",
+            "FDA-D2-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-4.3",
+          "question_id": "4.3",
+          "question": "Assessors aware of assignment",
+          "ai_answer": "NI",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Specific assessor masking not established by retrieved excerpt alone; patient/staff masking is not automatic proof.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-4.4",
+          "question_id": "4.4",
+          "question": "Knowledge could influence assessment",
+          "ai_answer": "NI",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Microscopy is relatively objective but ascertainment, interpretation and rescue decisions can be affected; insufficient detail.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-4.5",
+          "question_id": "4.5",
+          "question": "Knowledge likely influenced assessment",
+          "ai_answer": "NI",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Actual influence not demonstrated; inspect procedures and independent reads.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-5.1",
+          "question_id": "5.1",
+          "question": "Analysis plan finalized before unmasked outcome data, analysis followed plan",
+          "ai_answer": "NI",
+          "source_key": "dr",
+          "source_url": "https://clinicaltrials.gov/study/NCT01376167?a=37&tab=history",
+          "locator": "Version 37, submitted 27 Oct 2016; Study Description, Design and version history",
+          "evidence": "Two-part record, separate randomizations; version 23 (24 Nov 2014) changed design, arms and outcomes. Version 37 is after Part 1 and during Part 2; registry chronology alone does not establish a pre-unmasking SAP.",
+          "rationale": "Outcome listed, but exact dated clinical SAP, unmasking date and selected analysis not established.",
+          "related_extraction_ids": [
+            "D2-km",
+            "FDA-D2-tq-kmFree",
+            "FDA-D2-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-5.2",
+          "question_id": "5.2",
+          "question": "Selection based on results among eligible outcome measurements",
+          "ai_answer": "NI",
+          "source_key": "d2",
+          "source_url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+          "locator": "Abstract, Methods and Findings",
+          "evidence": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT.",
+          "rationale": "Reported six-month outcome matches broad trial objective; multiple definitions and time windows warrant checking.",
+          "related_extraction_ids": [
+            "D2-km",
+            "FDA-D2-tq-kmFree",
+            "FDA-D2-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D2-km-efficacy-5.3",
+          "question_id": "5.3",
+          "question": "Selection based on results among eligible analyses",
+          "ai_answer": "NI",
+          "source_key": "dr",
+          "source_url": "https://clinicaltrials.gov/study/NCT01376167?a=37&tab=history",
+          "locator": "Version 37, submitted 27 Oct 2016; Study Description, Design and version history",
+          "evidence": "Two-part record, separate randomizations; version 23 (24 Nov 2014) changed design, arms and outcomes. Version 37 is after Part 1 and during Part 2; registry chronology alone does not establish a pre-unmasking SAP.",
+          "rationale": "Multiple dose groups/analysis populations and methods exist; no evidence that choice was based on results, but dated plan comparison missing.",
+          "related_extraction_ids": [
+            "D2-km",
+            "FDA-D2-tq-kmFree",
+            "FDA-D2-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        }
+      ],
+      "domain_proposals": [
+        {
+          "domain": "D1",
+          "ai_judgement": "Unresolved",
+          "rationale": "Central interactive voice assignment in Part 1 CSR supports concealment, pending full document and baseline assessment.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D2",
+          "ai_judgement": "Unresolved",
+          "rationale": "Confirm adherence, assignment populations and deviations.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D3",
+          "ai_judgement": "Unresolved",
+          "rationale": "Observed censoring is non-negligible given the small event count; cannot assume independent censoring.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D4",
+          "ai_judgement": "Unresolved",
+          "rationale": "Verify assessor masking and common measurement.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D5",
+          "ai_judgement": "Unresolved",
+          "rationale": "Compare dated clinical SAP and observed analysis; no result-driven selection alleged.",
+          "human_judgement": null
+        }
+      ],
+      "overall_proposal": "Withheld pending official algorithm, complete evidence and independent human review",
+      "human_overall": null,
+      "release_allowed": false
+    },
+    {
+      "trial": "D3",
+      "result_id": "D3-km-efficacy",
+      "estimand": "Six-month ITT KM freedom from recurrence, includes initial clearance",
+      "contrast": "TQ 300 mg vs 14-day low-dose PQ",
+      "effect_of_interest": "assignment",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+        "registry": "NCT01376167"
+      },
+      "questions": [
+        {
+          "id": "D3-km-efficacy-1.1",
+          "question_id": "1.1",
+          "question": "Random sequence generation",
+          "ai_answer": "Y",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Computer-generated allocation documented in trial source or protocol; execution details for GATHER remain incomplete.",
+          "related_extraction_ids": [
+            "D3-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-1.2",
+          "question_id": "1.2",
+          "question": "Concealment until assignment",
+          "ai_answer": "NI",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Computer allocation reported; Part 1 CSR cannot establish Part 2 concealment; baseline table still needs review.",
+          "related_extraction_ids": [
+            "D3-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-1.3",
+          "question_id": "1.3",
+          "question": "Baseline imbalance suggesting randomization defect",
+          "ai_answer": "NI",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Baseline group-level table not inspected in this iteration; no inference from similar arm sizes.",
+          "related_extraction_ids": [
+            "D3-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-2.1",
+          "question_id": "2.1",
+          "question": "Participants aware of assignment",
+          "ai_answer": "PN",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Matched placebos and patient/staff masking reported; part-supervised dosing intended.",
+          "related_extraction_ids": [
+            "D3-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-2.2",
+          "question_id": "2.2",
+          "question": "Intervention staff aware of assignment",
+          "ai_answer": "PN",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Matched placebos and patient/staff masking reported; part-supervised dosing intended.",
+          "related_extraction_ids": [
+            "D3-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-2.3",
+          "question_id": "2.3",
+          "question": "Trial-context departures from intended intervention",
+          "ai_answer": "NA",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Conditional on awareness; not triggered under provisional masking answers.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-2.4",
+          "question_id": "2.4",
+          "question": "Such departures could affect outcome",
+          "ai_answer": "NA",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Conditional branch not triggered.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-2.5",
+          "question_id": "2.5",
+          "question": "Departures balanced across groups",
+          "ai_answer": "NA",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Conditional branch not triggered.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-2.6",
+          "question_id": "2.6",
+          "question": "Analysis appropriate for effect of assignment",
+          "ai_answer": "PY",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Reported ITT arm estimates support assignment; confirm randomized versus treated/microbiological denominators and exclusions.",
+          "related_extraction_ids": [
+            "D3-km",
+            "FDA-D3-tq-kmFree",
+            "FDA-D3-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-2.7",
+          "question_id": "2.7",
+          "question": "Potential substantial effect of not analyzing as assigned",
+          "ai_answer": "NA",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Not triggered by provisional probably-yes to 2.6; reconsider if exclusions identified.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-3.1",
+          "question_id": "3.1",
+          "question": "Outcome available for all or nearly all",
+          "ai_answer": "PN",
+          "source_key": "fda",
+          "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+          "locator": "Tables 23, 30, 40–41; previously extracted v0.3 ledger",
+          "evidence": "Regulatory numeric transcriptions retained from prior iteration, not newly rechecked from source bytes. Censored categories distinguish no visit confirmation, other antimalarials and, in D3, initial clearance failure. 20/260 TQ and 10/129 PQ censored, including initial clearance failures 2 vs 0; equal-ish proportions do not prove noninformative censoring.",
+          "rationale": "Nonzero censoring, possible missing endpoint; conservatively not nearly all until consequence assessed.",
+          "related_extraction_ids": [
+            "FDA-D3-tq-censored",
+            "FDA-D3-tq-otherAntimalarial",
+            "FDA-D3-tq-noAssessment",
+            "FDA-D3-tq-noInitialClearance",
+            "FDA-D3-pq-censored",
+            "FDA-D3-pq-otherAntimalarial",
+            "FDA-D3-pq-noAssessment",
+            "FDA-D3-pq-noInitialClearance"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-3.2",
+          "question_id": "3.2",
+          "question": "Evidence estimate robust to missingness",
+          "ai_answer": "NI",
+          "source_key": "fda",
+          "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+          "locator": "Tables 23, 30, 40–41; previously extracted v0.3 ledger",
+          "evidence": "Regulatory numeric transcriptions retained from prior iteration, not newly rechecked from source bytes. Censored categories distinguish no visit confirmation, other antimalarials and, in D3, initial clearance failure. 20/260 TQ and 10/129 PQ censored, including initial clearance failures 2 vs 0; equal-ish proportions do not prove noninformative censoring.",
+          "rationale": "Missing-outcome-as-failure sensitivity is not proof of robustness to differential informative censoring; initial clearance needs separate handling.",
+          "related_extraction_ids": [
+            "FDA-D3-tq-censored",
+            "FDA-D3-tq-otherAntimalarial",
+            "FDA-D3-tq-noAssessment",
+            "FDA-D3-tq-noInitialClearance",
+            "FDA-D3-pq-censored",
+            "FDA-D3-pq-otherAntimalarial",
+            "FDA-D3-pq-noAssessment",
+            "FDA-D3-pq-noInitialClearance"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-3.3",
+          "question_id": "3.3",
+          "question": "Missingness could depend on actual outcome",
+          "ai_answer": "PY",
+          "source_key": "fda",
+          "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+          "locator": "Tables 23, 30, 40–41; previously extracted v0.3 ledger",
+          "evidence": "Regulatory numeric transcriptions retained from prior iteration, not newly rechecked from source bytes. Censored categories distinguish no visit confirmation, other antimalarials and, in D3, initial clearance failure. 20/260 TQ and 10/129 PQ censored, including initial clearance failures 2 vs 0; equal-ish proportions do not prove noninformative censoring.",
+          "rationale": "Unobserved recurrence and treatment-seeking may relate to censoring; reasons require case-level verification.",
+          "related_extraction_ids": [
+            "FDA-D3-tq-censored",
+            "FDA-D3-tq-otherAntimalarial",
+            "FDA-D3-tq-noAssessment",
+            "FDA-D3-tq-noInitialClearance",
+            "FDA-D3-pq-censored",
+            "FDA-D3-pq-otherAntimalarial",
+            "FDA-D3-pq-noAssessment",
+            "FDA-D3-pq-noInitialClearance"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-3.4",
+          "question_id": "3.4",
+          "question": "Missingness likely depends on actual outcome",
+          "ai_answer": "NI",
+          "source_key": "fda",
+          "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+          "locator": "Tables 23, 30, 40–41; previously extracted v0.3 ledger",
+          "evidence": "Regulatory numeric transcriptions retained from prior iteration, not newly rechecked from source bytes. Censored categories distinguish no visit confirmation, other antimalarials and, in D3, initial clearance failure. 20/260 TQ and 10/129 PQ censored, including initial clearance failures 2 vs 0; equal-ish proportions do not prove noninformative censoring.",
+          "rationale": "Likelihood of outcome-dependent missingness cannot be established from aggregate counts.",
+          "related_extraction_ids": [
+            "FDA-D3-tq-censored",
+            "FDA-D3-tq-otherAntimalarial",
+            "FDA-D3-tq-noAssessment",
+            "FDA-D3-tq-noInitialClearance",
+            "FDA-D3-pq-censored",
+            "FDA-D3-pq-otherAntimalarial",
+            "FDA-D3-pq-noAssessment",
+            "FDA-D3-pq-noInitialClearance"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-4.1",
+          "question_id": "4.1",
+          "question": "Inappropriate measurement method",
+          "ai_answer": "PN",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Microscopy or parasitaemia-based endpoint clinically meaningful; composite definition must remain explicit.",
+          "related_extraction_ids": [
+            "D3-km",
+            "FDA-D3-tq-kmFree",
+            "FDA-D3-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-4.2",
+          "question_id": "4.2",
+          "question": "Measurement could differ by group",
+          "ai_answer": "PN",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Common intended follow-up across arms; verify actual visit completion and laboratory workflow.",
+          "related_extraction_ids": [
+            "D3-km",
+            "FDA-D3-tq-kmFree",
+            "FDA-D3-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-4.3",
+          "question_id": "4.3",
+          "question": "Assessors aware of assignment",
+          "ai_answer": "PN",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Specific assessor masking not established by retrieved excerpt alone; patient/staff masking is not automatic proof.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-4.4",
+          "question_id": "4.4",
+          "question": "Knowledge could influence assessment",
+          "ai_answer": "NA",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Not triggered by provisional assessor masking answer.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-4.5",
+          "question_id": "4.5",
+          "question": "Knowledge likely influenced assessment",
+          "ai_answer": "NA",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Not triggered.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-5.1",
+          "question_id": "5.1",
+          "question": "Analysis plan finalized before unmasked outcome data, analysis followed plan",
+          "ai_answer": "NI",
+          "source_key": "dr",
+          "source_url": "https://clinicaltrials.gov/study/NCT01376167?a=37&tab=history",
+          "locator": "Version 37, submitted 27 Oct 2016; Study Description, Design and version history",
+          "evidence": "Two-part record, separate randomizations; version 23 (24 Nov 2014) changed design, arms and outcomes. Version 37 is after Part 1 and during Part 2; registry chronology alone does not establish a pre-unmasking SAP.",
+          "rationale": "Outcome listed, but exact dated clinical SAP, unmasking date and selected analysis not established.",
+          "related_extraction_ids": [
+            "D3-km",
+            "FDA-D3-tq-kmFree",
+            "FDA-D3-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-5.2",
+          "question_id": "5.2",
+          "question": "Selection based on results among eligible outcome measurements",
+          "ai_answer": "NI",
+          "source_key": "d3",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+          "locator": "Randomization and Trial Regimen; Procedures; abstract",
+          "evidence": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates.",
+          "rationale": "Reported six-month outcome matches broad trial objective; multiple definitions and time windows warrant checking.",
+          "related_extraction_ids": [
+            "D3-km",
+            "FDA-D3-tq-kmFree",
+            "FDA-D3-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "D3-km-efficacy-5.3",
+          "question_id": "5.3",
+          "question": "Selection based on results among eligible analyses",
+          "ai_answer": "NI",
+          "source_key": "dr",
+          "source_url": "https://clinicaltrials.gov/study/NCT01376167?a=37&tab=history",
+          "locator": "Version 37, submitted 27 Oct 2016; Study Description, Design and version history",
+          "evidence": "Two-part record, separate randomizations; version 23 (24 Nov 2014) changed design, arms and outcomes. Version 37 is after Part 1 and during Part 2; registry chronology alone does not establish a pre-unmasking SAP.",
+          "rationale": "Multiple dose groups/analysis populations and methods exist; no evidence that choice was based on results, but dated plan comparison missing.",
+          "related_extraction_ids": [
+            "D3-km",
+            "FDA-D3-tq-kmFree",
+            "FDA-D3-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        }
+      ],
+      "domain_proposals": [
+        {
+          "domain": "D1",
+          "ai_judgement": "Unresolved",
+          "rationale": "Computer allocation reported; Part 1 CSR cannot establish Part 2 concealment; baseline table still needs review.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D2",
+          "ai_judgement": "Unresolved",
+          "rationale": "Confirm adherence, assignment populations and deviations.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D3",
+          "ai_judgement": "Unresolved",
+          "rationale": "Missing-outcome-as-failure sensitivity is not proof of robustness to differential informative censoring; initial clearance needs separate handling.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D4",
+          "ai_judgement": "Unresolved",
+          "rationale": "Verify assessor masking and common measurement.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D5",
+          "ai_judgement": "Unresolved",
+          "rationale": "Compare dated clinical SAP and observed analysis; no result-driven selection alleged.",
+          "human_judgement": null
+        }
+      ],
+      "overall_proposal": "Withheld pending official algorithm, complete evidence and independent human review",
+      "human_overall": null,
+      "release_allowed": false
+    },
+    {
+      "trial": "GAT",
+      "result_id": "GAT-km-efficacy",
+      "estimand": "Six-month ITT KM freedom from recurrence, secondary efficacy result",
+      "contrast": "TQ 300 mg vs 14-day low-dose PQ",
+      "effect_of_interest": "assignment",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+        "registry": "NCT02216123"
+      },
+      "questions": [
+        {
+          "id": "GAT-km-efficacy-1.1",
+          "question_id": "1.1",
+          "question": "Random sequence generation",
+          "ai_answer": "PY",
+          "source_key": "gp",
+          "source_url": "https://s3.amazonaws.com/ctr-gsk-7381/116564/8b7980f7-254f-4f4f-9331-103fd869d6d6/80aa3cfc-4425-40c7-a2ca-932ea8793155/gsk-116564-protocol-redact-v2.pdf#page=38",
+          "locator": "TAF116564 protocol 2012N152563_06, §5.2, indexed page 38",
+          "evidence": "Planned random allocation generated by study statistician using RANDALL before study start; matched placebo regimen. Indexed excerpt does not establish actual concealment or dated SAP finalization.",
+          "rationale": "Computer-generated allocation documented in trial source or protocol; execution details for GATHER remain incomplete.",
+          "related_extraction_ids": [
+            "GAT-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-1.2",
+          "question_id": "1.2",
+          "question": "Concealment until assignment",
+          "ai_answer": "NI",
+          "source_key": "gp",
+          "source_url": "https://s3.amazonaws.com/ctr-gsk-7381/116564/8b7980f7-254f-4f4f-9331-103fd869d6d6/80aa3cfc-4425-40c7-a2ca-932ea8793155/gsk-116564-protocol-redact-v2.pdf#page=38",
+          "locator": "TAF116564 protocol 2012N152563_06, §5.2, indexed page 38",
+          "evidence": "Planned random allocation generated by study statistician using RANDALL before study start; matched placebo regimen. Indexed excerpt does not establish actual concealment or dated SAP finalization.",
+          "rationale": "Planned computer allocation supported by sponsor protocol; actual allocation concealment and baseline table not established.",
+          "related_extraction_ids": [
+            "GAT-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-1.3",
+          "question_id": "1.3",
+          "question": "Baseline imbalance suggesting randomization defect",
+          "ai_answer": "NI",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Baseline group-level table not inspected in this iteration; no inference from similar arm sizes.",
+          "related_extraction_ids": [
+            "GAT-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-2.1",
+          "question_id": "2.1",
+          "question": "Participants aware of assignment",
+          "ai_answer": "PN",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Double-dummy and supervised regimen support masking; full methods and adherence records needed.",
+          "related_extraction_ids": [
+            "GAT-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-2.2",
+          "question_id": "2.2",
+          "question": "Intervention staff aware of assignment",
+          "ai_answer": "PN",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Double-dummy and supervised regimen support masking; full methods and adherence records needed.",
+          "related_extraction_ids": [
+            "GAT-design"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-2.3",
+          "question_id": "2.3",
+          "question": "Trial-context departures from intended intervention",
+          "ai_answer": "NA",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Conditional on awareness; not triggered under provisional masking answers.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-2.4",
+          "question_id": "2.4",
+          "question": "Such departures could affect outcome",
+          "ai_answer": "NA",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Conditional branch not triggered.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-2.5",
+          "question_id": "2.5",
+          "question": "Departures balanced across groups",
+          "ai_answer": "NA",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Conditional branch not triggered.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-2.6",
+          "question_id": "2.6",
+          "question": "Analysis appropriate for effect of assignment",
+          "ai_answer": "PY",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Reported ITT arm estimates support assignment; confirm randomized versus treated/microbiological denominators and exclusions.",
+          "related_extraction_ids": [
+            "GAT-km",
+            "FDA-GAT-tq-kmFree",
+            "FDA-GAT-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-2.7",
+          "question_id": "2.7",
+          "question": "Potential substantial effect of not analyzing as assigned",
+          "ai_answer": "NA",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Not triggered by provisional probably-yes to 2.6; reconsider if exclusions identified.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-3.1",
+          "question_id": "3.1",
+          "question": "Outcome available for all or nearly all",
+          "ai_answer": "PN",
+          "source_key": "fda",
+          "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+          "locator": "Tables 23, 30, 40–41; previously extracted v0.3 ledger",
+          "evidence": "Regulatory numeric transcriptions retained from prior iteration, not newly rechecked from source bytes. Censored categories distinguish no visit confirmation, other antimalarials and, in D3, initial clearance failure. 12/166 TQ and 5/85 PQ censored, 42 and 20 observed recurrence events. Categorical missing-as-failure analysis also reported.",
+          "rationale": "Nonzero censoring, possible missing endpoint; conservatively not nearly all until consequence assessed.",
+          "related_extraction_ids": [
+            "FDA-GAT-tq-censored",
+            "FDA-GAT-tq-otherAntimalarial",
+            "FDA-GAT-tq-noAssessment",
+            "FDA-GAT-pq-censored",
+            "FDA-GAT-pq-otherAntimalarial",
+            "FDA-GAT-pq-noAssessment"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-3.2",
+          "question_id": "3.2",
+          "question": "Evidence estimate robust to missingness",
+          "ai_answer": "NI",
+          "source_key": "fda",
+          "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+          "locator": "Tables 23, 30, 40–41; previously extracted v0.3 ledger",
+          "evidence": "Regulatory numeric transcriptions retained from prior iteration, not newly rechecked from source bytes. Censored categories distinguish no visit confirmation, other antimalarials and, in D3, initial clearance failure. 12/166 TQ and 5/85 PQ censored, 42 and 20 observed recurrence events. Categorical missing-as-failure analysis also reported.",
+          "rationale": "Sensitivity assigning all censored outcomes as failures does not bound differential censoring; compare reasons and timing.",
+          "related_extraction_ids": [
+            "FDA-GAT-tq-censored",
+            "FDA-GAT-tq-otherAntimalarial",
+            "FDA-GAT-tq-noAssessment",
+            "FDA-GAT-pq-censored",
+            "FDA-GAT-pq-otherAntimalarial",
+            "FDA-GAT-pq-noAssessment"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-3.3",
+          "question_id": "3.3",
+          "question": "Missingness could depend on actual outcome",
+          "ai_answer": "PY",
+          "source_key": "fda",
+          "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+          "locator": "Tables 23, 30, 40–41; previously extracted v0.3 ledger",
+          "evidence": "Regulatory numeric transcriptions retained from prior iteration, not newly rechecked from source bytes. Censored categories distinguish no visit confirmation, other antimalarials and, in D3, initial clearance failure. 12/166 TQ and 5/85 PQ censored, 42 and 20 observed recurrence events. Categorical missing-as-failure analysis also reported.",
+          "rationale": "Unobserved recurrence and treatment-seeking may relate to censoring; reasons require case-level verification.",
+          "related_extraction_ids": [
+            "FDA-GAT-tq-censored",
+            "FDA-GAT-tq-otherAntimalarial",
+            "FDA-GAT-tq-noAssessment",
+            "FDA-GAT-pq-censored",
+            "FDA-GAT-pq-otherAntimalarial",
+            "FDA-GAT-pq-noAssessment"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-3.4",
+          "question_id": "3.4",
+          "question": "Missingness likely depends on actual outcome",
+          "ai_answer": "NI",
+          "source_key": "fda",
+          "source_url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+          "locator": "Tables 23, 30, 40–41; previously extracted v0.3 ledger",
+          "evidence": "Regulatory numeric transcriptions retained from prior iteration, not newly rechecked from source bytes. Censored categories distinguish no visit confirmation, other antimalarials and, in D3, initial clearance failure. 12/166 TQ and 5/85 PQ censored, 42 and 20 observed recurrence events. Categorical missing-as-failure analysis also reported.",
+          "rationale": "Likelihood of outcome-dependent missingness cannot be established from aggregate counts.",
+          "related_extraction_ids": [
+            "FDA-GAT-tq-censored",
+            "FDA-GAT-tq-otherAntimalarial",
+            "FDA-GAT-tq-noAssessment",
+            "FDA-GAT-pq-censored",
+            "FDA-GAT-pq-otherAntimalarial",
+            "FDA-GAT-pq-noAssessment"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-4.1",
+          "question_id": "4.1",
+          "question": "Inappropriate measurement method",
+          "ai_answer": "PN",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Microscopy or parasitaemia-based endpoint clinically meaningful; composite definition must remain explicit.",
+          "related_extraction_ids": [
+            "GAT-km",
+            "FDA-GAT-tq-kmFree",
+            "FDA-GAT-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-4.2",
+          "question_id": "4.2",
+          "question": "Measurement could differ by group",
+          "ai_answer": "PN",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Common intended follow-up across arms; verify actual visit completion and laboratory workflow.",
+          "related_extraction_ids": [
+            "GAT-km",
+            "FDA-GAT-tq-kmFree",
+            "FDA-GAT-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-4.3",
+          "question_id": "4.3",
+          "question": "Assessors aware of assignment",
+          "ai_answer": "NI",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Specific assessor masking not established by retrieved excerpt alone; patient/staff masking is not automatic proof.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-4.4",
+          "question_id": "4.4",
+          "question": "Knowledge could influence assessment",
+          "ai_answer": "NI",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Microscopy is relatively objective but ascertainment, interpretation and rescue decisions can be affected; insufficient detail.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-4.5",
+          "question_id": "4.5",
+          "question": "Knowledge likely influenced assessment",
+          "ai_answer": "NI",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Actual influence not demonstrated; inspect procedures and independent reads.",
+          "related_extraction_ids": [],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-5.1",
+          "question_id": "5.1",
+          "question": "Analysis plan finalized before unmasked outcome data, analysis followed plan",
+          "ai_answer": "NI",
+          "source_key": "gr",
+          "source_url": "https://www.gsk-studyregister.com/trials/116564",
+          "locator": "Trial overview; Primary and Secondary outcomes; study date",
+          "evidence": "Sponsor lists 180-day follow-up, six-month efficacy secondary, time to relapse secondary, clinically relevant haemolysis primary; 251 enrollment. Updated July 2024, not a historical prespecification record.",
+          "rationale": "Outcome listed, but exact dated clinical SAP, unmasking date and selected analysis not established.",
+          "related_extraction_ids": [
+            "GAT-km",
+            "FDA-GAT-tq-kmFree",
+            "FDA-GAT-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-5.2",
+          "question_id": "5.2",
+          "question": "Selection based on results among eligible outcome measurements",
+          "ai_answer": "NI",
+          "source_key": "gat",
+          "source_url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+          "locator": "Methods; Efficacy; Hematologic Safety",
+          "evidence": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial.",
+          "rationale": "Reported six-month outcome matches broad trial objective; multiple definitions and time windows warrant checking.",
+          "related_extraction_ids": [
+            "GAT-km",
+            "FDA-GAT-tq-kmFree",
+            "FDA-GAT-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        },
+        {
+          "id": "GAT-km-efficacy-5.3",
+          "question_id": "5.3",
+          "question": "Selection based on results among eligible analyses",
+          "ai_answer": "NI",
+          "source_key": "gr",
+          "source_url": "https://www.gsk-studyregister.com/trials/116564",
+          "locator": "Trial overview; Primary and Secondary outcomes; study date",
+          "evidence": "Sponsor lists 180-day follow-up, six-month efficacy secondary, time to relapse secondary, clinically relevant haemolysis primary; 251 enrollment. Updated July 2024, not a historical prespecification record.",
+          "rationale": "Multiple dose groups/analysis populations and methods exist; no evidence that choice was based on results, but dated plan comparison missing.",
+          "related_extraction_ids": [
+            "GAT-km",
+            "FDA-GAT-tq-kmFree",
+            "FDA-GAT-pq-kmFree"
+          ],
+          "source_document_sha256": null,
+          "human_answer": null,
+          "status": "AI provisional; HOLD"
+        }
+      ],
+      "domain_proposals": [
+        {
+          "domain": "D1",
+          "ai_judgement": "Unresolved",
+          "rationale": "Planned computer allocation supported by sponsor protocol; actual allocation concealment and baseline table not established.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D2",
+          "ai_judgement": "Unresolved",
+          "rationale": "Confirm adherence, assignment populations and deviations.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D3",
+          "ai_judgement": "Unresolved",
+          "rationale": "Sensitivity assigning all censored outcomes as failures does not bound differential censoring; compare reasons and timing.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D4",
+          "ai_judgement": "Unresolved",
+          "rationale": "Verify assessor masking and common measurement.",
+          "human_judgement": null
+        },
+        {
+          "domain": "D5",
+          "ai_judgement": "Unresolved",
+          "rationale": "Compare dated clinical SAP and observed analysis; no result-driven selection alleged.",
+          "human_judgement": null
+        }
+      ],
+      "overall_proposal": "Withheld pending official algorithm, complete evidence and independent human review",
+      "human_overall": null,
+      "release_allowed": false
+    }
+  ],
+  "additional_pending": [
+    "All assessments are result-specific; only one result per cohort assessed so far. Separate safety, HR, count, PP and adjusted OR results remain pending.",
+    "Original clinical SAPs, dated amendments and actual source files not yet acquired. Prior EFF/INS proposals retained unchanged; their v0.1 extraction binding remains in parent record."
+  ],
+  "release_allowed": false,
+  "parent_proposal_blob": "17f6fd2c2b1fee994f805bd4da21407696a578c2",
+  "source_catalog": {
+    "d2": {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+      "locator": "Abstract, Methods and Findings",
+      "summary": "Dose-ranging masked RCT, computer-generated stratified allocation; six arms; 57 TQ 300 mg and 50 PQ 15 mg. Six-month efficacy combines initial clearance and freedom from subsequent microscopically detected infection; labelled ITT."
+    },
+    "csr": {
+      "url": "https://s3.amazonaws.com/ctr-gsk-7381/112582/c7108c92-504e-4833-8bdc-8332c1afbba6/999881fe-c29f-4d77-992b-e89770dad389/gsk-112582-clinical-study-report-redact-v1.pdf#page=36",
+      "locator": "Part 1 CSR 2013N160035_00, §4.5.2, indexed PDF page 36, printed page 35",
+      "summary": "Sponsor reports computer allocation using Randall, site/parasitaemia stratification and central interactive voice assignment; assigned numbers cannot be reused. Matched tablet/capsule counts across arms. Indexed text only, no original file."
+    },
+    "d3": {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+      "locator": "Randomization and Trial Regimen; Procedures; abstract",
+      "summary": "Computer schedule, allocation 2:1:1; matched placebos and masked patients/staff; PQ observed days 1–3, later doses not all directly observed. Scheduled visits and symptom-triggered visits; efficacy combines initial clearance and no recurrence. Reported ITT arm estimates."
+    },
+    "gat": {
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+      "locator": "Methods; Efficacy; Hematologic Safety",
+      "summary": "Double-dummy masked 2:1 comparison; supervised PQ; six-month efficacy secondary, ITT KM and PP and missing-as-failure analyses reported; safety primary. Combined patient-level PP analysis is not an independent trial."
+    },
+    "gp": {
+      "url": "https://s3.amazonaws.com/ctr-gsk-7381/116564/8b7980f7-254f-4f4f-9331-103fd869d6d6/80aa3cfc-4425-40c7-a2ca-932ea8793155/gsk-116564-protocol-redact-v2.pdf#page=38",
+      "locator": "TAF116564 protocol 2012N152563_06, §5.2, indexed page 38",
+      "summary": "Planned random allocation generated by study statistician using RANDALL before study start; matched placebo regimen. Indexed excerpt does not establish actual concealment or dated SAP finalization."
+    },
+    "gr": {
+      "url": "https://www.gsk-studyregister.com/trials/116564",
+      "locator": "Trial overview; Primary and Secondary outcomes; study date",
+      "summary": "Sponsor lists 180-day follow-up, six-month efficacy secondary, time to relapse secondary, clinically relevant haemolysis primary; 251 enrollment. Updated July 2024, not a historical prespecification record."
+    },
+    "dr": {
+      "url": "https://clinicaltrials.gov/study/NCT01376167?a=37&tab=history",
+      "locator": "Version 37, submitted 27 Oct 2016; Study Description, Design and version history",
+      "summary": "Two-part record, separate randomizations; version 23 (24 Nov 2014) changed design, arms and outcomes. Version 37 is after Part 1 and during Part 2; registry chronology alone does not establish a pre-unmasking SAP."
+    },
+    "fda": {
+      "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+      "locator": "Tables 23, 30, 40–41; previously extracted v0.3 ledger",
+      "summary": "Regulatory numeric transcriptions retained from prior iteration, not newly rechecked from source bytes. Censored categories distinguish no visit confirmation, other antimalarials and, in D3, initial clearance failure."
+    }
+  },
+  "structural_checks": [
+    {
+      "name": "five results",
+      "pass": true
+    },
+    {
+      "name": "110 unique questions",
+      "pass": true
+    },
+    {
+      "name": "prior results unchanged",
+      "pass": true
+    },
+    {
+      "name": "22 per new result",
+      "pass": true
+    },
+    {
+      "name": "all current links resolve",
+      "pass": true
+    },
+    {
+      "name": "all source locators present",
+      "pass": true
+    },
+    {
+      "name": "all new source hashes null",
+      "pass": true
+    },
+    {
+      "name": "all human answers null",
+      "pass": true
+    },
+    {
+      "name": "all release held",
+      "pass": true
+    },
+    {
+      "name": "all new domain judgements withheld",
+      "pass": true
+    },
+    {
+      "name": "no same-trial crossover of evidence links",
+      "pass": true
+    }
+  ]
+}

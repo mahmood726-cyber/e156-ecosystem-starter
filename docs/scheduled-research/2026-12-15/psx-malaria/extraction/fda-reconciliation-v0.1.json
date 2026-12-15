@@ -1,0 +1,244 @@
+{
+  "schema": "psx-malaria-fda-reconciliation-v0.1",
+  "date": "2026-12-15",
+  "protocol_commit": "fd2a75413090c1fc84503e6073864f13b6356fe5",
+  "prior_ledger_blob": "c245d4649cc51b54e9708c358ad48ce5fdf1c371",
+  "source": {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+    "identifier": "NDA 210795, Reference ID 4294788, 2018",
+    "representation": "Numerical transcription and paraphrase from indexed FDA review table text; original PDF bytes and screenshot retrieval failed.",
+    "source_document_sha256": null
+  },
+  "status": "AI provisional; HOLD; no independent human verification, no pooling",
+  "cohorts": [
+    {
+      "id": "D2",
+      "study": "TAF112582 Part 1",
+      "page": "77–78",
+      "table": "22–23",
+      "population": "ITT",
+      "tq": {
+        "n": 57,
+        "recurrence": 6,
+        "free": 48,
+        "censored": 3,
+        "noInitialClearance": 0,
+        "otherAntimalarial": 1,
+        "noAssessment": 2,
+        "kmFree": 89.2,
+        "ci": [
+          77,
+          95
+        ]
+      },
+      "pq": {
+        "n": 50,
+        "recurrence": 12,
+        "free": 34,
+        "censored": 4,
+        "noInitialClearance": 0,
+        "otherAntimalarial": 2,
+        "noAssessment": 2,
+        "kmFree": 77.3,
+        "ci": [
+          63,
+          87
+        ]
+      },
+      "prior": [
+        "D2-km"
+      ],
+      "notes": "No censoring for initial clearance failure reported in this trial. Kaplan–Meier estimates and categorical failure are different. Outpatient dosing appears in Table 21; supervision classification needs confirmation."
+    },
+    {
+      "id": "D3",
+      "study": "TAF112582 Part 2",
+      "page": "88",
+      "table": "30",
+      "population": "micro-ITT",
+      "tq": {
+        "n": 260,
+        "recurrence": 85,
+        "free": 155,
+        "censored": 20,
+        "noInitialClearance": 2,
+        "otherAntimalarial": 11,
+        "noAssessment": 7,
+        "kmFree": 62.4,
+        "ci": [
+          54.9,
+          69
+        ]
+      },
+      "pq": {
+        "n": 129,
+        "recurrence": 36,
+        "free": 83,
+        "censored": 10,
+        "noInitialClearance": 0,
+        "otherAntimalarial": 4,
+        "noAssessment": 6,
+        "kmFree": 69.6,
+        "ci": [
+          60.2,
+          77.1
+        ]
+      },
+      "prior": [
+        "D3-km",
+        "D3-counts",
+        "D3-missingfailure"
+      ],
+      "notes": "FDA explicitly partitions the earlier arithmetic residual. Initial clearance failure in two TQ participants is not observed recurrence."
+    },
+    {
+      "id": "GAT",
+      "study": "TAF116564",
+      "page": "99–100",
+      "table": "40–41",
+      "population": "micro-ITT",
+      "tq": {
+        "n": 166,
+        "recurrence": 42,
+        "free": 112,
+        "censored": 12,
+        "noInitialClearance": null,
+        "otherAntimalarial": 6,
+        "noAssessment": 6,
+        "kmFree": 72.7,
+        "ci": [
+          64.8,
+          79.2
+        ]
+      },
+      "pq": {
+        "n": 85,
+        "recurrence": 20,
+        "free": 60,
+        "censored": 5,
+        "noInitialClearance": null,
+        "otherAntimalarial": 2,
+        "noAssessment": 3,
+        "kmFree": 75.1,
+        "ci": [
+          64.2,
+          83.2
+        ]
+      },
+      "prior": [
+        "GAT-km",
+        "GAT-missingfailure"
+      ],
+      "notes": "No separate initial-clearance category in Table 40; do not infer zero from absence. Table 41 counts censoring as failure; counts are not observed recurrence. Direct comparison HR in Table 40, not the combined phase 3 PP OR.",
+      "directHR": {
+        "estimate": 0.984,
+        "ci": [
+          0.577,
+          1.678
+        ],
+        "ciLevel": 0.95,
+        "comparison": "TQ versus PQ; both with CQ",
+        "analysis": "Cox model, micro-ITT",
+        "status": "HOLD: model adjustment, PH and prespecification need checking"
+      }
+    }
+  ],
+  "additional": [
+    {
+      "id": "D2-supervision",
+      "locator": "Table 21, pages 76–77",
+      "evidence": "PQ-group outpatient dose categories 10 or fewer: 16/50; 11–13: 13/50; 14 or more: 21/50. Dose estimates based on returned tablets.",
+      "hold": "Do not label all registration-trial regimens supervised; verify intended versus observed adherence and exact dosing window."
+    },
+    {
+      "id": "D2-hb",
+      "locator": "Table 65, page 142",
+      "evidence": "First 29 days: >2.5 g/dL or ≥25% Hb decrease, 2/57 TQ 300 mg and 1/50 PQ.",
+      "hold": "Not the protocol's ≥3 g/dL or ≥30% endpoint; keep separate."
+    },
+    {
+      "id": "D3-hb",
+      "locator": "Table 66, page 143",
+      "evidence": "First 29 days: >3 g/dL or ≥30% Hb decrease, 14/260 TQ and 3/129 PQ.",
+      "hold": "Strict > differs from ≥; compare with GATHER's additional absolute Hb threshold and timing before pooling."
+    }
+  ],
+  "checks": [
+    {
+      "name": "D2 tq partition",
+      "passed": true
+    },
+    {
+      "name": "D2 tq censor partition",
+      "passed": true
+    },
+    {
+      "name": "D2 tq CI brackets KM",
+      "passed": true
+    },
+    {
+      "name": "D2 pq partition",
+      "passed": true
+    },
+    {
+      "name": "D2 pq censor partition",
+      "passed": true
+    },
+    {
+      "name": "D2 pq CI brackets KM",
+      "passed": true
+    },
+    {
+      "name": "D3 tq partition",
+      "passed": true
+    },
+    {
+      "name": "D3 tq censor partition",
+      "passed": true
+    },
+    {
+      "name": "D3 tq CI brackets KM",
+      "passed": true
+    },
+    {
+      "name": "D3 pq partition",
+      "passed": true
+    },
+    {
+      "name": "D3 pq censor partition",
+      "passed": true
+    },
+    {
+      "name": "D3 pq CI brackets KM",
+      "passed": true
+    },
+    {
+      "name": "GAT tq partition",
+      "passed": true
+    },
+    {
+      "name": "GAT tq censor partition",
+      "passed": true
+    },
+    {
+      "name": "GAT tq CI brackets KM",
+      "passed": true
+    },
+    {
+      "name": "GAT pq partition",
+      "passed": true
+    },
+    {
+      "name": "GAT pq censor partition",
+      "passed": true
+    },
+    {
+      "name": "GAT pq CI brackets KM",
+      "passed": true
+    },
+    {
+      "name": "GATHER direct HR CI brackets estimate",
+      "passed": true
+    }
+  ]
+}

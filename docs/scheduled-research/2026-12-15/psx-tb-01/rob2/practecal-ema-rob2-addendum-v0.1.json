@@ -1,0 +1,162 @@
+{
+  "schema": "psx-rob2-evidence-addendum-v0.1",
+  "priorBlob": "558d683cfd9cd3dfdb4f8ec060fef8822d92b4bb",
+  "resultId": "PRACTECAL|unfavorable|72w|assignment",
+  "protocolBlob": "e21d0a8d81cc59dfb3a24c1f84e514bdf5cb0a98",
+  "status": "AI evidence staging only",
+  "sources": {
+    "ema": "https://www.ema.europa.eu/en/documents/variation-report/dovprela-vr-0000258124-epar-assessment-report-variation_en.pdf",
+    "protocol": "https://link.springer.com/article/10.1186/s13063-022-06331-8",
+    "cochrane": "https://www.cochrane.org/learn/courses-and-resources/cochrane-methodology/risk-bias/about-risk-bias-2-rob-2"
+  },
+  "cards": [
+    {
+      "id": "PRACTECAL|unfavorable|72w|assignment|D1",
+      "domain": "D1",
+      "location": "EMA p20,33",
+      "evidence": "The report distinguishes planned combined stage analysis from continued stage-one enrollment after its analysis. Only 44/275 of the combined efficacy population were recruited during stage two.",
+      "question": "Check actual concealment and baseline balance by stage. Early stopping and stage selection alone do not establish compromised allocation.",
+      "sourceIds": [
+        "ema"
+      ],
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|unfavorable|72w|assignment|D2",
+      "domain": "D2",
+      "location": "EMA pp20,33–34; Cochrane FAQ 2.6–2.7",
+      "evidence": "Six standard-care participants who switched after recruitment ended were excluded under SAP v3. EMA considered the sensitivity results similar to the earlier mITT analysis.",
+      "question": "Assess assignment effect with eligible switchers retained. Retrieve the actual sensitivity estimates and classify deliberate exclusions here rather than as missing data. Assess materiality rather than assume it.",
+      "sourceIds": [
+        "ema",
+        "cochrane"
+      ],
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|unfavorable|72w|assignment|D3",
+      "domain": "D3",
+      "location": "EMA p33; Cochrane FAQ domain 3",
+      "evidence": "Post-discontinuation follow-up was unavailable for a hypothetical treatment-policy analysis; discontinuation itself counted as a composite event.",
+      "question": "For the reported composite, distinguish known unfavorable outcomes from genuinely unobserved outcomes. For biological outcomes after discontinuation, use separate missingness assessment; do not count six deliberate exclusions twice.",
+      "sourceIds": [
+        "ema",
+        "cochrane"
+      ],
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|unfavorable|72w|assignment|D4",
+      "domain": "D4",
+      "location": "EMA p34; published protocol laboratory section",
+      "evidence": "Stopping treatment contributes to the clinical strategy composite. Its interpretation differs from bacteriological cure; laboratory personnel were intended to be masked.",
+      "question": "Determine which decisions were susceptible to awareness and whether outcome ascertainment differed. Shorter planned treatment is part of the strategy, not automatically measurement bias.",
+      "sourceIds": [
+        "ema",
+        "protocol"
+      ],
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|unfavorable|72w|assignment|D5",
+      "domain": "D5",
+      "location": "EMA pp20,33–34; published protocol statistical methods and trial status",
+      "evidence": "EMA considered the primary endpoint sufficiently prespecified and SAP v1 mITT prespecified. SAP v2 added superiority after interim results; v3 switch exclusion followed final visit. Published protocol describes a stopping criterion, whereas EMA describes the efficacy interim as unplanned.",
+      "question": "Recover dated SAPs, DSMB charter, interim timing and analysis choice; distinguish stopping rule from scheduled analysis and noninferiority from post-hoc superiority. Do not declare outcome switching from 108-week sample-size reference.",
+      "sourceIds": [
+        "ema",
+        "protocol"
+      ],
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    }
+  ],
+  "context": {
+    "earlyStopping": "Protocol describes planned interim after 90 per arm in stage 2 and stopping criterion. EMA states efficacy interim was unplanned, and describes unresolved type-I error control. Do not equate charter criterion with scheduled efficacy look. This is design/inference context, not an automatic additional RoB2 domain.",
+    "biologicalTreatmentPolicy": "Not a reported result in this addendum; no effect or RoB judgment.",
+    "authorization": false
+  },
+  "validation": {
+    "environment": "V8 JS isolate",
+    "checks": [
+      {
+        "name": "valid addendum",
+        "pass": true
+      },
+      {
+        "name": "prior 30 cards preserved",
+        "pass": true
+      },
+      {
+        "name": "five target IDs",
+        "pass": true
+      },
+      {
+        "name": "no safety result mutation",
+        "pass": true
+      },
+      {
+        "name": "duplicate domain",
+        "pass": true
+      },
+      {
+        "name": "missing domain",
+        "pass": true
+      },
+      {
+        "name": "wrong result",
+        "pass": true
+      },
+      {
+        "name": "wrong card ID",
+        "pass": true
+      },
+      {
+        "name": "unknown source",
+        "pass": true
+      },
+      {
+        "name": "missing locator",
+        "pass": true
+      },
+      {
+        "name": "invented human judgement",
+        "pass": true
+      },
+      {
+        "name": "premature proposed judgement",
+        "pass": true
+      },
+      {
+        "name": "premature signalling",
+        "pass": true
+      },
+      {
+        "name": "premature adjudication",
+        "pass": true
+      },
+      {
+        "name": "authorization",
+        "pass": true
+      }
+    ],
+    "pass": 15,
+    "fail": 0,
+    "browser": false,
+    "upstreamSuite": false
+  }
+}

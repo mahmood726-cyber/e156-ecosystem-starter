@@ -1,0 +1,189 @@
+{
+  "schema": "psx-malaria-safety-review-v0.2",
+  "date": "2026-12-15",
+  "base_commit": "22d81c040143c722c5b872c2b3ffe8db359426a4",
+  "protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+  "parents": {
+    "crosswalk": "9bdca2da7087b605e1ca25cf07154707077b9cd2",
+    "discrepancies": "71f094e24be3caa33a32259a79afc04f82958da3",
+    "workspace_css": "cf3ebd9fa7e3030c2574bc49a44286f5bc00dfa8"
+  },
+  "release_allowed": false,
+  "status": "AI targeted domain proposals only, not full RoB 2 or authenticated review",
+  "pdf_access": {
+    "url": "https://media.malariaworld.org/Effectiveness_and_safety_of_7_day_high_dose_primaquine_and_single_dose_tafenoquine_versus_14_day_low_dose_primaquine_in_patients_with_Plasmodium_vivax_malaria_3ebe701a09.pdf",
+    "pages_visually_inspected": [
+      8,
+      9
+    ],
+    "pdf_bytes_archived": false,
+    "screenshot_embedded": false,
+    "source_document_sha256": null
+  },
+  "rows": [
+    {
+      "id": "EFF-CI-PDF",
+      "parent": "EFF-AErelated",
+      "title": "EFFORT: printed event-attribution interval",
+      "source": "https://media.malariaworld.org/Effectiveness_and_safety_of_7_day_high_dose_primaquine_and_single_dose_tafenoquine_versus_14_day_low_dose_primaquine_in_patients_with_Plasmodium_vivax_malaria_3ebe701a09.pdf#page=9",
+      "locator": "Typeset online-first PDF, printed p9, left column and Table 3; visually inspected 2026-12-15",
+      "observed": "TQ 16/72 recorded events; printed point 22%, 97.55% CI 13–15%; PQ 13/38. Prior Wilson diagnostic 13–35%.",
+      "proposal": "Typeset PDF confirms this is not merely an HTML rendering artifact. Preserve reported interval; possible typo, no correction authorized. Event-level fraction, not participant risk.",
+      "domains": {
+        "D4": "Open-label attribution and additional TQ visits may affect event capture and causality attribution.",
+        "D5": "Reporting inconsistency alone is not evidence of selective choice of result; dated analysis plan needed."
+      },
+      "representation": "Numerical transcription or concise paraphrase; no embedded crop",
+      "human_review": null,
+      "source_document_sha256": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "EFF-HB-PDF",
+      "parent": "EFF-Hb5",
+      "title": "EFFORT: Hb population discrepancy",
+      "source": "https://media.malariaworld.org/Effectiveness_and_safety_of_7_day_high_dose_primaquine_and_single_dose_tafenoquine_versus_14_day_low_dose_primaquine_in_patients_with_Plasmodium_vivax_malaria_3ebe701a09.pdf#page=8",
+      "locator": "Printed pp8–9 (PDF page indices 7–8); visually inspected both",
+      "observed": "771 paired baseline/day-3 measurements; G6PD strata 609/818 and 121/142; sum 730, difference 41.",
+      "proposal": "Preserve both reported populations. Need appendix p66 and arm-level measured denominators; do not infer that 41 were lost or excluded.",
+      "domains": {
+        "D3": "Missingness mechanism and arm-specific Hb completeness remain unknown.",
+        "D4": "Day 3 intended for all arms; do not infer differential measurement at that time from later extra visits."
+      },
+      "representation": "Numerical transcription or concise paraphrase; no embedded crop",
+      "human_review": null,
+      "source_document_sha256": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "EFF-GI-BOUNDS",
+      "parent": "EFF-GI3",
+      "title": "EFFORT: day-3 GI checklist missingness",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Table 3; Procedures",
+      "observed": "TQ 194/239, PQ 187/249; randomized N=320 per arm. Unobserved relative to randomized denominators: 81 and 71.",
+      "proposal": "Conditional extreme bounds assuming respondents belong to their randomized arms and every missing participant could have either outcome. Not a CI, imputation, or evidence of incident drug toxicity. Verify assignment/received agreement.",
+      "domains": {
+        "D3": "Propose N for near-complete data if assignment mapping confirmed; NI for dependence on true symptom status.",
+        "D4": "Open-label symptom reporting and symptoms since enrollment; differential perception possible, later visits do not establish day-3 differential ascertainment."
+      },
+      "representation": "Numerical transcription or concise paraphrase; no embedded crop",
+      "human_review": null,
+      "source_document_sha256": null,
+      "analysis_status": "HOLD",
+      "conditional_bounds": {
+        "assumption": "Respondents are unique members of corresponding randomized arms; all missing values unconstrained",
+        "TQ": [
+          0.60625,
+          0.859375
+        ],
+        "PQ": [
+          0.584375,
+          0.80625
+        ],
+        "rd_TQ_minus_PQ": [
+          -0.20000000000000007,
+          0.275
+        ],
+        "observed_respondent_RD": 0.060711465107291085,
+        "not_confidence_interval": true
+      }
+    },
+    {
+      "id": "EFF-AE-ASCERT",
+      "parent": "EFF-AE42",
+      "title": "EFFORT: recorded events through day 42",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Methods Procedures; Discussion limitations; Table 3",
+      "observed": "72 TQ vs 38 PQ events. Days 0–3: 20 vs 12; days 4–42: 52 vs 26. Extra TQ safety visits days 7 and 14.",
+      "proposal": "Do not calculate person-level RR from event totals. Different surveillance schedules affect capture; a higher count is not evidence of higher true risk.",
+      "domains": {
+        "D4": "Propose Y for measurement methods differing by group; authors acknowledge differential reporting. No overall RoB 2 judgement for an unselected effect estimate.",
+        "D2": "Safety population based on treatment received; verify mapping to assignment."
+      },
+      "representation": "Numerical transcription or concise paraphrase; no embedded crop",
+      "human_review": null,
+      "source_document_sha256": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "D3-AE29",
+      "parent": "D3-AE",
+      "title": "DETECTIVE phase 3: any adverse event",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+      "locator": "Table 2 and first footnote",
+      "observed": "127/260 vs 60/129; baseline through day 29 for ordinary AE reporting.",
+      "proposal": "Resolves previous crosswalk's time-window uncertainty provisionally. Compare to GATHER/INS only after definitions and ascertainment review. No merge with EFFORT event totals.",
+      "domains": {
+        "D3": "Check completeness of scheduled safety visits through day 29.",
+        "D4": "Confirm assessor masking and harmonized AE collection."
+      },
+      "representation": "Numerical transcription or concise paraphrase; no embedded crop",
+      "human_review": null,
+      "source_document_sha256": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "D3-SAE6M",
+      "parent": null,
+      "title": "DETECTIVE phase 3: serious adverse events",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+      "locator": "Table 2, footnotes on period and Hb; Safety Results",
+      "observed": "21/260 vs 4/129 reported SAE participants; table includes Hb decrease 14/260 vs 2/129; six-month severe/serious event wording needs reconciliation.",
+      "proposal": "Do not subtract Hb counts to construct a non-Hb SAE endpoint: possible overlap. No serious events attributed to TQ does not mean no all-cause SAE. Verify SAE definitions and Table S11.",
+      "domains": {
+        "D4": "Confirm clinical seriousness criteria; laboratory threshold events may differ from other trials.",
+        "D5": "Check pre-specified classification, time horizon and full SAP."
+      },
+      "representation": "Numerical transcription or concise paraphrase; no embedded crop",
+      "human_review": null,
+      "source_document_sha256": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "D3-HB",
+      "parent": null,
+      "title": "DETECTIVE phase 3: protocol-threshold Hb decrease",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+      "locator": "Table 2 footnote and Safety Results",
+      "observed": "14/260 vs 2/129; >3 g/dL or at least 30% from baseline; no Hb below 6 g/dL reported.",
+      "proposal": "Potentially related to GATHER Hb composite but ascertainment windows, laboratory denominators and endpoint definitions require reconciliation. Not an independent cohort; no pool.",
+      "domains": {
+        "D3": "Verify measured arm-specific lab completeness.",
+        "D4": "Objective lab measurement; check collection schedule and thresholds.",
+        "D5": "Check protocol/SAP prior to unmasking."
+      },
+      "representation": "Numerical transcription or concise paraphrase; no embedded crop",
+      "human_review": null,
+      "source_document_sha256": null,
+      "analysis_status": "HOLD"
+    }
+  ],
+  "tests": {
+    "runtime": "V8",
+    "passed": 21,
+    "names": [
+      "unique IDs",
+      "parent crosswalk links",
+      "all held",
+      "original interval retained",
+      "Hb discrepancy arithmetic",
+      "event time partition",
+      "TQ bounds",
+      "PQ bounds",
+      "RD endpoints",
+      "bounds include zero",
+      "invalid counts rejected",
+      "JS syntax",
+      "valid agree",
+      "invalid blank name",
+      "disagreement reason required",
+      "uncertainty reason accepted",
+      "unknown response rejected",
+      "seven visible forms",
+      "seven visible source links",
+      "no embedded images",
+      "embedded dataset identical"
+    ]
+  }
+}

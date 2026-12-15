@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-15",
+  "file": "workspace/blind-screening-v0.1.html",
+  "commit": "8bb8e9c668d208c3e9c376a76ff367f1c15d24d4",
+  "git_blob": "c60ffdbcf0bb4880ad3f83807d87ee206da315d1",
+  "sha256": "a028b77de35544d6b529e350879981c72b31c71552e14236da80566bcd252a37",
+  "checks": [
+    {
+      "check": "BeautifulSoup html lang=en",
+      "status": "pass"
+    },
+    {
+      "check": "status element role=status",
+      "status": "pass"
+    },
+    {
+      "check": "two top-level buttons initially disabled",
+      "status": "pass"
+    },
+    {
+      "check": "node --check extracted inline script",
+      "status": "pass"
+    },
+    {
+      "check": "exact local and remote blob",
+      "status": "pass"
+    },
+    {
+      "check": "Playwright Chromium file URI navigation",
+      "status": "blocked",
+      "error": "net::ERR_BLOCKED_BY_ADMINISTRATOR"
+    },
+    {
+      "check": "Playwright Chromium localhost navigation (local own HTML only)",
+      "status": "blocked",
+      "error": "net::ERR_BLOCKED_BY_ADMINISTRATOR"
+    }
+  ],
+  "browser_behavior_tests_executed": 0,
+  "human_reviews": 0,
+  "release": false,
+  "limitations": [
+    "No raw sources available in this source-link-only first pass; not a substitute for source-backed extraction",
+    "Candidate digest binds IDs, links and pins, not source bytes; no authentication",
+    "No first-pass import, resume, reconciliation or named adjudication implemented; do not treat export as final screening",
+    "Separate initial page contains no AI outcome proposal or prior decisions; real reviewer blinding cannot be guaranteed",
+    "Browser cryptography, DOM and accessibility remain untested"
+  ]
+}

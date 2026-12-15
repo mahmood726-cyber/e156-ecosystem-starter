@@ -1,0 +1,219 @@
+{
+  "schema": "psx-tb-resistance-companion-v0.1",
+  "protocol": "025b533c87a73e49be40d7bd788bcbe12abfc77e",
+  "baseLedgerBlob": "a8a49b9a0a44d09db65452b75c8ebbeb261dbc49",
+  "searchStatus": "incomplete",
+  "analysisAuthorized": false,
+  "busEnvelope": null,
+  "source": {
+    "trial": "TB-PRACTECAL",
+    "nct": "NCT02589782",
+    "pmid": "43160239",
+    "doi": "10.1016/j.lanmic.2026.101590",
+    "report": "Rofael et al., 9 December 2026, online ahead of print",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43160239/",
+    "location": "Abstract, Findings",
+    "accessDate": "2026-12-15",
+    "format": "Numerical transcription / paraphrase of indexed primary abstract; not a screenshot or full text",
+    "sourceBytesSha256": null
+  },
+  "trialFamilyCountIncrement": 0,
+  "items": [
+    {
+      "id": "P|genomic|randomized",
+      "value": 552,
+      "unit": "participants",
+      "population": "All randomized arms",
+      "evidence": "Randomized across the parent trial; not the denominator of any acquired-resistance contrast.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|baseline-dst",
+      "value": 470,
+      "unit": "baseline isolates",
+      "population": "All arms, laboratory subset",
+      "evidence": "Baseline susceptibility testing; not established as 470 unique participants.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|baseline-mic",
+      "value": 468,
+      "unit": "baseline isolates",
+      "population": "All arms, laboratory subset",
+      "evidence": "Baseline MIC testing; separate unit from participant denominators.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|baseline-wgs",
+      "value": 424,
+      "unit": "baseline isolates",
+      "population": "All arms, laboratory subset",
+      "evidence": "Baseline sequencing.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|baseline-moxi",
+      "value": 92,
+      "unit": "isolates",
+      "population": "Baseline DST subset",
+      "evidence": "Moxifloxacin resistance in 92/470 baseline isolates.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|baseline-moxi-high-mic",
+      "value": 22,
+      "unit": "isolates",
+      "population": "Moxifloxacin-resistant subset",
+      "evidence": "MIC above 1 mg/L in 22/92 resistant isolates.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|baseline-bdq",
+      "value": 5,
+      "unit": "participants (as reported)",
+      "population": "Baseline MIC subset",
+      "evidence": "Phenotypic baseline bedaquiline resistance; abstract uses participants here, unlike isolate counts. Confirm unit.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|baseline-bdq-completed",
+      "value": 2,
+      "unit": "participants",
+      "population": "Baseline bedaquiline-resistant subset",
+      "evidence": "Two participants completed therapy with favorable outcomes.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|baseline-bdq-withdrawn",
+      "value": 3,
+      "unit": "participants",
+      "population": "Baseline bedaquiline-resistant subset",
+      "evidence": "Three withdrawn for resistance.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|failure",
+      "value": 1,
+      "unit": "reported treatment failures",
+      "population": "All arms; time unclear",
+      "evidence": "Abstract associates failure and recurrence with week 16; reconcile with later observations before assigning endpoint.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|recurrences",
+      "value": 11,
+      "unit": "reported recurrences",
+      "population": "All arms; time unclear",
+      "evidence": "Eight bacteriological and three clinical recurrences; ascertainment window not resolved.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|bacteriological-recurrences",
+      "value": 8,
+      "unit": "reported recurrences",
+      "population": "Bacteriological subset",
+      "evidence": "Eight of 11 were bacteriological.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|clinical-recurrences",
+      "value": 3,
+      "unit": "reported recurrences",
+      "population": "Clinical subset",
+      "evidence": "Three of 11 were clinical.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|recurrence-wgs",
+      "value": 7,
+      "unit": "reported recurrences",
+      "population": "Bacteriological subset",
+      "evidence": "Seven of eight bacteriological recurrences had sequencing data; all seven confirmed as relapses by sequencing.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|acquired-bdq",
+      "value": 2,
+      "unit": "reported relapse cases",
+      "population": "BPaL arm only",
+      "evidence": "Two relapses with acquired bedaquiline resistance; at-risk arm denominator absent.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|acquired-bdq-clofazimine",
+      "value": 1,
+      "unit": "reported relapse case",
+      "population": "BPaL arm only; overlaps bedaquiline cases",
+      "evidence": "One of the two also acquired clofazimine resistance. No WGS for this case.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|case1-week",
+      "value": 41,
+      "unit": "weeks",
+      "population": "BPaL case 1",
+      "evidence": "Emergent variant detected at week 41; exact time anchor requires full text.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|case1-reads",
+      "value": 16,
+      "unit": "percent sequencing reads",
+      "population": "BPaL case 1",
+      "evidence": "Variant subpopulation of 16% of sequencing reads, not percent of patients.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|case2-week",
+      "value": 54,
+      "unit": "weeks",
+      "population": "BPaL case 2",
+      "evidence": "Phenotypic resistance reported at week 54; exact time anchor unresolved.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    },
+    {
+      "id": "P|genomic|no-acquired-moxi-lzd-ptm",
+      "value": "None observed",
+      "unit": "qualitative observation",
+      "population": "Report-wide observation, ascertainment incomplete",
+      "evidence": "No acquired resistance to moxifloxacin, linezolid or pretomanid observed; not arm-specific zero counts.",
+      "humanStatus": "unverified",
+      "eligibleForClinicalExport": false
+    }
+  ],
+  "unresolved": [
+    "Final full text and supplements unavailable",
+    "Arm-specific at-risk and tested denominators unavailable",
+    "Exact ascertainment window and anchor unresolved",
+    "Participant-to-isolate mapping not established",
+    "No primary source bytes or reviewer verification"
+  ],
+  "clinicalContrast": {
+    "experimental": "BPaLM",
+    "control": "standard care",
+    "eventsExperimental": null,
+    "eventsControl": null,
+    "denominatorExperimental": null,
+    "denominatorControl": null,
+    "eligible": false
+  }
+}

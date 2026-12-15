@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-15",
+  "runtime": "V8",
+  "source_viewer_blob": "19a99374516c6a65c21a26e5934278d9351c365a",
+  "regulatory_ledger_blob": "e5cef97d100c49284f981ca47f856a7f65816d70",
+  "crosswalk_blob": "cfc510ba414c3cf48b1a767bafbb607e2a5859ec",
+  "viewer_commit": "53eb797f93a986c1e941b560f3f82eac7631b24f",
+  "tests": [
+    {
+      "name": "original script byte-identical",
+      "pass": true
+    },
+    {
+      "name": "48 original review cards preserved",
+      "pass": true
+    },
+    {
+      "name": "144 original decision buttons preserved",
+      "pass": true
+    },
+    {
+      "name": "all 9 regulatory IDs present",
+      "pass": true
+    },
+    {
+      "name": "all 5 protocol IDs present",
+      "pass": true
+    },
+    {
+      "name": "no duplicate HTML IDs",
+      "pass": true
+    },
+    {
+      "name": "each context inserted into linked card",
+      "pass": true
+    },
+    {
+      "name": "new holds explicitly separate from existing review",
+      "pass": true
+    },
+    {
+      "name": "all source rows locked",
+      "pass": true
+    },
+    {
+      "name": "no new script or auto networking",
+      "pass": true
+    }
+  ],
+  "limitations": "Static assertions on generated HTML; no browser, visual, accessibility or human verification; regulatory cards are read-only context, not reviewable items."
+}

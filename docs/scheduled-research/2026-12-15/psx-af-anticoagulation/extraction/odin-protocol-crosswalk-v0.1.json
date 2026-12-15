@@ -1,0 +1,87 @@
+{
+  "schema": "psx-protocol-crosswalk-v0.1",
+  "date": "2026-12-15",
+  "trial": "NCT02067182",
+  "prior_ledger_blob": "e5cef97d100c49284f981ca47f856a7f65816d70",
+  "source_snapshot_sha256": null,
+  "release": false,
+  "human_confirmations": [],
+  "rows": [
+    {
+      "id": "ODIN-P01",
+      "source": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/DE",
+      "locator": "F.4.1; P. End of Trial",
+      "evidence": "Planned inclusion 630; end status premature",
+      "comparison_source": "https://link.springer.com/article/10.1007/s00392-023-02319-9",
+      "comparison_locator": "Results opening; Statistical analysis",
+      "comparison": "448 screened; 200 randomized; assumed MRI event rates 16% off OAC and 8% on OAC.",
+      "hold": "Planned inclusions are not necessarily the planned randomized denominator. Do not equate 200/630 with recruitment fraction or calculate achieved power. Retrieve dated protocol versions, planned randomized sample, stopping rationale and DSMB decision. Early stopping alone does not establish bias."
+    },
+    {
+      "id": "ODIN-P02",
+      "source": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/results",
+      "locator": "More information, amendment 19 Sep 2017",
+      "evidence": "Holter-to-randomization interval increased from 7 to 14 days.",
+      "comparison_source": "https://link.springer.com/article/10.1007/s00392-023-02319-9",
+      "comparison_locator": "Visit investigations and follow-up",
+      "comparison": "Methods describe a maximum of 7 days before randomization for Holter and other assessments.",
+      "hold": "Possible outdated methods description. Determine actual implementation and distribution by period; affects eligibility monitoring interpretation, not a proven violation."
+    },
+    {
+      "id": "ODIN-P03",
+      "source": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/DE",
+      "locator": "E.5.1, E.5.2",
+      "evidence": "MRI primary endpoint at 12 months; clinical stroke/TIA/systemic embolism and bleeding among secondary outcomes.",
+      "comparison_source": "https://link.springer.com/article/10.1007/s00392-023-02319-9",
+      "comparison_locator": "Outcomes and adverse events; Primary outcome analysis; Results; Fig. 2",
+      "comparison": "Methods specify missing MRI counted as failure; results emphasize observed lesions and additionally present missing-as-failure analysis.",
+      "hold": "Both analyses reported. Distinguish observed lesions from imputed failure; obtain contemporaneous SAP to establish hierarchy before judging selective reporting. Neither MRI version is the clinical stroke endpoint."
+    },
+    {
+      "id": "ODIN-P04",
+      "source": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/DE",
+      "locator": "E.5.2; E.5.2.1",
+      "evidence": "Clinical embolism, neurological outcomes, other thromboses, bleeding, mortality, correlations, quality of life and cognition at 12 months.",
+      "comparison_source": "https://link.springer.com/article/10.1007/s00392-023-02319-9",
+      "comparison_locator": "Outcomes and adverse events; Supplementary file 1",
+      "comparison": "Article reports selected secondary endpoints and refers to supplemental Table 1 for full list.",
+      "hold": "Registry results HTML does not supply separate results for all registered secondary endpoints. Supplement and CSR inaccessible; do not infer unreported outcomes or selective suppression before retrieval."
+    },
+    {
+      "id": "ODIN-P05",
+      "source": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/results",
+      "locator": "Subject disposition > Arms; Adverse events > Note [1]",
+      "evidence": "Dabigatran labelled experimental, no OAC labelled no intervention; note lists experimental 72 non-serious and 34 serious AEs, control 46 and 18.",
+      "comparison_source": "https://link.springer.com/article/10.1007/s00392-023-02319-9",
+      "comparison_locator": "Table 3 and safety narrative",
+      "comparison": "Continuation 72 any AE and 34 SAE; withdrawal 46 any AE and 18 SAE, as-treated.",
+      "hold": "Numerical agreement supports orientation of EU-07/08; registry note says events and non-serious category, journal says participants and any AE. No automatic equivalence; denominators remain unresolved."
+    }
+  ],
+  "checks": {
+    "runtime": "V8",
+    "tests": [
+      {
+        "name": "5 unique IDs",
+        "pass": true
+      },
+      {
+        "name": "all primary locators and comparison locators present",
+        "pass": true
+      },
+      {
+        "name": "no release or human confirmation",
+        "pass": true
+      },
+      {
+        "name": "source hash deliberately missing",
+        "pass": true
+      },
+      {
+        "name": "source ledger retained",
+        "pass": true
+      }
+    ],
+    "scope": "metadata assertions only"
+  }
+}

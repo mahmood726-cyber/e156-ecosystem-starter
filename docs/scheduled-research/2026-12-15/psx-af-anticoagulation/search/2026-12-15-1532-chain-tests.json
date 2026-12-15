@@ -1,0 +1,86 @@
+{
+  "sourceCommit": "93a73a03e4ef7b998e85d3241b7a946e8a38d67b",
+  "sourceBlob": "71ff6ebdbabdd652338ce0bdadd7fc2838914ca9",
+  "sourceReadbackIdentical": true,
+  "execution": "V8 executed exact patched JavaScript core; synthetic fixtures, not Node CLI or live data",
+  "passed": 19,
+  "total": 19,
+  "tests": [
+    {
+      "name": "valid chains including empty intermediate registry page",
+      "passed": true
+    },
+    {
+      "name": "wrong PubMed term",
+      "passed": true
+    },
+    {
+      "name": "wrong history",
+      "passed": true
+    },
+    {
+      "name": "wrong EFetch offset",
+      "passed": true
+    },
+    {
+      "name": "missing EFetch receipt",
+      "passed": true
+    },
+    {
+      "name": "status list conflict retained",
+      "passed": true
+    },
+    {
+      "name": "registry filter injection",
+      "passed": true
+    },
+    {
+      "name": "registry cursor mismatch",
+      "passed": true
+    },
+    {
+      "name": "repeated cursor",
+      "passed": true
+    },
+    {
+      "name": "unexpected trailing page",
+      "passed": true
+    },
+    {
+      "name": "registry raw row differs",
+      "passed": true
+    },
+    {
+      "name": "receipt hash binding mismatch",
+      "passed": true
+    },
+    {
+      "name": "ambiguous recovery issue fail closed",
+      "passed": true
+    },
+    {
+      "name": "failed status not zero",
+      "passed": true
+    },
+    {
+      "name": "duplicate URL key",
+      "passed": true
+    },
+    {
+      "name": "legitimate zero PubMed",
+      "passed": true
+    },
+    {
+      "name": "extra orphan occurrence cannot acquire validated chain",
+      "passed": true
+    },
+    {
+      "name": "registry locator mismatch",
+      "passed": true
+    },
+    {
+      "name": "duplicate raw occurrence",
+      "passed": true
+    }
+  ]
+}

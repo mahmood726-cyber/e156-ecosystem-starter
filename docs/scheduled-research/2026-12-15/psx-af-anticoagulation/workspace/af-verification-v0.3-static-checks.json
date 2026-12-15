@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-15",
+  "type": "Executed JavaScript data and static artifact assertions in generation environment; not browser or behavioral testing",
+  "checks": {
+    "count_48": true,
+    "unique_ids": true,
+    "three_ledgers": true,
+    "all_unverified": true,
+    "all_sources": true,
+    "matrix_refs_exist": true,
+    "eight_holds": true,
+    "oat_retained": true,
+    "all_cards": true,
+    "all_controls": true,
+    "all_attestations": true,
+    "no_image_claim": true,
+    "per_trial_export": true,
+    "no_final_release": true
+  },
+  "passed": 14,
+  "total": 14,
+  "html_commit": "0c35fa3b92fc6487eb82f7e649a0a1639af2b3b5",
+  "matrix_commit": "4e1d370c18d8e7c8f145f7f376e8a7d83b00723a"
+}

@@ -1,0 +1,35 @@
+# Run 4 — 15 December 2026: full candidate coverage and separate adjudication
+
+## Source discovery, access and interpretation
+Exact built-in web queries (indexed reconnaissance, not database search):
+- NExT trial 35175905 six nine months randomized rifampicin resistant tuberculosis oral regimen 24 months
+- endTB-Q randomized trial 40683298 6 9 months 73 weeks
+- TB-TRUST randomized trial 41297761 6 9 months oral tuberculosis
+- SEAL-MDR randomized trial six month multidrug resistant tuberculosis PRS regimen V
+- TB TRUST randomized trial 41297761 six nine month 84 weeks China all oral
+- STREAM stage 2 6 month regimen injectable randomized trial 2022 tuberculosis PMID
+- endTB nine month randomized trial 39879593 pulmonary rifampin resistant
+- PRS Regimen V tuberculosis randomized trial 6 month rifampin resistant
+- SEAL-MDR trial randomized tuberculosis regimen six months NCT
+- "PRS" "regimen V" tuberculosis randomized trial treatment shortening
+- "SEAL-MDR" randomized withdrawal results tuberculosis 2026
+- endTB 39879593 nine month oral regimens randomized trial pulmonary
+- NExT tuberculosis Esmail six to nine months culture conversion 1216
+- site:clinicaltrials.gov/study/NCT05278988 PRS regimen V
+
+Official API probes https://clinicaltrials.gov/api/v2/studies/NCT02454205 and https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=tuberculosis&retmode=json&retmax=0 failed in built-in web. Opened SEAL-MDR primary protocol and searched NExT publisher article. Formal raw exports/counts remain null, not zero. No formal dedup or PRISMA; 11 reconnaissance families. STREAM follow-up PMID 39366400 linked to existing ISRCTN18148631, not a new trial. No source images captured.
+
+- **SEAL-MDR** primary full-text protocol (27 November 2023; https://pmc.ncbi.nlm.nih.gov/articles/PMC10683225/ , Methods—Trial design and oversight, Selection of participants, Figure 1; ChiCTR2100045930): initial regimen selected by susceptibility and preference; randomized withdrawal occurs only after six months among responders. Different time zero and population from baseline treatment strategy assignment. Proposed distinct estimand, retained for eligibility adjudication rather than silently excluded. The pre-XDR cohorts are not randomized. A separate source consistency concern: Methods paragraph says PZA deleted from regimen A, while Table 1 lists PZA; not resolve by preference or assume actual exposure. No outcomes retrieved. If review lead interprets v1.0 as allowing withdrawal trials, decide separately and log amendment before extraction; never combine responder-selected withdrawal with baseline assignment without justified estimand.
+- NExT primary abstract https://pubmed.ncbi.nlm.nih.gov/35175905/ gives approximate six-month oral strategy and 24-month outcome; WHO PICO footnote https://www.ncbi.nlm.nih.gov/books/NBK613100/ independently describes 6–9 months. B remains provisional pending primary duration rule; 24 months outside primary window.
+- endTB-Q primary protocol https://pubmed.ncbi.nlm.nih.gov/38037119/ describes baseline severity and culture-directed six vs nine months. Final report PMID 40683298; no separately randomized duration subgroup. Proposed B.
+- TB-TRUST https://pubmed.ncbi.nlm.nih.gov/41297761/ Methods: oral 6–9 months versus nine-month injectable-containing regimen, 84-week primary outcome; proposed B.
+- STREAM https://pubmed.ncbi.nlm.nih.gov/36368336/ Methods: planned injectable exposure in six-month arm; nine-month oral arm also fails duration. Follow-up https://pubmed.ncbi.nlm.nih.gov/39366400/ is same trial.
+- endTB https://pmc.ncbi.nlm.nih.gov/articles/PMC7617355/ Methods: five intended nine-month oral regimens; distinct from endTB-Q; no A or B arm established.
+- PRS Regimen V NCT05278988: only third-party registry mirror https://inclinicaltrials.com/mdr-tb/NCT05278988/details/ retrieved. All five criteria unresolved pending official record and primary report; do not claim current recruiting status, result availability, official registry data or eligibility.
+
+## Artifacts and validation
+- screening-pilot-v0.2.html (fe701a96fe4287dc2f96b055f3fa832213fba8f0): 55 cards across all 11 candidate families, prior 20 unchanged by JSON equality; new 35 with immediate labelled evidence and yellow links. All 55 IDs checked unique. No human decisions. Existing four families still need full text and primary source capture. Some new cards use full-text protocol/abstract paraphrases; no actual screenshots or registry JSON. Endpoint compatibility separate from eligibility.
+- adjudication-v0.1.html (4c460920872ad6be7ed60a2ce6acd816a4ceb339): separate offline page, imports two independent review JSON files with snapshot validation, compares latest records, retains original histories, requires named distinct third adjudicator and rationale, prevents retaining unresolved or secondary-only proposals, exports decisions and both envelopes. Explicitly leaves final eligibility null and analysis unauthorized. No authentication, no cross-session adjudication resume yet, no full-text resolution or final eligibility calculator. Source correction requires new version rather than overwriting history. Original reviewer decisions remain unchanged. Test file test-adjudication.mjs (4a2c5e82da4ed75f67d9ee10507cd0f7fb372a95) preserves 12 synthetic pure-function checks executed in JS isolate against verbatim adjudication function; all passed. Browser/DOM/import/export/accessibility NOT tested. Standalone test runner not separately executed, and tests use a separate copy of function; future drift test needed. Existing v0.1 reconciliation tests not rerun. No new upstream repo code tests, no AllMeta runs, no extraction/pooling.
+
+## Simulated multipersona review and next steps
+Clinician: response-selected SEAL estimand different; retain clinical context. Statistician: time origin and responder selection must be separate. Cochrane: adjudication is not a substitute for full eligibility. Librarian: official retrieval inaccessible, searches not complete; use registered external route and regional registries. Integrity: mark mirror and source discrepancy; no human approvals. Editor: avoid claiming 11 included trials. PMC evaluator: manuscript/JATS not started. Peer reviewer: require primary duration rules and simultaneous comparator. Student: all families now visible, source link immediately shown. Engineer/accessibility: separate workspace, native controls and output; browser testing and keyboard/screen-reader test remain. No real multipersona review. Synthesis six core checks applied provisionally to source attribution, estimand, version, discrepancy and scope; denominators/calculations not yet assessable. Latest checklist v1.32 cited in frozen protocol, not fully reapplied this run. No protocol change or publication. Next: build evidence record schema and source-linked result extraction cards with compatible time/estimand/denominators; validate actual source files, official database exports, browser workflow and drift tests before analysis.

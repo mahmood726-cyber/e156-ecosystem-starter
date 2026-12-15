@@ -1,0 +1,11 @@
+# Vericiguat in HFrEF • retrospective reconstruction protocol 0.1
+
+15 December 2026 | Synthesis | Review DOI 10.24911/amem.15-3231
+
+This is a retrospective audit, not prospective registration. Prior audit work already identified count, endpoint and repeated-control questions and examined phase 3 risks. This plan records subsequent tests before running them.
+
+Rebuild the 20 November 2025 search first, then separate the update. Target adult chronic symptomatic HFrEF randomized parallel trials of daily oral vericiguat versus matched placebo on background therapy with extractable clinical outcomes. Search PubMed for (vericiguat OR "BAY 1021189" OR "BAY 102-1189") AND ("heart failure" OR HFrEF), and ClinicalTrials.gov by intervention and heart failure. Check references, Cochrane Library, ScienceDirect and Scholar coverage and recover original supplement. Preserve exports, family IDs, full-text reasons and gaps. Separate classification by disease stability, phase, dose and time. Do not count derivative reports as trials.
+
+Primary endpoint is first CV death or HF hospitalization. Separate total CV deaths from deaths that occur first. Assess first and recurrent HF admissions separately, all deaths and each reported safety outcome. Match original definitions and timing. Audit the published forest inputs using RevMan-style random effects (MH-based Q, DL variance and inverse variance log RR with normal intervals). Test fixed MH, compare independent phase 3 crude risks and published survival HRs, contrast first versus all deaths holding trials fixed. Prespecify modified Hartung–Knapp uncertainty sensitivity for two-trial log RRs. Use one endpoint/time per cohort, combine eligible active arms once for the phase 2 any-dose contrast, keep dose-specific comparisons separate. Do not pool noncomparable follow-up without sensitivity analyses. No new aggregate meta-regression or funnel tests with three trials. Inspect original regressions, safety, subgroups and zero cells separately. No IPD access presumed.
+
+Record independent screening and duplicate extraction, adjudication, endpoint-level RoB 2 and GRADE as outstanding unless documented. Log all amendments. Release checks include independent recalculation, accessibility, methods, licensing and source review.

@@ -1,0 +1,233 @@
+{
+  "schema": "psx-cross-source-audit-v0.1",
+  "date": "2026-12-15",
+  "source": {
+    "id": "ODIN-EU-v1",
+    "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/results",
+    "eudract": "2013-003492-35",
+    "nct": "NCT02067182",
+    "version": "v1",
+    "posted": "2022-11-02",
+    "final_analysis": "2022-02-24",
+    "global_end": "2020-09-15",
+    "premature_end": true,
+    "publication": "https://link.springer.com/article/10.1007/s00392-023-02319-9",
+    "access": "official public HTML inspected; bytes not archived",
+    "attachments": [
+      {
+        "label": "Final study report",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/rest/download/result/attachment/2013-003492-35/1/47659",
+        "access": "web open failed; not read"
+      },
+      {
+        "label": "Statistical analysis",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/rest/download/result/attachment/2013-003492-35/1/47267",
+        "access": "web open failed; not read"
+      },
+      {
+        "label": "AE listing",
+        "url": "https://www.clinicaltrialsregister.eu/ctr-search/rest/download/result/attachment/2013-003492-35/1/43756",
+        "access": "web open failed; not read"
+      }
+    ]
+  },
+  "orientation": "withdrawal vs continuation; registry presents continuation first",
+  "prior_ledger_blob": "7ce39e9183fe61ae3ad2f1f3130c76c43e8e7077",
+  "rows": [
+    {
+      "id": "EU-01",
+      "trial_id": "NCT02067182",
+      "source_id": "ODIN-EU-v1",
+      "locator": "Subject disposition > Started",
+      "withdrawal": 101,
+      "continuation": 99,
+      "population": "randomized",
+      "linked_candidate": "odin.rand",
+      "hold": "Corroborates published assignment counts.",
+      "evidence_kind": "registry HTML field transcription; not raw JSON or screenshot",
+      "source_url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/results",
+      "status": "AI candidate; unresolved unless corroborated",
+      "human_confirmations": [],
+      "source_snapshot_sha256": null,
+      "release": false
+    },
+    {
+      "id": "EU-02",
+      "trial_id": "NCT02067182",
+      "source_id": "ODIN-EU-v1",
+      "locator": "Subject disposition > Completed",
+      "withdrawal": 101,
+      "continuation": 99,
+      "population": "registry period completion (meaning unresolved)",
+      "linked_candidate": "odin.completion",
+      "hold": "Registry reports all completed; article prose 91/87, figure 90/86. May be differing definitions; do not assume complete endpoint data.",
+      "evidence_kind": "registry HTML field transcription; not raw JSON or screenshot",
+      "source_url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/results",
+      "status": "AI candidate; unresolved unless corroborated",
+      "human_confirmations": [],
+      "source_snapshot_sha256": null,
+      "release": false
+    },
+    {
+      "id": "EU-03",
+      "trial_id": "NCT02067182",
+      "source_id": "ODIN-EU-v1",
+      "locator": "End points > Number of subjects analysed",
+      "withdrawal": 101,
+      "continuation": 99,
+      "population": "registry analysis population",
+      "linked_candidate": "odin.mri.complete",
+      "hold": "Article observed MRI 90/86. Full randomized count may describe imputed analysis, not observed measurements.",
+      "evidence_kind": "registry HTML field transcription; not raw JSON or screenshot",
+      "source_url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/results",
+      "status": "AI candidate; unresolved unless corroborated",
+      "human_confirmations": [],
+      "source_snapshot_sha256": null,
+      "release": false
+    },
+    {
+      "id": "EU-04",
+      "trial_id": "NCT02067182",
+      "source_id": "ODIN-EU-v1",
+      "locator": "End points > Units: whole",
+      "withdrawal": 101,
+      "continuation": 99,
+      "population": "ambiguous registry endpoint values",
+      "linked_candidate": "odin.mri.micro",
+      "hold": "Values repeat randomized group sizes. Do not treat as MRI lesion counts; attachment required.",
+      "evidence_kind": "registry HTML field transcription; not raw JSON or screenshot",
+      "source_url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/results",
+      "status": "AI candidate; unresolved unless corroborated",
+      "human_confirmations": [],
+      "source_snapshot_sha256": null,
+      "release": false
+    },
+    {
+      "id": "EU-05",
+      "trial_id": "NCT02067182",
+      "source_id": "ODIN-EU-v1",
+      "locator": "Adverse events > serious > subjects affected/exposed",
+      "withdrawal": 0,
+      "continuation": 0,
+      "population": "registry structured fields; exposed 101/99",
+      "linked_candidate": "odin.sae",
+      "hold": "Contradicted by registry explanatory note and journal as-treated result. Do not interpret zero as absence of SAE.",
+      "evidence_kind": "registry HTML field transcription; not raw JSON or screenshot",
+      "source_url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/results",
+      "status": "AI candidate; unresolved unless corroborated",
+      "human_confirmations": [],
+      "source_snapshot_sha256": null,
+      "release": false
+    },
+    {
+      "id": "EU-06",
+      "trial_id": "NCT02067182",
+      "source_id": "ODIN-EU-v1",
+      "locator": "Adverse events > non-serious > subjects affected/exposed",
+      "withdrawal": 0,
+      "continuation": 0,
+      "population": "registry structured fields; exposed 101/99",
+      "linked_candidate": "odin.ae",
+      "hold": "Registry note gives nonzero values. Do not interpret zero as absence of adverse events.",
+      "evidence_kind": "registry HTML field transcription; not raw JSON or screenshot",
+      "source_url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/results",
+      "status": "AI candidate; unresolved unless corroborated",
+      "human_confirmations": [],
+      "source_snapshot_sha256": null,
+      "release": false
+    },
+    {
+      "id": "EU-07",
+      "trial_id": "NCT02067182",
+      "source_id": "ODIN-EU-v1",
+      "locator": "Adverse events > Note [1] > number of serious adverse events",
+      "withdrawal": 18,
+      "continuation": 34,
+      "population": "note; event/participant unit and denominator unresolved",
+      "linked_candidate": "odin.sae",
+      "hold": "Matches journal as-treated counts numerically; do not assign randomized denominators.",
+      "evidence_kind": "registry HTML field transcription; not raw JSON or screenshot",
+      "source_url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/results",
+      "status": "AI candidate; unresolved unless corroborated",
+      "human_confirmations": [],
+      "source_snapshot_sha256": null,
+      "release": false
+    },
+    {
+      "id": "EU-08",
+      "trial_id": "NCT02067182",
+      "source_id": "ODIN-EU-v1",
+      "locator": "Adverse events > Note [1] > number of non-serious adverse events",
+      "withdrawal": 46,
+      "continuation": 72,
+      "population": "note; event/participant unit and denominator unresolved",
+      "linked_candidate": "odin.ae",
+      "hold": "Matches journal group counts for any AE numerically, but category/units may differ.",
+      "evidence_kind": "registry HTML field transcription; not raw JSON or screenshot",
+      "source_url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/results",
+      "status": "AI candidate; unresolved unless corroborated",
+      "human_confirmations": [],
+      "source_snapshot_sha256": null,
+      "release": false
+    },
+    {
+      "id": "EU-09",
+      "trial_id": "NCT02067182",
+      "source_id": "ODIN-EU-v1",
+      "locator": "Adverse events > deaths all causes",
+      "withdrawal": 0,
+      "continuation": 0,
+      "population": "registry structured fields",
+      "linked_candidate": "odin.rand",
+      "hold": "Zero reported, but other structured safety fields conflict; verify with report.",
+      "evidence_kind": "registry HTML field transcription; not raw JSON or screenshot",
+      "source_url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/results",
+      "status": "AI candidate; unresolved unless corroborated",
+      "human_confirmations": [],
+      "source_snapshot_sha256": null,
+      "release": false
+    }
+  ],
+  "additional_holds": [
+    "Registry global end 15 Sep 2020 vs article randomization through 15 Sep 2021; possible date/definition error, actual dates unresolved.",
+    "Registry declares premature end; investigate reason, planned sample and stopping rule using report; not automatic risk-of-bias judgement.",
+    "Registry P-value field ≤ 5 lacks interpretable decimal/percent unit; do not use as p-value or infer significance.",
+    "No official CT.gov payload or attachments captured; no claim of comprehensive discovery."
+  ],
+  "human_confirmations": 0,
+  "release": false,
+  "checks": {
+    "runtime": "JavaScript V8, executed on actual fetched prior ledger and candidate rows",
+    "checks": [
+      {
+        "name": "unique IDs",
+        "pass": true
+      },
+      {
+        "name": "all source links resolve to existing ledger IDs",
+        "pass": true
+      },
+      {
+        "name": "orientation and randomized totals",
+        "pass": true
+      },
+      {
+        "name": "registry note SAE group sum",
+        "pass": true
+      },
+      {
+        "name": "registry note AE group sum",
+        "pass": true
+      },
+      {
+        "name": "structured fields contradict notes",
+        "pass": true
+      },
+      {
+        "name": "no release or human claims",
+        "pass": true
+      }
+    ],
+    "limitation": "arithmetic, ID and metadata checks only, not source or human validation"
+  }
+}

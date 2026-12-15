@@ -1,0 +1,100 @@
+{
+  "date": "2026-12-15",
+  "artifactCommit": "75c71772395a71e3d74b3bf2ad1e0b22699e9804",
+  "runtime": "V8",
+  "tests": [
+    {
+      "name": "14 unique actual manifest IDs",
+      "pass": true
+    },
+    {
+      "name": "all original sources linked",
+      "pass": true
+    },
+    {
+      "name": "no source byte hashes invented",
+      "pass": true
+    },
+    {
+      "name": "valid export",
+      "pass": true
+    },
+    {
+      "name": "agreement remains held",
+      "pass": true
+    },
+    {
+      "name": "missing independent decisions held",
+      "pass": true
+    },
+    {
+      "name": "disagreement routed",
+      "pass": true
+    },
+    {
+      "name": "same reviewer",
+      "pass": true
+    },
+    {
+      "name": "case normalized duplicate",
+      "pass": true
+    },
+    {
+      "name": "wrong pins",
+      "pass": true
+    },
+    {
+      "name": "stale hash",
+      "pass": true
+    },
+    {
+      "name": "missing source attestation",
+      "pass": true
+    },
+    {
+      "name": "unsure without direct source allowed",
+      "pass": true
+    },
+    {
+      "name": "blank reasoning",
+      "pass": true
+    },
+    {
+      "name": "final signoff flag",
+      "pass": true
+    },
+    {
+      "name": "unknown id",
+      "pass": true
+    },
+    {
+      "name": "invalid date",
+      "pass": true
+    },
+    {
+      "name": "reviewer mismatch in record",
+      "pass": true
+    },
+    {
+      "name": "prefix resume",
+      "pass": true
+    },
+    {
+      "name": "rollback",
+      "pass": true
+    },
+    {
+      "name": "fork",
+      "pass": true
+    },
+    {
+      "name": "out of order sequence",
+      "pass": true
+    },
+    {
+      "name": "exact generated browser JS parses",
+      "pass": true
+    }
+  ],
+  "limitations": "Actual generated core and actual 14-item manifest exercised with synthetic reviewer decisions and synthetic 64-hex fingerprints; no Web Crypto computation, DOM/browser, export download, identity authentication or source-byte verification tested. No human approvals."
+}

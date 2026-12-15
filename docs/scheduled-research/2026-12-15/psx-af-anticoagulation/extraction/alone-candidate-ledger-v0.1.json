@@ -1,0 +1,363 @@
+{
+  "schema": "psx-alone-candidate-v0.1",
+  "date": "2026-12-15",
+  "trial": "ALONE-AF",
+  "nct": "NCT04432220",
+  "pmid": "40886309",
+  "doi": "10.1001/jama.2025.14679",
+  "source_status": "Read through lawful public PMC record, not publisher site. Numerical facts and paraphrased locators only; source bytes/hash and redistribution rights not confirmed. No screenshots, human approvals, or pooling.",
+  "source_urls": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/"
+  ],
+  "rows": [
+    {
+      "id": "ALONE-01",
+      "field": "randomized participants",
+      "value": {
+        "withdrawal": 417,
+        "continuation": 423
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Table 1 headers; Results",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Randomized assignment, not complete follow-up"
+    },
+    {
+      "id": "ALONE-02",
+      "field": "two-year follow-up completed",
+      "value": {
+        "withdrawal": 362,
+        "continuation": 383
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Results, paragraph before Primary Outcome and Secondary Outcomes",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Not an event-free denominator"
+    },
+    {
+      "id": "ALONE-03",
+      "field": "arrhythmia recurrence",
+      "value": {
+        "withdrawal": 40,
+        "continuation": 37
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Results, paragraph before Primary Outcome and Secondary Outcomes",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Recurrence censoring; overlap with other attrition not assumed"
+    },
+    {
+      "id": "ALONE-04",
+      "field": "per-protocol participants",
+      "value": {
+        "withdrawal": 396,
+        "continuation": 394
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Results, paragraph before Primary Outcome and Secondary Outcomes",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Not randomized ITT denominator"
+    },
+    {
+      "id": "ALONE-05",
+      "field": "antiplatelet use",
+      "value": {
+        "withdrawal": 36,
+        "continuation": 21
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Results, paragraph before Primary Outcome and Secondary Outcomes",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "No mandated aspirin, but clinically indicated antiplatelets permitted"
+    },
+    {
+      "id": "ALONE-06",
+      "field": "primary composite",
+      "value": {
+        "withdrawal": 1,
+        "continuation": 8,
+        "km_pct": [
+          0.3,
+          2.2
+        ],
+        "rd_pp": -1.9,
+        "ci_pp": [
+          -3.5,
+          -0.3
+        ]
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Table 2 primary row; Figure 2A",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Combines benefits and harms; not clinical ischemic endpoint"
+    },
+    {
+      "id": "ALONE-07",
+      "field": "ischemic stroke",
+      "value": {
+        "withdrawal": 1,
+        "continuation": 3,
+        "km_pct": [
+          0.3,
+          0.8
+        ],
+        "rd_pp": -0.5,
+        "ci_pp": [
+          -1.6,
+          0.6
+        ]
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Table 2 ischemic row; Figure 2B and accompanying Results paragraph",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "24-month KM estimate; recurrence/reablation censoring; secondary exploratory"
+    },
+    {
+      "id": "ALONE-08",
+      "field": "all stroke",
+      "value": {
+        "withdrawal": 1,
+        "continuation": 5,
+        "km_pct": [
+          0.3,
+          1.4
+        ],
+        "rd_pp": -1.1,
+        "ci_pp": [
+          -2.4,
+          0.3
+        ]
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Table 2 stroke row",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Includes hemorrhagic stroke; separate from co-primary"
+    },
+    {
+      "id": "ALONE-09",
+      "field": "hemorrhagic stroke",
+      "value": {
+        "withdrawal": 0,
+        "continuation": 2
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Table 2 hemorrhagic row",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Not ischemic stroke; incomplete follow-up"
+    },
+    {
+      "id": "ALONE-10",
+      "field": "systemic embolism",
+      "value": {
+        "withdrawal": 0,
+        "continuation": 0
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Table 2 systemic embolism row",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Double zero, not proof of no risk"
+    },
+    {
+      "id": "ALONE-11",
+      "field": "ISTH major bleeding",
+      "value": {
+        "withdrawal": 0,
+        "continuation": 5,
+        "km_pct": [
+          0,
+          1.4
+        ],
+        "rd_pp": -1.4,
+        "ci_pp": [
+          -2.6,
+          -0.2
+        ]
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Outcomes definition; Table 2 major bleeding; Figure 2C",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "24-month KM; secondary exploratory; censoring"
+    },
+    {
+      "id": "ALONE-12",
+      "field": "clinically relevant nonmajor bleeding",
+      "value": {
+        "withdrawal": 5,
+        "continuation": 7,
+        "km_pct": [
+          1.4,
+          1.9
+        ],
+        "rd_pp": -0.5,
+        "ci_pp": [
+          -2.4,
+          1.4
+        ]
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Table 2 corresponding row",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Separate from major bleeding; KM"
+    },
+    {
+      "id": "ALONE-13",
+      "field": "TIA",
+      "value": {
+        "withdrawal": 2,
+        "continuation": 0,
+        "km_pct": [
+          0.6,
+          0
+        ],
+        "rd_pp": 0.6,
+        "ci_pp": [
+          -0.2,
+          1.3
+        ]
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Table 2 TIA row",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Not stroke; secondary exploratory"
+    },
+    {
+      "id": "ALONE-14",
+      "field": "all-cause mortality",
+      "value": {
+        "withdrawal": 0,
+        "continuation": 0
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Table 2 all-cause mortality row",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Double zero; censoring"
+    },
+    {
+      "id": "ALONE-15",
+      "field": "censoring rule",
+      "value": "Censor at confirmed recurrent atrial arrhythmia or repeat ablation; resume OAC according to risk.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Methods, Trial Procedures; Figure 1 note d; Statistical Analysis",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Randomized population does not equal treatment-policy estimand"
+    },
+    {
+      "id": "ALONE-16",
+      "field": "ineligible randomized participants",
+      "value": {
+        "withdrawal": 9,
+        "continuation": 17,
+        "never_ablated": [
+          5,
+          10
+        ]
+      },
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Figure 1 note c",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Mixed population concern: separately reported eligible subgroup not established; adjudicate trial eligibility/estimand before analysis"
+    },
+    {
+      "id": "ALONE-17",
+      "field": "planned follow-up months",
+      "value": 24,
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400166/",
+      "locator": "Methods Outcomes; Table 2",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "Not 36 or 12 month estimate"
+    }
+  ],
+  "checks": [
+    {
+      "name": "unique IDs",
+      "pass": true
+    },
+    {
+      "name": "randomized total",
+      "pass": true
+    },
+    {
+      "name": "completion total",
+      "pass": true
+    },
+    {
+      "name": "recurrence total",
+      "pass": true
+    },
+    {
+      "name": "per protocol total",
+      "pass": true
+    },
+    {
+      "name": "all strokes reconcile",
+      "pass": true
+    },
+    {
+      "name": "KM not crude percentage",
+      "pass": true
+    },
+    {
+      "name": "ineligible counts reconcile",
+      "pass": true
+    },
+    {
+      "name": "all rows locked",
+      "pass": true
+    },
+    {
+      "name": "excess harm CI bound conversion",
+      "pass": true
+    }
+  ]
+}

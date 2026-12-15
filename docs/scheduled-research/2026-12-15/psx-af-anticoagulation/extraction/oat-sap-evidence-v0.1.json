@@ -1,0 +1,211 @@
+{
+  "schema": "psx-af-oat-sap-evidence-v0.1",
+  "date": "2026-12-15",
+  "trial": "OAT pilot",
+  "nct": "NCT01959425",
+  "eudract": "2012-003745-15",
+  "protocolCommit": "863e8fb4fa3db01e32bb3a738803fe0e7bfb72b1",
+  "extends": "search/2026-12-15-0332-oat-estimand-audit.md",
+  "source": {
+    "url": "https://cdn.clinicaltrials.gov/large-docs/25/NCT01959425/Prot_SAP_000.pdf",
+    "printedDate": "2013-10-21",
+    "coverVersion": "3.0",
+    "sapFooterVersion": "2.0",
+    "access": "official registry-hosted PDF, inspected via web-rendered page images; original bytes unavailable",
+    "rights": "marked confidential despite registry hosting; redistribution permission not established; only factual paraphrases and links saved",
+    "sourceDocumentSha256": null
+  },
+  "items": [
+    {
+      "id": "OAT-SAP-01",
+      "field": "Risk enrichment",
+      "page": 21,
+      "pdfZeroBasedPage": 20,
+      "locator": "§9.3 items 4 and 7",
+      "sourceUrl": "https://cdn.clinicaltrials.gov/large-docs/25/NCT01959425/Prot_SAP_000.pdf#page=21",
+      "evidenceType": "AI paraphrase from visually inspected primary-source page; not a screenshot or verbatim quote",
+      "evidence": "CHADS2 ≥2 or CHA2DS2-VASc ≥3 required; the protocol also required a pre-ablation indication for OAT.",
+      "implication": "Potentially important indirectness versus lower-risk trials; actual baseline distribution and subgroup data unavailable.",
+      "sourceDocumentSha256": null,
+      "humanDecisions": [],
+      "status": "pending_two_independent_human_reviewers",
+      "analyticInputAllowed": false
+    },
+    {
+      "id": "OAT-SAP-02",
+      "field": "Noninferiority objective",
+      "page": 29,
+      "pdfZeroBasedPage": 28,
+      "locator": "§13.1",
+      "sourceUrl": "https://cdn.clinicaltrials.gov/large-docs/25/NCT01959425/Prot_SAP_000.pdf#page=29",
+      "evidenceType": "AI paraphrase from visually inspected primary-source page; not a screenshot or verbatim quote",
+      "evidence": "The stated objective is noninferiority for a mixed ischemic/hemorrhagic composite.",
+      "implication": "Do not treat this objective as evidence of a validated noninferiority design or of ischemic safety.",
+      "sourceDocumentSha256": null,
+      "humanDecisions": [],
+      "status": "pending_two_independent_human_reviewers",
+      "analyticInputAllowed": false
+    },
+    {
+      "id": "OAT-SAP-03",
+      "field": "Sample size and power",
+      "page": 29,
+      "pdfZeroBasedPage": 28,
+      "locator": "§13.3",
+      "sourceUrl": "https://cdn.clinicaltrials.gov/large-docs/25/NCT01959425/Prot_SAP_000.pdf#page=29",
+      "evidenceType": "AI paraphrase from visually inspected primary-source page; not a screenshot or verbatim quote",
+      "evidence": "Planned enrollment 100 (50:50); protocol explicitly says the pilot lacks statistical power for inference.",
+      "implication": "Do not infer actual randomized N, achieved power, equivalence or noninferiority from enrollment or nonsignificance.",
+      "sourceDocumentSha256": null,
+      "humanDecisions": [],
+      "status": "pending_two_independent_human_reviewers",
+      "analyticInputAllowed": false
+    },
+    {
+      "id": "OAT-SAP-04",
+      "field": "Analysis population",
+      "page": 29,
+      "pdfZeroBasedPage": 28,
+      "locator": "§13.4",
+      "sourceUrl": "https://cdn.clinicaltrials.gov/large-docs/25/NCT01959425/Prot_SAP_000.pdf#page=29",
+      "evidenceType": "AI paraphrase from visually inspected primary-source page; not a screenshot or verbatim quote",
+      "evidence": "Planned analysis by randomized assignment includes lost, discontinued and withdrawn participants.",
+      "implication": "Assignment-based grouping does not establish full treatment-policy follow-up; interpret alongside §13.7.1 on p30.",
+      "sourceDocumentSha256": null,
+      "humanDecisions": [],
+      "status": "pending_two_independent_human_reviewers",
+      "analyticInputAllowed": false
+    },
+    {
+      "id": "OAT-SAP-05",
+      "field": "Primary inferential method",
+      "page": 29,
+      "pdfZeroBasedPage": 28,
+      "locator": "§13.7.1",
+      "sourceUrl": "https://cdn.clinicaltrials.gov/large-docs/25/NCT01959425/Prot_SAP_000.pdf#page=29",
+      "evidenceType": "AI paraphrase from visually inspected primary-source page; not a screenshot or verbatim quote",
+      "evidence": "Kaplan–Meier time-to-first composite and 12-month estimates with 95% intervals; log-rank test of equality.",
+      "implication": "An equality test is not a noninferiority test. No NI margin or NI decision rule identified in inspected §13.1–13.7.1; check subsequent SAP/amendments before concluding absence.",
+      "sourceDocumentSha256": null,
+      "humanDecisions": [],
+      "status": "pending_two_independent_human_reviewers",
+      "analyticInputAllowed": false
+    },
+    {
+      "id": "OAT-SAP-06",
+      "field": "Censoring implementation",
+      "page": 30,
+      "pdfZeroBasedPage": 29,
+      "locator": "§13.7.1 continuation",
+      "sourceUrl": "https://cdn.clinicaltrials.gov/large-docs/25/NCT01959425/Prot_SAP_000.pdf#page=30",
+      "evidenceType": "AI paraphrase from visually inspected primary-source page; not a screenshot or verbatim quote",
+      "evidence": "Participants with loss, withdrawal or discontinuation before the primary event are censored at their last visit.",
+      "implication": "Combining with pp22–23 recurrence/restart rules confirms planned truncated observation despite nominal ITT. Actual follow-up and direction/magnitude of bias unknown.",
+      "sourceDocumentSha256": null,
+      "humanDecisions": [],
+      "status": "pending_two_independent_human_reviewers",
+      "analyticInputAllowed": false
+    },
+    {
+      "id": "OAT-SAP-07",
+      "field": "Antiplatelet ambiguity",
+      "page": 40,
+      "pdfZeroBasedPage": 39,
+      "locator": "Appendix A; cross-reference p21 §9.3 item 3",
+      "sourceUrl": "https://cdn.clinicaltrials.gov/large-docs/25/NCT01959425/Prot_SAP_000.pdf#page=40",
+      "evidenceType": "AI paraphrase from visually inspected primary-source page; not a screenshot or verbatim quote",
+      "evidence": "German eligibility references a list containing both anticoagulant and antiplatelet drugs.",
+      "implication": "Do not classify aspirin substitution as mandated, or assume all control patients received an OAC, based on the permitted-drug list. Verify randomized treatment records and actual cointerventions; eligible subgroup may require separate data.",
+      "sourceDocumentSha256": null,
+      "humanDecisions": [],
+      "status": "pending_two_independent_human_reviewers",
+      "analyticInputAllowed": false
+    },
+    {
+      "id": "OAT-SAP-08",
+      "field": "Protocol version discrepancy",
+      "page": 29,
+      "pdfZeroBasedPage": 28,
+      "locator": "footer; compare cover p1, p21 footer, p30 footer and p40 footer",
+      "sourceUrl": "https://cdn.clinicaltrials.gov/large-docs/25/NCT01959425/Prot_SAP_000.pdf#page=29",
+      "evidenceType": "AI paraphrase from visually inspected primary-source page; not a screenshot or verbatim quote",
+      "evidence": "Cover and earlier pages say version 3.0; inspected statistical section and appendix footers say version 2.0, all dated 21 Oct 2013.",
+      "implication": "Retain source-specific version ambiguity. Could be a footer error or assembly from earlier version; no evidence of actual change or misconduct. Obtain final approved protocol and SAP.",
+      "sourceDocumentSha256": null,
+      "humanDecisions": [],
+      "status": "pending_two_independent_human_reviewers",
+      "analyticInputAllowed": false
+    }
+  ],
+  "resultsRequired": [
+    {
+      "field": "randomized denominator by arm",
+      "value": null,
+      "reason": "Enrollment is not randomization."
+    },
+    {
+      "field": "clinical ischemic stroke/systemic embolism first-event data by arm",
+      "value": null,
+      "reason": "Mixed composite cannot provide components."
+    },
+    {
+      "field": "major bleeding by arm and definition",
+      "value": null,
+      "reason": "Not recovered."
+    },
+    {
+      "field": "event times, censoring, recurrence, restart, lost follow-up",
+      "value": null,
+      "reason": "Actual implementation of planned estimand not known."
+    },
+    {
+      "field": "actual OAC/antiplatelet by randomized arm",
+      "value": null,
+      "reason": "Permitted list is not treatment received."
+    },
+    {
+      "field": "final approved SAP and amendments",
+      "value": null,
+      "reason": "Version ambiguity and NI method unresolved."
+    }
+  ],
+  "eligibilityStatus": "candidate_pending",
+  "finalGate": false,
+  "metadataChecks": {
+    "runtime": "V8; actual structural assertions on this object, not independent scientific checks",
+    "tests": [
+      {
+        "name": "unique IDs",
+        "passed": true
+      },
+      {
+        "name": "all page offsets correct",
+        "passed": true
+      },
+      {
+        "name": "all links point to exact page",
+        "passed": true
+      },
+      {
+        "name": "all human decisions absent",
+        "passed": true
+      },
+      {
+        "name": "all analytic inputs blocked",
+        "passed": true
+      },
+      {
+        "name": "unknown values not zero-filled",
+        "passed": true
+      },
+      {
+        "name": "no invented document hash",
+        "passed": true
+      },
+      {
+        "name": "final gate false",
+        "passed": true
+      }
+    ]
+  }
+}

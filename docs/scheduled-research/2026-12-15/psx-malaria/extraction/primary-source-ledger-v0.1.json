@@ -1,0 +1,490 @@
+{
+  "schema": "psx-malaria-source-ledger-v0.1",
+  "protocol": "v1.0",
+  "protocol_commit": "fd2a75413090c1fc84503e6073864f13b6356fe5",
+  "status": "Supplementary provisional extraction from two primary publications; native search incomplete; no human decisions; no analysis-ready rows.",
+  "items": [
+    {
+      "id": "INS-design",
+      "trial": "INS",
+      "field": "Screening: design and regimen",
+      "proposed": "Retain candidate; randomized parallel comparison",
+      "locator": "Summary / Methods; Statistical methods",
+      "evidence": "Three masked arms, DP in all arms; TQ 300 mg once and PQ 15 mg daily for 14 days; 50 assigned per arm.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Formal discovery and independent human screening pending.",
+      "structured": null
+    },
+    {
+      "id": "INS-population",
+      "trial": "INS",
+      "field": "Population and applicability",
+      "proposed": "G6PD-normal Indonesian soldiers",
+      "locator": "Summary / Methods",
+      "evidence": "Microscopy-confirmed P. vivax; G6PD-normal soldiers in Indonesia.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Verify full eligibility, diagnostic thresholds and study context.",
+      "structured": null
+    },
+    {
+      "id": "INS-endpoint",
+      "trial": "INS",
+      "field": "Endpoint and estimand",
+      "proposed": "Six-month relapse-free efficacy composite; actual relapses also reported",
+      "locator": "Outcomes; Statistical methods; Results, Table 2 footnote",
+      "evidence": "Initial clearance, no subsequent microscopically identified recurrence or additional antimalarial use. Table 2 states no patients met exclusion criteria; clearance in all patients within three days.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Do not assume composite complement equals recurrence; explicit relapse counts available separately.",
+      "structured": null
+    },
+    {
+      "id": "INS-counts",
+      "trial": "INS",
+      "field": "Observed microscopically confirmed relapse, six months",
+      "proposed": "TQ 39/50; PQ 24/50",
+      "locator": "Results preceding Figure 2; Table 2, patients relapsed",
+      "evidence": "TQ+DP: 39 of 50; PQ+DP: 24 of 50. All denominators in Table 2 are 50.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Candidate count-based RR, separate from KM-based estimate until compatibility adjudicated.",
+      "structured": {
+        "family": "binary",
+        "outcome": "microscopically confirmed relapse",
+        "population": "microbiological ITT; Table 2 labeled modified ITT",
+        "time": "6 months",
+        "tq": {
+          "events": 39,
+          "n": 50
+        },
+        "pq": {
+          "events": 24,
+          "n": 50
+        }
+      }
+    },
+    {
+      "id": "INS-km",
+      "trial": "INS",
+      "field": "Kaplan–Meier relapse-free efficacy",
+      "proposed": "TQ 21.0% (10.7–33.6); PQ 52.0% (37.4–64.7)",
+      "locator": "Results preceding Figure 2",
+      "evidence": "Six-month KM relapse-free efficacy; 95% CI.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Distinct from counts; do not create pseudo-counts.",
+      "structured": {
+        "family": "KM relapse-free efficacy",
+        "level": 0.95,
+        "tq": [
+          0.21,
+          0.107,
+          0.336
+        ],
+        "pq": [
+          0.52,
+          0.374,
+          0.647
+        ]
+      }
+    },
+    {
+      "id": "INS-or",
+      "trial": "INS",
+      "field": "Direct adjusted odds ratio for relapse",
+      "proposed": "4.57 (1.75–11.97)",
+      "locator": "Table 2, final comparison columns; Results following table",
+      "evidence": "Logistic regression with battalion and treatment; TQ+DP compared with PQ+DP; direct HR unreliable because proportional hazards assumption violated.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "OR only; post-hoc logistic sensitivity, not HR/RR.",
+      "structured": {
+        "family": "OR",
+        "effect": 4.57,
+        "lo": 1.75,
+        "hi": 11.97,
+        "level": 0.95,
+        "contrast": "TQ/PQ"
+      }
+    },
+    {
+      "id": "INS-hr",
+      "trial": "INS",
+      "field": "Comparator guard",
+      "proposed": "Do not use 0.44 (0.29–0.69) as direct TQ/PQ HR",
+      "locator": "Figure 2; Results preceding and following Table 2",
+      "evidence": "HR 0.44 relates TQ+DP to DP alone; direct TQ/PQ HR not reliable.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Wrong comparator; no indirect ratio of shared-reference HRs.",
+      "structured": {
+        "family": "HR",
+        "contrast": "TQ/DP alone",
+        "effect": 0.44,
+        "lo": 0.29,
+        "hi": 0.69,
+        "level": 0.95
+      }
+    },
+    {
+      "id": "EFF-design",
+      "trial": "EFF",
+      "field": "Screening: design and regimen",
+      "proposed": "Retain candidate; open-label randomized comparison",
+      "locator": "Summary / Methods; Results; Table 1",
+      "evidence": "Three randomised groups of 320; TQ single dose, low-dose PQ over 14 days, high-dose PQ over 7 days.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Formal discovery and independent human screening pending; third arm not pooled.",
+      "structured": null
+    },
+    {
+      "id": "EFF-population",
+      "trial": "EFF",
+      "field": "Randomized versus analysis denominators",
+      "proposed": "TQ 320→305; PQ 320→301",
+      "locator": "Results before Figure 2; Table 2",
+      "evidence": "Before day 15, 15 TQ and 19 low-dose PQ participants lost to follow-up. All randomly assigned received drug.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "mITT landmark excludes postrandomization losses; RoB 2 assessment pending.",
+      "structured": {
+        "tq": {
+          "randomized": 320,
+          "analyzed": 305
+        },
+        "pq": {
+          "randomized": 320,
+          "analyzed": 301
+        }
+      }
+    },
+    {
+      "id": "EFF-endpoint",
+      "trial": "EFF",
+      "field": "Endpoint and analysis window",
+      "proposed": "Any microscopy-confirmed vivax parasitaemia, day 15 to six months",
+      "locator": "Outcomes; Statistical analysis",
+      "evidence": "Symptomatic or asymptomatic recurrence; Kaplan–Meier; censor non-vivax infections; direct TQ vs low-dose PQ is secondary.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Not necessarily equivalent to older relapse-free composite or day-zero estimands.",
+      "structured": null
+    },
+    {
+      "id": "EFF-km",
+      "trial": "EFF",
+      "field": "Six-month cumulative incidence of any vivax parasitaemia",
+      "proposed": "TQ 12.6% (8.8–18.0); PQ 18.5% (13.8–24.6)",
+      "locator": "Table 2, any parasitaemia, cumulative incidence row",
+      "evidence": "mITT n=305 and 301; intervals 97.55%.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Verify uncertainty transformation and censoring before derived RR; no pseudo-counts.",
+      "structured": {
+        "family": "KM cumulative incidence",
+        "level": 0.9755,
+        "tq": [
+          0.126,
+          0.088,
+          0.18
+        ],
+        "pq": [
+          0.185,
+          0.138,
+          0.246
+        ]
+      }
+    },
+    {
+      "id": "EFF-hr",
+      "trial": "EFF",
+      "field": "Direct hazard ratio, any vivax parasitaemia",
+      "proposed": "0.64 (0.39–1.05), p=0.041",
+      "locator": "Table 2, HR row; Statistical analysis",
+      "evidence": "Cox model stratified by study site; 97.55% interval; formal superiority threshold p≤0.0245 after unplanned interim look.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Not statistically superior at trial threshold; use actual confidence level; not RR.",
+      "structured": {
+        "family": "HR",
+        "effect": 0.64,
+        "lo": 0.39,
+        "hi": 1.05,
+        "level": 0.9755,
+        "contrast": "TQ/PQ",
+        "p": 0.041
+      }
+    },
+    {
+      "id": "EFF-symp",
+      "trial": "EFF",
+      "field": "Symptomatic recurrence, KM incidence",
+      "proposed": "TQ 11.5% (7.9–16.6); PQ 16.6% (12.1–22.6)",
+      "locator": "Table 2, symptomatic parasitaemia, cumulative incidence row",
+      "evidence": "97.55% CI; same mITT populations.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Separate clinical outcome; no pseudo-counts.",
+      "structured": {
+        "family": "KM cumulative incidence",
+        "level": 0.9755,
+        "tq": [
+          0.115,
+          0.079,
+          0.166
+        ],
+        "pq": [
+          0.166,
+          0.121,
+          0.226
+        ]
+      }
+    },
+    {
+      "id": "EFF-symphr",
+      "trial": "EFF",
+      "field": "Symptomatic recurrence, direct HR",
+      "proposed": "0.66 (0.39–1.11), p=0.069",
+      "locator": "Table 2, symptomatic parasitaemia HR row",
+      "evidence": "97.55% CI; direct comparison TQ versus 14-day PQ.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Separate endpoint and effect family.",
+      "structured": {
+        "family": "HR",
+        "effect": 0.66,
+        "lo": 0.39,
+        "hi": 1.11,
+        "level": 0.9755,
+        "contrast": "TQ/PQ",
+        "p": 0.069
+      }
+    },
+    {
+      "id": "EFF-sae",
+      "trial": "EFF",
+      "field": "All serious adverse events",
+      "proposed": "TQ 0; PQ 1; safety populations 320 each",
+      "locator": "Table 3, all serious adverse events; safety population",
+      "evidence": "Table reports event totals; low-dose PQ death unrelated to study drug.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Confirm participant-level SAE numerator and follow-up window; event totals are not automatically patient counts.",
+      "structured": null
+    },
+    {
+      "id": "EFF-hb",
+      "trial": "EFF",
+      "field": "Haemoglobin decrease greater than 5 g/dL",
+      "proposed": "TQ 2 patients; PQ 1 patient",
+      "locator": "Results immediately before Table 3",
+      "evidence": "All three had baseline haemoglobin above 15 g/dL; only 771 of 960 had baseline and day-3 measurements, 779 baseline and day 28.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Threshold differs from protocol ≥3 g/dL or ≥30%; arm-specific measured denominators and timing unresolved.",
+      "structured": null
+    },
+    {
+      "id": "EFF-g6pd",
+      "trial": "EFF",
+      "field": "G6PD applicability",
+      "proposed": "TQ 45/320; PQ 48/320 below 6 U/gHb",
+      "locator": "Table 1, G6PD activity <6 U/gHb; footnote",
+      "evidence": "Site-specific adjusted male median used for enrollment; some participants below manufacturer threshold.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Do not call this an exclusively manufacturer-cutoff-normal cohort.",
+      "structured": null
+    }
+  ]
+}

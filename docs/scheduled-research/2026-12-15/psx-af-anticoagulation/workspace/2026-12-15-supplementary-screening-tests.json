@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-15",
+  "pin": {
+    "protocol": "863e8fb4fa3db01e32bb3a738803fe0e7bfb72b1",
+    "protocolBlob": "3a0ce60a07b5027e21b7597535bad2ff8a86b4d6",
+    "ledgerBlob": "7797b5c84d06b098309a9dcfefb910ee293a68c4"
+  },
+  "commit": "d24963ee8c592c0036942eb54925582c953c24cd",
+  "viewerBlob": "1b8ada348d7cb0fb02e26d1bce625a35da2fa4ad",
+  "readbackEqual": true,
+  "checks": {
+    "blank": true,
+    "append": true,
+    "sourceRequired": true,
+    "unclearAllowed": true,
+    "stale": true,
+    "badId": true,
+    "missingReason": true,
+    "sameReviewer": true,
+    "concordantHeld": true,
+    "disagreement": true,
+    "pending": true,
+    "rollback": true,
+    "resume": true,
+    "releaseReject": true,
+    "pinReject": true,
+    "timeReject": true
+  },
+  "scope": "Actual V8 pure-function tests on synthetic reviewer inputs and synthetic fingerprints; not a browser test, source verification, human signoff or final screening. Candidate content digests calculated only in browser; not original source hashes. No actual adjudication signoff implemented."
+}

@@ -1,0 +1,755 @@
+{
+  "schema": "psx-tb-rob2-evidence-staging-v0.3",
+  "protocol": "025b533c87a73e49be40d7bd788bcbe12abfc77e",
+  "status": "Evidence review only; no official signaling responses, RoB 2 judgments, human decisions or adjudication. Final results sources incomplete. Includes received-treatment safety evidence; not assignment-effect judgment.",
+  "cards": [
+    {
+      "id": "BEAT|sustained-success|76w|assignment|D1",
+      "resultId": "BEAT|sustained-success|76w|assignment",
+      "result": "Successful outcome at 76 weeks; assignment effect; published modified ITT 202/200",
+      "domain": "D1",
+      "title": "Randomization",
+      "evidence": "Web-based concealed allocation, variable blocks, site/HIV stratification; four baseline bedaquiline-resistant cases in control vs zero intervention, tested subset incomplete.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2503687?query=TOC",
+        "location": "Methods — Enrollment and Interventions; Table 1",
+        "doi": "10.1056/NEJMoa2503687",
+        "accessDate": "2026-12-15",
+        "format": "Indexed publisher text paraphrase; no screenshot or source bytes"
+      },
+      "verificationQuestions": "Check sequence generation, baseline imbalance and eligibility in final protocol. Baseline imbalance alone does not prove bias.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "BEAT|sustained-success|76w|assignment|D2",
+      "resultId": "BEAT|sustained-success|76w|assignment",
+      "result": "Successful outcome at 76 weeks; assignment effect; published modified ITT 202/200",
+      "domain": "D2",
+      "title": "Deviations",
+      "evidence": "Open-label pragmatic strategies; susceptibility-guided regimen modification intended in both arms; one experimental allocation excluded as randomized in error before treatment.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2503687?query=TOC",
+        "location": "Methods — Trial Design, Enrollment; Results — Efficacy",
+        "doi": "10.1056/NEJMoa2503687",
+        "accessDate": "2026-12-15",
+        "format": "Indexed publisher text paraphrase; no screenshot or source bytes"
+      },
+      "verificationQuestions": "Confirm erroneous enrollment reason and whether exclusion was blind to allocation; distinguish prespecified adaptation from deviation.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "BEAT|sustained-success|76w|assignment|D3",
+      "resultId": "BEAT|sustained-success|76w|assignment",
+      "result": "Successful outcome at 76 weeks; assignment effect; published modified ITT 202/200",
+      "domain": "D3",
+      "title": "Missing outcome data",
+      "evidence": "14 experimental and 10 control successes based on last negative culture; one withdrawn consent per group classified not evaluated; all-LTFU sensitivity said to be similar.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2503687?query=TOC",
+        "location": "Results — Efficacy, Table 2; Appendix S3.28–S3.29 (not retrieved)",
+        "doi": "10.1056/NEJMoa2503687",
+        "accessDate": "2026-12-15",
+        "format": "Indexed publisher text paraphrase; no screenshot or source bytes"
+      },
+      "verificationQuestions": "Compare final culture availability by arm, reasons and sensitivity numbers; do not count every last-observed culture as known week-76 status.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "BEAT|sustained-success|76w|assignment|D4",
+      "resultId": "BEAT|sustained-success|76w|assignment",
+      "result": "Successful outcome at 76 weeks; assignment effect; published modified ITT 202/200",
+      "domain": "D4",
+      "title": "Outcome measurement",
+      "evidence": "Treatment failure includes drug substitution for adverse effects; ascertainment and decisions could be influenced by unblinded treatment. Culture-based categories and completion both contribute.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2503687?query=TOC",
+        "location": "Results — Efficacy, Table 2 footnote; Methods — Trial Design",
+        "doi": "10.1056/NEJMoa2503687",
+        "accessDate": "2026-12-15",
+        "format": "Indexed publisher text paraphrase; no screenshot or source bytes"
+      },
+      "verificationQuestions": "Check masked endpoint adjudication and visit schedule in protocol; composite definition and potential differential ascertainment.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "BEAT|sustained-success|76w|assignment|D5",
+      "resultId": "BEAT|sustained-success|76w|assignment",
+      "result": "Successful outcome at 76 weeks; assignment effect; published modified ITT 202/200",
+      "domain": "D5",
+      "title": "Selected reported result",
+      "evidence": "Site/HIV-stratified adjusted RD reported; primary success at end of treatment and week 76, sensitivity cited. Exact RD direction unresolved from retrieved prose.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2503687?query=TOC",
+        "location": "Methods — Statistical Analysis; Results — Efficacy, Figure 2",
+        "doi": "10.1056/NEJMoa2503687",
+        "accessDate": "2026-12-15",
+        "format": "Indexed publisher text paraphrase; no screenshot or source bytes"
+      },
+      "verificationQuestions": "Retrieve final dated SAP, registry history, protocol, Figure 2 axis, all analysis variants; no final judgment.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "BEAT|grade3plus|treatment-plus14d|assignment|D1",
+      "resultId": "BEAT|grade3plus|treatment-plus14d|assignment",
+      "result": "Participants with grade ≥3 AE during treatment through 14 days after final medication; assignment-effect target, as-treated eligibility",
+      "domain": "D1",
+      "title": "Randomization",
+      "evidence": "Concealed web-based allocation, variable blocks and stratification by HIV/site.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2503687?query=TOC",
+        "location": "Methods — Enrollment and Interventions",
+        "doi": "10.1056/NEJMoa2503687",
+        "accessDate": "2026-12-15",
+        "format": "Indexed publisher text paraphrase; no screenshot or source bytes"
+      },
+      "verificationQuestions": "Verify protocol and all randomized baseline groups.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "BEAT|grade3plus|treatment-plus14d|assignment|D2",
+      "resultId": "BEAT|grade3plus|treatment-plus14d|assignment",
+      "result": "Participants with grade ≥3 AE during treatment through 14 days after final medication; assignment-effect target, as-treated eligibility",
+      "domain": "D2",
+      "title": "Deviations",
+      "evidence": "Safety analysis restricted to randomized persons who initiated assigned treatment; open label.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2503687?query=TOC",
+        "location": "Methods — Statistical Analysis",
+        "doi": "10.1056/NEJMoa2503687",
+        "accessDate": "2026-12-15",
+        "format": "Indexed publisher text paraphrase; no screenshot or source bytes"
+      },
+      "verificationQuestions": "Determine any treatment switching, non-initiation and analysis by allocated vs received treatment; assignment target may differ.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "BEAT|grade3plus|treatment-plus14d|assignment|D3",
+      "resultId": "BEAT|grade3plus|treatment-plus14d|assignment",
+      "result": "Participants with grade ≥3 AE during treatment through 14 days after final medication; assignment-effect target, as-treated eligibility",
+      "domain": "D3",
+      "title": "Missing outcome data",
+      "evidence": "One experimental participant excluded after erroneous randomization; complete participant-level safety follow-up not established by retrieved text.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2503687?query=TOC",
+        "location": "Results — Efficacy; Methods — Statistical Analysis",
+        "doi": "10.1056/NEJMoa2503687",
+        "accessDate": "2026-12-15",
+        "format": "Indexed publisher text paraphrase; no screenshot or source bytes"
+      },
+      "verificationQuestions": "Obtain actual follow-up and withdrawals, exposure and event ascertainment.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "BEAT|grade3plus|treatment-plus14d|assignment|D4",
+      "resultId": "BEAT|grade3plus|treatment-plus14d|assignment",
+      "result": "Participants with grade ≥3 AE during treatment through 14 days after final medication; assignment-effect target, as-treated eligibility",
+      "domain": "D4",
+      "title": "Outcome measurement",
+      "evidence": "Grade threshold applied during medication exposure through 14 days after last dose; unequal strategy durations, open label.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2503687?query=TOC",
+        "location": "Methods — Statistical Analysis",
+        "doi": "10.1056/NEJMoa2503687",
+        "accessDate": "2026-12-15",
+        "format": "Indexed publisher text paraphrase; no screenshot or source bytes"
+      },
+      "verificationQuestions": "Check grading dictionary, blinded classification, visit schedule; exposure window is a strategy property and a cross-trial harmonization issue, not automatically within-trial bias.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "BEAT|grade3plus|treatment-plus14d|assignment|D5",
+      "resultId": "BEAT|grade3plus|treatment-plus14d|assignment",
+      "result": "Participants with grade ≥3 AE during treatment through 14 days after final medication; assignment-effect target, as-treated eligibility",
+      "domain": "D5",
+      "title": "Selected reported result",
+      "evidence": "Grade ≥3 AE was named primary safety endpoint; report provides counts 63/202 and 74/200.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2503687?query=TOC",
+        "location": "Abstract; Methods — Statistical Analysis",
+        "doi": "10.1056/NEJMoa2503687",
+        "accessDate": "2026-12-15",
+        "format": "Indexed publisher text paraphrase; no screenshot or source bytes"
+      },
+      "verificationQuestions": "Compare dated SAP/registry endpoint, timing and denominator against final appendix.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "SMARTT|clinical-unfavorable|D1",
+      "resultId": "SMARTT|clinical-unfavorable",
+      "result": "Clinical unfavorable composite, time anchor unresolved; assignment-effect target, 82 vs 77 assessed",
+      "domain": "D1",
+      "title": "Randomization",
+      "evidence": "Web allocation with minimization on prognostic factors. 103 WGS and 101 controls randomized; 84 and 78 culture-positive in modified ITT.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+        "doi": "10.1186/s13063-022-06793-w",
+        "accessDate": "2026-12-15",
+        "format": "Original protocol HTML; paraphrase; planned procedures only",
+        "location": "Allocation §§16a–c"
+      },
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+          "doi": "10.1186/s13063-022-06793-w",
+          "accessDate": "2026-12-15",
+          "format": "Original protocol HTML; paraphrase; planned procedures only",
+          "location": "Allocation §§16a–c",
+          "evidence": "Web allocation with minimization on prognostic factors."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42026006/",
+          "doi": "10.1016/S2213-2600(26)00095-0",
+          "accessDate": "2026-12-15",
+          "format": "Primary results abstract; paraphrase / numerical transcription",
+          "location": "Findings",
+          "evidence": "103 WGS and 101 controls randomized; 84 and 78 culture-positive in modified ITT."
+        }
+      ],
+      "verificationQuestions": "Confirm random component, sequence implementation, baseline balance before and after culture restriction.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "SMARTT|clinical-unfavorable|D2",
+      "resultId": "SMARTT|clinical-unfavorable",
+      "result": "Clinical unfavorable composite, time anchor unresolved; assignment-effect target, 82 vs 77 assessed",
+      "domain": "D2",
+      "title": "Deviations",
+      "evidence": "Patients intended to be blinded; providers know allocation. Both arms begin routine treatment; WGS recommends individualized regimens after testing, with clinical rescue possible. 15 regimens recommended for 81 WGS participants; operational problems led to clinical analysis.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+        "doi": "10.1186/s13063-022-06793-w",
+        "accessDate": "2026-12-15",
+        "format": "Original protocol HTML; paraphrase; planned procedures only",
+        "location": "Blinding §17a; interventions §11a–b"
+      },
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+          "doi": "10.1186/s13063-022-06793-w",
+          "accessDate": "2026-12-15",
+          "format": "Original protocol HTML; paraphrase; planned procedures only",
+          "location": "Blinding §17a; interventions §11a–b",
+          "evidence": "Patients intended to be blinded; providers know allocation. Both arms begin routine treatment; WGS recommends individualized regimens after testing, with clinical rescue possible."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42026006/",
+          "doi": "10.1016/S2213-2600(26)00095-0",
+          "accessDate": "2026-12-15",
+          "format": "Primary results abstract; paraphrase / numerical transcription",
+          "location": "Methods and Findings",
+          "evidence": "15 regimens recommended for 81 WGS participants; operational problems led to clinical analysis."
+        }
+      ],
+      "verificationQuestions": "Identify actual blinding, assignment-based analysis, deviations and adherence; do not equate recommendation with receipt.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "SMARTT|clinical-unfavorable|D3",
+      "resultId": "SMARTT|clinical-unfavorable",
+      "result": "Clinical unfavorable composite, time anchor unresolved; assignment-effect target, 82 vs 77 assessed",
+      "domain": "D3",
+      "title": "Missing outcome data",
+      "evidence": "Randomized 103/101; culture-positive mITT 84/78; clinical assessment 82/77; unfavorable 20/32.",
+      "source": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42026006/",
+        "doi": "10.1016/S2213-2600(26)00095-0",
+        "accessDate": "2026-12-15",
+        "format": "Primary results abstract; paraphrase / numerical transcription",
+        "location": "Findings"
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42026006/",
+          "doi": "10.1016/S2213-2600(26)00095-0",
+          "accessDate": "2026-12-15",
+          "format": "Primary results abstract; paraphrase / numerical transcription",
+          "location": "Findings",
+          "evidence": "Randomized 103/101; culture-positive mITT 84/78; clinical assessment 82/77; unfavorable 20/32."
+        }
+      ],
+      "verificationQuestions": "Account for 19/23 omitted at culture restriction and 2/1 omitted at clinical stage; distinguish baseline eligibility from missing outcomes; obtain reasons and time.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "SMARTT|clinical-unfavorable|D4",
+      "resultId": "SMARTT|clinical-unfavorable",
+      "result": "Clinical unfavorable composite, time anchor unresolved; assignment-effect target, 82 vs 77 assessed",
+      "domain": "D4",
+      "title": "Outcome measurement",
+      "evidence": "Clinical outcomes obtained from routine files/registers; relapse and TB-free survival follow treatment completion. Composite includes bacteriological failure, loss to follow-up and death; authors attribute most difference to reduced loss to follow-up.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+        "doi": "10.1186/s13063-022-06793-w",
+        "accessDate": "2026-12-15",
+        "format": "Original protocol HTML; paraphrase; planned procedures only",
+        "location": "Outcomes §12; data collection §18a"
+      },
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+          "doi": "10.1186/s13063-022-06793-w",
+          "accessDate": "2026-12-15",
+          "format": "Original protocol HTML; paraphrase; planned procedures only",
+          "location": "Outcomes §12; data collection §18a",
+          "evidence": "Clinical outcomes obtained from routine files/registers; relapse and TB-free survival follow treatment completion."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42026006/",
+          "doi": "10.1016/S2213-2600(26)00095-0",
+          "accessDate": "2026-12-15",
+          "format": "Primary results abstract; paraphrase / numerical transcription",
+          "location": "Findings",
+          "evidence": "Composite includes bacteriological failure, loss to follow-up and death; authors attribute most difference to reduced loss to follow-up."
+        }
+      ],
+      "verificationQuestions": "Check final definitions, relapse inclusion, fixed time origin, assessor masking and equal ascertainment; no inference from missing component counts.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "SMARTT|clinical-unfavorable|D5",
+      "resultId": "SMARTT|clinical-unfavorable",
+      "result": "Clinical unfavorable composite, time anchor unresolved; assignment-effect target, 82 vs 77 assessed",
+      "domain": "D5",
+      "title": "Selection of reported result",
+      "evidence": "Primary bacteriological superiority; secondary clinical outcomes planned; clinical NI composite/margin not established in this version. Clinical NI analysis with 10 percentage-point margin after operational constraints; adjusted RD reported.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+        "doi": "10.1186/s13063-022-06793-w",
+        "accessDate": "2026-12-15",
+        "format": "Original protocol HTML; paraphrase; planned procedures only",
+        "location": "Objectives §7; trial design §8; statistical methods §20a–c"
+      },
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+          "doi": "10.1186/s13063-022-06793-w",
+          "accessDate": "2026-12-15",
+          "format": "Original protocol HTML; paraphrase; planned procedures only",
+          "location": "Objectives §7; trial design §8; statistical methods §20a–c",
+          "evidence": "Primary bacteriological superiority; secondary clinical outcomes planned; clinical NI composite/margin not established in this version."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42026006/",
+          "doi": "10.1016/S2213-2600(26)00095-0",
+          "accessDate": "2026-12-15",
+          "format": "Primary results abstract; paraphrase / numerical transcription",
+          "location": "Methods",
+          "evidence": "Clinical NI analysis with 10 percentage-point margin after operational constraints; adjusted RD reported."
+        }
+      ],
+      "verificationQuestions": "Obtain dated final SAP and amendment chronology relative to unblinding/results. Not evidence of misconduct; no automatic rating.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "SMARTT|serious-ae|D1",
+      "resultId": "SMARTT|serious-ae",
+      "result": "Serious adverse events; assessment interval unresolved; culture-positive mITT 84 vs 78",
+      "domain": "D1",
+      "title": "Randomization",
+      "evidence": "Web allocation with minimization. 204 randomized, 162 included in culture-positive mITT.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+        "doi": "10.1186/s13063-022-06793-w",
+        "accessDate": "2026-12-15",
+        "format": "Original protocol HTML; paraphrase; planned procedures only",
+        "location": "Allocation §§16a–c"
+      },
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+          "doi": "10.1186/s13063-022-06793-w",
+          "accessDate": "2026-12-15",
+          "format": "Original protocol HTML; paraphrase; planned procedures only",
+          "location": "Allocation §§16a–c",
+          "evidence": "Web allocation with minimization."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42026006/",
+          "doi": "10.1016/S2213-2600(26)00095-0",
+          "accessDate": "2026-12-15",
+          "format": "Primary results abstract; paraphrase / numerical transcription",
+          "location": "Findings",
+          "evidence": "204 randomized, 162 included in culture-positive mITT."
+        }
+      ],
+      "verificationQuestions": "Check implementation and restriction before interpreting randomized safety comparison.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "SMARTT|serious-ae|D2",
+      "resultId": "SMARTT|serious-ae",
+      "result": "Serious adverse events; assessment interval unresolved; culture-positive mITT 84 vs 78",
+      "domain": "D2",
+      "title": "Deviations",
+      "evidence": "WGS-guided recommendation could be altered for clinical reasons; providers know allocation.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+        "doi": "10.1186/s13063-022-06793-w",
+        "accessDate": "2026-12-15",
+        "format": "Original protocol HTML; paraphrase; planned procedures only",
+        "location": "Interventions §11a–b; blinding §17a"
+      },
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+          "doi": "10.1186/s13063-022-06793-w",
+          "accessDate": "2026-12-15",
+          "format": "Original protocol HTML; paraphrase; planned procedures only",
+          "location": "Interventions §11a–b; blinding §17a",
+          "evidence": "WGS-guided recommendation could be altered for clinical reasons; providers know allocation."
+        }
+      ],
+      "verificationQuestions": "Confirm actual received treatment and how SAEs assigned to groups; avoid interpreting exposure-based effect as assignment effect.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "SMARTT|serious-ae|D3",
+      "resultId": "SMARTT|serious-ae",
+      "result": "Serious adverse events; assessment interval unresolved; culture-positive mITT 84 vs 78",
+      "domain": "D3",
+      "title": "Missing outcome data",
+      "evidence": "SAE counts 23/84 and 26/78; 42 of 204 randomized absent from mITT.",
+      "source": {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42026006/",
+        "doi": "10.1016/S2213-2600(26)00095-0",
+        "accessDate": "2026-12-15",
+        "format": "Primary results abstract; paraphrase / numerical transcription",
+        "location": "Findings"
+      },
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42026006/",
+          "doi": "10.1016/S2213-2600(26)00095-0",
+          "accessDate": "2026-12-15",
+          "format": "Primary results abstract; paraphrase / numerical transcription",
+          "location": "Findings",
+          "evidence": "SAE counts 23/84 and 26/78; 42 of 204 randomized absent from mITT."
+        }
+      ],
+      "verificationQuestions": "Obtain SAE surveillance in excluded randomized participants and incomplete follow-up; zero events not assumed.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "SMARTT|serious-ae|D4",
+      "resultId": "SMARTT|serious-ae",
+      "result": "Serious adverse events; assessment interval unresolved; culture-positive mITT 84 vs 78",
+      "domain": "D4",
+      "title": "Outcome measurement",
+      "evidence": "Protocol plans pharmacovigilance/register capture, independent physician grading, and comparison during treatment.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+        "doi": "10.1186/s13063-022-06793-w",
+        "accessDate": "2026-12-15",
+        "format": "Original protocol HTML; paraphrase; planned procedures only",
+        "location": "Data collection §18a; statistics §20a"
+      },
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+          "doi": "10.1186/s13063-022-06793-w",
+          "accessDate": "2026-12-15",
+          "format": "Original protocol HTML; paraphrase; planned procedures only",
+          "location": "Data collection §18a; statistics §20a",
+          "evidence": "Protocol plans pharmacovigilance/register capture, independent physician grading, and comparison during treatment."
+        }
+      ],
+      "verificationQuestions": "Verify actual masking of physician, surveillance completeness and unequal treatment duration; seriousness is not interchangeable with severity.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "SMARTT|serious-ae|D5",
+      "resultId": "SMARTT|serious-ae",
+      "result": "Serious adverse events; assessment interval unresolved; culture-positive mITT 84 vs 78",
+      "domain": "D5",
+      "title": "Selection of reported result",
+      "evidence": "Participant SAE proportion planned. Reported RD −6 percentage points, 95% CI −8 to +20; direction/method unresolved.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+        "doi": "10.1186/s13063-022-06793-w",
+        "accessDate": "2026-12-15",
+        "format": "Original protocol HTML; paraphrase; planned procedures only",
+        "location": "Outcomes §12; statistics §20a"
+      },
+      "sources": [
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9548157/",
+          "doi": "10.1186/s13063-022-06793-w",
+          "accessDate": "2026-12-15",
+          "format": "Original protocol HTML; paraphrase; planned procedures only",
+          "location": "Outcomes §12; statistics §20a",
+          "evidence": "Participant SAE proportion planned."
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42026006/",
+          "doi": "10.1016/S2213-2600(26)00095-0",
+          "accessDate": "2026-12-15",
+          "format": "Primary results abstract; paraphrase / numerical transcription",
+          "location": "Findings",
+          "evidence": "Reported RD −6 percentage points, 95% CI −8 to +20; direction/method unresolved."
+        }
+      ],
+      "verificationQuestions": "Check final SAP, direction and interval calculation; preserve original values; no silent correction.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|unfavorable|72w|assignment|D1",
+      "resultId": "PRACTECAL|unfavorable|72w|assignment",
+      "result": "BPaLM vs standard care, 72-week unfavorable composite; assignment target, assessable mITT 137/137",
+      "domain": "D1",
+      "title": "Randomization",
+      "evidence": "Statistician-generated variable blocks, stratified by site; sealed opaque envelopes initially, later computer allocation by pharmacists independent of patient care. The stage-one arm list repeats BPaLC in this paragraph, whereas the abstract and trial profile distinguish BPaL, BPaLC and BPaLM.",
+      "source": {
+        "url": "https://scienceportal.msf.org/api/assets/8587/download/14681?filename=Nyang%27wa+et+al+2023+Short+oral+regimens+for+pulmonary+rifampicin-resistant+tuberculosis+%28TB-PRACTECAL%29-+an+open-label%2C+randomised%2C+controlled%2C+phase+2B-3%2C+multi-arm+multicentre+non-inferiority+trial.pdf",
+        "doi": "10.1016/S2213-2600(23)00389-2",
+        "location": "PDF p3, Randomisation and masking; Figure 1 p5",
+        "accessDate": "2026-12-15",
+        "format": "Final publication PDF; page visually inspected; paraphrase/numerical transcription; image bytes not retained"
+      },
+      "verificationQuestions": "Verify actual randomization sequence and concealment implementation; reconcile the repeated arm name using protocol, trial profile and randomization records. Do not infer compromised allocation from a wording discrepancy.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|unfavorable|72w|assignment|D2",
+      "resultId": "PRACTECAL|unfavorable|72w|assignment",
+      "result": "BPaLM vs standard care, 72-week unfavorable composite; assignment target, assessable mITT 137/137",
+      "domain": "D2",
+      "title": "Deviations",
+      "evidence": "Recruitment stopped for efficacy on 18 March 2021. Six standard-care recipients crossed to BPaLM after being offered switching and were excluded from main mITT. Original assigned groups otherwise retained.",
+      "source": {
+        "url": "https://scienceportal.msf.org/api/assets/8587/download/14681?filename=Nyang%27wa+et+al+2023+Short+oral+regimens+for+pulmonary+rifampicin-resistant+tuberculosis+%28TB-PRACTECAL%29-+an+open-label%2C+randomised%2C+controlled%2C+phase+2B-3%2C+multi-arm+multicentre+non-inferiority+trial.pdf",
+        "doi": "10.1016/S2213-2600(23)00389-2",
+        "location": "PDF pp3–5, 11, Randomisation, statistical analysis, Figure 1, discussion",
+        "accessDate": "2026-12-15",
+        "format": "Final publication PDF; page visually inspected; paraphrase/numerical transcription; image bytes not retained"
+      },
+      "verificationQuestions": "For assignment estimand, assess exclusion of switchers and disclosed sensitivity including them; separate planned comparator updates from protocol deviations. Obtain appendix pp14–15.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|unfavorable|72w|assignment|D3",
+      "resultId": "PRACTECAL|unfavorable|72w|assignment",
+      "result": "BPaLM vs standard care, 72-week unfavorable composite; assignment target, assessable mITT 137/137",
+      "domain": "D3",
+      "title": "Missing outcome data",
+      "evidence": "BPaLM: 151 randomized/dispensed, 138 mITT; one nonassessable in Table 2. Standard care: 152 randomized, 151 dispensed, 143 before excluding six crossovers, 137 main mITT. Baseline eligibility restrictions distinct from missingness.",
+      "source": {
+        "url": "https://scienceportal.msf.org/api/assets/8587/download/14681?filename=Nyang%27wa+et+al+2023+Short+oral+regimens+for+pulmonary+rifampicin-resistant+tuberculosis+%28TB-PRACTECAL%29-+an+open-label%2C+randomised%2C+controlled%2C+phase+2B-3%2C+multi-arm+multicentre+non-inferiority+trial.pdf",
+        "doi": "10.1016/S2213-2600(23)00389-2",
+        "location": "PDF p5 Figure 1; Table 2 p7 (text retrieved in this run, visually inspected in earlier run)",
+        "accessDate": "2026-12-15",
+        "format": "Final publication PDF; page visually inspected; paraphrase/numerical transcription; image bytes not retained"
+      },
+      "verificationQuestions": "Resolve all eligibility restrictions and reasons; assess missingness and informative post-randomization exclusions. LTFU and consent withdrawals may be coded within composite rather than absent; do not assume zero.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|unfavorable|72w|assignment|D4",
+      "resultId": "PRACTECAL|unfavorable|72w|assignment",
+      "result": "BPaLM vs standard care, 72-week unfavorable composite; assignment target, assessable mITT 137/137",
+      "domain": "D4",
+      "title": "Outcome measurement",
+      "evidence": "Outcome classification by unmasked investigators, central review, difficult cases referred to independent committee with masking when feasible. Treatment interruption rule of two consecutive weeks; drug-susceptible recurrence nonassessable, sequencing to separate relapse/reinfection incomplete.",
+      "source": {
+        "url": "https://scienceportal.msf.org/api/assets/8587/download/14681?filename=Nyang%27wa+et+al+2023+Short+oral+regimens+for+pulmonary+rifampicin-resistant+tuberculosis+%28TB-PRACTECAL%29-+an+open-label%2C+randomised%2C+controlled%2C+phase+2B-3%2C+multi-arm+multicentre+non-inferiority+trial.pdf",
+        "doi": "10.1016/S2213-2600(23)00389-2",
+        "location": "PDF pp3–4, 11; Table 2 and Results p7 (text)",
+        "accessDate": "2026-12-15",
+        "format": "Final publication PDF; page visually inspected; paraphrase/numerical transcription; image bytes not retained"
+      },
+      "verificationQuestions": "Compare masked versus unmasked assessments and application of interruption rule; separate composite components, ascertainment and actual biological recurrence.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|unfavorable|72w|assignment|D5",
+      "resultId": "PRACTECAL|unfavorable|72w|assignment",
+      "result": "BPaLM vs standard care, 72-week unfavorable composite; assignment target, assessable mITT 137/137",
+      "domain": "D5",
+      "title": "Selection of reported result",
+      "evidence": "Final report uses 72 weeks and 96.6% primary intervals; sample size rationale mentions 108 weeks; adjustment changed after model convergence issue. The 2022 published protocol identifies 72 weeks but follows recruitment termination.",
+      "source": {
+        "url": "https://scienceportal.msf.org/api/assets/8587/download/14681?filename=Nyang%27wa+et+al+2023+Short+oral+regimens+for+pulmonary+rifampicin-resistant+tuberculosis+%28TB-PRACTECAL%29-+an+open-label%2C+randomised%2C+controlled%2C+phase+2B-3%2C+multi-arm+multicentre+non-inferiority+trial.pdf",
+        "doi": "10.1016/S2213-2600(23)00389-2",
+        "location": "PDF p4 statistical analysis; protocol DOI 10.1186/s13063-022-06331-8",
+        "accessDate": "2026-12-15",
+        "format": "Final publication PDF; page visually inspected; paraphrase/numerical transcription; image bytes not retained"
+      },
+      "verificationQuestions": "Retrieve dated original protocol/SAP and amendment history; check timing of endpoint choice, early stopping and adjustment, confirm prespecified vs post-hoc contrasts. Do not infer outcome switching merely from sample-size anchor.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|grade3plus-or-SAE|72w|received|D1",
+      "resultId": "PRACTECAL|grade3plus-or-SAE|72w|received",
+      "result": "BPaLM vs standard care, participants with grade ≥3 AE or SAE through week 72; received-treatment safety analysis (not pure assignment effect), 151/151",
+      "domain": "D1",
+      "title": "Randomization",
+      "evidence": "Site-stratified, variable-block allocation; randomized arms BPaLM 151 and standard care 152, with one control participant not dispensed medication.",
+      "source": {
+        "url": "https://scienceportal.msf.org/api/assets/8587/download/14681?filename=Nyang%27wa+et+al+2023+Short+oral+regimens+for+pulmonary+rifampicin-resistant+tuberculosis+%28TB-PRACTECAL%29-+an+open-label%2C+randomised%2C+controlled%2C+phase+2B-3%2C+multi-arm+multicentre+non-inferiority+trial.pdf",
+        "doi": "10.1016/S2213-2600(23)00389-2",
+        "location": "PDF pp3, 5; Figure 1",
+        "accessDate": "2026-12-15",
+        "format": "Final publication PDF; page visually inspected; paraphrase/numerical transcription; image bytes not retained"
+      },
+      "verificationQuestions": "Confirm allocation and assess effect of analysis by received regimen and treatment initiation on the assignment target.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|grade3plus-or-SAE|72w|received|D2",
+      "resultId": "PRACTECAL|grade3plus-or-SAE|72w|received",
+      "result": "BPaLM vs standard care, participants with grade ≥3 AE or SAE through week 72; received-treatment safety analysis (not pure assignment effect), 151/151",
+      "domain": "D2",
+      "title": "Deviations",
+      "evidence": "Safety population analyzed by regimen received; events after switching were excluded from safety analyses for six crossover participants. Three grade 3 events after switching noted separately.",
+      "source": {
+        "url": "https://scienceportal.msf.org/api/assets/8587/download/14681?filename=Nyang%27wa+et+al+2023+Short+oral+regimens+for+pulmonary+rifampicin-resistant+tuberculosis+%28TB-PRACTECAL%29-+an+open-label%2C+randomised%2C+controlled%2C+phase+2B-3%2C+multi-arm+multicentre+non-inferiority+trial.pdf",
+        "doi": "10.1016/S2213-2600(23)00389-2",
+        "location": "PDF pp4, 11 statistical analysis and discussion",
+        "accessDate": "2026-12-15",
+        "format": "Final publication PDF; page visually inspected; paraphrase/numerical transcription; image bytes not retained"
+      },
+      "verificationQuestions": "Do not use as-treated/censored safety effect as an unbiased assignment effect. Verify time at risk and all switcher events; obtain appendix p18.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|grade3plus-or-SAE|72w|received|D3",
+      "resultId": "PRACTECAL|grade3plus-or-SAE|72w|received",
+      "result": "BPaLM vs standard care, participants with grade ≥3 AE or SAE through week 72; received-treatment safety analysis (not pure assignment effect), 151/151",
+      "domain": "D3",
+      "title": "Missing outcome data",
+      "evidence": "151 per group in safety population; one randomized control not dispensed; post-switch events excluded. Participants with earlier efficacy endpoints intended to continue safety follow-up.",
+      "source": {
+        "url": "https://scienceportal.msf.org/api/assets/8587/download/14681?filename=Nyang%27wa+et+al+2023+Short+oral+regimens+for+pulmonary+rifampicin-resistant+tuberculosis+%28TB-PRACTECAL%29-+an+open-label%2C+randomised%2C+controlled%2C+phase+2B-3%2C+multi-arm+multicentre+non-inferiority+trial.pdf",
+        "doi": "10.1016/S2213-2600(23)00389-2",
+        "location": "PDF pp3–5, 11",
+        "accessDate": "2026-12-15",
+        "format": "Final publication PDF; page visually inspected; paraphrase/numerical transcription; image bytes not retained"
+      },
+      "verificationQuestions": "Verify completeness of week-72 observation, censoring and participant-level event capture. Follow-up intention does not prove complete data.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|grade3plus-or-SAE|72w|received|D4",
+      "resultId": "PRACTECAL|grade3plus-or-SAE|72w|received",
+      "result": "BPaLM vs standard care, participants with grade ≥3 AE or SAE through week 72; received-treatment safety analysis (not pure assignment effect), 151/151",
+      "domain": "D4",
+      "title": "Outcome measurement",
+      "evidence": "Safety composite combines severity threshold and seriousness; assessment schedules and pharmacovigilance described; participants and investigators not masked. Fixed 72-week window differs from treatment plus 30 days.",
+      "source": {
+        "url": "https://scienceportal.msf.org/api/assets/8587/download/14681?filename=Nyang%27wa+et+al+2023+Short+oral+regimens+for+pulmonary+rifampicin-resistant+tuberculosis+%28TB-PRACTECAL%29-+an+open-label%2C+randomised%2C+controlled%2C+phase+2B-3%2C+multi-arm+multicentre+non-inferiority+trial.pdf",
+        "doi": "10.1016/S2213-2600(23)00389-2",
+        "location": "PDF pp3–4",
+        "accessDate": "2026-12-15",
+        "format": "Final publication PDF; page visually inspected; paraphrase/numerical transcription; image bytes not retained"
+      },
+      "verificationQuestions": "Check grading rules, independent adjudication, visit intensity and differential detection; distinguish SAE-only and grade ≥3-only from union.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    },
+    {
+      "id": "PRACTECAL|grade3plus-or-SAE|72w|received|D5",
+      "resultId": "PRACTECAL|grade3plus-or-SAE|72w|received",
+      "result": "BPaLM vs standard care, participants with grade ≥3 AE or SAE through week 72; received-treatment safety analysis (not pure assignment effect), 151/151",
+      "domain": "D5",
+      "title": "Selection of reported result",
+      "evidence": "Stage-two safety comparisons use 96.6% CI; 34/151 BPaLM and 72/151 control experienced composite by week 72; alternate end-of-treatment+30d and 108-week windows also reported.",
+      "source": {
+        "url": "https://scienceportal.msf.org/api/assets/8587/download/14681?filename=Nyang%27wa+et+al+2023+Short+oral+regimens+for+pulmonary+rifampicin-resistant+tuberculosis+%28TB-PRACTECAL%29-+an+open-label%2C+randomised%2C+controlled%2C+phase+2B-3%2C+multi-arm+multicentre+non-inferiority+trial.pdf",
+        "doi": "10.1016/S2213-2600(23)00389-2",
+        "location": "PDF p4; final abstract and Results p10 (text)",
+        "accessDate": "2026-12-15",
+        "format": "Final publication PDF; page visually inspected; paraphrase/numerical transcription; image bytes not retained"
+      },
+      "verificationQuestions": "Verify prespecified safety time and analysis population from dated SAP; retain alternative windows separately. Do not convert 96.6% CI as if 95%.",
+      "signallingResponses": null,
+      "proposedJudgment": null,
+      "humanJudgments": [],
+      "adjudication": null
+    }
+  ]
+}

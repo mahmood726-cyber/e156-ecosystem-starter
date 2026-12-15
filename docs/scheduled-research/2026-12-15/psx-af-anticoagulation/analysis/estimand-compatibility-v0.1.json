@@ -1,0 +1,126 @@
+{
+  "schema": "psx-af-estimand-matrix-v0.1",
+  "date": "2026-12-15",
+  "protocol_blob": "3a0ce60a07b5027e21b7597535bad2ff8a86b4d6",
+  "ledger_blobs": [
+    "7ce39e9183fe61ae3ad2f1f3130c76c43e8e7077",
+    "2c66da4cf1e28e72aec76b7a1bd59766d0764eb9",
+    "f247cf62caa2ea4733dc9454ce017913153043f5"
+  ],
+  "status": "AI candidate mapping, not independent source validation. No eligible pooled analysis established. OAT retained; ongoing and other candidates remain in discovery inventory.",
+  "rows": [
+    {
+      "trial": "ALONE-AF",
+      "strategy": "No mandated aspirin; cointerventions permitted",
+      "months": 24,
+      "endpoint": "Ischemic stroke; systemic embolism absent",
+      "refs": [
+        "ALONE-07",
+        "ALONE-10",
+        "ALONE-15",
+        "ALONE-16"
+      ],
+      "estimate": "24-month KM RD −0.5 pp (−1.6 to +0.6)",
+      "hold": "HOLD: recurrence censoring; mixed population; clinical stroke not identical to all stroke; no compatible second 24-month RD.",
+      "release": false
+    },
+    {
+      "trial": "ALONE-AF",
+      "strategy": "No mandated aspirin; cointerventions permitted",
+      "months": 24,
+      "endpoint": "ISTH major bleeding",
+      "refs": [
+        "ALONE-11",
+        "ALONE-15",
+        "ALONE-16"
+      ],
+      "estimate": "24-month KM RD −1.4 pp (−2.6 to −0.2)",
+      "hold": "HOLD: recurrence censoring, eligibility; no compatible second 24-month RD.",
+      "release": false
+    },
+    {
+      "trial": "OCEAN",
+      "strategy": "Aspirin substitution",
+      "months": 36,
+      "endpoint": "Clinical all stroke or systemic embolism",
+      "refs": [
+        "OCEAN-05",
+        "OCEAN-06",
+        "OCEAN-11",
+        "OCEAN-15"
+      ],
+      "estimate": "7 vs 5 participants; ischemic subtype unknown",
+      "hold": "HOLD: not exact ischemic co-primary; repeat-ablation exit; published RR not HR; not 24 months.",
+      "release": false
+    },
+    {
+      "trial": "OCEAN",
+      "strategy": "Aspirin substitution",
+      "months": 36,
+      "endpoint": "Fatal or major bleeding",
+      "refs": [
+        "OCEAN-09",
+        "OCEAN-10",
+        "OCEAN-16"
+      ],
+      "estimate": "HR 0.398 (0.126–1.266), reversed orientation; derived",
+      "hold": "HOLD: confirm bleeding definition, fatal overlap, censoring; no compatible second HR.",
+      "release": false
+    },
+    {
+      "trial": "ODIn-AF",
+      "strategy": "No mandated aspirin (confirm)",
+      "months": 12,
+      "endpoint": "Clinical stroke/TIA/systemic embolism",
+      "refs": [
+        "odin.clinical.composite",
+        "odin.completion",
+        "odin.restart"
+      ],
+      "estimate": "0 vs 0; composite includes TIA",
+      "hold": "HOLD: distinguish individual endpoints, ascertainment and follow-up; double zero not informative for MH OR.",
+      "release": false
+    },
+    {
+      "trial": "ODIn-AF",
+      "strategy": "No mandated aspirin (confirm)",
+      "months": 12,
+      "endpoint": "Major bleeding",
+      "refs": [
+        "odin.major.itt",
+        "odin.major.saf",
+        "odin.safety.n"
+      ],
+      "estimate": "0 vs 0 derived; as-treated separately",
+      "hold": "HOLD: derived zero needs verification, not explicit ITT endpoint; no mixing safety populations.",
+      "release": false
+    },
+    {
+      "trial": "OAT pilot",
+      "strategy": "Withdrawal vs continuation (protocol)",
+      "months": 12,
+      "endpoint": "Clinical ischemic events",
+      "refs": [],
+      "estimate": "Not retrieved",
+      "hold": "HOLD: randomized denominator, actual outcomes, analysis population and censoring unknown; retained candidate.",
+      "release": false
+    },
+    {
+      "trial": "OAT pilot",
+      "strategy": "Withdrawal vs continuation (protocol)",
+      "months": 12,
+      "endpoint": "Major bleeding",
+      "refs": [],
+      "estimate": "Not retrieved",
+      "hold": "HOLD: component data needed, not impute zero.",
+      "release": false
+    }
+  ],
+  "analysis_decision": {
+    "primary_hr": "blocked: no two compatible confirmed HRs",
+    "fixed_time_rd": "blocked: no two aligned confirmed estimates at same landmark",
+    "count_sensitivity": "blocked: unresolved eligibility, endpoint definition, missingness and incompatible follow-up; no crude risk pooling authorized",
+    "allmeta": "not run; no eligible release dataset",
+    "human_confirmations": 0
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-15",
+  "runtime": "V8 tool JavaScript",
+  "checks": [
+    {
+      "name": "protocol identity",
+      "pass": true
+    },
+    {
+      "name": "six unique ids",
+      "pass": true
+    },
+    {
+      "name": "three cohort IDs",
+      "pass": true
+    },
+    {
+      "name": "hold all",
+      "pass": true
+    },
+    {
+      "name": "release false",
+      "pass": true
+    },
+    {
+      "name": "D3 lab categories reconcile",
+      "pass": true
+    },
+    {
+      "name": "D3 denominator gap",
+      "pass": true
+    },
+    {
+      "name": "D3 PQ discrepancy preserved",
+      "pass": true
+    },
+    {
+      "name": "2b categories sum",
+      "pass": true
+    },
+    {
+      "name": "GATHER narrative arithmetic",
+      "pass": true
+    },
+    {
+      "name": "GATHER categories",
+      "pass": true
+    },
+    {
+      "name": "GATHER 29d categories",
+      "pass": true
+    },
+    {
+      "name": "embedded JSON exact",
+      "pass": true
+    },
+    {
+      "name": "forms count",
+      "pass": true
+    },
+    {
+      "name": "source connectors count",
+      "pass": true
+    },
+    {
+      "name": "no images",
+      "pass": true
+    },
+    {
+      "name": "CSS exact reuse",
+      "pass": true
+    },
+    {
+      "name": "JS syntax",
+      "pass": true
+    },
+    {
+      "name": "agree accepted",
+      "pass": true
+    },
+    {
+      "name": "blank name rejected",
+      "pass": true
+    },
+    {
+      "name": "disagree needs reason",
+      "pass": true
+    },
+    {
+      "name": "unsure needs reason",
+      "pass": true
+    },
+    {
+      "name": "unsure with reason accepted",
+      "pass": true
+    },
+    {
+      "name": "invalid choice rejected",
+      "pass": true
+    }
+  ],
+  "not_run": [
+    "browser DOM",
+    "official RoB2 algorithm",
+    "independent review",
+    "clinical pooling",
+    "source-byte hashing"
+  ]
+}

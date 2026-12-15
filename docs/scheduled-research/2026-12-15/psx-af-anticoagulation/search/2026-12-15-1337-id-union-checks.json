@@ -1,0 +1,236 @@
+{
+  "execution": "actual V8 function assertions; synthetic fixture inputs, not Node CLI or live API tests",
+  "results": [
+    {
+      "name": "all failed is unknown not zero",
+      "passed": true
+    },
+    {
+      "name": "genuine validated zero lists differ from failure",
+      "passed": true
+    },
+    {
+      "name": "cross-query exact PMID dedupe retains occurrences",
+      "passed": true
+    },
+    {
+      "name": "cross-query exact NCT dedupe",
+      "passed": true
+    },
+    {
+      "name": "separate trial reports and registry remain separate",
+      "passed": true
+    },
+    {
+      "name": "known-item list does not inflate formal counts",
+      "passed": true
+    },
+    {
+      "name": "missing second query means unknown absent item",
+      "passed": true
+    },
+    {
+      "name": "hit from valid list despite missing parallel query",
+      "passed": true
+    },
+    {
+      "name": "count mismatch retains valid candidates but marks unvalidated",
+      "passed": true
+    },
+    {
+      "name": "duplicate within query invalidates list",
+      "passed": true
+    },
+    {
+      "name": "wrong identifier namespace fails closed",
+      "passed": true
+    },
+    {
+      "name": "failed query with partial IDs preserves them",
+      "passed": true
+    },
+    {
+      "name": "different NCTs never merged by similar name",
+      "passed": true
+    },
+    {
+      "name": "no invented PubMed ID for registry-only candidate",
+      "passed": true
+    },
+    {
+      "name": "no human approval or raw receipt fabricated",
+      "passed": true
+    },
+    {
+      "name": "unknown query keys ignored as formal retrieval",
+      "passed": true
+    }
+  ],
+  "emptySearchDiagnostic": {
+    "schema": "psx-af-native-id-union-v0.1",
+    "queryAudits": {
+      "P1": {
+        "status": "incomplete_or_invalid",
+        "declaredCount": null,
+        "listedCount": null,
+        "invalidIdentifiers": [],
+        "duplicateOccurrences": 0,
+        "error": null
+      },
+      "P2": {
+        "status": "incomplete_or_invalid",
+        "declaredCount": null,
+        "listedCount": null,
+        "invalidIdentifiers": [],
+        "duplicateOccurrences": 0,
+        "error": null
+      },
+      "C1": {
+        "status": "incomplete_or_invalid",
+        "declaredCount": null,
+        "listedCount": null,
+        "invalidIdentifiers": [],
+        "duplicateOccurrences": 0,
+        "error": null
+      },
+      "C2": {
+        "status": "incomplete_or_invalid",
+        "declaredCount": null,
+        "listedCount": null,
+        "invalidIdentifiers": [],
+        "duplicateOccurrences": 0,
+        "error": null
+      }
+    },
+    "records": [],
+    "knownCoverage": [
+      {
+        "trial": "ALONE-AF",
+        "publications": [
+          {
+            "id": "40886309",
+            "status": "unknown_incomplete_search",
+            "queries": []
+          }
+        ],
+        "registry": {
+          "id": "NCT04432220",
+          "status": "unknown_incomplete_search",
+          "queries": []
+        },
+        "relationStatus": "prior_candidate_mapping_not_adjudicated",
+        "screeningStatus": "pending_two_human_reviewers"
+      },
+      {
+        "trial": "OCEAN",
+        "publications": [
+          {
+            "id": "41211931",
+            "status": "unknown_incomplete_search",
+            "queries": []
+          }
+        ],
+        "registry": {
+          "id": "NCT02168829",
+          "status": "unknown_incomplete_search",
+          "queries": []
+        },
+        "relationStatus": "prior_candidate_mapping_not_adjudicated",
+        "screeningStatus": "pending_two_human_reviewers"
+      },
+      {
+        "trial": "ODIn-AF",
+        "publications": [
+          {
+            "id": "37921923",
+            "status": "unknown_incomplete_search",
+            "queries": []
+          },
+          {
+            "id": "26514352",
+            "status": "unknown_incomplete_search",
+            "queries": []
+          }
+        ],
+        "registry": {
+          "id": "NCT02067182",
+          "status": "unknown_incomplete_search",
+          "queries": []
+        },
+        "relationStatus": "prior_candidate_mapping_not_adjudicated",
+        "screeningStatus": "pending_two_human_reviewers"
+      },
+      {
+        "trial": "OAT pilot",
+        "publications": [],
+        "registry": {
+          "id": "NCT01959425",
+          "status": "unknown_incomplete_search",
+          "queries": []
+        },
+        "relationStatus": "prior_candidate_mapping_not_adjudicated",
+        "screeningStatus": "pending_two_human_reviewers"
+      },
+      {
+        "trial": "DIAMOND-AF (anticoagulation)",
+        "publications": [],
+        "registry": {
+          "id": "NCT06871228",
+          "status": "unknown_incomplete_search",
+          "queries": []
+        },
+        "relationStatus": "prior_candidate_mapping_not_adjudicated",
+        "screeningStatus": "pending_two_human_reviewers"
+      },
+      {
+        "trial": "Discontinuation of Anticoagulations After Successful Catheter Ablation",
+        "publications": [],
+        "registry": {
+          "id": "NCT06615596",
+          "status": "unknown_incomplete_search",
+          "queries": []
+        },
+        "relationStatus": "prior_candidate_mapping_not_adjudicated",
+        "screeningStatus": "pending_two_human_reviewers"
+      },
+      {
+        "trial": "POCKET-OAC",
+        "publications": [],
+        "registry": {
+          "id": "NCT06216769",
+          "status": "unknown_incomplete_search",
+          "queries": []
+        },
+        "relationStatus": "prior_candidate_mapping_not_adjudicated",
+        "screeningStatus": "pending_two_human_reviewers"
+      },
+      {
+        "trial": "REACT-AF",
+        "publications": [],
+        "registry": {
+          "id": "NCT05836987",
+          "status": "unknown_incomplete_search",
+          "queries": []
+        },
+        "relationStatus": "prior_candidate_mapping_not_adjudicated",
+        "screeningStatus": "pending_two_human_reviewers"
+      },
+      {
+        "trial": "TACTIC AF",
+        "publications": [],
+        "registry": {
+          "id": "NCT01650298",
+          "status": "unknown_incomplete_search",
+          "queries": []
+        },
+        "relationStatus": "prior_candidate_mapping_not_adjudicated",
+        "screeningStatus": "pending_two_human_reviewers"
+      }
+    ],
+    "allFourIdListsValid": false,
+    "rawReceiptVerification": "not_implemented_in_this_index",
+    "formalSearchComplete": false,
+    "prismaCountsFinal": false,
+    "finalInclusionAllowed": false
+  }
+}

@@ -1,0 +1,12 @@
+15 December 2026 • retrospective amendment 0.2 | analysis after seeing results
+Keep protocol.md unchanged. Reconstruct Suliman et al. separately from a contemporary gap search. No prospective registration. No individual data. The published flow does not describe our search.
+
+PubMed, no filters, (vericiguat OR "BAY 1021189" OR "BAY 102-1189") AND ("heart failure" OR HFrEF)
+Six pages (5 × 200 + 29). PMID 39895888, 40840816 and 38672567 repeated during pagination. Refresh a stable full export before final screening. The saved 50 high-priority hits came from visible vericiguat or BAY terms plus placebo, randomisation, double blind or trial language, deprioritising titles indicating reviews, post hoc, pooled, subgroup and economic reports. This heuristic can miss eligible reports. No negative decision is warranted from it.
+ClinicalTrials.gov, https://clinicaltrials.gov/search?cond=heart%20failure&intr=vericiguat&viewType=Card
+38 studies, 7 results tabs examined. Link by NCT, trial, centre, IRB and cohort. Check registry versions and original availability through 20 Nov 2025 separately from later evidence. Results first posted for VICTORIA on 29 Jun 2020, SOCRATES-REDUCED 25 Mar 2021, VICTOR 19 Dec 2025. VICTOR already published before the cutoff. Verify each against registry histories.
+Scope gaps include full export, citation chaining, additional databases, excluded full texts and PROSPERO. Do not combine article and registry tallies into a PRISMA denominator.
+
+Exploratory sensitivity adds 16-week clinical outcomes from SOCRATES, all doses versus one control. Registry SAE totals are an exercise in sensitivity to inputs. Reconcile windows before clinical pooling. Do not sum overlapping components. No recurrent admissions as people, no zero-cell correction for Utah. Post hoc Paule–Mandel normal intervals, common inverse-variance influence, Bayesian log risk models and three-trial modified HK. Priors illustrate dependence on assumptions. No data-driven choice of preferred estimate.
+
+Human work pending. Independently screen all records and extract by arm, endpoint, window and analysis set before comparing decisions. Resolve disagreements with a third person. For each outcome assess RoB 2 randomisation, deviations, missing data, measurement and selective reporting, then GRADE certainty including imprecision and indirectness. Verify cause adjudication and censoring in phase 3, dose and follow-up for phase 2, attrition in Utah. No final grades assigned.

@@ -1,0 +1,114 @@
+{
+  "original_viewer_blob": "eb2d86a54645ac300c13b7e712183902a88a49bb",
+  "scope": "Actual v0.4 pure session functions, synthetic identities/decisions on existing 48 candidate items; V8 with UTF8 size polyfill; not browser tests or human decisions",
+  "results": [
+    {
+      "label": "48 exact ledger items bound",
+      "pass": true
+    },
+    {
+      "label": "empty session valid",
+      "pass": true
+    },
+    {
+      "label": "full cross-trial roundtrip",
+      "pass": true
+    },
+    {
+      "label": "same reviewer prefix resumes",
+      "pass": true
+    },
+    {
+      "label": "identical backup accepted",
+      "pass": true
+    },
+    {
+      "label": "other reviewer rejected",
+      "pass": true
+    },
+    {
+      "label": "older file rejected",
+      "pass": true
+    },
+    {
+      "label": "fork rejected",
+      "pass": true
+    },
+    {
+      "label": "stale ledger rejected",
+      "pass": true
+    },
+    {
+      "label": "missing item rejected",
+      "pass": true
+    },
+    {
+      "label": "changed item fingerprint rejected",
+      "pass": true
+    },
+    {
+      "label": "unknown item rejected",
+      "pass": true
+    },
+    {
+      "label": "spoofed reviewer rejected",
+      "pass": true
+    },
+    {
+      "label": "final verification spoof rejected",
+      "pass": true
+    },
+    {
+      "label": "source hash spoof rejected",
+      "pass": true
+    },
+    {
+      "label": "missing attestation rejected",
+      "pass": true
+    },
+    {
+      "label": "missing reason rejected",
+      "pass": true
+    },
+    {
+      "label": "out of order sequence rejected",
+      "pass": true
+    },
+    {
+      "label": "backdated decision rejected",
+      "pass": true
+    },
+    {
+      "label": "future decision rejected",
+      "pass": true
+    },
+    {
+      "label": "invalid date rejected",
+      "pass": true
+    },
+    {
+      "label": "extra field rejected",
+      "pass": true
+    },
+    {
+      "label": "too many decisions rejected",
+      "pass": true
+    },
+    {
+      "label": "literal note not interpreted",
+      "pass": true
+    },
+    {
+      "label": "clock regression refused",
+      "pass": true
+    },
+    {
+      "label": "existing per trial exports preserved",
+      "pass": true
+    },
+    {
+      "label": "no verified claims",
+      "pass": true
+    }
+  ]
+}

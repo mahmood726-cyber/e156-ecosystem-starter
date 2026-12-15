@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-15",
+  "test_execution": "actual V8 execution of new functions and fetched pinned reconciliation and viewer pure functions; not CLI or browser DOM test",
+  "pinned_inputs": [
+    {
+      "path": "extraction/odin-candidate-ledger-v0.2.json",
+      "git_blob": "7ce39e9183fe61ae3ad2f1f3130c76c43e8e7077"
+    },
+    {
+      "path": "extraction/ocean-candidate-ledger-v0.1.json",
+      "git_blob": "2c66da4cf1e28e72aec76b7a1bd59766d0764eb9"
+    },
+    {
+      "path": "extraction/alone-candidate-ledger-v0.1.json",
+      "git_blob": "f247cf62caa2ea4733dc9454ce017913153043f5"
+    },
+    {
+      "path": "workspace/reconcile-v0.2.cjs",
+      "git_blob": "6731462157369cda2741ff8e0d5cf0275473a483"
+    },
+    {
+      "path": "workspace/af-verification-v0.3.html",
+      "git_blob": "eb2d86a54645ac300c13b7e712183902a88a49bb"
+    }
+  ],
+  "code_commit": "4b54735e19986ec1675e9113d6fd9e73dc54c1d6",
+  "synthetic_reviewers": true,
+  "human_confirmations": 0,
+  "passed": 22,
+  "total": 22,
+  "results": [
+    {
+      "label": "actual viewer item inventory matches all three pinned ledgers",
+      "pass": true
+    },
+    {
+      "label": "actual viewer per-trial export roundtrip across all three ledgers",
+      "pass": true
+    },
+    {
+      "label": "mixed trial global sequences renumbered by real export",
+      "pass": true
+    },
+    {
+      "label": "empty exports never imply verification",
+      "pass": true
+    },
+    {
+      "label": "known source discrepancy held despite two agreements",
+      "pass": true
+    },
+    {
+      "label": "derived row held even without reviewers",
+      "pass": true
+    },
+    {
+      "label": "counts reconcile to 48",
+      "pass": true
+    },
+    {
+      "label": "unknown export ledger rejected",
+      "pass": true
+    },
+    {
+      "label": "missing ledger rejected",
+      "pass": true
+    },
+    {
+      "label": "same reviewer as adjudicator rejected",
+      "pass": true
+    },
+    {
+      "label": "duplicate normalized name rejected",
+      "pass": true
+    },
+    {
+      "label": "named provisional adjudication accepted, no release",
+      "pass": true
+    },
+    {
+      "label": "adjudication before second reviewer rejected",
+      "pass": true
+    },
+    {
+      "label": "forged binding rejected",
+      "pass": true
+    },
+    {
+      "label": "adjudication cannot self declare verified",
+      "pass": true
+    },
+    {
+      "label": "adjudication cannot approve final result",
+      "pass": true
+    },
+    {
+      "label": "adjudication reason required",
+      "pass": true
+    },
+    {
+      "label": "adjudication predating reviewer decisions rejected",
+      "pass": true
+    },
+    {
+      "label": "later review makes prior adjudication stale but preserves it",
+      "pass": true
+    },
+    {
+      "label": "new adjudication after revised review is active",
+      "pass": true
+    },
+    {
+      "label": "viewer refuses agree without source attestation",
+      "pass": true
+    },
+    {
+      "label": "viewer refuses disagreement without note",
+      "pass": true
+    }
+  ]
+}

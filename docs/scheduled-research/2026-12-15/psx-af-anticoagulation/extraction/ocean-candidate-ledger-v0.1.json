@@ -1,0 +1,335 @@
+{
+  "schema": "psx-ocean-candidate-v0.1",
+  "date": "2026-12-15",
+  "trial": "OCEAN",
+  "nct": "NCT02168829",
+  "pmid": "41211931",
+  "doi": "10.1056/NEJMoa2509688",
+  "source_status": "Public abstract and investigator conference slides 10,12,13,15 visually inspected via web; slide 11 and other fields from parsed text. No PDF bytes or redistribution rights confirmed. No full article processing, screenshots embedded, human verification or pooling.",
+  "source_urls": [
+    "https://pubmed.ncbi.nlm.nih.gov/41211931/",
+    "https://clinicaltrialresults.org/wp-content/uploads/2025/11/VermaAHA25_OCEAN-results.pdf"
+  ],
+  "rows": [
+    {
+      "id": "OCEAN-01",
+      "field": "randomized participants",
+      "value": {
+        "withdrawal_aspirin": 643,
+        "continuation_rivaroxaban": 641
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41211931/",
+      "locator": "Methods/Results; corroborated slide 13",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "randomized count not complete follow-up",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-02",
+      "field": "assigned drug mg daily",
+      "value": {
+        "withdrawal_aspirin": [
+          70,
+          120
+        ],
+        "continuation_rivaroxaban": 15
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41211931/",
+      "locator": "Methods",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "aspirin substitution stratum, not drug-free",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-03",
+      "field": "follow-up planned months",
+      "value": 36,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41211931/",
+      "locator": "Methods; slide 10",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "not common 24-month horizon",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-04",
+      "field": "primary composite participants",
+      "value": {
+        "withdrawal_aspirin": 9,
+        "continuation_rivaroxaban": 5
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41211931/",
+      "locator": "Results; slide 15 primary composite",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "includes covert MRI infarcts; not co-primary clinical endpoint",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-05",
+      "field": "all stroke or systemic embolism participants",
+      "value": {
+        "withdrawal_aspirin": 7,
+        "continuation_rivaroxaban": 5
+      },
+      "source": "https://clinicaltrialresults.org/wp-content/uploads/2025/11/VermaAHA25_OCEAN-results.pdf",
+      "locator": "slide 15, all stroke or systemic embolism row",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "stroke subtype not established; count vs time-to-event distinction; conference report only",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-06",
+      "field": "systemic embolism participants",
+      "value": {
+        "withdrawal_aspirin": 0,
+        "continuation_rivaroxaban": 0
+      },
+      "source": "https://clinicaltrialresults.org/wp-content/uploads/2025/11/VermaAHA25_OCEAN-results.pdf",
+      "locator": "slide 15 systemic embolism row",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "double zero; no OR information; follow-up censoring",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-07",
+      "field": "covert embolic stroke participants",
+      "value": {
+        "withdrawal_aspirin": 2,
+        "continuation_rivaroxaban": 0
+      },
+      "source": "https://clinicaltrialresults.org/wp-content/uploads/2025/11/VermaAHA25_OCEAN-results.pdf",
+      "locator": "slide 15 covert embolic stroke row",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "not clinical endpoint; imaging denominator unresolved",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-08",
+      "field": "MRI infarct smaller than 15mm",
+      "value": {
+        "withdrawal_aspirin": {
+          "events": 26,
+          "analyzed": 590
+        },
+        "continuation_rivaroxaban": {
+          "events": 22,
+          "analyzed": 568
+        }
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41211931/",
+      "locator": "Results",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "imaging analysis only; not randomized denominator",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-09",
+      "field": "fatal or major bleeding participants",
+      "value": {
+        "withdrawal_aspirin": 4,
+        "continuation_rivaroxaban": 10
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41211931/",
+      "locator": "Results; slide 11 definition",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "composite component overlap and compatibility with major bleeding need verification",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-10",
+      "field": "fatal or major bleeding reported HR",
+      "value": {
+        "orientation": "rivaroxaban vs aspirin",
+        "estimate": 2.51,
+        "lower": 0.79,
+        "upper": 7.95
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41211931/",
+      "locator": "Results",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "not protocol target orientation; censoring; endpoint compatibility",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-11",
+      "field": "repeat ablation exit",
+      "value": {
+        "withdrawal_aspirin": 36,
+        "continuation_rivaroxaban": 35
+      },
+      "source": "https://clinicaltrialresults.org/wp-content/uploads/2025/11/VermaAHA25_OCEAN-results.pdf",
+      "locator": "slide 13 flowchart; slide 10 policy",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "informative censoring possible; not full treatment policy",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-12",
+      "field": "lost to follow-up",
+      "value": {
+        "withdrawal_aspirin": 4,
+        "continuation_rivaroxaban": 4
+      },
+      "source": "https://clinicaltrialresults.org/wp-content/uploads/2025/11/VermaAHA25_OCEAN-results.pdf",
+      "locator": "slide 13 flowchart",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "distinct from repeat ablation, withdrawal and death",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-13",
+      "field": "final visit completed",
+      "value": {
+        "withdrawal_aspirin": 571,
+        "continuation_rivaroxaban": 563
+      },
+      "source": "https://clinicaltrialresults.org/wp-content/uploads/2025/11/VermaAHA25_OCEAN-results.pdf",
+      "locator": "slide 13 flowchart",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "not full follow-up denominator or MRI denominator",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-14",
+      "field": "early stop",
+      "value": {
+        "planned": 1572,
+        "randomized": 1284,
+        "dsmb_date": "2022-05-19"
+      },
+      "source": "https://clinicaltrialresults.org/wp-content/uploads/2025/11/VermaAHA25_OCEAN-results.pdf",
+      "locator": "slide 12",
+      "source_snapshot_sha256": null,
+      "status": "candidate_unverified",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "futility recommendation; actual SAP and stopping rule unverified; randomized patients allowed to finish",
+      "notes": ""
+    },
+    {
+      "id": "OCEAN-15",
+      "field": "all stroke vs all stroke/systemic embolism printed CI",
+      "value": {
+        "stroke": [
+          0.23,
+          2.25
+        ],
+        "composite": [
+          0.2,
+          2.25
+        ],
+        "estimate": 0.72,
+        "orientation": "rivaroxaban vs aspirin"
+      },
+      "source": "https://clinicaltrialresults.org/wp-content/uploads/2025/11/VermaAHA25_OCEAN-results.pdf",
+      "locator": "slide 15 two rows",
+      "source_snapshot_sha256": null,
+      "status": "discrepancy",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "same displayed counts, differing lower limit and annualized risk; could be rounding or analytic details, unresolved",
+      "notes": "Rivaroxaban annualized risk printed 0.31% and 0.29%, respectively. No error allegation."
+    },
+    {
+      "id": "OCEAN-16",
+      "field": "fatal or major bleeding HR reversed",
+      "value": {
+        "orientation": "aspirin vs rivaroxaban",
+        "estimate": 0.39840637450199207,
+        "lower": 0.12578616352201258,
+        "upper": 1.2658227848101264
+      },
+      "source": "https://pubmed.ncbi.nlm.nih.gov/41211931/",
+      "locator": "Results; derived from OCEAN-10",
+      "source_snapshot_sha256": null,
+      "status": "derived_candidate",
+      "human_confirmations": 0,
+      "analysis_release": false,
+      "hold": "derived candidate; independent input and calculation verification required; not pooled",
+      "notes": "Reciprocal of estimate and swapped interval bounds; use unrounded source values if available"
+    }
+  ],
+  "checks": {
+    "kind": "actual JavaScript arithmetic and metadata assertions on candidate values, not validation of source extraction or browser tests",
+    "results": [
+      {
+        "name": "randomized total",
+        "pass": true
+      },
+      {
+        "name": "repeat ablation total",
+        "pass": true
+      },
+      {
+        "name": "MRI event counts not greater than MRI denominators",
+        "pass": true
+      },
+      {
+        "name": "MRI denominators not randomized denominators",
+        "pass": true
+      },
+      {
+        "name": "withdrawal bleeding reciprocal CI includes one",
+        "pass": true
+      },
+      {
+        "name": "reciprocal algebra",
+        "pass": true
+      },
+      {
+        "name": "final visit less than randomized",
+        "pass": true
+      },
+      {
+        "name": "all analytic rows locked",
+        "pass": true
+      },
+      {
+        "name": "unique IDs",
+        "pass": true
+      },
+      {
+        "name": "no clinical ischemic subtype assumed",
+        "pass": true
+      }
+    ]
+  }
+}

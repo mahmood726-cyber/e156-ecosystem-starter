@@ -1,0 +1,257 @@
+{
+  "schema": "psx-malaria-effort-country-reconciliation-v0.1",
+  "date": "2026-12-15",
+  "protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+  "parent_commit": "97b4b9df32f6663ebe58c371ae1b5362557866da",
+  "parent_version_map_blob": "472ea89be90f4bb609aa8df34dc8025aca220d6b",
+  "status": "AI provisional; HOLD",
+  "release_allowed": false,
+  "bus_export_allowed": false,
+  "formal_counts": null,
+  "source_license": "numeric facts only; no images or source bytes copied",
+  "rows": [
+    {
+      "id": "EFF-overall-final",
+      "scope": "all countries",
+      "parent": "EFF",
+      "country": null,
+      "partner": "mixed",
+      "hr": 0.64,
+      "lo": 0.39,
+      "hi": 1.05,
+      "p": 0.041,
+      "tq": {
+        "risk": 12.6,
+        "lo": 8.8,
+        "hi": 18
+      },
+      "pq": {
+        "risk": 18.5,
+        "lo": 13.8,
+        "hi": 24.6
+      },
+      "locator": "Table 2; Findings",
+      "role": "whole cohort",
+      "report": "PMID:41690325",
+      "nct": "NCT04411836",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "contrast": "TQ300/PQ14low",
+      "ci_level": 0.9755,
+      "analysis_population": "mITT landmark from day 15; subgroup-specific denominators not retrieved",
+      "outcome": "first recurrent P. vivax parasitaemia within six months",
+      "measure": "HR",
+      "source_mode": "numerical transcription of rendered article, not screenshot",
+      "source_document_sha256": null,
+      "analysis_status": "HOLD",
+      "human_decisions": [],
+      "diagnostic": {
+        "log_hr": -0.4462871026284195,
+        "se_from_rounded_ci": 0.22016722958471013,
+        "se_if_incorrect_95": 0.25265737325788024,
+        "variance_inflation_if_95": 1.3169175887842577,
+        "geometric_center": 0.6399218702310463,
+        "status": "diagnostic only, rounded published CI; not exact model replication"
+      }
+    },
+    {
+      "id": "EFF-ID-final",
+      "scope": "Indonesia",
+      "parent": "EFF",
+      "country": "Indonesia",
+      "partner": "dihydroartemisinin–piperaquine",
+      "hr": 5.47,
+      "lo": 0.49,
+      "hi": 60.53,
+      "p": 0.112,
+      "tq": {
+        "risk": 22.4,
+        "lo": 9.8,
+        "hi": 46.2
+      },
+      "pq": {
+        "risk": 5,
+        "lo": 0.5,
+        "hi": 38.5
+      },
+      "locator": "Results, country subgroup paragraph; Figure 3; appendix 1 pp 54–56 referenced but inaccessible",
+      "role": "nested country subgroup",
+      "report": "PMID:41690325",
+      "nct": "NCT04411836",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "contrast": "TQ300/PQ14low",
+      "ci_level": 0.9755,
+      "analysis_population": "mITT landmark from day 15; subgroup-specific denominators not retrieved",
+      "outcome": "first recurrent P. vivax parasitaemia within six months",
+      "measure": "HR",
+      "source_mode": "numerical transcription of rendered article, not screenshot",
+      "source_document_sha256": null,
+      "analysis_status": "HOLD",
+      "human_decisions": [],
+      "diagnostic": {
+        "log_hr": 1.6992786164338898,
+        "se_from_rounded_ci": 1.070713274011761,
+        "se_if_incorrect_95": 1.2287187508987187,
+        "variance_inflation_if_95": 1.3169175887842577,
+        "geometric_center": 5.44607197895878,
+        "status": "diagnostic only, rounded published CI; not exact model replication"
+      }
+    },
+    {
+      "id": "EFF-KH-final",
+      "scope": "Cambodia",
+      "parent": "EFF",
+      "country": "Cambodia",
+      "partner": "artesunate–pyronaridine",
+      "hr": 0.72,
+      "lo": 0.28,
+      "hi": 1.85,
+      "p": 0.432,
+      "tq": {
+        "risk": 15.6,
+        "lo": 8,
+        "hi": 29.3
+      },
+      "pq": {
+        "risk": 22.1,
+        "lo": 12.4,
+        "hi": 37.4
+      },
+      "locator": "Results, country subgroup paragraph; Figure 3; appendix 1 pp 54–56 referenced but inaccessible",
+      "role": "nested country subgroup",
+      "report": "PMID:41690325",
+      "nct": "NCT04411836",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "contrast": "TQ300/PQ14low",
+      "ci_level": 0.9755,
+      "analysis_population": "mITT landmark from day 15; subgroup-specific denominators not retrieved",
+      "outcome": "first recurrent P. vivax parasitaemia within six months",
+      "measure": "HR",
+      "source_mode": "numerical transcription of rendered article, not screenshot",
+      "source_document_sha256": null,
+      "analysis_status": "HOLD",
+      "human_decisions": [],
+      "diagnostic": {
+        "log_hr": -0.3285040669720361,
+        "se_from_rounded_ci": 0.41973908320789427,
+        "se_if_incorrect_95": 0.4816801047867762,
+        "variance_inflation_if_95": 1.3169175887842577,
+        "geometric_center": 0.7197221686178633,
+        "status": "diagnostic only, rounded published CI; not exact model replication"
+      }
+    }
+  ],
+  "missing_country_rows": [
+    {
+      "country": "Ethiopia",
+      "partner": "chloroquine",
+      "hr": null,
+      "tq": null,
+      "pq": null
+    },
+    {
+      "country": "Pakistan",
+      "partner": "chloroquine",
+      "hr": null,
+      "tq": null,
+      "pq": null
+    }
+  ],
+  "missing_reason": "Figure 3 graphical trends not digitised; exact values and denominators in appendix 1 pp 54–56 not retrieved. No combined chloroquine estimate inferred.",
+  "ci_timing": {
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+    "locator": "Methods, Statistical analysis",
+    "initial_two_sided_alpha": 0.025,
+    "final_alpha": 0.0245,
+    "final_ci_level": 0.9755,
+    "explanation": "Three-arm multiplicity motivated initial alpha .025; unplanned interim analysis with Haybittle–Peto stopping boundary led to final alpha .0245. Prior report-version map abbreviated this as multiplicity adjustment. This clarification does not establish preprint SAP compliance."
+  },
+  "pcr_sensitivity": {
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+    "locator": "Results, PCR confirmation paragraph; appendix 1 p 59 referenced",
+    "role": "post-hoc sensitivity analysis; same participants, altered case confirmation/selection; no independent study row",
+    "ci_level": 0.9755,
+    "tq": {
+      "risk": 10.6,
+      "lo": 7,
+      "hi": 16
+    },
+    "pq": {
+      "risk": 14.1,
+      "lo": 9.9,
+      "hi": 20
+    },
+    "hr": null,
+    "analysis_status": "HOLD"
+  },
+  "inspector_guard": {
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+    "locator": "Table 2 / efficacy results; indexed PDF text",
+    "cohort": "INS",
+    "direct_OR": 4.57,
+    "lo": 1.75,
+    "hi": 11.97,
+    "ci_level": 0.95,
+    "direct_hr_status": "reported unreliable due to proportional hazards violation",
+    "no_hr_pool": true,
+    "note": "Reaffirm existing estimand crosswalk; no new trial or converted OR."
+  },
+  "screening_lead": {
+    "id": "PMID:42857647",
+    "doi": "10.1016/j.lansea.2026.100849",
+    "registry": "CTRI/2022/12/048283",
+    "published_online": "2026-08-25",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42857647/",
+    "locator": "Abstract Methods",
+    "randomized": 400,
+    "interventions": "3.5 mg/kg total primaquine over 7 vs 14 days, both with chloroquine",
+    "proposal": "wrong intervention; retain for human screening, no tafenoquine",
+    "human_decisions": [],
+    "final_exclusion": false
+  },
+  "queries": [
+    "tafenoquine primaquine randomized trial INSPECTOR dihydroartemisinin piperaquine 300 mg 14 day efficacy recurrence hazard ratio",
+    "Commons tafenoquine primaquine chloroquine 7517049 four trials meta analysis",
+    "EFFORT tafenoquine supplementary appendix chloroquine subgroup recurrence hazard ratio 2026",
+    "tafenoquine primaquine chloroquine Indian participants paediatric adult phase 3 randomized GSK 300 mg 14 day NCT results",
+    "EFFORT Degaga Ethiopia Pakistan country subgroup tafenoquine primaquine recurrence appendix 54 55 56",
+    "tafenoquine vivax India phase 3 GSK tafenoquine primaquine trial registry CTRI adult 2026 results",
+    "site:clinicaltrials.gov/study/NCT06666491 tafenoquine primaquine 300 mg dose 2026",
+    "site:pubmed.ncbi.nlm.nih.gov 42857647 primaquine India 7 day 14 day 2026"
+  ],
+  "access_failures": [
+    "https://clinicaltrials.gov/api/v2/studies/NCT02802501 — web open inaccessible; connectivity probe only",
+    "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=tafenoquine%5Btiab%5D&retmode=json — web open inaccessible; connectivity probe only",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7517049 — direct open inaccessible",
+    "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5409116 — direct open inaccessible",
+    "https://pmc.ncbi.nlm.nih.gov/articles/instance/13215974/bin/mmc1.pdf — CAPTCHA"
+  ],
+  "guard": "One randomized parent per ordinary study-level pool. Never include EFF overall and its country strata together. Separate within-trial country analysis, if planned and justified, must preserve within-trial clustering, source-level estimates and estimand. No causal drug-partner interaction from country contrasts. Never use PCR sensitivity as independent row.",
+  "python_diagnostic": {
+    "runtime": "Python stdlib statistics.NormalDist/math, executed separately in container",
+    "command": "python -c \"from statistics import NormalDist; from math import log, erfc, sqrt; z=NormalDist().inv_cdf((1+.9755)/2); print(z); [print(n,(log(u)-log(l))/(2*z), (z/NormalDist().inv_cdf(.975))**2,erfc(abs(log(h)/((log(u)-log(l))/(2*z)))/sqrt(2))) for n,h,l,u in [('overall',.64,.39,1.05),('Indonesia',5.47,.49,60.53),('Cambodia',.72,.28,1.85)]]\"",
+    "note": "Recorded equivalent calculation command (actual executed also printed wrong SE and published p). Python output z 2.2491964537502107; SE 0.22016722958471013, 1.070713274011761, 0.41973908320789427; wrong SE 0.25265737325788024,1.2287187508987187,0.4816801047867762; Wald p .0426586372179853,.11250066198062617,.43383928570037755. Small rounding differences not evidence of errors. Not independent full model replication."
+  },
+  "validation": {
+    "runtime": "V8 executed assertions and independent Python diagnostic calculation; not actual trial model or R replication",
+    "checks": {
+      "protocol_equal": true,
+      "unique_row_ids": true,
+      "one_parent": true,
+      "one_report": true,
+      "direct_contrast": true,
+      "correct_ci": true,
+      "alpha": true,
+      "ci_contains_estimate": true,
+      "risk_intervals": true,
+      "python_se_agreement": true,
+      "wrong_variance_inflation": true,
+      "all_p_above_alpha": true,
+      "missing_cq_not_imputed": true,
+      "pcr_not_new_cohort": true,
+      "inspector_no_hr": true,
+      "no_final_exclusion": true,
+      "no_release": true
+    },
+    "passed": 17
+  }
+}

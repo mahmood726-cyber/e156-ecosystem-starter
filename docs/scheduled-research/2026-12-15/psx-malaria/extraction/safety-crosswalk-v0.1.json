@@ -1,0 +1,334 @@
+{
+  "schema": "psx-malaria-safety-crosswalk-v0.1",
+  "date": "2026-12-15",
+  "protocol_commit": "fd2a75413090c1fc84503e6073864f13b6356fe5",
+  "parent_ledger_blob": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b",
+  "status": "AI provisional; all HOLD; targeted RoB 2 concerns only, not full assessments, algorithm or adjudication",
+  "rows": [
+    {
+      "id": "EFF-AE42",
+      "trial": "EFF",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Table 3 and Results after Table 3",
+      "unit": "events",
+      "window": "through day 42",
+      "tq": {
+        "count": 72
+      },
+      "pq": {
+        "count": 38
+      },
+      "guard": "Event counts, not numbers of participants. No binary RR.",
+      "rob2_targeted_concern": "D4: differential ascertainment; D2: as-treated safety analysis; D3: incomplete follow-up unresolved",
+      "evidence": "Across all 3 arms, 166 events occurred in 109 people. TQ had extra visits at days 7 and 14; study authors acknowledge potential reporting effect.",
+      "representation": "Numerical transcription and paraphrase; no image",
+      "source_document_sha256": null,
+      "human_review": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "EFF-AErelated",
+      "trial": "EFF",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Table 3 and Results after Table 3",
+      "unit": "events among all recorded events",
+      "window": "through day 42",
+      "tq": {
+        "count": 16,
+        "denominator": 72,
+        "reportedPercent": 22.2,
+        "reportedCI": {
+          "level": 97.55,
+          "lower": 13,
+          "upper": 15,
+          "point": 22
+        }
+      },
+      "pq": {
+        "count": 13,
+        "denominator": 38,
+        "reportedPercent": 34.2
+      },
+      "guard": "Published narrative TQ interval excludes its point; retain as printed, do not replace. Not participant-level drug-related harm risk.",
+      "rob2_targeted_concern": "D4: open-label clinician attribution; D5: unresolved interval/reporting discrepancy",
+      "evidence": "16/72 is 22.22%; prose prints 22% (13–15) in context of 97.55% intervals. Verify publisher PDF or author correction before using interval.",
+      "representation": "Numerical transcription and paraphrase; no image",
+      "source_document_sha256": null,
+      "human_review": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "EFF-GI3",
+      "trial": "EFF",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Table 3, day-3 checklist; Methods Procedures",
+      "unit": "participants with symptoms among respondents",
+      "window": "enrolment through day 3",
+      "tq": {
+        "count": 194,
+        "denominator": 239
+      },
+      "pq": {
+        "count": 187,
+        "denominator": 249
+      },
+      "guard": "Respondent denominators, not 320 each; not incident treatment-attributed GI harm.",
+      "rob2_targeted_concern": "D3: 81 and 71 missing versus 320 assigned; D4: open-label self-report and baseline malaria symptoms",
+      "evidence": "Checklist covers five gastrointestinal symptoms; assessments missing in both arms.",
+      "representation": "Numerical transcription and paraphrase; no image",
+      "source_document_sha256": null,
+      "human_review": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "EFF-Hb5",
+      "trial": "EFF",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Methods Outcomes and Results preceding Table 3",
+      "unit": "participants with reported decline; measured arm denominators unknown",
+      "window": "acute; exact case timing to check in appendix p65",
+      "tq": {
+        "count": 2
+      },
+      "pq": {
+        "count": 1
+      },
+      "guard": "No use of randomized N as measured denominator; >5 g/dL is different threshold from protocol review.",
+      "rob2_targeted_concern": "D3: day-3 Hb paired in 771/960 overall; D4: extra TQ monitoring if assessment beyond day 3",
+      "evidence": "All three had baseline Hb >15 g/dL; 779/960 paired at day 28.",
+      "representation": "Numerical transcription and paraphrase; no image",
+      "source_document_sha256": null,
+      "human_review": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "EFF-SAE6m",
+      "trial": "EFF",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Table 3; Results after Table 3; Methods Statistical analysis",
+      "unit": "reported serious events",
+      "window": "follow-up includes month 4",
+      "tq": {
+        "count": 0,
+        "safetyN": 320
+      },
+      "pq": {
+        "count": 1,
+        "safetyN": 320
+      },
+      "guard": "Single PQ event was fatal MI judged unrelated. Still counts for all-cause SAE and death; verify ascertainment and received/assigned agreement.",
+      "rob2_targeted_concern": "D2: treatment received analysis; D3: late follow-up losses; D4: differential contact, objective death less susceptible than subjective AE",
+      "evidence": "Safety population based on treatment actually received, not day-15 efficacy mITT.",
+      "representation": "Numerical transcription and paraphrase; no image",
+      "source_document_sha256": null,
+      "human_review": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "INS-AE29",
+      "trial": "INS",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+      "locator": "Table 3; footnote on onset window",
+      "unit": "participants with at least one AE",
+      "window": "up to day 29",
+      "tq": {
+        "count": 29,
+        "denominator": 50
+      },
+      "pq": {
+        "count": 22,
+        "denominator": 50
+      },
+      "guard": "Different window and unit from EFFORT AE42.",
+      "rob2_targeted_concern": "D4: matched masked treatment and scheduled monitoring support comparability, confirm assessor masking",
+      "evidence": "Later ordinary events may reflect rescue drugs and are not included in this table.",
+      "representation": "Numerical transcription and paraphrase; no image",
+      "source_document_sha256": null,
+      "human_review": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "INS-SAE6m",
+      "trial": "INS",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+      "locator": "Table 3 and Results following Table 3",
+      "unit": "participants with SAE",
+      "window": "6 months",
+      "tq": {
+        "count": 2,
+        "denominator": 50
+      },
+      "pq": {
+        "count": 2,
+        "denominator": 50
+      },
+      "guard": "All-cause, not treatment-attributed; rescue medication can mediate downstream events.",
+      "rob2_targeted_concern": "D4: masked treatment, objective serious events; D5: verify prespecified window",
+      "evidence": "TQ arm includes one liver injury at day 84 following recurrence and rescue medication; keep all-cause event.",
+      "representation": "Numerical transcription and paraphrase; no image",
+      "source_document_sha256": null,
+      "human_review": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "INS-Hb15",
+      "trial": "INS",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+      "locator": "Results paragraph before Figure 3",
+      "unit": "participants with study-defined haemolytic SAE",
+      "window": "first 15 days",
+      "tq": {
+        "count": 0,
+        "denominator": 50
+      },
+      "pq": {
+        "count": 0,
+        "denominator": 50
+      },
+      "guard": "Double zero; do not infer no harm. Absolute Hb threshold <7 g/dL and SAE designation differ from GATHER.",
+      "rob2_targeted_concern": "D3: confirm scheduled lab completion by arm; D4: objective lab but SAE classification needs verification",
+      "evidence": "Composite includes decline ≥30% or >3 g/dL or Hb <7 g/dL; none reported.",
+      "representation": "Numerical transcription and paraphrase; no image",
+      "source_document_sha256": null,
+      "human_review": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "GAT-Hb",
+      "trial": "GAT",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30650326/",
+      "locator": "Abstract Methods and Results; Figure 2 in primary article",
+      "unit": "participants with protocol-defined Hb decline",
+      "window": "assessment window unresolved",
+      "tq": {
+        "count": 4,
+        "denominator": 166
+      },
+      "pq": {
+        "count": 1,
+        "denominator": 85
+      },
+      "guard": "Composite absolute Hb <6 g/dL differs from INS; no merge. Existing GAT-hb ledger item corroborated.",
+      "rob2_targeted_concern": "D3: confirm measured lab denominator; D4: objective Hb; D5: verify original protocol and SAP",
+      "evidence": "Composite >3 g/dL OR ≥30% OR absolute Hb <6 g/dL.",
+      "representation": "Numerical transcription and paraphrase; no image",
+      "source_document_sha256": null,
+      "human_review": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "D3-AE",
+      "trial": "D3",
+      "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+      "locator": "Table 2, any adverse event",
+      "unit": "participants with any AE",
+      "window": "verify Table 2 footnote for time window",
+      "tq": {
+        "count": 127,
+        "denominator": 260
+      },
+      "pq": {
+        "count": 60,
+        "denominator": 129
+      },
+      "guard": "Window unresolved; no pooling with EFFORT event counts.",
+      "rob2_targeted_concern": "D3/D4: ascertainment and missingness to check; D5: prespecified safety reporting window",
+      "evidence": "Primary article Table 2 gives participants, not events; 127/260 vs 60/129.",
+      "representation": "Numerical transcription and paraphrase; no image",
+      "source_document_sha256": null,
+      "human_review": null,
+      "analysis_status": "HOLD"
+    },
+    {
+      "id": "D2-SAE",
+      "trial": "D2",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+      "locator": "Abstract Findings",
+      "unit": "dose-specific participant counts unavailable",
+      "window": "unresolved",
+      "tq": null,
+      "pq": null,
+      "guard": "29 serious events in 26/329 across six arms; 225 TQ across all doses. No dose-specific SAE imputation.",
+      "rob2_targeted_concern": "D5: dose-specific report retrieval required; no judgement until full text or CSR",
+      "evidence": "Existing D2-safety ledger guard retained; no additional independent cohort.",
+      "representation": "Numerical transcription and paraphrase; no image",
+      "source_document_sha256": null,
+      "human_review": null,
+      "analysis_status": "HOLD"
+    }
+  ],
+  "ongoingTrialLead": {
+    "id": "RETAIN-INDIA",
+    "registry": "NCT06666491",
+    "sponsorId": "208550",
+    "url": "https://www.gsk-studyregister.com/trials/208550",
+    "officialRegistry": "https://clinicaltrials.gov/study/NCT06666491",
+    "additionalSource": "https://mesamalaria.org/mesa-track/registration-of-tafenoquine-in-india-retain/",
+    "discovery": "EFFORT declaration of interests then sponsor register and MESA cross-check",
+    "sponsorLastUpdated": "2026-09-28",
+    "status": "Recruiting per sponsor",
+    "plannedN": 324,
+    "plannedCompletion": "May 2027",
+    "eligibility": "RETAIN for screening; mixed paediatric/adult population; confirm fixed 300 mg subgroup and separable randomized comparison, 14-day 3.5 mg/kg PQ reported by MESA. No result extracted; not a sixth completed cohort.",
+    "rawRegistryJson": null,
+    "humanDecision": null
+  },
+  "tests": [
+    {
+      "name": "parent ledger has 91 items",
+      "pass": true
+    },
+    {
+      "name": "unique result ids",
+      "pass": true
+    },
+    {
+      "name": "all HOLD without human approval or source hashes",
+      "pass": true
+    },
+    {
+      "name": "all five cohorts represented",
+      "pass": true
+    },
+    {
+      "name": "finite nonnegative integer counts",
+      "pass": true
+    },
+    {
+      "name": "explicit denominators bound counts",
+      "pass": true
+    },
+    {
+      "name": "EFF event total",
+      "pass": true
+    },
+    {
+      "name": "EFF reported percentage",
+      "pass": true
+    },
+    {
+      "name": "EFF narrative CI fails containment as recorded",
+      "pass": true
+    },
+    {
+      "name": "EFF GI missing from randomized counts",
+      "pass": true
+    },
+    {
+      "name": "EFF Hb missing arm denominators",
+      "pass": true
+    },
+    {
+      "name": "INS double-zero distinct from GAT",
+      "pass": true
+    },
+    {
+      "name": "D2 unknown counts not imputed",
+      "pass": true
+    },
+    {
+      "name": "ongoing lead no approval or raw JSON",
+      "pass": true
+    }
+  ]
+}

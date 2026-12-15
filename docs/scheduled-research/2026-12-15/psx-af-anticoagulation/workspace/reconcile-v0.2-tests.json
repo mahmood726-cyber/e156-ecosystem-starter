@@ -1,0 +1,103 @@
+{
+  "note": "Executed exact reconcile/runTests function bodies in tool V8 JS runtime against retrieved actual v0.2 ledger; all decisions synthetic fixtures only. Node CLI wrapper and browser not exercised. No actual human decisions.",
+  "candidate_ledger_blob": "7ce39e9183fe61ae3ad2f1f3130c76c43e8e7077",
+  "source_commit": "e59350de0cd97060a2c16c08b23e9ebfc7a0b173",
+  "results": [
+    {
+      "label": "empty actual review state stays locked",
+      "pass": true
+    },
+    {
+      "label": "two distinct agreements remain provisional",
+      "pass": true
+    },
+    {
+      "label": "one reviewer repeat not dual",
+      "pass": true
+    },
+    {
+      "label": "one disagreement flagged even if other absent",
+      "pass": true
+    },
+    {
+      "label": "unsure flagged",
+      "pass": true
+    },
+    {
+      "label": "revision supersedes with intact history",
+      "pass": true
+    },
+    {
+      "label": "forked history rejected",
+      "pass": true
+    },
+    {
+      "label": "stale ledger rejected",
+      "pass": true
+    },
+    {
+      "label": "stale fingerprint rejected",
+      "pass": true
+    },
+    {
+      "label": "unknown item rejected",
+      "pass": true
+    },
+    {
+      "label": "spoofed source hash rejected",
+      "pass": true
+    },
+    {
+      "label": "identity spoof rejected",
+      "pass": true
+    },
+    {
+      "label": "unassigned reviewer rejected",
+      "pass": true
+    },
+    {
+      "label": "duplicate case-insensitive id rejected",
+      "pass": true
+    },
+    {
+      "label": "duplicate normalized name rejected",
+      "pass": true
+    },
+    {
+      "label": "agreement needs attestation",
+      "pass": true
+    },
+    {
+      "label": "disagreement needs reason",
+      "pass": true
+    },
+    {
+      "label": "cannot self declare final",
+      "pass": true
+    },
+    {
+      "label": "noncontiguous sequence rejected",
+      "pass": true
+    },
+    {
+      "label": "impossible calendar date rejected",
+      "pass": true
+    },
+    {
+      "label": "future relative to export rejected",
+      "pass": true
+    },
+    {
+      "label": "duplicate ledger IDs rejected",
+      "pass": true
+    },
+    {
+      "label": "formula-like note remains literal JSON",
+      "pass": true
+    },
+    {
+      "label": "discrepancy holds despite two agreements",
+      "pass": true
+    }
+  ]
+}

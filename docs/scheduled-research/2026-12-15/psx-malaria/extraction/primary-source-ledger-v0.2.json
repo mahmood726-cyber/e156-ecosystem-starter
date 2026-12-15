@@ -1,0 +1,1088 @@
+{
+  "schema": "psx-malaria-source-ledger-v0.2",
+  "protocol": "v1.0",
+  "protocol_commit": "fd2a75413090c1fc84503e6073864f13b6356fe5",
+  "status": "Supplementary provisional extraction from five candidate cohorts; D2 abstract only; native search incomplete; no human decisions; all items held.",
+  "items": [
+    {
+      "id": "INS-design",
+      "trial": "INS",
+      "field": "Screening: design and regimen",
+      "proposed": "Retain candidate; randomized parallel comparison",
+      "locator": "Summary / Methods; Statistical methods",
+      "evidence": "Three masked arms, DP in all arms; TQ 300 mg once and PQ 15 mg daily for 14 days; 50 assigned per arm.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Formal discovery and independent human screening pending.",
+      "structured": null
+    },
+    {
+      "id": "INS-population",
+      "trial": "INS",
+      "field": "Population and applicability",
+      "proposed": "G6PD-normal Indonesian soldiers",
+      "locator": "Summary / Methods",
+      "evidence": "Microscopy-confirmed P. vivax; G6PD-normal soldiers in Indonesia.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Verify full eligibility, diagnostic thresholds and study context.",
+      "structured": null
+    },
+    {
+      "id": "INS-endpoint",
+      "trial": "INS",
+      "field": "Endpoint and estimand",
+      "proposed": "Six-month relapse-free efficacy composite; actual relapses also reported",
+      "locator": "Outcomes; Statistical methods; Results, Table 2 footnote",
+      "evidence": "Initial clearance, no subsequent microscopically identified recurrence or additional antimalarial use. Table 2 states no patients met exclusion criteria; clearance in all patients within three days.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Do not assume composite complement equals recurrence; explicit relapse counts available separately.",
+      "structured": null
+    },
+    {
+      "id": "INS-counts",
+      "trial": "INS",
+      "field": "Observed microscopically confirmed relapse, six months",
+      "proposed": "TQ 39/50; PQ 24/50",
+      "locator": "Results preceding Figure 2; Table 2, patients relapsed",
+      "evidence": "TQ+DP: 39 of 50; PQ+DP: 24 of 50. All denominators in Table 2 are 50.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Candidate count-based RR, separate from KM-based estimate until compatibility adjudicated.",
+      "structured": {
+        "family": "binary",
+        "outcome": "microscopically confirmed relapse",
+        "population": "microbiological ITT; Table 2 labeled modified ITT",
+        "time": "6 months",
+        "tq": {
+          "events": 39,
+          "n": 50
+        },
+        "pq": {
+          "events": 24,
+          "n": 50
+        }
+      }
+    },
+    {
+      "id": "INS-km",
+      "trial": "INS",
+      "field": "Kaplan–Meier relapse-free efficacy",
+      "proposed": "TQ 21.0% (10.7–33.6); PQ 52.0% (37.4–64.7)",
+      "locator": "Results preceding Figure 2",
+      "evidence": "Six-month KM relapse-free efficacy; 95% CI.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Distinct from counts; do not create pseudo-counts.",
+      "structured": {
+        "family": "KM relapse-free efficacy",
+        "level": 0.95,
+        "tq": [
+          0.21,
+          0.107,
+          0.336
+        ],
+        "pq": [
+          0.52,
+          0.374,
+          0.647
+        ]
+      }
+    },
+    {
+      "id": "INS-or",
+      "trial": "INS",
+      "field": "Direct adjusted odds ratio for relapse",
+      "proposed": "4.57 (1.75–11.97)",
+      "locator": "Table 2, final comparison columns; Results following table",
+      "evidence": "Logistic regression with battalion and treatment; TQ+DP compared with PQ+DP; direct HR unreliable because proportional hazards assumption violated.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "OR only; post-hoc logistic sensitivity, not HR/RR.",
+      "structured": {
+        "family": "OR",
+        "effect": 4.57,
+        "lo": 1.75,
+        "hi": 11.97,
+        "level": 0.95,
+        "contrast": "TQ/PQ"
+      }
+    },
+    {
+      "id": "INS-hr",
+      "trial": "INS",
+      "field": "Comparator guard",
+      "proposed": "Do not use 0.44 (0.29–0.69) as direct TQ/PQ HR",
+      "locator": "Figure 2; Results preceding and following Table 2",
+      "evidence": "HR 0.44 relates TQ+DP to DP alone; direct TQ/PQ HR not reliable.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "doi": "10.1016/S1473-3099(23)00213-X",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT02802501"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Wrong comparator; no indirect ratio of shared-reference HRs.",
+      "structured": {
+        "family": "HR",
+        "contrast": "TQ/DP alone",
+        "effect": 0.44,
+        "lo": 0.29,
+        "hi": 0.69,
+        "level": 0.95
+      }
+    },
+    {
+      "id": "EFF-design",
+      "trial": "EFF",
+      "field": "Screening: design and regimen",
+      "proposed": "Retain candidate; open-label randomized comparison",
+      "locator": "Summary / Methods; Results; Table 1",
+      "evidence": "Three randomised groups of 320; TQ single dose, low-dose PQ over 14 days, high-dose PQ over 7 days.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Formal discovery and independent human screening pending; third arm not pooled.",
+      "structured": null
+    },
+    {
+      "id": "EFF-population",
+      "trial": "EFF",
+      "field": "Randomized versus analysis denominators",
+      "proposed": "TQ 320→305; PQ 320→301",
+      "locator": "Results before Figure 2; Table 2",
+      "evidence": "Before day 15, 15 TQ and 19 low-dose PQ participants lost to follow-up. All randomly assigned received drug.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "mITT landmark excludes postrandomization losses; RoB 2 assessment pending.",
+      "structured": {
+        "tq": {
+          "randomized": 320,
+          "analyzed": 305
+        },
+        "pq": {
+          "randomized": 320,
+          "analyzed": 301
+        }
+      }
+    },
+    {
+      "id": "EFF-endpoint",
+      "trial": "EFF",
+      "field": "Endpoint and analysis window",
+      "proposed": "Any microscopy-confirmed vivax parasitaemia, day 15 to six months",
+      "locator": "Outcomes; Statistical analysis",
+      "evidence": "Symptomatic or asymptomatic recurrence; Kaplan–Meier; censor non-vivax infections; direct TQ vs low-dose PQ is secondary.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Not necessarily equivalent to older relapse-free composite or day-zero estimands.",
+      "structured": null
+    },
+    {
+      "id": "EFF-km",
+      "trial": "EFF",
+      "field": "Six-month cumulative incidence of any vivax parasitaemia",
+      "proposed": "TQ 12.6% (8.8–18.0); PQ 18.5% (13.8–24.6)",
+      "locator": "Table 2, any parasitaemia, cumulative incidence row",
+      "evidence": "mITT n=305 and 301; intervals 97.55%.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Verify uncertainty transformation and censoring before derived RR; no pseudo-counts.",
+      "structured": {
+        "family": "KM cumulative incidence",
+        "level": 0.9755,
+        "tq": [
+          0.126,
+          0.088,
+          0.18
+        ],
+        "pq": [
+          0.185,
+          0.138,
+          0.246
+        ]
+      }
+    },
+    {
+      "id": "EFF-hr",
+      "trial": "EFF",
+      "field": "Direct hazard ratio, any vivax parasitaemia",
+      "proposed": "0.64 (0.39–1.05), p=0.041",
+      "locator": "Table 2, HR row; Statistical analysis",
+      "evidence": "Cox model stratified by study site; 97.55% interval; formal superiority threshold p≤0.0245 after unplanned interim look.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Not statistically superior at trial threshold; use actual confidence level; not RR.",
+      "structured": {
+        "family": "HR",
+        "effect": 0.64,
+        "lo": 0.39,
+        "hi": 1.05,
+        "level": 0.9755,
+        "contrast": "TQ/PQ",
+        "p": 0.041
+      }
+    },
+    {
+      "id": "EFF-symp",
+      "trial": "EFF",
+      "field": "Symptomatic recurrence, KM incidence",
+      "proposed": "TQ 11.5% (7.9–16.6); PQ 16.6% (12.1–22.6)",
+      "locator": "Table 2, symptomatic parasitaemia, cumulative incidence row",
+      "evidence": "97.55% CI; same mITT populations.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Separate clinical outcome; no pseudo-counts.",
+      "structured": {
+        "family": "KM cumulative incidence",
+        "level": 0.9755,
+        "tq": [
+          0.115,
+          0.079,
+          0.166
+        ],
+        "pq": [
+          0.166,
+          0.121,
+          0.226
+        ]
+      }
+    },
+    {
+      "id": "EFF-symphr",
+      "trial": "EFF",
+      "field": "Symptomatic recurrence, direct HR",
+      "proposed": "0.66 (0.39–1.11), p=0.069",
+      "locator": "Table 2, symptomatic parasitaemia HR row",
+      "evidence": "97.55% CI; direct comparison TQ versus 14-day PQ.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Separate endpoint and effect family.",
+      "structured": {
+        "family": "HR",
+        "effect": 0.66,
+        "lo": 0.39,
+        "hi": 1.11,
+        "level": 0.9755,
+        "contrast": "TQ/PQ",
+        "p": 0.069
+      }
+    },
+    {
+      "id": "EFF-sae",
+      "trial": "EFF",
+      "field": "All serious adverse events",
+      "proposed": "TQ 0; PQ 1; safety populations 320 each",
+      "locator": "Table 3, all serious adverse events; safety population",
+      "evidence": "Table reports event totals; low-dose PQ death unrelated to study drug.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Confirm participant-level SAE numerator and follow-up window; event totals are not automatically patient counts.",
+      "structured": null
+    },
+    {
+      "id": "EFF-hb",
+      "trial": "EFF",
+      "field": "Haemoglobin decrease greater than 5 g/dL",
+      "proposed": "TQ 2 patients; PQ 1 patient",
+      "locator": "Results immediately before Table 3",
+      "evidence": "All three had baseline haemoglobin above 15 g/dL; only 771 of 960 had baseline and day-3 measurements, 779 baseline and day 28.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Threshold differs from protocol ≥3 g/dL or ≥30%; arm-specific measured denominators and timing unresolved.",
+      "structured": null
+    },
+    {
+      "id": "EFF-g6pd",
+      "trial": "EFF",
+      "field": "G6PD applicability",
+      "proposed": "TQ 45/320; PQ 48/320 below 6 U/gHb",
+      "locator": "Table 1, G6PD activity <6 U/gHb; footnote",
+      "evidence": "Site-specific adjusted male median used for enrollment; some participants below manufacturer threshold.",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "license": "CC BY 4.0, PMC copyright notice",
+        "registry": "NCT04411836"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Do not call this an exclusively manufacturer-cutoff-normal cohort.",
+      "structured": null
+    },
+    {
+      "id": "D2-design",
+      "trial": "D2",
+      "field": "Screening: design and eligible arms",
+      "proposed": "Retain candidate; phase 2b; TQ 57, PQ 50",
+      "locator": "Repository abstract, Methods and Findings; PMID 24360369",
+      "evidence": "Six randomized groups, common chloroquine days 1–3; 300 mg single TQ vs 15 mg PQ daily for 14 days. Total randomized 329, including other dose and no-PQ arms.",
+      "source": {
+        "url": "https://repositorio.upch.edu.pe/entities/publication/6733796a-c22a-4484-91f3-989de46a1af1/full",
+        "doi": "10.1016/S0140-6736(13)62568-4",
+        "pmid": "24360369",
+        "registry": "NCT01376167",
+        "license": "Public repository abstract; full article redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Full text, independent reviewer and formal search pending.",
+      "structured": {
+        "randomized": {
+          "tq": 57,
+          "pq": 50,
+          "total": 329
+        }
+      }
+    },
+    {
+      "id": "D2-population",
+      "trial": "D2",
+      "field": "Population and G6PD",
+      "proposed": "Microscopy-confirmed vivax monoinfection; G6PD ≥70%; age ≥16",
+      "locator": "Repository abstract, Methods; University of Basel record https://edoc.unibas.ch/entities/publication/96d3a769-7d14-4b8c-8fd1-067bdd359648",
+      "evidence": "Sites in Brazil, Peru, India and Thailand; randomization stratified by initial parasite density.",
+      "source": {
+        "url": "https://repositorio.upch.edu.pe/entities/publication/6733796a-c22a-4484-91f3-989de46a1af1/full",
+        "doi": "10.1016/S0140-6736(13)62568-4",
+        "pmid": "24360369",
+        "registry": "NCT01376167",
+        "license": "Public repository abstract; full article redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Verify detailed eligibility, supervision and complete protocol.",
+      "structured": null
+    },
+    {
+      "id": "D2-km",
+      "trial": "D2",
+      "field": "Six-month relapse-free efficacy",
+      "proposed": "TQ 89.2% (77–95); PQ 77.3% (63–87)",
+      "locator": "PubMed abstract, Findings; repository abstract, Methods and Findings",
+      "evidence": "ITT efficacy after clearance and without subsequent microscopically confirmed infection. Published rounded 95% limits; primary abstract does not specify interval transformation.",
+      "source": {
+        "url": "https://repositorio.upch.edu.pe/entities/publication/6733796a-c22a-4484-91f3-989de46a1af1/full",
+        "doi": "10.1016/S0140-6736(13)62568-4",
+        "pmid": "24360369",
+        "registry": "NCT01376167",
+        "license": "Public repository abstract; full article redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Do not equate complement with pure recurrence; retrieve authorized full text, censoring, uncertainty transformation; no pseudo-counts.",
+      "structured": {
+        "family": "reported relapse-free efficacy",
+        "population": "ITT",
+        "level": 0.95,
+        "tq": [
+          0.892,
+          0.77,
+          0.95
+        ],
+        "pq": [
+          0.773,
+          0.63,
+          0.87
+        ]
+      }
+    },
+    {
+      "id": "D2-safety",
+      "trial": "D2",
+      "field": "Safety reporting guard",
+      "proposed": "TQ all doses 225 participants; cannot allocate pooled harms to 300 mg",
+      "locator": "PubMed abstract, Findings",
+      "evidence": "29 serious events among 26 participants across all randomized arms; QT prolongation 5/225 across TQ doses, 4/50 PQ, 2/54 CQ.",
+      "source": {
+        "url": "https://repositorio.upch.edu.pe/entities/publication/6733796a-c22a-4484-91f3-989de46a1af1/full",
+        "doi": "10.1016/S0140-6736(13)62568-4",
+        "pmid": "24360369",
+        "registry": "NCT01376167",
+        "license": "Public repository abstract; full article redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "All-dose TQ QT numerator not eligible dose-specific harm; do not split or duplicate. Seek arm-specific data.",
+      "structured": null
+    },
+    {
+      "id": "D3-design",
+      "trial": "D3",
+      "field": "Screening: design and eligible arms",
+      "proposed": "Retain candidate; phase 3 TQ 260 vs PQ 129",
+      "locator": "Abstract Methods; Table 1",
+      "evidence": "Three randomized arms (522 total); common CQ 1500 mg over 3 days; TQ 300 mg once, PQ 15 mg daily for 14 days; placebo n=133.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+        "doi": "10.1056/NEJMoa1710775",
+        "pmid": "30650322",
+        "registry": "NCT01376167",
+        "license": "NEJM copyright 2019; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Independent screening, registry alignment and full formal search pending.",
+      "structured": {
+        "randomized": {
+          "tq": 260,
+          "pq": 129,
+          "total": 522
+        }
+      }
+    },
+    {
+      "id": "D3-population",
+      "trial": "D3",
+      "field": "Population and adherence",
+      "proposed": "G6PD ≥70% of site median; PQ adherence 120/124",
+      "locator": "Abstract Methods; Results, Patients",
+      "evidence": "Microscopy confirmed; 502/522 completed trial; PQ adherence ≥12 doses supported by pill count and drug metabolite assay in 120 of 124 assessed.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+        "doi": "10.1056/NEJMoa1710775",
+        "pmid": "30650322",
+        "registry": "NCT01376167",
+        "license": "NEJM copyright 2019; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Do not use 129 as adherence assessment denominator. Obtain arm-specific missingness and protocol.",
+      "structured": null
+    },
+    {
+      "id": "D3-endpoint",
+      "trial": "D3",
+      "field": "Outcome definition",
+      "proposed": "Composite freedom from recurrence at six months",
+      "locator": "Methods, Efficacy Outcomes; Figure 2A caption",
+      "evidence": "Initial clearance, no later parasitaemia, no other antimalarial treatment and negative final smear. Figure caption describes censoring at last assessment and special early recurrence handling.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+        "doi": "10.1056/NEJMoa1710775",
+        "pmid": "30650322",
+        "registry": "NCT01376167",
+        "license": "NEJM copyright 2019; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Cannot automatically invert composite to pure recurrence risk; reproduce censoring and early event rules.",
+      "structured": null
+    },
+    {
+      "id": "D3-km",
+      "trial": "D3",
+      "field": "Six-month Kaplan–Meier freedom from recurrence",
+      "proposed": "TQ 62.4% (54.9–69.0); PQ 69.6% (60.2–77.1)",
+      "locator": "Results, Efficacy; Figure 2A; abstract",
+      "evidence": "ITT arm estimates with 95% intervals. Comparator active arm n=129; placebo distinct.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+        "doi": "10.1056/NEJMoa1710775",
+        "pmid": "30650322",
+        "registry": "NCT01376167",
+        "license": "NEJM copyright 2019; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Preserve composite and uncertainty scale; no fabricated integer events.",
+      "structured": {
+        "family": "KM relapse-free efficacy",
+        "population": "ITT",
+        "level": 0.95,
+        "tq": [
+          0.624,
+          0.549,
+          0.69
+        ],
+        "pq": [
+          0.696,
+          0.602,
+          0.771
+        ]
+      }
+    },
+    {
+      "id": "D3-counts",
+      "trial": "D3",
+      "field": "Observed recurrence by six months",
+      "proposed": "TQ 85/260; PQ 36/129",
+      "locator": "Results, Efficacy, first paragraph",
+      "evidence": "Article explicitly reports 85 and 36 observed recurrences in the respective ITT populations.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+        "doi": "10.1056/NEJMoa1710775",
+        "pmid": "30650322",
+        "registry": "NCT01376167",
+        "license": "NEJM copyright 2019; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Incomplete outcome data and censoring mean observed counts are not equivalent to cumulative incidence; no primary pool.",
+      "structured": {
+        "family": "binary observed recurrence",
+        "population": "ITT",
+        "time": "6 months",
+        "tq": {
+          "events": 85,
+          "n": 260
+        },
+        "pq": {
+          "events": 36,
+          "n": 129
+        }
+      }
+    },
+    {
+      "id": "D3-missingfailure",
+      "trial": "D3",
+      "field": "Categorical sensitivity: missing outcomes as failures",
+      "proposed": "TQ 155/260 free; PQ 83/129 free",
+      "locator": "Statistical Analysis; Results, Efficacy after Figure 2",
+      "evidence": "Missing outcomes treated as recurrence in published categorical sensitivity; observed recurrence separately reported.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+        "doi": "10.1056/NEJMoa1710775",
+        "pmid": "30650322",
+        "registry": "NCT01376167",
+        "license": "NEJM copyright 2019; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Complement includes missing/indeterminate and is not observed event count.",
+      "structured": {
+        "family": "binary composite success missing-as-failure",
+        "tq": {
+          "success": 155,
+          "n": 260
+        },
+        "pq": {
+          "success": 83,
+          "n": 129
+        }
+      }
+    },
+    {
+      "id": "D3-hrguard",
+      "trial": "D3",
+      "field": "Comparator guard",
+      "proposed": "HR 0.30 and 0.26 compare separately with placebo",
+      "locator": "Results, Efficacy; Figure 2B/C",
+      "evidence": "Cox comparisons with placebo; HR 0.30 TQ/placebo and 0.26 PQ/placebo.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+        "doi": "10.1056/NEJMoa1710775",
+        "pmid": "30650322",
+        "registry": "NCT01376167",
+        "license": "NEJM copyright 2019; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "No direct TQ/PQ CI established; do not divide shared-reference estimates or combine them as independent.",
+      "structured": null
+    },
+    {
+      "id": "GAT-design",
+      "trial": "GAT",
+      "field": "Screening: design and eligible arms",
+      "proposed": "Retain candidate; 166 TQ vs 85 PQ",
+      "locator": "Abstract Methods; Results, Patients; Table 1",
+      "evidence": "Double-blind, double-dummy randomized trial; CQ common; PQ 15 mg daily for 14 days under supervision; follow-up 180 days.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537?query=recirc_curatedRelated_article",
+        "doi": "10.1056/NEJMoa1802537",
+        "pmid": "30650326",
+        "registry": "NCT02216123",
+        "license": "NEJM article; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Formal search and independent screening pending.",
+      "structured": {
+        "randomized": {
+          "tq": 166,
+          "pq": 85,
+          "total": 251
+        }
+      }
+    },
+    {
+      "id": "GAT-adherence",
+      "trial": "GAT",
+      "field": "Adherence and G6PD applicability",
+      "proposed": "82/83 assessed PQ adherent; only one woman with moderate deficiency enrolled",
+      "locator": "Results, Patients; Hemoglobin Outcomes; Discussion",
+      "evidence": "PQ adherence ≥12 doses; 2 lost to follow-up. Moderately G6PD-deficient woman received PQ; no corresponding deficient TQ recipient reported.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537?query=recirc_curatedRelated_article",
+        "doi": "10.1056/NEJMoa1802537",
+        "pmid": "30650326",
+        "registry": "NCT02216123",
+        "license": "NEJM article; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Do not extrapolate tafenoquine haemolysis safety to G6PD deficiency; verify detailed strata.",
+      "structured": null
+    },
+    {
+      "id": "GAT-km",
+      "trial": "GAT",
+      "field": "Six-month ITT KM freedom from recurrence",
+      "proposed": "TQ 72.7% (64.8–79.2); PQ 75.1% (64.2–83.2)",
+      "locator": "Results, Efficacy; Figure S6; Table S18",
+      "evidence": "Efficacy was secondary. ITT KM estimates with 95% intervals; PP estimates differ.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537?query=recirc_curatedRelated_article",
+        "doi": "10.1056/NEJMoa1802537",
+        "pmid": "30650326",
+        "registry": "NCT02216123",
+        "license": "NEJM article; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Confirm full definition, censoring and uncertainty scale from supplement; composite not assumed pure recurrence.",
+      "structured": {
+        "family": "KM relapse-free efficacy",
+        "population": "ITT",
+        "level": 0.95,
+        "tq": [
+          0.727,
+          0.648,
+          0.792
+        ],
+        "pq": [
+          0.751,
+          0.642,
+          0.832
+        ]
+      }
+    },
+    {
+      "id": "GAT-pp",
+      "trial": "GAT",
+      "field": "Six-month PP KM freedom from recurrence",
+      "proposed": "TQ 73.3% (64.7–80.2); PQ 76.0% (64.6–84.1)",
+      "locator": "Results, Efficacy; Figure S6; Table S18",
+      "evidence": "PP n=135 and 75; categorical success 100/135 and 57/75; separate KM estimates.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537?query=recirc_curatedRelated_article",
+        "doi": "10.1056/NEJMoa1802537",
+        "pmid": "30650326",
+        "registry": "NCT02216123",
+        "license": "NEJM article; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "PP not ITT and not an additional independent study; assess selection.",
+      "structured": {
+        "family": "KM relapse-free efficacy",
+        "population": "PP",
+        "level": 0.95,
+        "tq": [
+          0.733,
+          0.647,
+          0.802
+        ],
+        "pq": [
+          0.76,
+          0.646,
+          0.841
+        ]
+      }
+    },
+    {
+      "id": "GAT-missingfailure",
+      "trial": "GAT",
+      "field": "Categorical sensitivity: missing as failure",
+      "proposed": "TQ 112/166 free; PQ 60/85 free",
+      "locator": "Results, Efficacy",
+      "evidence": "Published ITT categorical analysis treats missing as recurrence.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537?query=recirc_curatedRelated_article",
+        "doi": "10.1056/NEJMoa1802537",
+        "pmid": "30650326",
+        "registry": "NCT02216123",
+        "license": "NEJM article; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Do not label complement as actual recurrence.",
+      "structured": {
+        "family": "binary composite success missing-as-failure",
+        "tq": {
+          "success": 112,
+          "n": 166
+        },
+        "pq": {
+          "success": 60,
+          "n": 85
+        }
+      }
+    },
+    {
+      "id": "GAT-hb",
+      "trial": "GAT",
+      "field": "Protocol-defined haemoglobin decline",
+      "proposed": "TQ 4/166; PQ 1/85",
+      "locator": "Methods, Outcomes; Results, Hemoglobin Outcomes; Figure 2",
+      "evidence": "Composite threshold >3 g/dL OR ≥30% decrease OR absolute Hb <6 g/dL. All five cases were men with normal phenotype/genotype; no intervention needed.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537?query=recirc_curatedRelated_article",
+        "doi": "10.1056/NEJMoa1802537",
+        "pmid": "30650326",
+        "registry": "NCT02216123",
+        "license": "NEJM article; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Threshold differs from protocol ≥3 g/dL or ≥30% without absolute criterion; retain as study-defined endpoint; confirm assessment window.",
+      "structured": {
+        "family": "binary study-defined haemoglobin decline",
+        "tq": {
+          "events": 4,
+          "n": 166
+        },
+        "pq": {
+          "events": 1,
+          "n": 85
+        }
+      }
+    },
+    {
+      "id": "GAT-overlap",
+      "trial": "GAT",
+      "field": "Overlap guard: patient-level efficacy meta-analysis",
+      "proposed": "OR 1.81 (0.82–3.96), pooled D3 + GAT, PP",
+      "locator": "Results, Efficacy Meta-Analysis; Figure 3",
+      "evidence": "Published patient-level meta-analysis of DETECTIVE phase 3 and GATHER; noninferiority not demonstrated.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537?query=recirc_curatedRelated_article",
+        "doi": "10.1056/NEJMoa1802537",
+        "pmid": "30650326",
+        "registry": "NCT02216123",
+        "license": "NEJM article; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Context only; not an independent row. Preserve regional analysis but never count in addition to cohort estimates.",
+      "structured": {
+        "family": "OR",
+        "effect": 1.81,
+        "lo": 0.82,
+        "hi": 3.96,
+        "level": 0.95,
+        "cohorts": [
+          "D3",
+          "GAT"
+        ],
+        "population": "PP"
+      }
+    },
+    {
+      "id": "GAT-safetyoverlap",
+      "trial": "GAT",
+      "field": "Overlap guard: integrated safety analysis",
+      "proposed": "483 TQ and 264 PQ across D2 + D3 + GAT",
+      "locator": "Results, Patients; Safety; Table 2 footnote",
+      "evidence": "Integrated safety analysis draws on both DETECTIVE parts and GATHER. Six-month serious adverse events reported among 29/483 and 12/264 participants.",
+      "source": {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537?query=recirc_curatedRelated_article",
+        "doi": "10.1056/NEJMoa1802537",
+        "pmid": "30650326",
+        "registry": "NCT02216123",
+        "license": "NEJM article; redistribution rights not established; numeric facts and paraphrase only"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-15",
+      "source_document_sha256": null,
+      "source_snapshot_status": "not archived; source URL and section locator only",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Context only; not a fourth independent cohort; retrieve arm-specific SAE data and windows.",
+      "structured": {
+        "family": "binary pooled safety",
+        "cohorts": [
+          "D2",
+          "D3",
+          "GAT"
+        ],
+        "tq": {
+          "events": 29,
+          "n": 483
+        },
+        "pq": {
+          "events": 12,
+          "n": 264
+        }
+      }
+    }
+  ]
+}

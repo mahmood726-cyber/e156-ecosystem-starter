@@ -1,0 +1,225 @@
+{
+  "schema": "psx-af-supplementary-screening-v0.1",
+  "date": "2026-12-15",
+  "protocol_commit": "863e8fb4fa3db01e32bb3a738803fe0e7bfb72b1",
+  "protocol_blob": "3a0ce60a07b5027e21b7597535bad2ff8a86b4d6",
+  "previous_checkpoint": "search/2026-12-15-discovery-checkpoint.md",
+  "scope": "Supplementary known-item and citation checks only; indexed HTML and secondary leads, no raw API retrieval; no formal discovery counts",
+  "formal_search_complete": false,
+  "final_gate": false,
+  "human_signoffs": [],
+  "records": [
+    {
+      "id": "DESTINATION",
+      "nct": "NCT06615596",
+      "prior_inventory": true,
+      "proposal": "likely_eligible_ongoing",
+      "estimated_enrollment": 3160,
+      "observations": [
+        {
+          "source": "https://clinicaltrials.gov/study/NCT06615596?aggFilters=status%3A&country=United+States&locStr=United+States&term=cardiology",
+          "kind": "official_indexed_html",
+          "locator": "Study Overview / Detailed Description / Study Start and Completion",
+          "record_date": "2026-06-04",
+          "paraphrase": "Recruiting randomized continuation versus cessation after 6–12 months without recurrence, 24-month follow-up; estimated primary completion 1 Jan 2029."
+        },
+        {
+          "source": "https://clin2.com/trials/NCT06615596",
+          "kind": "secondary_registry_mirror",
+          "locator": "Who can take part",
+          "paraphrase": "Mirror describes at least three months free of AF; confirm actual eligibility and randomization timing from registry versions before resolving the difference."
+        }
+      ],
+      "hold": "No results or actual randomized count; confirm eligibility timing, full protocol and arm definitions; indexed official page could not be reopened.",
+      "source_bytes_sha256": null,
+      "exact_json_pointer": null,
+      "reviewer_1": null,
+      "reviewer_2": null,
+      "adjudication": null,
+      "final_decision": null,
+      "analytic_release": false
+    },
+    {
+      "id": "DIAMOND-AF",
+      "nct": "NCT06871228",
+      "prior_inventory": true,
+      "proposal": "likely_eligible_ongoing",
+      "estimated_enrollment": 4100,
+      "observations": [
+        {
+          "source": "https://trials.publicdato.com/study/NCT06871228",
+          "kind": "secondary_registry_mirror",
+          "locator": "Design / Dates / Register data",
+          "record_date": "2026-03-04",
+          "paraphrase": "Registry-derived snapshot checked 19 Nov 2026 describes randomized post-ablation cessation versus continuation with smartwatch monitoring and estimated primary completion 31 Dec 2029."
+        }
+      ],
+      "hold": "Confirm primary source, pre-randomization freedom from recurrence, comparators and monitoring. Not device study NCT03334630; no merge by acronym.",
+      "source_bytes_sha256": null,
+      "exact_json_pointer": null,
+      "reviewer_1": null,
+      "reviewer_2": null,
+      "adjudication": null,
+      "final_decision": null,
+      "analytic_release": false
+    },
+    {
+      "id": "POCKET-OAC",
+      "nct": "NCT06216769",
+      "prior_inventory": true,
+      "proposal": "scope_hold_prerandomization_population",
+      "estimated_enrollment": 400,
+      "observations": [
+        {
+          "source": "https://clinicaltrials.gov/study/NCT06216769",
+          "kind": "official_indexed_html",
+          "locator": "Detailed Description; Participation Criteria item 1; Study Plan",
+          "record_date": "2026-05-04",
+          "paraphrase": "Eligibility includes people awaiting ablation. Randomized strategy compares continuous OAC with ILR-guided intermittent therapy, restarting for four weeks after qualifying AF burden. Recruiting, no posted results."
+        }
+      ],
+      "hold": "Protocol v1.0 requires prior successful ablation with no documented recurrence before allocation; verify randomization timing and identifiable eligible randomized subgroup. Do not condition on post-randomization success.",
+      "source_bytes_sha256": null,
+      "exact_json_pointer": null,
+      "reviewer_1": null,
+      "reviewer_2": null,
+      "adjudication": null,
+      "final_decision": null,
+      "analytic_release": false
+    },
+    {
+      "id": "TACTIC-AF",
+      "nct": "NCT01650298",
+      "pmid": "29981863",
+      "prior_inventory": true,
+      "proposal": "scope_hold_wrong_population_and_comparator",
+      "observations": [
+        {
+          "source": "https://clinicaltrials.gov/study/NCT01650298",
+          "kind": "official_indexed_html",
+          "locator": "Participation Criteria; Study Plan; Study Overview",
+          "record_date": "2020-08-13",
+          "paraphrase": "64 actual enrollment, terminated for slow recruitment. Device-compatible noncontinuous AF population; no successful ablation requirement. Registry describes randomized tailored therapy versus physician-discretion care, not mandatory continuous OAC."
+        },
+        {
+          "source": "https://pubmed.ncbi.nlm.nih.gov/29981863/",
+          "kind": "publication_abstract",
+          "locator": "Methods and Results",
+          "record_date": "2018-07-06",
+          "paraphrase": "Abstract describes 48 monitored patients and anticoagulant exposure reduction; does not provide separate randomized control-arm outcome counts."
+        },
+        {
+          "source": "https://clinicaltrials.gov/study/NCT06216769",
+          "kind": "official_indexed_html",
+          "locator": "Detailed Description",
+          "paraphrase": "POCKET-OAC background describes TACTIC-AF as single-arm pilot, whereas TACTIC-AF registry labels allocation randomized."
+        }
+      ],
+      "hold": "Reconcile 64 registry enrollees versus 48 reported and design/analysis population using full primary report and results tab; differences are not established errors. No eligible post-success subgroup established. Do not confuse zero events in abstract with randomized comparison.",
+      "source_bytes_sha256": null,
+      "exact_json_pointer": null,
+      "reviewer_1": null,
+      "reviewer_2": null,
+      "adjudication": null,
+      "final_decision": null,
+      "analytic_release": false
+    },
+    {
+      "id": "REACT-AF",
+      "nct": "NCT05836987",
+      "prior_inventory": true,
+      "proposal": "scope_hold_broader_AF_population",
+      "observations": [
+        {
+          "source": "https://clinicaltrials.gov/study/NCT05836987?tab=history",
+          "kind": "official_indexed_html",
+          "locator": "Record History header",
+          "record_date": "2026-08-25",
+          "paraphrase": "Recruiting, no posted results in indexed version."
+        },
+        {
+          "source": "https://www.rush.edu/clinical-trials/rhythm-evaluation-anticoagulation-continuous-monitoring-atrial-fibrillation-react",
+          "kind": "participating_site_html",
+          "locator": "Study Description / Eligibility",
+          "paraphrase": "History of nonpermanent AF and current DOAC use; intermittent rhythm-guided withdrawal rather than specifically post-success ablation."
+        },
+        {
+          "source": "https://www.centerwatch.com/clinical-trials/listings/NCT05836987/the-rhythm-evaluation-for-anticoagulation-with-continuous-monitoring-of-atrial-fibrillation",
+          "kind": "secondary_registry_mirror",
+          "locator": "Study Summary / updated date",
+          "record_date": "2026-11-02",
+          "paraphrase": "More recent mirror describes ongoing randomized smartwatch-guided intermittent DOAC versus continuous DOAC in broader AF."
+        }
+      ],
+      "hold": "Verify newer official record, prior ablation subgroup and randomized subgroup data; not a direct post-success population overall.",
+      "source_bytes_sha256": null,
+      "exact_json_pointer": null,
+      "reviewer_1": null,
+      "reviewer_2": null,
+      "adjudication": null,
+      "final_decision": null,
+      "analytic_release": false
+    },
+    {
+      "id": "STOP-OAC-report",
+      "pmid": "42535555",
+      "doi": "10.1161/JAHA.126.050952",
+      "prior_inventory": false,
+      "proposal": "proposed_not_randomized_pending_humans",
+      "observations": [
+        {
+          "source": "https://pubmed.ncbi.nlm.nih.gov/42535555/",
+          "kind": "publication_abstract",
+          "locator": "Methods",
+          "record_date": "2026-07-31",
+          "paraphrase": "Consecutive high-risk patients after first ablation; 240-day landmark groups defined by observed therapy rather than randomized assignment."
+        }
+      ],
+      "hold": "New supplementary report lead; obtain full methods, retain for two independent screening decisions; no addition to randomized trial counts. Useful discussion context only if separately verified.",
+      "source_bytes_sha256": null,
+      "exact_json_pointer": null,
+      "reviewer_1": null,
+      "reviewer_2": null,
+      "adjudication": null,
+      "final_decision": null,
+      "analytic_release": false
+    },
+    {
+      "id": "OAT-pilot-reporting",
+      "nct": "NCT01959425",
+      "prior_inventory": true,
+      "proposal": "likely_eligible_results_unretrieved",
+      "observations": [
+        {
+          "source": "https://www.syfrah.com/trial/NCT01959425",
+          "kind": "secondary_registry_mirror",
+          "locator": "Timeline / Publication Agreements",
+          "record_date": "2025-02-04",
+          "paraphrase": "Mirror reports results first posted 17 Dec 2020 and a restrictive publication agreement; no arm-level results retrieved."
+        }
+      ],
+      "hold": "Original agreement wording and actual results needed. Restriction flag alone cannot establish suppression or reporting bias; enrollment 80 not necessarily randomized. No imputed counts.",
+      "source_bytes_sha256": null,
+      "exact_json_pointer": null,
+      "reviewer_1": null,
+      "reviewer_2": null,
+      "adjudication": null,
+      "final_decision": null,
+      "analytic_release": false
+    }
+  ],
+  "structural_checks": {
+    "runtime": "V8",
+    "checks": {
+      "unique_ids": true,
+      "all_pending": true,
+      "all_held": true,
+      "source_locators": true,
+      "no_fake_raw": true,
+      "new_report_not_counted_as_trial": true,
+      "estimated_enrollment_only": true,
+      "protocol_locked": true
+    },
+    "limitation": "Actual in-memory structural assertions, not independent source verification, browser tests or live pipeline tests."
+  }
+}

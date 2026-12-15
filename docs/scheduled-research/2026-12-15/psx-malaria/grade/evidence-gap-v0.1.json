@@ -1,0 +1,821 @@
+{
+  "schema": "psx-malaria-grade-gap-v0.1",
+  "date": "2026-12-15",
+  "protocol_commit": "fd2a75413090c1fc84503e6073864f13b6356fe5",
+  "protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+  "status": "AI evidence-gap worksheet only; not a GRADE judgement or completed Summary of Findings",
+  "release_allowed": false,
+  "threshold": {
+    "proposed_recurrence_difference_per_1000": 30,
+    "approved": false,
+    "prior_result_exposure": true,
+    "harm_threshold": null
+  },
+  "parents": {
+    "ledger": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b",
+    "safety": "9bdca2da7087b605e1ca25cf07154707077b9cd2",
+    "discrepancies": "71f094e24be3caa33a32259a79afc04f82958da3",
+    "rob2": "64ef4b3780813b2e95739de538d1f8869eae4153"
+  },
+  "guidance": [
+    "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14",
+    "https://book.gradepro.org/guideline/imprecision",
+    "https://pubmed.ncbi.nlm.nih.gov/35934265/"
+  ],
+  "search_status": "Incomplete; 15 Dec 2026 CT.gov API connectivity probe failed; no formal search counts.",
+  "ongoing_lead": "NCT06666491",
+  "outcomes": [
+    {
+      "id": "recurrence-km",
+      "label": "Six-month recurrent parasitaemia",
+      "estimand": "Primary · arm-specific cumulative risk; not HR or composite",
+      "source_refs": [
+        "L:EFF-km",
+        "L:EFF-endpoint"
+      ],
+      "rob2_refs": [
+        "R:EFF-hr"
+      ],
+      "certainty": null,
+      "absolute_effect": null,
+      "relative_effect": null,
+      "participants": null,
+      "study_count": null,
+      "release_allowed": false,
+      "domains": [
+        {
+          "id": "risk_of_bias",
+          "prompt": "Review linked result-specific proposals; for any different result commission a new assessment. No accepted overall judgement.",
+          "refs": [
+            "R:EFF-hr"
+          ]
+        },
+        {
+          "id": "inconsistency",
+          "prompt": "No eligible homogeneous verified effect set yet. Compare direction, magnitude, context and uncertainty without formal subgroup inference; no automatic I² downgrade.",
+          "refs": [
+            "L:EFF-km",
+            "L:EFF-endpoint"
+          ]
+        },
+        {
+          "id": "indirectness",
+          "prompt": "EFFORT begins follow-up on day 15; separate mITT from assignment; HR RoB 2 cannot be transferred automatically.",
+          "refs": [
+            "L:EFF-km",
+            "L:EFF-endpoint"
+          ]
+        },
+        {
+          "id": "imprecision",
+          "prompt": "Verify arm-specific uncertainty transformation and censoring. Proposed absolute threshold 30/1000 is not ratified; no derived RR, CI or baseline-risk extrapolation.",
+          "refs": [
+            "L:EFF-km",
+            "L:EFF-endpoint"
+          ]
+        },
+        {
+          "id": "publication_bias",
+          "prompt": "Formal discovery incomplete; assess unpublished eligible results, registry and protocol discrepancies and missing outcomes. ReTaIn is an ongoing lead, not evidence of reporting bias. No funnel tests.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "recurrence-counts",
+      "label": "Six-month recurrent parasitaemia — binary sensitivity",
+      "estimand": "Separate complete binary follow-up estimate",
+      "source_refs": [
+        "L:INS-counts",
+        "L:INS-design"
+      ],
+      "rob2_refs": [
+        "R:INS-counts"
+      ],
+      "certainty": null,
+      "absolute_effect": null,
+      "relative_effect": null,
+      "participants": null,
+      "study_count": null,
+      "release_allowed": false,
+      "domains": [
+        {
+          "id": "risk_of_bias",
+          "prompt": "Review linked result-specific proposals; for any different result commission a new assessment. No accepted overall judgement.",
+          "refs": [
+            "R:INS-counts"
+          ]
+        },
+        {
+          "id": "inconsistency",
+          "prompt": "No eligible homogeneous verified effect set yet. Compare direction, magnitude, context and uncertainty without formal subgroup inference; no automatic I² downgrade.",
+          "refs": [
+            "L:INS-counts",
+            "L:INS-design"
+          ]
+        },
+        {
+          "id": "indirectness",
+          "prompt": "DP companion therapy, setting and supervision differ; registration observed counts with censoring are not equivalent.",
+          "refs": [
+            "L:INS-counts",
+            "L:INS-design"
+          ]
+        },
+        {
+          "id": "imprecision",
+          "prompt": "Do not combine complete counts with KM estimates by default. No pooled absolute effect; threshold pending.",
+          "refs": [
+            "L:INS-counts",
+            "L:INS-design"
+          ]
+        },
+        {
+          "id": "publication_bias",
+          "prompt": "Formal discovery incomplete; assess unpublished eligible results, registry and protocol discrepancies and missing outcomes. ReTaIn is an ongoing lead, not evidence of reporting bias. No funnel tests.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "recurrence-hr",
+      "label": "Time to first recurrence",
+      "estimand": "Secondary · direct HR, time origin and model specific",
+      "source_refs": [
+        "L:EFF-hr",
+        "L:FDA-GAT-directHR",
+        "L:INS-hr"
+      ],
+      "rob2_refs": [
+        "R:EFF-hr"
+      ],
+      "certainty": null,
+      "absolute_effect": null,
+      "relative_effect": null,
+      "participants": null,
+      "study_count": null,
+      "release_allowed": false,
+      "domains": [
+        {
+          "id": "risk_of_bias",
+          "prompt": "Review linked result-specific proposals; for any different result commission a new assessment. No accepted overall judgement.",
+          "refs": [
+            "R:EFF-hr"
+          ]
+        },
+        {
+          "id": "inconsistency",
+          "prompt": "No eligible homogeneous verified effect set yet. Compare direction, magnitude, context and uncertainty without formal subgroup inference; no automatic I² downgrade.",
+          "refs": [
+            "L:EFF-hr",
+            "L:FDA-GAT-directHR",
+            "L:INS-hr"
+          ]
+        },
+        {
+          "id": "indirectness",
+          "prompt": "EFFORT day-15 mITT and GATHER model/time origin require alignment; INS displayed HR has wrong comparator and is excluded from HR analysis, not study eligibility.",
+          "refs": [
+            "L:EFF-hr",
+            "L:FDA-GAT-directHR",
+            "L:INS-hr"
+          ]
+        },
+        {
+          "id": "imprecision",
+          "prompt": "Retain original CI levels; check proportional hazards, adjustment and time origin. HR cannot be multiplied by baseline risk as RR.",
+          "refs": [
+            "L:EFF-hr",
+            "L:FDA-GAT-directHR",
+            "L:INS-hr"
+          ]
+        },
+        {
+          "id": "publication_bias",
+          "prompt": "Formal discovery incomplete; assess unpublished eligible results, registry and protocol discrepancies and missing outcomes. ReTaIn is an ongoing lead, not evidence of reporting bias. No funnel tests.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "relapse-free-composite",
+      "label": "Trial-defined relapse-free efficacy",
+      "estimand": "Secondary · composite, separate from pure recurrence",
+      "source_refs": [
+        "L:D2-km",
+        "L:D3-km",
+        "L:GAT-km"
+      ],
+      "rob2_refs": [
+        "R:D2-km-efficacy",
+        "R:D3-km-efficacy",
+        "R:GAT-km-efficacy"
+      ],
+      "certainty": null,
+      "absolute_effect": null,
+      "relative_effect": null,
+      "participants": null,
+      "study_count": null,
+      "release_allowed": false,
+      "domains": [
+        {
+          "id": "risk_of_bias",
+          "prompt": "Review linked result-specific proposals; for any different result commission a new assessment. No accepted overall judgement.",
+          "refs": [
+            "R:D2-km-efficacy",
+            "R:D3-km-efficacy",
+            "R:GAT-km-efficacy"
+          ]
+        },
+        {
+          "id": "inconsistency",
+          "prompt": "No eligible homogeneous verified effect set yet. Compare direction, magnitude, context and uncertainty without formal subgroup inference; no automatic I² downgrade.",
+          "refs": [
+            "L:D2-km",
+            "L:D3-km",
+            "L:GAT-km"
+          ]
+        },
+        {
+          "id": "indirectness",
+          "prompt": "Initial clearance and subsequent recurrence definitions must align; examine supervised versus unsupervised primaquine and chloroquine background.",
+          "refs": [
+            "L:D2-km",
+            "L:D3-km",
+            "L:GAT-km"
+          ]
+        },
+        {
+          "id": "imprecision",
+          "prompt": "Arm-level CI transformation and dependence need confirmation; do not use 30/1000 recurrence threshold automatically for composite.",
+          "refs": [
+            "L:D2-km",
+            "L:D3-km",
+            "L:GAT-km"
+          ]
+        },
+        {
+          "id": "publication_bias",
+          "prompt": "Formal discovery incomplete; assess unpublished eligible results, registry and protocol discrepancies and missing outcomes. ReTaIn is an ongoing lead, not evidence of reporting bias. No funnel tests.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "symptomatic",
+      "label": "Symptomatic recurrence",
+      "estimand": "Secondary · cumulative risk; HR separate",
+      "source_refs": [
+        "L:EFF-symp",
+        "L:EFF-symphr"
+      ],
+      "rob2_refs": [],
+      "certainty": null,
+      "absolute_effect": null,
+      "relative_effect": null,
+      "participants": null,
+      "study_count": null,
+      "release_allowed": false,
+      "domains": [
+        {
+          "id": "risk_of_bias",
+          "prompt": "Result-specific RoB 2 missing for this outcome; complete before judging body of evidence.",
+          "refs": []
+        },
+        {
+          "id": "inconsistency",
+          "prompt": "No eligible homogeneous verified effect set yet. Compare direction, magnitude, context and uncertainty without formal subgroup inference; no automatic I² downgrade.",
+          "refs": [
+            "L:EFF-symp",
+            "L:EFF-symphr"
+          ]
+        },
+        {
+          "id": "indirectness",
+          "prompt": "Clinical case definition, day-15 start, ascertainment and setting may affect relevance.",
+          "refs": [
+            "L:EFF-symp",
+            "L:EFF-symphr"
+          ]
+        },
+        {
+          "id": "imprecision",
+          "prompt": "No symptomatic-risk pooled estimate or ratified threshold; do not derive absolute effects from HR as RR.",
+          "refs": [
+            "L:EFF-symp",
+            "L:EFF-symphr"
+          ]
+        },
+        {
+          "id": "publication_bias",
+          "prompt": "Formal discovery incomplete; assess unpublished eligible results, registry and protocol discrepancies and missing outcomes. ReTaIn is an ongoing lead, not evidence of reporting bias. No funnel tests.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "haemoglobin",
+      "label": "Clinically important haemoglobin decline",
+      "estimand": "≥3 g/dL or ≥30%; preserve different timing and definitions",
+      "source_refs": [
+        "L:GAT-hb",
+        "S:GAT-Hb",
+        "S:EFF-Hb5",
+        "S:INS-Hb15",
+        "D:EFF-Hb3-denominator-reconciliation"
+      ],
+      "rob2_refs": [],
+      "certainty": null,
+      "absolute_effect": null,
+      "relative_effect": null,
+      "participants": null,
+      "study_count": null,
+      "release_allowed": false,
+      "domains": [
+        {
+          "id": "risk_of_bias",
+          "prompt": "Result-specific RoB 2 missing for this outcome; complete before judging body of evidence.",
+          "refs": []
+        },
+        {
+          "id": "inconsistency",
+          "prompt": "No eligible homogeneous verified effect set yet. Compare direction, magnitude, context and uncertainty without formal subgroup inference; no automatic I² downgrade.",
+          "refs": [
+            "L:GAT-hb",
+            "S:GAT-Hb",
+            "S:EFF-Hb5",
+            "S:INS-Hb15",
+            "D:EFF-Hb3-denominator-reconciliation"
+          ]
+        },
+        {
+          "id": "indirectness",
+          "prompt": "Different thresholds, absolute Hb criteria, SAE designation and G6PD strata. EFFORT measured arm denominators unavailable.",
+          "refs": [
+            "L:GAT-hb",
+            "S:GAT-Hb",
+            "S:EFF-Hb5",
+            "S:INS-Hb15",
+            "D:EFF-Hb3-denominator-reconciliation"
+          ]
+        },
+        {
+          "id": "imprecision",
+          "prompt": "No common effect; zero haemolytic SAE does not rule out Hb decline. Define harm thresholds and timing with investigator.",
+          "refs": [
+            "L:GAT-hb",
+            "S:GAT-Hb",
+            "S:EFF-Hb5",
+            "S:INS-Hb15",
+            "D:EFF-Hb3-denominator-reconciliation"
+          ]
+        },
+        {
+          "id": "publication_bias",
+          "prompt": "Formal discovery incomplete; assess unpublished eligible results, registry and protocol discrepancies and missing outcomes. ReTaIn is an ongoing lead, not evidence of reporting bias. No funnel tests.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "sae",
+      "label": "All-cause serious adverse events",
+      "estimand": "Participant-level outcome; event totals not interchangeable",
+      "source_refs": [
+        "S:EFF-SAE6m",
+        "S:INS-SAE6m",
+        "S:D2-SAE"
+      ],
+      "rob2_refs": [],
+      "certainty": null,
+      "absolute_effect": null,
+      "relative_effect": null,
+      "participants": null,
+      "study_count": null,
+      "release_allowed": false,
+      "domains": [
+        {
+          "id": "risk_of_bias",
+          "prompt": "Result-specific RoB 2 missing for this outcome; complete before judging body of evidence.",
+          "refs": []
+        },
+        {
+          "id": "inconsistency",
+          "prompt": "No eligible homogeneous verified effect set yet. Compare direction, magnitude, context and uncertainty without formal subgroup inference; no automatic I² downgrade.",
+          "refs": [
+            "S:EFF-SAE6m",
+            "S:INS-SAE6m",
+            "S:D2-SAE"
+          ]
+        },
+        {
+          "id": "indirectness",
+          "prompt": "Safety as treated, ascertainment, rescue treatment and follow-up differ; unrelated fatal MI still relevant.",
+          "refs": [
+            "S:EFF-SAE6m",
+            "S:INS-SAE6m",
+            "S:D2-SAE"
+          ]
+        },
+        {
+          "id": "imprecision",
+          "prompt": "Verify person-level denominators and dose-specific counts; sparse outcomes and harm threshold unresolved.",
+          "refs": [
+            "S:EFF-SAE6m",
+            "S:INS-SAE6m",
+            "S:D2-SAE"
+          ]
+        },
+        {
+          "id": "publication_bias",
+          "prompt": "Formal discovery incomplete; assess unpublished eligible results, registry and protocol discrepancies and missing outcomes. ReTaIn is an ongoing lead, not evidence of reporting bias. No funnel tests.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "death",
+      "label": "All-cause death",
+      "estimand": "Separate from SAE; do not construct composite",
+      "source_refs": [
+        "S:EFF-SAE6m"
+      ],
+      "rob2_refs": [],
+      "certainty": null,
+      "absolute_effect": null,
+      "relative_effect": null,
+      "participants": null,
+      "study_count": null,
+      "release_allowed": false,
+      "domains": [
+        {
+          "id": "risk_of_bias",
+          "prompt": "Result-specific RoB 2 missing for this outcome; complete before judging body of evidence.",
+          "refs": []
+        },
+        {
+          "id": "inconsistency",
+          "prompt": "No eligible homogeneous verified effect set yet. Compare direction, magnitude, context and uncertainty without formal subgroup inference; no automatic I² downgrade.",
+          "refs": [
+            "S:EFF-SAE6m"
+          ]
+        },
+        {
+          "id": "indirectness",
+          "prompt": "One reported fatal MI is not a systematic mortality inventory.",
+          "refs": [
+            "S:EFF-SAE6m"
+          ]
+        },
+        {
+          "id": "imprecision",
+          "prompt": "Confirm each trial's deaths by assigned group and window; absent reporting is not zero. No harm threshold or pooled estimate.",
+          "refs": [
+            "S:EFF-SAE6m"
+          ]
+        },
+        {
+          "id": "publication_bias",
+          "prompt": "Formal discovery incomplete; assess unpublished eligible results, registry and protocol discrepancies and missing outcomes. ReTaIn is an ongoing lead, not evidence of reporting bias. No funnel tests.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "discontinuation",
+      "label": "Drug discontinuation or completion",
+      "estimand": "Separate adherence and tolerability endpoints",
+      "source_refs": [
+        "L:GAT-adherence",
+        "L:FDA-D2-pq-dose-le10",
+        "L:FDA-D2-pq-dose-11to13",
+        "L:FDA-D2-pq-dose-ge14"
+      ],
+      "rob2_refs": [],
+      "certainty": null,
+      "absolute_effect": null,
+      "relative_effect": null,
+      "participants": null,
+      "study_count": null,
+      "release_allowed": false,
+      "domains": [
+        {
+          "id": "risk_of_bias",
+          "prompt": "Result-specific RoB 2 missing for this outcome; complete before judging body of evidence.",
+          "refs": []
+        },
+        {
+          "id": "inconsistency",
+          "prompt": "No eligible homogeneous verified effect set yet. Compare direction, magnitude, context and uncertainty without formal subgroup inference; no automatic I² downgrade.",
+          "refs": [
+            "L:GAT-adherence",
+            "L:FDA-D2-pq-dose-le10",
+            "L:FDA-D2-pq-dose-11to13",
+            "L:FDA-D2-pq-dose-ge14"
+          ]
+        },
+        {
+          "id": "indirectness",
+          "prompt": "Differing opportunities for discontinuation after one dose versus 14 days; adherence definitions and supervision differ.",
+          "refs": [
+            "L:GAT-adherence",
+            "L:FDA-D2-pq-dose-le10",
+            "L:FDA-D2-pq-dose-11to13",
+            "L:FDA-D2-pq-dose-ge14"
+          ]
+        },
+        {
+          "id": "imprecision",
+          "prompt": "No aligned discontinuation estimate; dose completion is not necessarily discontinuation for adverse events.",
+          "refs": [
+            "L:GAT-adherence",
+            "L:FDA-D2-pq-dose-le10",
+            "L:FDA-D2-pq-dose-11to13",
+            "L:FDA-D2-pq-dose-ge14"
+          ]
+        },
+        {
+          "id": "publication_bias",
+          "prompt": "Formal discovery incomplete; assess unpublished eligible results, registry and protocol discrepancies and missing outcomes. ReTaIn is an ongoing lead, not evidence of reporting bias. No funnel tests.",
+          "refs": []
+        }
+      ]
+    }
+  ],
+  "evidence": {
+    "L:EFF-km": {
+      "trial": "EFF",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Table 2, any parasitaemia, cumulative incidence row",
+      "text": "TQ 12.6% (8.8–18.0); PQ 18.5% (13.8–24.6) — mITT n=305 and 301; intervals 97.55%.",
+      "guard": "Verify uncertainty transformation and censoring before derived RR; no pseudo-counts.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "L:EFF-endpoint": {
+      "trial": "EFF",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Outcomes; Statistical analysis",
+      "text": "Any microscopy-confirmed vivax parasitaemia, day 15 to six months — Symptomatic or asymptomatic recurrence; Kaplan–Meier; censor non-vivax infections; direct TQ vs low-dose PQ is secondary.",
+      "guard": "Not necessarily equivalent to older relapse-free composite or day-zero estimands.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "R:EFF-hr": {
+      "trial": "EFF",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Existing PSX result-specific RoB 2 proposal, not a new source",
+      "text": "D1: Low — Reported random allocation and opaque envelopes; check safeguards.; D2: Some concerns — Open-label context deviations not fully characterized; adherence intended in strategy.; D3: Some concerns — Early and late missingness; informativeness not established; could become high after review.; D4: Some concerns — Differential detection uncertain despite objective microscopy.; D5: Some concerns — Dated plan and exact secondary analysis not independently verified.",
+      "guard": "AI provisional; not transferable to other results; official algorithm and human adjudication pending",
+      "parent": "64ef4b3780813b2e95739de538d1f8869eae4153"
+    },
+    "L:INS-counts": {
+      "trial": "INS",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+      "locator": "Results preceding Figure 2; Table 2, patients relapsed",
+      "text": "TQ 39/50; PQ 24/50 — TQ+DP: 39 of 50; PQ+DP: 24 of 50. All denominators in Table 2 are 50.",
+      "guard": "Candidate count-based RR, separate from KM-based estimate until compatibility adjudicated.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "L:INS-design": {
+      "trial": "INS",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+      "locator": "Summary / Methods; Statistical methods",
+      "text": "Retain candidate; randomized parallel comparison — Three masked arms, DP in all arms; TQ 300 mg once and PQ 15 mg daily for 14 days; 50 assigned per arm.",
+      "guard": "Formal discovery and independent human screening pending.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "R:INS-counts": {
+      "trial": "INS",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+      "locator": "Existing PSX result-specific RoB 2 proposal, not a new source",
+      "text": "D1: Some concerns — Allocation concealment not independently established.; D2: Low — Masked assignment and all-randomized count result; provisional.; D3: Low — No censoring or loss reported; verify source.; D4: Low — Masked uniform microscopy; provisional.; D5: Some concerns — Dated SAP and selection of count result not established.",
+      "guard": "AI provisional; not transferable to other results; official algorithm and human adjudication pending",
+      "parent": "64ef4b3780813b2e95739de538d1f8869eae4153"
+    },
+    "L:EFF-hr": {
+      "trial": "EFF",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Table 2, HR row; Statistical analysis",
+      "text": "0.64 (0.39–1.05), p=0.041 — Cox model stratified by study site; 97.55% interval; formal superiority threshold p≤0.0245 after unplanned interim look.",
+      "guard": "Not statistically superior at trial threshold; use actual confidence level; not RR.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "L:FDA-GAT-directHR": {
+      "trial": "GAT",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=100",
+      "locator": "FDA NDA 210795, Table 40, printed p. 99; direct comparison",
+      "text": "0.984 (95% CI 0.577–1.678) — TQ+CQ versus PQ+CQ; estimate 0.984, interval 0.577–1.678.",
+      "guard": "Same GATHER cohort; model adjustment, PH and compatible analysis window require verification.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "L:INS-hr": {
+      "trial": "INS",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+      "locator": "Figure 2; Results preceding and following Table 2",
+      "text": "Do not use 0.44 (0.29–0.69) as direct TQ/PQ HR — HR 0.44 relates TQ+DP to DP alone; direct TQ/PQ HR not reliable.",
+      "guard": "Wrong comparator; no indirect ratio of shared-reference HRs.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "L:D2-km": {
+      "trial": "D2",
+      "source": "https://repositorio.upch.edu.pe/entities/publication/6733796a-c22a-4484-91f3-989de46a1af1/full",
+      "locator": "PubMed abstract, Findings; repository abstract, Methods and Findings",
+      "text": "TQ 89.2% (77–95); PQ 77.3% (63–87) — ITT efficacy after clearance and without subsequent microscopically confirmed infection. Published rounded 95% limits; primary abstract does not specify interval transformation.",
+      "guard": "Do not equate complement with pure recurrence; retrieve authorized full text, censoring, uncertainty transformation; no pseudo-counts.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "L:D3-km": {
+      "trial": "D3",
+      "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+      "locator": "Results, Efficacy; Figure 2A; abstract",
+      "text": "TQ 62.4% (54.9–69.0); PQ 69.6% (60.2–77.1) — ITT arm estimates with 95% intervals. Comparator active arm n=129; placebo distinct.",
+      "guard": "Preserve composite and uncertainty scale; no fabricated integer events.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "L:GAT-km": {
+      "trial": "GAT",
+      "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537?query=recirc_curatedRelated_article",
+      "locator": "Results, Efficacy; Figure S6; Table S18",
+      "text": "TQ 72.7% (64.8–79.2); PQ 75.1% (64.2–83.2) — Efficacy was secondary. ITT KM estimates with 95% intervals; PP estimates differ.",
+      "guard": "Confirm full definition, censoring and uncertainty scale from supplement; composite not assumed pure recurrence.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "R:D2-km-efficacy": {
+      "trial": "D2",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+      "locator": "Existing PSX result-specific RoB 2 proposal, not a new source",
+      "text": "D1: Unresolved — Central interactive voice assignment in Part 1 CSR supports concealment, pending full document and baseline assessment.; D2: Unresolved — Confirm adherence, assignment populations and deviations.; D3: Unresolved — Observed censoring is non-negligible given the small event count; cannot assume independent censoring.; D4: Unresolved — Verify assessor masking and common measurement.; D5: Unresolved — Compare dated clinical SAP and observed analysis; no result-driven selection alleged.",
+      "guard": "AI provisional; not transferable to other results; official algorithm and human adjudication pending",
+      "parent": "64ef4b3780813b2e95739de538d1f8869eae4153"
+    },
+    "R:D3-km-efficacy": {
+      "trial": "D3",
+      "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+      "locator": "Existing PSX result-specific RoB 2 proposal, not a new source",
+      "text": "D1: Unresolved — Computer allocation reported; Part 1 CSR cannot establish Part 2 concealment; baseline table still needs review.; D2: Unresolved — Confirm adherence, assignment populations and deviations.; D3: Unresolved — Missing-outcome-as-failure sensitivity is not proof of robustness to differential informative censoring; initial clearance needs separate handling.; D4: Unresolved — Verify assessor masking and common measurement.; D5: Unresolved — Compare dated clinical SAP and observed analysis; no result-driven selection alleged.",
+      "guard": "AI provisional; not transferable to other results; official algorithm and human adjudication pending",
+      "parent": "64ef4b3780813b2e95739de538d1f8869eae4153"
+    },
+    "R:GAT-km-efficacy": {
+      "trial": "GAT",
+      "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+      "locator": "Existing PSX result-specific RoB 2 proposal, not a new source",
+      "text": "D1: Unresolved — Planned computer allocation supported by sponsor protocol; actual allocation concealment and baseline table not established.; D2: Unresolved — Confirm adherence, assignment populations and deviations.; D3: Unresolved — Sensitivity assigning all censored outcomes as failures does not bound differential censoring; compare reasons and timing.; D4: Unresolved — Verify assessor masking and common measurement.; D5: Unresolved — Compare dated clinical SAP and observed analysis; no result-driven selection alleged.",
+      "guard": "AI provisional; not transferable to other results; official algorithm and human adjudication pending",
+      "parent": "64ef4b3780813b2e95739de538d1f8869eae4153"
+    },
+    "L:EFF-symp": {
+      "trial": "EFF",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Table 2, symptomatic parasitaemia, cumulative incidence row",
+      "text": "TQ 11.5% (7.9–16.6); PQ 16.6% (12.1–22.6) — 97.55% CI; same mITT populations.",
+      "guard": "Separate clinical outcome; no pseudo-counts.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "L:EFF-symphr": {
+      "trial": "EFF",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Table 2, symptomatic parasitaemia HR row",
+      "text": "0.66 (0.39–1.11), p=0.069 — 97.55% CI; direct comparison TQ versus 14-day PQ.",
+      "guard": "Separate endpoint and effect family.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "L:GAT-hb": {
+      "trial": "GAT",
+      "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537?query=recirc_curatedRelated_article",
+      "locator": "Methods, Outcomes; Results, Hemoglobin Outcomes; Figure 2",
+      "text": "TQ 4/166; PQ 1/85 — Composite threshold >3 g/dL OR ≥30% decrease OR absolute Hb <6 g/dL. All five cases were men with normal phenotype/genotype; no intervention needed.",
+      "guard": "Threshold differs from protocol ≥3 g/dL or ≥30% without absolute criterion; retain as study-defined endpoint; confirm assessment window.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "S:GAT-Hb": {
+      "trial": "GAT",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/30650326/",
+      "locator": "Abstract Methods and Results; Figure 2 in primary article",
+      "text": "{\"unit\":\"participants with protocol-defined Hb decline\",\"window\":\"assessment window unresolved\",\"tq\":{\"count\":4,\"denominator\":166},\"pq\":{\"count\":1,\"denominator\":85}} — Composite >3 g/dL OR ≥30% OR absolute Hb <6 g/dL.",
+      "guard": "Composite absolute Hb <6 g/dL differs from INS; no merge. Existing GAT-hb ledger item corroborated.",
+      "parent": "9bdca2da7087b605e1ca25cf07154707077b9cd2"
+    },
+    "S:EFF-Hb5": {
+      "trial": "EFF",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Methods Outcomes and Results preceding Table 3",
+      "text": "{\"unit\":\"participants with reported decline; measured arm denominators unknown\",\"window\":\"acute; exact case timing to check in appendix p65\",\"tq\":{\"count\":2},\"pq\":{\"count\":1}} — All three had baseline Hb >15 g/dL; 779/960 paired at day 28.",
+      "guard": "No use of randomized N as measured denominator; >5 g/dL is different threshold from protocol review.",
+      "parent": "9bdca2da7087b605e1ca25cf07154707077b9cd2"
+    },
+    "S:INS-Hb15": {
+      "trial": "INS",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+      "locator": "Results paragraph before Figure 3",
+      "text": "{\"unit\":\"participants with study-defined haemolytic SAE\",\"window\":\"first 15 days\",\"tq\":{\"count\":0,\"denominator\":50},\"pq\":{\"count\":0,\"denominator\":50}} — Composite includes decline ≥30% or >3 g/dL or Hb <7 g/dL; none reported.",
+      "guard": "Double zero; do not infer no harm. Absolute Hb threshold <7 g/dL and SAE designation differ from GATHER.",
+      "parent": "9bdca2da7087b605e1ca25cf07154707077b9cd2"
+    },
+    "D:EFF-Hb3-denominator-reconciliation": {
+      "trial": "EFF",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Results before Table 3; PMC rendering lines 858–861",
+      "text": "{\"randomized\":960,\"paired_baseline_day3\":771,\"baseline_g6pd_ge6\":818,\"baseline_g6pd_lt6\":142,\"day3_g6pd_ge6\":609,\"day3_g6pd_lt6\":121}",
+      "guard": "Obtain appendix 1 p66, subgroup analysis definitions, arm-specific paired Hb counts, and reconcile with overall 771.",
+      "parent": "71f094e24be3caa33a32259a79afc04f82958da3"
+    },
+    "S:EFF-SAE6m": {
+      "trial": "EFF",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "locator": "Table 3; Results after Table 3; Methods Statistical analysis",
+      "text": "{\"unit\":\"reported serious events\",\"window\":\"follow-up includes month 4\",\"tq\":{\"count\":0,\"safetyN\":320},\"pq\":{\"count\":1,\"safetyN\":320}} — Safety population based on treatment actually received, not day-15 efficacy mITT.",
+      "guard": "Single PQ event was fatal MI judged unrelated. Still counts for all-cause SAE and death; verify ascertainment and received/assigned agreement.",
+      "parent": "9bdca2da7087b605e1ca25cf07154707077b9cd2"
+    },
+    "S:INS-SAE6m": {
+      "trial": "INS",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+      "locator": "Table 3 and Results following Table 3",
+      "text": "{\"unit\":\"participants with SAE\",\"window\":\"6 months\",\"tq\":{\"count\":2,\"denominator\":50},\"pq\":{\"count\":2,\"denominator\":50}} — TQ arm includes one liver injury at day 84 following recurrence and rescue medication; keep all-cause event.",
+      "guard": "All-cause, not treatment-attributed; rescue medication can mediate downstream events.",
+      "parent": "9bdca2da7087b605e1ca25cf07154707077b9cd2"
+    },
+    "S:D2-SAE": {
+      "trial": "D2",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+      "locator": "Abstract Findings",
+      "text": "{\"unit\":\"dose-specific participant counts unavailable\",\"window\":\"unresolved\",\"tq\":null,\"pq\":null} — Existing D2-safety ledger guard retained; no additional independent cohort.",
+      "guard": "29 serious events in 26/329 across six arms; 225 TQ across all doses. No dose-specific SAE imputation.",
+      "parent": "9bdca2da7087b605e1ca25cf07154707077b9cd2"
+    },
+    "L:GAT-adherence": {
+      "trial": "GAT",
+      "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537?query=recirc_curatedRelated_article",
+      "locator": "Results, Patients; Hemoglobin Outcomes; Discussion",
+      "text": "82/83 assessed PQ adherent; only one woman with moderate deficiency enrolled — PQ adherence ≥12 doses; 2 lost to follow-up. Moderately G6PD-deficient woman received PQ; no corresponding deficient TQ recipient reported.",
+      "guard": "Do not extrapolate tafenoquine haemolysis safety to G6PD deficiency; verify detailed strata.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "L:FDA-D2-pq-dose-le10": {
+      "trial": "D2",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+      "locator": "FDA Table 21, printed pp. 76–77",
+      "text": "16/50 — 16 of 50 in PQ outpatient-dose category 10 or fewer; estimate based on returned tablets.",
+      "guard": "Prior sidecar transcription, not newly rechecked against exact Table 21 this iteration; distinguish intended supervision and tablet accountability.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "L:FDA-D2-pq-dose-11to13": {
+      "trial": "D2",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+      "locator": "FDA Table 21, printed pp. 76–77",
+      "text": "13/50 — 13 of 50 in PQ outpatient-dose category 11–13; estimate based on returned tablets.",
+      "guard": "Prior sidecar transcription, not newly rechecked against exact Table 21 this iteration; distinguish intended supervision and tablet accountability.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    "L:FDA-D2-pq-dose-ge14": {
+      "trial": "D2",
+      "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+      "locator": "FDA Table 21, printed pp. 76–77",
+      "text": "21/50 — 21 of 50 in PQ outpatient-dose category 14 or more; estimate based on returned tablets.",
+      "guard": "Prior sidecar transcription, not newly rechecked against exact Table 21 this iteration; distinguish intended supervision and tablet accountability.",
+      "parent": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    }
+  },
+  "checks": [
+    {
+      "name": "all evidence references resolve",
+      "pass": true
+    },
+    {
+      "name": "nine distinct outcome/estimand rows",
+      "pass": true
+    },
+    {
+      "name": "five distinct GRADE domains per row",
+      "pass": true
+    },
+    {
+      "name": "all 45 domain references resolve",
+      "pass": true
+    },
+    {
+      "name": "no certainty, effect, sample size or study count fabricated",
+      "pass": true
+    },
+    {
+      "name": "no source document hash claimed",
+      "pass": true
+    },
+    {
+      "name": "wrong-comparator HR held",
+      "pass": true
+    },
+    {
+      "name": "clinical recurrence separate",
+      "pass": true
+    },
+    {
+      "name": "event-level AE not used as SAE participant data",
+      "pass": true
+    },
+    {
+      "name": "threshold explicitly not approved",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "schema": "psx-malaria-gather-fda-reconciliation-v0.1",
+  "date": "2026-12-15",
+  "trial": "TAF116564",
+  "protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+  "parent_rob2_blob": "e3047a8e434458989075d196ef30829c8361c626",
+  "release_allowed": false,
+  "source": {
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf",
+    "reference_id": "4294788",
+    "access": "Indexed PDF text, direct retrieval and screenshots failed; no document bytes or visual confirmation",
+    "sha256": null,
+    "license": "Not independently verified; numerical transcription only, no crops"
+  },
+  "visit_audit": {
+    "locator": "printed p163 Table 84",
+    "arm_totals": {
+      "TQ": 166,
+      "PQ": 85
+    },
+    "visits": [
+      {
+        "day": 8,
+        "TQ": 164,
+        "PQ": 84
+      },
+      {
+        "day": 11,
+        "TQ": 164,
+        "PQ": 84
+      },
+      {
+        "day": 15,
+        "TQ": 165,
+        "PQ": 84
+      }
+    ],
+    "interpretation": "Visit attendance, not Hb observation or missing endpoint status. Nominal visit gaps may be resolved by other visits or actual windows. Do not infer participant-level overlap, missing Hb, or protocol violation.",
+    "TQ_conditional_distinct_absence_bounds": {
+      "min": 2,
+      "max": 5
+    },
+    "PQ_conditional_distinct_absence_bounds": {
+      "min": 1,
+      "max": 3
+    }
+  },
+  "percentage_flags": {
+    "locator": "printed p168 Table 91",
+    "rows": [
+      {
+        "term": "Hyperbilirubinemia",
+        "arm": "PQ",
+        "n": 1,
+        "N": 85,
+        "printed_percent": 0.6,
+        "recomputed_percent": 1.2,
+        "mismatch": true
+      },
+      {
+        "term": "Anemia",
+        "arm": "PQ",
+        "n": 1,
+        "N": 85,
+        "printed_percent": 0.6,
+        "recomputed_percent": 1.2,
+        "mismatch": true
+      },
+      {
+        "term": "Fatigue",
+        "arm": "PQ",
+        "n": 1,
+        "N": 85,
+        "printed_percent": 0.6,
+        "recomputed_percent": 1.2,
+        "mismatch": true
+      },
+      {
+        "term": "Fatigue",
+        "arm": "TQ",
+        "n": 1,
+        "N": 166,
+        "printed_percent": 0.6,
+        "recomputed_percent": 0.6,
+        "mismatch": false
+      }
+    ],
+    "interpretation": "PQ column header N=85; 1/85 rounds to 1.2%, whereas 1/166 rounds to 0.6%. Possible denominator-copy or transcription error; inspect original PDF and source dataset. Retain printed values; no corrected clinical dataset. Terms may overlap, no aggregation."
+  },
+  "additional_evidence": [
+    {
+      "id": "GATHER-FDA-HB-CATEGORY",
+      "locator": "printed p167 Table 90",
+      "label": "Hb decrease >3 g/dL OR ≥30%",
+      "TQ": {
+        "n": 4,
+        "N": 166
+      },
+      "PQ": {
+        "n": 1,
+        "N": 85
+      },
+      "note": "Corroborates counts but not missingness derivation; source cites ADAE dataset. Not a distinct independent study or identical full composite by definition."
+    },
+    {
+      "id": "GATHER-FDA-HB-LOWER-CATEGORY",
+      "locator": "printed p167 Table 90",
+      "label": "Hb decrease >2 to ≤3 g/dL",
+      "TQ": {
+        "n": 32,
+        "N": 166
+      },
+      "PQ": {
+        "n": 14,
+        "N": 85
+      },
+      "note": "Display only, do not add categories without confirming mutual exclusivity and assessment period."
+    }
+  ],
+  "rob2_followup": {
+    "prior_result": "GATHER-HB-primary",
+    "affected_questions": [
+      {
+        "id": "GATHER-HB-primary-3.1",
+        "prior_answer": "NI"
+      },
+      {
+        "id": "GATHER-HB-primary-3.2",
+        "prior_answer": "NI"
+      },
+      {
+        "id": "GATHER-HB-primary-3.3",
+        "prior_answer": "PY"
+      },
+      {
+        "id": "GATHER-HB-primary-3.4",
+        "prior_answer": "NI"
+      },
+      {
+        "id": "GATHER-HB-primary-5.1",
+        "prior_answer": "NI"
+      }
+    ],
+    "proposal": "Maintain missing-outcome and reporting concerns; attendance gaps now corroborated in a second regulatory document. CSR Table 3.2 and actual Hb visit windows remain necessary. No automatic RoB2 reclassification."
+  },
+  "human_review": null,
+  "status": "AI provisional; HOLD",
+  "validation": {
+    "runtime": "V8 JavaScript in this run; not standalone Node, R or browser",
+    "passed": 15,
+    "checks": [
+      "TQ visit counts valid",
+      "TQ union bound ordered",
+      "PQ visit counts valid",
+      "PQ union bound ordered",
+      "TQ bounds 2 to 5",
+      "PQ bounds 1 to 3",
+      "PQ Hyperbilirubinemia check",
+      "PQ Anemia check",
+      "PQ Fatigue check",
+      "TQ Fatigue check",
+      "three provisional flags",
+      "prior result matched",
+      "five question references matched",
+      "HOLD and no approval",
+      "no source hash"
+    ]
+  }
+}

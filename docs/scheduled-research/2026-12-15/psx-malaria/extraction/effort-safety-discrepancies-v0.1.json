@@ -1,0 +1,116 @@
+{
+  "schema": "psx-malaria-effort-safety-discrepancies-v0.1",
+  "date": "2026-12-15",
+  "status": "HOLD: source transcription and arithmetic diagnostic; no clinical release or human approval",
+  "protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+  "parent_safety_crosswalk_blob": "9bdca2da7087b605e1ca25cf07154707077b9cd2",
+  "source_document_sha256": null,
+  "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+  "source_license": "CC BY 4.0 per CDU repository metadata; no PDF bytes obtained",
+  "items": [
+    {
+      "id": "EFF-AErelated-CI",
+      "parent": "EFF-AErelated",
+      "locator": "Results after Table 3; PMC rendering lines 872–874 and 930–931 on retrieval date",
+      "representation": "numeric transcription",
+      "reported": [
+        {
+          "arm": "high-dose PQ (outside review contrast)",
+          "events": 24,
+          "total_events": 56,
+          "point_percent": 43,
+          "lower": 29,
+          "upper": 58
+        },
+        {
+          "arm": "TQ",
+          "events": 16,
+          "total_events": 72,
+          "point_percent": 22,
+          "lower": 13,
+          "upper": 15
+        },
+        {
+          "arm": "low-dose PQ",
+          "events": 13,
+          "total_events": 38,
+          "point_percent": 34,
+          "lower": 20,
+          "upper": 52
+        }
+      ],
+      "ci_level_percent": 97.55,
+      "diagnostic": {
+        "method": "Wilson score interval treating events as independent solely for arithmetic pattern matching; not a valid patient-level inference",
+        "rounded_bounds": [
+          [
+            29,
+            58
+          ],
+          [
+            13,
+            35
+          ],
+          [
+            20,
+            52
+          ]
+        ],
+        "exact_binomial_rounded_bounds": [
+          [
+            28,
+            59
+          ],
+          [
+            12,
+            35
+          ],
+          [
+            18,
+            54
+          ]
+        ],
+        "interpretation": "The two comparator arms and TQ lower bound match Wilson after rounding; 35 is a plausible typographical upper limit, not an authorized correction."
+      },
+      "next": "Check publisher PDF, statistical code and any author correction. Preserve original 13–15."
+    },
+    {
+      "id": "EFF-Hb3-denominator-reconciliation",
+      "parent": "EFF-Hb5",
+      "locator": "Results before Table 3; PMC rendering lines 858–861",
+      "representation": "numeric transcription",
+      "reported": {
+        "randomized": 960,
+        "paired_baseline_day3": 771,
+        "baseline_g6pd_ge6": 818,
+        "baseline_g6pd_lt6": 142,
+        "day3_g6pd_ge6": 609,
+        "day3_g6pd_lt6": 121
+      },
+      "derived": {
+        "baseline_group_sum": 960,
+        "day3_group_sum": 730,
+        "unreconciled_difference": 41
+      },
+      "interpretation": "Overall paired-Hb population and subgroup day-3 populations are not reconciled by the narrative. May reflect different analysis rules or reporting error; do not assert that 41 participants were excluded or lost.",
+      "next": "Obtain appendix 1 p66, subgroup analysis definitions, arm-specific paired Hb counts, and reconcile with overall 771."
+    }
+  ],
+  "source_access": {
+    "publisher_doi": "https://doi.org/10.1016/S1473-3099(25)00729-7",
+    "repository_metadata": "https://researchers.cdu.edu.au/en/publications/effectiveness-and-safety-of-7-day-high-dose-primaquine-and-single-2/",
+    "repository_pdf": "https://researchers.cdu.edu.au/files/146566836/1-s2.0-S1473309925007297-main.pdf",
+    "result": "Publisher DOI and repository PDF web access failed; container DNS failed. PMC appendix link returned article HTML, not appendix bytes. No screenshot or source hash."
+  },
+  "test": {
+    "script": "analysis/effort_safety_audit.py",
+    "script_commit": "26f1f4d1354f41d55f11b31b5f847c538bf51bca",
+    "command": "python effort_safety_audit.py",
+    "runtime": "Python 3.13.5",
+    "checks_passed": 6,
+    "checks_total": 6,
+    "additional_calculation": "SciPy 1.17.0 beta.ppf and norm.ppf comparison executed separately; no clinical model run"
+  },
+  "human_review": null,
+  "analysis_status": "HOLD"
+}
