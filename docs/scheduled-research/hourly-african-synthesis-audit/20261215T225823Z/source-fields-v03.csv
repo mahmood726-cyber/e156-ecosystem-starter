@@ -1,0 +1,10 @@
+report,trial,outcome,window,vaccine_events,vaccine_n,control_events,control_n,status,source,locator
+Lusingu 2010,NCT00380393,Any SAE,14-18 months,51,447,88,447,source_match,https://doi.org/10.1371/journal.pone.0014090,Table 5 p8
+Lusingu 2010,NCT00380393,Death,14-18 months,1,447,1,447,source_text_match_not_review_input,https://doi.org/10.1371/journal.pone.0014090,Results p5
+Lusingu 2010,NCT00380393,Febrile convulsion,14-18 months,14,447,20,447,source_match,https://doi.org/10.1371/journal.pone.0014090,Table 5 p8
+Lusingu 2010,NCT00380393,Pneumonia,14-18 months,16,447,26,447,source_match,https://doi.org/10.1371/journal.pone.0014090,Table 5 p8
+Lusingu 2010,NCT00380393,Severe malaria,14-18 months,1,447,8,447,provisional_conflicting_caption_9_controls,https://doi.org/10.1371/journal.pone.0014090,Results p5 versus Table 5 caption p8
+Partnership 2011,NCT00866619,Any SAE,interim,1048,5949,642,2974,source_match,https://doi.org/10.1056/NEJMoa1102287,Serious adverse events Table 3
+Partnership 2011,NCT00866619,Death,interim,56,5949,28,2974,source_match,https://doi.org/10.1056/NEJMoa1102287,Serious adverse events Table 3
+Otieno 2016,NCT01148459,Any SAE,14 months,41,99,37,101,numeric_match_age_eligibility_pending,https://pubmed.ncbi.nlm.nih.gov/27394191/,Abstract and Table 2
+Otieno 2016,NCT01148459,Death,14 months,5,99,4,101,numeric_match_age_eligibility_pending,https://pubmed.ncbi.nlm.nih.gov/27394191/,Abstract and Table 2
