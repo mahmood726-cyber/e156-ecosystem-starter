@@ -1,0 +1,5 @@
+# Cardiology reconstruction methods checkpoint
+
+15 December 2026, 22:39 UTC. Draft methods only; HOLD, not an author-facing report, not a release, and not a prospective registration. This is a privacy-filtered derivative of the conditional protocol timestamped at 20:35 UTC. The original is preserved separately. No study-level extraction, numerical reproduction, AllMeta run, verified discrepancy, human review or author response has occurred. The archive intentionally omits candidate identifiers and operational records while clearance remains incomplete.
+
+Current progress: publisher HTML methods located; original registration identified but its content not retrieved; supplements listed but not verified. The study search cutoff is now reported at month precision. A complete independent search, exact model options, source extraction, risk-of-bias and certainty assessment remain pending. No rendered screenshots are distributed. Future selections prioritize recent small RCT reviews, without arbitrary restrictions on eligible trial counts.
