@@ -1,0 +1,141 @@
+{
+  "schema": "psx-malaria-effort-genotyping-v0.1",
+  "date": "2026-12-15",
+  "status": "AI provisional; HOLD; no human approval; not a clinical effect dataset",
+  "protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+  "source": {
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+    "doi": "10.1016/S1473-3099(25)00729-7",
+    "locator": "Results, paragraphs after Figure 3; appendix 1 pp 57–61 and appendix 3 cited but not retrieved; Discussion paragraph on genotyping",
+    "representation": "Numerical transcription from rendered full-text HTML, no original source bytes or crops",
+    "source_sha256": null
+  },
+  "rows": [
+    {
+      "arm": "PQ7high",
+      "eligible_contrast": false,
+      "first_recurrence": 34,
+      "pcr_confirmed_first_recurrence": 24,
+      "paired_genotyped": 24,
+      "homologous": 9
+    },
+    {
+      "arm": "TQ300",
+      "eligible_contrast": true,
+      "first_recurrence": 35,
+      "pcr_confirmed_first_recurrence": 26,
+      "paired_genotyped": 23,
+      "homologous": 11
+    },
+    {
+      "arm": "PQ14low",
+      "eligible_contrast": true,
+      "first_recurrence": 49,
+      "pcr_confirmed_first_recurrence": 35,
+      "paired_genotyped": 31,
+      "homologous": 12
+    }
+  ],
+  "reported": {
+    "paired_pcr_positive_samples": 86,
+    "paired_genotyped": 78,
+    "printed_genotyped_percent": 90.6,
+    "heterologous": 46
+  },
+  "diagnostics": {
+    "first_recurrence_total": 118,
+    "pcr_confirmed_first_recurrence_total": 85,
+    "genotyped_total": 78,
+    "homologous_total": 32,
+    "heterologous_total": 46,
+    "calculated_genotyped_percent": 90.69767441860465,
+    "rounded_one_decimal": 90.7,
+    "unreconciled_difference": 1
+  },
+  "flags": [
+    {
+      "id": "EFF-GENO-ROUND",
+      "classification": "arithmetic discrepancy in rendered text",
+      "detail": "78/86 rounds to 90.7%, not the printed 90.6%. Preserve source value; no authorized correction."
+    },
+    {
+      "id": "EFF-GENO-DENOM",
+      "classification": "conditional population reconciliation",
+      "detail": "Arm-specific PCR-confirmed first-recurrence counts sum to 85; reported denominator for paired PCR-positive samples is 86. Different paired-sample or event eligibility may explain the difference; do not assume one missing participant or error."
+    }
+  ],
+  "restrictions": [
+    "No inference of relapse incidence from homologous fraction. Genotyping is post hoc, conditional on recurrence and sample availability; homologous may represent relapse or recrudescence, heterologous may represent reinfection or genetically distinct relapse.",
+    "No use of genotype counts as randomized arm denominators, no 78/86 as missingness in the randomized cohort, no imputed genotyping outcomes, no subgroup pooling.",
+    "PCR-confirmed first recurrence, paired sample availability and genotyped sample are different analytic labels until appendix reconciled.",
+    "Do not import these counts into AllMeta or combine with the overall trial."
+  ],
+  "human_review": null,
+  "release_allowed": false,
+  "search": {
+    "supplementary_query": "EFFORT tafenoquine primaquine supplementary appendix Ethiopia Pakistan recurrence PMC13215974 country hazard ratio",
+    "failed_native_probes": [
+      "https://clinicaltrials.gov/api/v2/studies/NCT04411836",
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=tafenoquine%5Btiab%5D&retmode=json"
+    ],
+    "formal_counts": null
+  },
+  "validation": {
+    "runtime": "V8 JavaScript",
+    "checks": [
+      {
+        "name": "first recurrence sum",
+        "pass": true
+      },
+      {
+        "name": "PCR count sum",
+        "pass": true
+      },
+      {
+        "name": "genotype sum",
+        "pass": true
+      },
+      {
+        "name": "homologous sum",
+        "pass": true
+      },
+      {
+        "name": "heterologous sum",
+        "pass": true
+      },
+      {
+        "name": "denominator difference",
+        "pass": true
+      },
+      {
+        "name": "rounding",
+        "pass": true
+      },
+      {
+        "name": "all counts ordered within arm",
+        "pass": true
+      },
+      {
+        "name": "eligible arms",
+        "pass": true
+      },
+      {
+        "name": "homolog percentages",
+        "pass": true
+      },
+      {
+        "name": "PCR percentages",
+        "pass": true
+      },
+      {
+        "name": "hold",
+        "pass": true
+      },
+      {
+        "name": "no source hash",
+        "pass": true
+      }
+    ],
+    "clinical_model_executed": false
+  }
+}
