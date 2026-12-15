@@ -1,0 +1,203 @@
+{
+  "archive_status": "AI provisional; scientific HOLD; no human approval or clinical release; no source images; original analytic records with any verbatim fields removed",
+  "origin_blob": "776d264366c1b558e971e5cdaae9e530e1552b87",
+  "removed_fields": [],
+  "data": {
+    "schema": "psx-malaria-review-overlap-v0.1",
+    "date": "2026-12-15",
+    "protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+    "previous_branch_head": "43ba55c6dffec95e46dd94a45d76b95bba6cd7e9",
+    "status": "AI provisional; HOLD",
+    "release_allowed": false,
+    "human_review": null,
+    "discovery": {
+      "stream": "supplementary novelty/citation gap check; not native systematic search",
+      "queries": [
+        "tafenoquine GATHER 116564 clinical study report missing haemolysis sensitivity table 3.2",
+        "tafenoquine FDA multidisciplinary review 210795 table 91 fatigue hyperbilirubinemia 85",
+        "tafenoquine primaquine vivax randomized trial 2026 systematic review EFFORT ReTaIn",
+        "\"Effect Of Tafenoquine Versus Primaquine\" \"Chloroquine\" meta-analysis 2026 authors",
+        "tafenoquine primaquine meta analysis 2026 recurrence chloroquine four trials 1140 preprint",
+        "tafenoquine primaquine systematic review meta-analysis 2026 EFFORT vivax direct comparison 300 mg",
+        "\"7517049\" Commons tafenoquine pdf",
+        "\"Commons\" \"tafenoquine\" \"primaquine\" \"systematic review\" 2026 chloroquine 1140",
+        "\"tafenoquine\" \"primaquine\" \"meta-analysis\" \"Commons\" December 2026",
+        "INSPECTOR tafenoquine primaquine dihydroartemisinin piperaquine randomized 50 50 recurrence 2023"
+      ],
+      "native_probes": [
+        {
+          "url": "https://clinicaltrials.gov/api/v2/studies/NCT02216123",
+          "status": "inaccessible via web"
+        },
+        {
+          "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=tafenoquine%5Btiab%5D&retmode=json",
+          "status": "inaccessible via web"
+        }
+      ],
+      "formal_counts": null
+    },
+    "prior_review": {
+      "id": "SSRN:7517049",
+      "doi": "10.2139/ssrn.7517049",
+      "pmid": null,
+      "lead_author": "Robert J. Commons",
+      "posted": "2026-09-28",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7517049",
+      "access": "indexed abstract only; direct SSRN and DOI opens failed; 23-page full text not retrieved",
+      "peer_review_status": "preprint, not a Lancet journal publication",
+      "sha256": null,
+      "license_verified": false,
+      "role": "previous review for citation mapping, not a randomized cohort or source of primary trial estimates",
+      "reported": {
+        "publication_cutoff": "2026-01-31",
+        "databases": [
+          "Medline",
+          "Embase",
+          "Web of Science",
+          "Scopus",
+          "Cochrane Central"
+        ],
+        "companion": "chloroquine only",
+        "trial_count": 4,
+        "participant_total": 1140,
+        "arm_totals": {
+          "TQ": 680,
+          "PQ": 460
+        },
+        "recurrence_days": 180,
+        "safety": "attributed serious adverse events within 28 days",
+        "regional_estimate_counts": {
+          "Americas": 3,
+          "Africa": 2,
+          "South_Asia": 1,
+          "Southeast_Asia": 3
+        },
+        "supervision_estimate_counts": {
+          "unsupervised": 2,
+          "supervised": 7
+        }
+      },
+      "unresolved": [
+        "Obtain full text, included trial list, dates and search strings, exact country-level data and cohort IDs, G6PD exclusions, analysis denominators, outcome derivations and RoB/GRADE methods.",
+        "No confirmation of which fourth trial was included. EFFORT journal publication postdates the stated cutoff; possible earlier data access or preprint, but do not assert inclusion, misreporting or reconstruct arm denominators.",
+        "Check for subsequent journal version before manuscript closure. Do not infer absence from these searches."
+      ]
+    },
+    "comparison_rows": [
+      {
+        "id": "N01",
+        "axis": "Companion drug eligibility",
+        "previous": "Chloroquine only (SSRN abstract Methods)",
+        "psx": "Same intended blood-stage therapy within a direct randomized contrast; CQ and ACT contexts permitted under existing v1.0",
+        "implication": "INSPECTOR DP comparison and EFFORT ACT sites are within the broader existing question; assess separability/compatibility; no forced summary.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/37236221/"
+      },
+      {
+        "id": "N02",
+        "axis": "Search cutoff and report identity",
+        "previous": "Publications before 2026-01-31; four trials, 1140 participants (SSRN abstract)",
+        "psx": "Search to execution date, updated before closure; five retained candidate cohorts, not final inclusion",
+        "implication": "EFFORT first journal publication 2026-02-11; reconcile earlier availability and cohort list before claiming added studies.",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41690325/"
+      },
+      {
+        "id": "N03",
+        "axis": "Primary recurrence estimand",
+        "previous": "180-day microscopic recurrence; aggregated RR, derivation not available from abstract",
+        "psx": "Separate KM risk ratios, simple binary risks, HR and composite efficacy; report actual CI level and analysis start",
+        "implication": "No claim that the previous review conflates estimands. Compare after obtaining full methods.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/"
+      },
+      {
+        "id": "N04",
+        "axis": "Safety",
+        "previous": "Drug-attributed serious adverse events through day 28",
+        "psx": "All-cause SAE, Hb decline with exact threshold/window, transfusion, hospitalization, death, discontinuation, other specified harms",
+        "implication": "Attribution, window and event unit differ. Never subtract or mix published safety counts to approximate the other estimand.",
+        "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537"
+      },
+      {
+        "id": "N05",
+        "axis": "Regional/supervision effects",
+        "previous": "Regional and supervision-stratified random-effects RRs; nine estimates across four trials",
+        "psx": "Descriptive clinical context sensitivity only; no inferential subgroup tests with small k",
+        "implication": "Estimate count is not independent trial count. Geography, companion drug and supervision may be confounded. Need cohort/stratum mapping; no claim of interaction.",
+        "source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7517049"
+      },
+      {
+        "id": "N06",
+        "axis": "Reproducibility and search breadth",
+        "previous": "Five bibliographic databases; full search and evidence artefacts not accessible",
+        "psx": "Source-linked data/decisions and prespecified native PubMed/CTgov plus citation/registry/database gaps; formal retrieval incomplete",
+        "implication": "Do not claim superior search completeness. Seek CENTRAL/Embase/librarian access; verify previous review search coverage and cite it.",
+        "source": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7517049"
+      }
+    ],
+    "primary_context": {
+      "INSPECTOR": {
+        "pmid": 37236221,
+        "nct": "NCT02802501",
+        "companion": "DP",
+        "randomized_direct_arms": {
+          "TQ": 50,
+          "PQ": 50
+        },
+        "locator": "PubMed abstract and PMC Outcomes",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+        "status": "already retained; not a new trial"
+      },
+      "EFFORT": {
+        "pmid": 41690325,
+        "nct": "NCT04411836",
+        "online": "2026-02-11",
+        "randomized_direct_arms": {
+          "TQ": 320,
+          "PQ": 320
+        },
+        "country_companion": {
+          "Ethiopia": "CQ",
+          "Pakistan": "CQ",
+          "Indonesia": "DP",
+          "Cambodia": "AP"
+        },
+        "locator": "PMC Methods, Procedures",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "status": "already retained; no new subgroup estimates extracted"
+      }
+    },
+    "editorial_gate": {
+      "novelty": "HOLD: high clinical-question overlap with prior preprint; broader companion-drug scope was already in protocol and is not a post hoc amendment. Potential contribution is independent source verification, transparent estimand separation and broader direct comparisons. Incremental scientific value unconfirmed until full review comparison and complete search.",
+      "not_claim": [
+        "first systematic review",
+        "first 2026 update",
+        "unique clinical conclusion",
+        "superior search coverage",
+        "confirmed additional trials relative to Commons"
+      ],
+      "next": [
+        "retrieve full review and supplement, map included trials by randomized cohort",
+        "check publication status and cite prior work in user-authored discussion",
+        "compare estimands and data definitions without reusing its pooled effects",
+        "complete formal discovery and human adjudication"
+      ]
+    },
+    "validation": {
+      "runtime": "V8 JavaScript; structural, arithmetic and date checks only",
+      "checks": {
+        "protocol_match": true,
+        "arm_sum": true,
+        "regional_sum": true,
+        "supervision_sum": true,
+        "cutoff_before_effort": true,
+        "unique_rows": true,
+        "all_locators": true,
+        "not_pmid": true,
+        "not_cohort": true,
+        "no_approval": true,
+        "no_source_hash": true,
+        "no_formal_count": true
+      },
+      "passed": 12
+    }
+  }
+}

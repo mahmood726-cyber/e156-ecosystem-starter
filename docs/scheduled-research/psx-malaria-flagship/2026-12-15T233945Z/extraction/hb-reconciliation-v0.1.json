@@ -1,0 +1,198 @@
+{
+  "archive_status": "AI provisional; scientific HOLD; no human approval or clinical release; no source images; original analytic records with any verbatim fields removed",
+  "origin_blob": "ac90386ce0f02e93740d66170c06d87761040648",
+  "removed_fields": [],
+  "data": {
+    "schema": "psx-malaria-hb-reconciliation-v0.1",
+    "date": "2026-12-15",
+    "base_commit": "3ccb35f55388d6ab5aee6c7b402ba5b6b514ec58",
+    "protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+    "source_workspace_blob": "8b8e531c41d0e62dc8fb7b4c0916ff1580f09f17",
+    "release_allowed": false,
+    "source_document_sha256": null,
+    "source_access": {
+      "tga_visually_inspected_printed_pages": [
+        71,
+        72,
+        73,
+        74
+      ],
+      "archive": false,
+      "license": "TGA copyright notice p2 limits reproduction; no crops distributed. Publication numerical facts only."
+    },
+    "rows": [
+      {
+        "id": "D3-HB-LAB29-TGA",
+        "title": "DETECTIVE phase 3: laboratory maximum decline",
+        "study": "TAF112582-part2",
+        "source": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=71",
+        "locator": "TGA p71 Table 63, visually inspected; footnote 10",
+        "observed": "TQ 14 of 259 measured (260 safety population); PQ 3 of 129 measured (129 safety population). Threshold >30 g/L or ≥30%, through day 29.",
+        "proposal": "Retain laboratory count separately from the 14/260 vs 2/129 publication count; 1 TQ lacks laboratory categorization. Verify day-specific completeness, membership and endpoint window; no imputation.",
+        "counts": {
+          "TQ": {
+            "events": 14,
+            "measured": 259,
+            "safety": 260
+          },
+          "PQ": {
+            "events": 3,
+            "measured": 129,
+            "safety": 129
+          }
+        },
+        "domains": {
+          "D3": "At least one TQ participant lacks a maximum category; visit-level completeness not established.",
+          "D4": "Objective lab measure distinct from clinical AE coding.",
+          "D5": "Day-29 maximum vs early protocol-defined SAE; verify dated plan."
+        },
+        "representation": "Numerical transcription and AI paraphrase; no embedded crop",
+        "source_document_sha256": null,
+        "human_review": null,
+        "analysis_status": "HOLD"
+      },
+      {
+        "id": "D3-HB-AE-TGA",
+        "title": "DETECTIVE phase 3: reported Hb adverse events",
+        "study": "TAF112582-part2",
+        "source": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=71",
+        "locator": "TGA p71 Table 64; footnote 10; visually inspected",
+        "observed": "TQ 14/260, PQ 2/129 with Hb-decrease adverse-event coding. Protocol-defined SAE threshold in first 15 days: >30 g/L, ≥30%, or Hb <60 g/L.",
+        "proposal": "Same numbers as publication Hb outcome, not another cohort. Do not infer the exact identity of the additional PQ laboratory case or the mechanism of discrepancy.",
+        "counts": {
+          "TQ": {
+            "events": 14,
+            "safety": 260
+          },
+          "PQ": {
+            "events": 2,
+            "safety": 129
+          }
+        },
+        "domains": {
+          "D4": "AE classification and laboratory threshold differ.",
+          "D5": "Verify classification, time windows and SAP."
+        },
+        "representation": "Numerical transcription and AI paraphrase; no embedded crop",
+        "source_document_sha256": null,
+        "human_review": null,
+        "analysis_status": "HOLD"
+      },
+      {
+        "id": "D3-HB-PUB",
+        "title": "DETECTIVE phase 3: publication Hb threshold",
+        "study": "TAF112582-part2",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Table 2 footnote § and Safety narrative",
+        "observed": "14/260 vs 2/129, >3 g/dL or ≥30% decline; no Hb <6 g/dL reported.",
+        "proposal": "Potentially reconciled by early SAE coding versus 29-day lab maximum, not proven. Preserve publication number and regulatory lab number, no replacement until individual timing or source clarification.",
+        "counts": {
+          "TQ": {
+            "events": 14,
+            "safety": 260
+          },
+          "PQ": {
+            "events": 2,
+            "safety": 129
+          }
+        },
+        "domains": {
+          "D3": "Lab visit completeness remains unknown.",
+          "D4": "Check whether reported threshold used all measured visits or SAE window.",
+          "D5": "No selective reporting judgment from discrepancy alone."
+        },
+        "representation": "Numerical transcription and AI paraphrase; no embedded crop",
+        "source_document_sha256": null,
+        "human_review": null,
+        "analysis_status": "HOLD"
+      },
+      {
+        "id": "D2B-HB-LAB29",
+        "title": "DETECTIVE phase 2b: different haemoglobin threshold",
+        "study": "TAF112582-part1",
+        "source": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=72",
+        "locator": "TGA p72 Table 65; visually inspected",
+        "observed": "TQ 300 mg 2/57, PQ 1/50. Threshold >25 g/L or ≥25% decline, through day 29.",
+        "proposal": "Distinct lower threshold than phase 3; cannot harmonize by unit conversion alone. The other randomized doses are not part of this comparison.",
+        "counts": {
+          "TQ": {
+            "events": 2,
+            "safety": 57
+          },
+          "PQ": {
+            "events": 1,
+            "safety": 50
+          }
+        },
+        "domains": {
+          "D4": "Different outcome definition.",
+          "D5": "Retrieve compatible threshold if prospectively specified."
+        },
+        "representation": "Numerical transcription and AI paraphrase; no embedded crop",
+        "source_document_sha256": null,
+        "human_review": null,
+        "analysis_status": "HOLD"
+      },
+      {
+        "id": "G-HB-NARRATIVE",
+        "title": "GATHER: internal regulatory arithmetic discrepancy",
+        "study": "TAF116564",
+        "source": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=72",
+        "locator": "TGA p72 narrative; p74 Table 67 and p73 Table 66 visually inspected",
+        "observed": "Narrative prints 4% (2/166) for TQ; Table 67 gives 4/166 (2%), PQ 1/85 (1%). 2/166=1.20%; 4/166=2.41%.",
+        "proposal": "Apparent narrative inconsistency; preserve both, use no corrected value until adjudicated. Table 67 corroborates publication counts, but different endpoint windows may matter.",
+        "counts": {
+          "TQ": {
+            "narrative_events": 2,
+            "narrative_percent": 4,
+            "table_events": 4,
+            "safety": 166
+          },
+          "PQ": {
+            "events": 1,
+            "safety": 85
+          }
+        },
+        "domains": {
+          "D5": "Arithmetic inconsistency not evidence of selective reporting."
+        },
+        "representation": "Numerical transcription and AI paraphrase; no embedded crop",
+        "source_document_sha256": null,
+        "human_review": null,
+        "analysis_status": "HOLD"
+      },
+      {
+        "id": "G-HB-TGA66",
+        "title": "GATHER: primary safety result and missingness distinction",
+        "study": "TAF116564",
+        "source": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=73",
+        "locator": "TGA p73 Table 66 and Figures 12–13; visually inspected; NEJM Figure 2 https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+        "observed": "TQ 4 yes/162 no/0 missing (166); PQ 1 yes/84 no/0 missing (85). Primary composite includes >3 g/dL, ≥30%, or absolute Hb <6 g/dL. Table 66 RD 1.23 percentage points (95% CI −4.161 to 4.982).",
+        "proposal": "No missing subject-level category reported in Table 66 does not establish complete longitudinal sampling. Figure visit counts vary. Same cohort and result as publication; do not duplicate or combine with other definitions.",
+        "counts": {
+          "TQ": {
+            "events": 4,
+            "none": 162,
+            "missing": 0,
+            "safety": 166
+          },
+          "PQ": {
+            "events": 1,
+            "none": 84,
+            "missing": 0,
+            "safety": 85
+          }
+        },
+        "domains": {
+          "D3": "Categorization complete; scheduled visit completeness and missing outcome risk require separate assessment.",
+          "D4": "Objective laboratory composite; confirm equal sampling and treatment mapping.",
+          "D5": "Dated SAP required."
+        },
+        "representation": "Numerical transcription and AI paraphrase; no embedded crop",
+        "source_document_sha256": null,
+        "human_review": null,
+        "analysis_status": "HOLD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,257 @@
+{
+  "archive_status": "AI provisional; scientific HOLD; no human approval or clinical release; no source images; original analytic records with any verbatim fields removed",
+  "origin_blob": "472ea89be90f4bb609aa8df34dc8025aca220d6b",
+  "removed_fields": [],
+  "data": {
+    "schema": "psx-malaria-report-version-map-v0.1",
+    "date": "2026-12-15",
+    "protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+    "parent_review_overlap_blob": "776d264366c1b558e971e5cdaae9e530e1552b87",
+    "status": "AI provisional; HOLD",
+    "human_decisions": [],
+    "release_allowed": false,
+    "source_mode": "indexed abstracts and rendered HTML; no source bytes/crops archived",
+    "formal_counts": null,
+    "queries": [
+      "Commons tafenoquine primaquine chloroquine recurrence 7517049 preprint trial included 1140",
+      "tafenoquine primaquine EFFORT preprint 2025 trial vivax recurrence medrxiv",
+      "tafenoquine vivax randomized primaquine 300 mg trial 2026 ReTaIn radical cure new trials",
+      "tafenoquine primaquine randomized chloroquine trial 2025 2026 Brazil Ethiopia ReTaIn tafenoquine randomized 300 primaquine 14 days",
+      "EFFORT tafenoquine Thriemer 2025 conference results preliminary ASTMH EFFORT study",
+      "tafenoquine primaquine randomized trial vivax 2026 radical cure clinicaltrials.gov low dose new study",
+      "\"NCT04706130\" tafenoquine primaquine arms relapse",
+      "\"NCT06148792\" tafenoquine primaquine dosage comparator 14 days",
+      "\"NCT07060794\" tafenoquine primaquine arms",
+      "EFFORT Thriemer tafenoquine results 2025 ASTMH conference abstract malaria",
+      "\"7517049\" tafenoquine Commons full text pdf",
+      "\"EFFORT\" \"tafenoquine\" stakeholder results Ethiopia 2025",
+      "\"EFFORT\" tafenoquine dissemination results 2025 Indonesia Pakistan trial recurrence",
+      "\"14 days of high-dose versus low-dose primaquine\" Cambodia 40112852",
+      "\"Effectiveness and safety of high dose primaquine and tafenoquine\" Degaga preprint SSRN 2025",
+      "Degaga Pasaribu Tripura EFFORT 2025 preprint SSRN tafenoquine",
+      "EFFORT trial tafenoquine 2025 preprints lancet Degaga SSRN recurrence",
+      "\"5409116\" \"0·64\" tafenoquine 95% CI 12",
+      "\"Effectiveness and Safety of High Dose Primaquine and Tafenoquine\" \"tafenoquine arm\" \"95%\" Degaga preprint"
+    ],
+    "native_attempts": [
+      {
+        "url": "https://clinicaltrials.gov/api/v2/studies?query.intr=Tafenoquine&query.cond=Malaria&pageSize=100",
+        "status": "web open inaccessible; no response body or count; not complete formal stream"
+      },
+      {
+        "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=tafenoquine%5Btiab%5D&retmode=json",
+        "status": "web open inaccessible; connectivity probe only"
+      }
+    ],
+    "reports": [
+      {
+        "id": "SSRN:5409116",
+        "cohort": "EFFORT",
+        "nct": "NCT04411836",
+        "date": "2025-08-30",
+        "doi": "10.2139/ssrn.5409116",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5409116",
+        "locator": "indexed abstract Methods and Findings",
+        "role": "preprint; same cohort, not independent estimate",
+        "access": "indexed abstract retrieved; direct open failed",
+        "license": "unverified",
+        "total_enrolled": 960
+      },
+      {
+        "id": "PMID:41219866",
+        "cohort": "EFFORT",
+        "nct": "NCT04411836",
+        "date": "2025-11-11",
+        "doi": "10.1186/s12936-025-05636-8",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12606953/",
+        "locator": "Introduction paragraphs identifying NCT, Meeting details, reference 11",
+        "role": "Pakistan stakeholder report; meeting 2025-04-10; not independent RCT",
+        "access": "rendered full HTML",
+        "license": "CC BY 4.0 per article notice; no figures copied"
+      },
+      {
+        "id": "PMID:41690325",
+        "cohort": "EFFORT",
+        "nct": "NCT04411836",
+        "date": "2026-02-11",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41690325/",
+        "locator": "Findings and Methods; PMC13215974 Discussion",
+        "role": "version of record; preferred for published multiplicity-adjusted comparison pending review",
+        "access": "PubMed abstract and PMC text",
+        "license": "CC BY 4.0 per CDU record; no images copied",
+        "total_enrolled": 960
+      },
+      {
+        "id": "PMID:42204711",
+        "cohort": "EFFORT",
+        "nct": "NCT04411836",
+        "date": null,
+        "doi": null,
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42204711/",
+        "locator": "abstract; Indonesia stakeholder meeting May 2025; PMC13214447",
+        "role": "secondary stakeholder report; publication date not extracted; not independent cohort",
+        "access": "indexed text",
+        "license": "not checked"
+      },
+      {
+        "id": "PMID:39802788",
+        "cohort": "CAMBODIA-PQ-DOSE",
+        "nct": "NCT04706130",
+        "date": "2025-01-02",
+        "doi": "10.1101/2025.01.01.25319862",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39802788/",
+        "locator": "abstract",
+        "role": "preprint of near-miss trial",
+        "access": "indexed PubMed",
+        "license": "unverified"
+      },
+      {
+        "id": "PMID:40112852",
+        "cohort": "CAMBODIA-PQ-DOSE",
+        "nct": "NCT04706130",
+        "date": "2025-03-17",
+        "doi": "10.1016/S1473-3099(25)00033-7",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/40112852/",
+        "locator": "Methods and Comments and corrections: UpdateOf PMID 39802788",
+        "role": "version of record of near-miss trial",
+        "access": "indexed PubMed",
+        "license": "unverified"
+      },
+      {
+        "id": "NCT:04706130",
+        "cohort": "CAMBODIA-PQ-DOSE",
+        "nct": "NCT04706130",
+        "date": "2026-06-03",
+        "doi": null,
+        "url": "https://clinicaltrials.gov/study/NCT04706130",
+        "locator": "rendered record Study Plan > Arms and Interventions; Results First Posted",
+        "role": "registry record, last update and first results posted 2026-06-03; not another study",
+        "access": "indexed official record, direct open returned shell; JSON paths not verified",
+        "license": "no source file copied"
+      }
+    ],
+    "comparison": {
+      "unit": "percent cumulative recurrence; report versions, not independent data",
+      "preprint_ci_level": 0.95,
+      "final_ci_level": 0.9755,
+      "arms": [
+        {
+          "arm": "TQ300",
+          "preprint": {
+            "point": 12.6,
+            "lo": 9.2,
+            "hi": 17.2
+          },
+          "final": {
+            "point": 12.6,
+            "lo": 8.8,
+            "hi": 18
+          }
+        },
+        {
+          "arm": "PQ14low",
+          "preprint": {
+            "point": 18.5,
+            "lo": 14.3,
+            "hi": 23.8
+          },
+          "final": {
+            "point": 18.5,
+            "lo": 13.8,
+            "hi": 24.6
+          }
+        },
+        {
+          "arm": "PQ7high",
+          "preprint": {
+            "point": 13,
+            "lo": 9.4,
+            "hi": 17.7
+          },
+          "final": {
+            "point": 13,
+            "lo": 9,
+            "hi": 18.5
+          }
+        }
+      ],
+      "preprint_hr": {
+        "value": 0.96,
+        "lo": 0.6,
+        "hi": 1.55,
+        "p": 0.875,
+        "contrast": "TQ300/PQ7high",
+        "eligible_for_direct_pool": false
+      },
+      "final_hr": {
+        "value": 0.64,
+        "lo": 0.39,
+        "hi": 1.05,
+        "p": 0.041,
+        "ci_level": 0.9755,
+        "alpha": 0.0245,
+        "contrast": "TQ300/PQ14low",
+        "superiority_established": false,
+        "eligible_for_release": false
+      },
+      "notes": [
+        "Do not take preprint TQ/high-dose HR as TQ/low-dose HR. Direct TQ/low-dose preprint HR not visible in retrieved abstract; full preprint needed.",
+        "Final Discussion explicitly states planned alpha 0.0245. Stakeholder report language of significant reduction does not establish multiplicity-adjusted superiority. Do not treat this as a proven error in the earlier report without its analysis context.",
+        "No recalculation of KM risk ratios, no pseudo-counts, no new pool. Use final CI level and preserve preprint values."
+      ]
+    },
+    "chronology": {
+      "previous_review": "SSRN:7517049",
+      "cutoff": "2026-01-31",
+      "preprint": "2025-08-30",
+      "final": "2026-02-11",
+      "corroboration": "https://researchers.cdu.edu.au/en/publications/effectiveness-and-safety-of-7-day-high-dose-primaquine-and-single-2/ links both DOIs; https://acreme.edu.au/publication/effort-multi-centre-open-label-superiority-randomised-controlled-trial/ dates preprint 2025-08-30",
+      "conclusion": "Public results existed before cutoff, so final publication date alone cannot cast doubt on prior review inclusion. Actual included trial list and country-specific report/version remain unconfirmed."
+    },
+    "screening_proposals": [
+      {
+        "cohort": "CAMBODIA-PQ-DOSE",
+        "decision": "propose exclusion: wrong intervention (no tafenoquine); retain for human review",
+        "evidence": "Official registry Arms: artesunate alone, artesunate with PQ 0.25 mg/kg/day 14 days, artesunate with PQ 0.50 mg/kg/day 14 days; final PubMed Methods corroborates.",
+        "human_decision": null,
+        "final_exclusion": false
+      },
+      {
+        "cohort": "TADORE-PLUS",
+        "nct": "NCT07060794",
+        "decision": "prior lead; retain for human assessment; proposed wrong comparator based on March 18 2026 registry snapshot",
+        "evidence": "TQ with DHA-piperaquine or artesunate-pyronaridine; comparator DHA-piperaquine with delayed radical cure; no verified 14-day low-dose PQ direct arm",
+        "url": "https://clinicaltrials.gov/study/NCT07060794?rank=2&term=AREA%5BConditionSearch%5D%28piperaquine%29",
+        "human_decision": null,
+        "final_exclusion": false
+      }
+    ],
+    "next": [
+      "Obtain complete SSRN versions and prior review inclusion table; check whether EFFORT CQ strata and exact version were used.",
+      "Complete protocol formal searches, archive and hash source bytes, integrate report identity in reviewer workspace.",
+      "Keep existing five direct candidate cohorts and ongoing leads unchanged; do not count reports as new trials."
+    ],
+    "validation": {
+      "runtime": "V8 JavaScript; structural, dates, arithmetic only",
+      "checks": {
+        "protocol_immutable": true,
+        "parent_cutoff": true,
+        "preprint_before_cutoff": true,
+        "final_after_cutoff": true,
+        "unique_reports": true,
+        "one_effort_nct": true,
+        "near_miss_one_nct": true,
+        "all_locators": true,
+        "point_estimates_same": true,
+        "wider_intervals": true,
+        "contrast_mismatch": true,
+        "alpha_consistent": true,
+        "no_superiority": true,
+        "no_human_exclusion": true,
+        "no_release": true
+      },
+      "passed": 15
+    }
+  }
+}

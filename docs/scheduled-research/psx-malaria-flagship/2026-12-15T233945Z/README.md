@@ -1,0 +1,2 @@
+# PSX-MAL-01 recovery checkpoint
+15 December 2026 UTC. AI-provisional research, investigator and human review pending; scientific HOLD. This archive is not a manuscript release or approved clinical analysis. Six prior numeric/analytic registers; no source PDFs, images, reviewer exports or private links. Source pointers are public; restricted source reproduction is not authorized. Native search remains incomplete. The original protocol remains unchanged; archived data do not establish eligibility or certainty.

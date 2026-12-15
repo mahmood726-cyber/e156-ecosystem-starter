@@ -1,0 +1,192 @@
+{
+  "archive_status": "AI provisional; scientific HOLD; no human approval or clinical release; no source images; original analytic records with any verbatim fields removed",
+  "origin_blob": "f6cffe528d2e853d866ff5e2d57586e565a9a4af",
+  "removed_fields": [],
+  "data": {
+    "schema": "psx-malaria-fda-safety-crosscheck-v0.1",
+    "date": "2026-12-15",
+    "protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+    "parent_evidence_blob": "74a675b816b9d84dde661013d0b7de27bff9e6fe",
+    "reused_html_blob": "5d4d638b7691c51cfa3d4aba741097877bc12fa4",
+    "release_allowed": false,
+    "rows": [
+      {
+        "id": "G-FDA-ALT-RATE",
+        "title": "GATHER: ALT percentage disagreement",
+        "study": "TAF116564",
+        "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=172",
+        "locator": "p171 Table 95 and preceding text",
+        "observed": "Narrative 8 (2.2%); table cells 2, 5, 1 in TQ arm N=166, total 8; Table 94 p171 gives 8 (5%). PQ 0/85.",
+        "proposal": "8/166 = 4.82%, not 2.2%. Preserve both; verify source dataset and actual analysis population before any correction.",
+        "counts": {
+          "n": 8,
+          "N": 166,
+          "printed": 2.2,
+          "table_cells": [
+            2,
+            5,
+            1
+          ]
+        },
+        "representation": "Indexed PDF numerical transcription / paraphrase; screenshots failed",
+        "source_document_sha256": null,
+        "human_review": null,
+        "analysis_status": "HOLD"
+      },
+      {
+        "id": "G-FDA-ALT-COVERAGE",
+        "title": "GATHER: ALT shift table coverage",
+        "study": "TAF116564",
+        "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=172",
+        "locator": "p171 Table 95",
+        "observed": "Displayed baseline column totals TQ 116+46+2=164 of 166; PQ 65+19=84 of 85.",
+        "proposal": "Three safety participants are not accounted for in displayed shift categories (2 TQ, 1 PQ). Missing measurements or other omitted category plausible; do not treat as normal or assume missing at random.",
+        "counts": {
+          "TQ": {
+            "categories": [
+              116,
+              46,
+              2
+            ],
+            "N": 166
+          },
+          "PQ": {
+            "categories": [
+              65,
+              19
+            ],
+            "N": 85
+          }
+        },
+        "representation": "Indexed PDF numerical transcription / paraphrase; screenshots failed",
+        "source_document_sha256": null,
+        "human_review": null,
+        "analysis_status": "HOLD"
+      },
+      {
+        "id": "G-FDA-FATIGUE-SUBSET",
+        "title": "GATHER: fatigue versus integrated FDA count",
+        "study": "TAF116564",
+        "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=169",
+        "locator": "p168 Table 91 versus pp130–131 Table 61",
+        "observed": "GATHER PQ fatigue 1/85; integrated registration trials PQ fatigue 0/264. Table 61 uses ISS ADSL/ADAE; Table 91 uses study ADAE.",
+        "proposal": "If identical definition, window and constituent population, integrated count cannot be smaller than component count. Compare data cut, preferred term, treatment-emergence filter and mapping. Not a proven error; no subtraction or pooling.",
+        "counts": {
+          "component": {
+            "n": 1,
+            "N": 85
+          },
+          "integrated": {
+            "n": 0,
+            "N": 264
+          }
+        },
+        "representation": "Indexed PDF numerical transcription / paraphrase; screenshots failed",
+        "source_document_sha256": null,
+        "human_review": null,
+        "analysis_status": "HOLD"
+      },
+      {
+        "id": "D3-FDA-HB-RATE",
+        "title": "DETECTIVE phase 3: Hb SAE percentage",
+        "study": "TAF112582-part2",
+        "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=133",
+        "locator": "p132 narrative, TGA p71 Table 64 for denominator",
+        "observed": "FDA text gives PQ 2 (1.1%); TGA Table 64 PQ 2/129, TQ 14/260. FDA text also reports CQ 2 (1.1%).",
+        "proposal": "Conditional on PQ N=129, 2/129=1.55%, rounds to 1.6% (one decimal). Check correct denominator and classification; do not replace original.",
+        "counts": {
+          "n": 2,
+          "N": 129,
+          "printed": 1.1
+        },
+        "representation": "Indexed PDF numerical transcription / paraphrase; screenshots failed",
+        "source_document_sha256": null,
+        "human_review": null,
+        "analysis_status": "HOLD"
+      },
+      {
+        "id": "G-FDA-METHB-THRESHOLD",
+        "title": "GATHER: methemoglobin threshold distinctions",
+        "study": "TAF116564",
+        "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=170",
+        "locator": "pp169–170 Tables 92–93 and narrative",
+        "observed": "Table 92 >10%: TQ 2/166, PQ 3/85. Table 93 maximum actual ≥10%: same counts; maximum increase from baseline ≥10 percentage points: 2/166 vs 1/85. At ≥5% actual: 16/166 vs 31/85; ≥5 percentage-point increase: 11/166 vs 28/85.",
+        "proposal": "Strict vs inclusive thresholds and actual levels vs change from baseline are distinct. Counts at thresholds are nested, not additive. No clinical symptomatic methemoglobinemia inference, no outcome pooling.",
+        "counts": {
+          "actual5": [
+            16,
+            31
+          ],
+          "actual10": [
+            2,
+            3
+          ],
+          "change5": [
+            11,
+            28
+          ],
+          "change10": [
+            2,
+            1
+          ],
+          "N": [
+            166,
+            85
+          ]
+        },
+        "representation": "Indexed PDF numerical transcription / paraphrase; screenshots failed",
+        "source_document_sha256": null,
+        "human_review": null,
+        "analysis_status": "HOLD"
+      },
+      {
+        "id": "G-FDA-T91-PRIOR",
+        "title": "GATHER: prior Table 91 flags (review carry-forward)",
+        "study": "TAF116564",
+        "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=169",
+        "locator": "p168 Table 91; prior reconciliation blob 74a675b816b9d84dde661013d0b7de27bff9e6fe",
+        "observed": "PQ hyperbilirubinemia, anemia and fatigue each 1/85 printed 0.6%.",
+        "proposal": "Recomputed 1.2% for each, still indexed text only; preserve original. This is an existing finding, not three new flags.",
+        "counts": {
+          "n": 1,
+          "N": 85,
+          "printed": 0.6
+        },
+        "representation": "Indexed PDF numerical transcription / paraphrase; screenshots failed",
+        "source_document_sha256": null,
+        "human_review": null,
+        "analysis_status": "HOLD"
+      }
+    ],
+    "validation": {
+      "runtime": "V8 JavaScript",
+      "checks": [
+        "immutable protocol",
+        "ALT narrative discrepancy",
+        "ALT count corroboration",
+        "ALT TQ coverage gap",
+        "ALT PQ coverage gap",
+        "conditional fatigue subset flag",
+        "Hb percentage conditional",
+        "actual metHb nesting 0",
+        "change metHb nesting 0",
+        "actual metHb nesting 1",
+        "change metHb nesting 1",
+        "prior percentage check",
+        "all hold",
+        "unique IDs",
+        "six forms",
+        "all source cards",
+        "prior CSS exact",
+        "no image",
+        "versioned export",
+        "embedded hold",
+        "prior validation predicate retained",
+        "agree with name",
+        "blank name rejected",
+        "disagree reason required",
+        "unsure reason accepted"
+      ]
+    }
+  }
+}
