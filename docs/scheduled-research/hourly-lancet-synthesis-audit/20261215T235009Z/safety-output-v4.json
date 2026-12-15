@@ -1,0 +1,183 @@
+{
+  "result": [
+    {
+      "label": "WHO stage 3–4 or death",
+      "events_LAI": 3,
+      "events_control": 2,
+      "persons_LAI": 3,
+      "persons_control": 2,
+      "published_HR": 1.5,
+      "published_HR_CI": [
+        0.25,
+        8.99
+      ],
+      "published_p": 0.66,
+      "LAI_pct": 1.276595744680851,
+      "control_pct": 0.8298755186721992,
+      "rd_pp": 0.4467202260086518,
+      "lo_pp": -1.857361153224383,
+      "hi_pp": 2.9296176302177743,
+      "rr": 1.5382978723404255
+    },
+    {
+      "label": "Serious adverse event",
+      "events_LAI": 14,
+      "events_control": 18,
+      "persons_LAI": 14,
+      "persons_control": 12,
+      "published_HR": 1.16,
+      "published_HR_CI": [
+        0.54,
+        2.51
+      ],
+      "published_p": 0.71,
+      "LAI_pct": 5.957446808510639,
+      "control_pct": 4.979253112033195,
+      "rd_pp": 0.9781936964774439,
+      "lo_pp": -3.269432532352724,
+      "hi_pp": 5.3174312252078755,
+      "rr": 1.19645390070922
+    },
+    {
+      "label": "Grade ≥3 adverse event",
+      "events_LAI": 31,
+      "events_control": 34,
+      "persons_LAI": 27,
+      "persons_control": 26,
+      "published_HR": 1.07,
+      "published_HR_CI": [
+        0.62,
+        1.83
+      ],
+      "published_p": 0.81,
+      "LAI_pct": 11.48936170212766,
+      "control_pct": 10.78838174273859,
+      "rd_pp": 0.7009799593890698,
+      "lo_pp": -5.02206304020824,
+      "hi_pp": 6.463637116443241,
+      "rr": 1.064975450081833
+    },
+    {
+      "label": "ART-modifying adverse event",
+      "events_LAI": 5,
+      "events_control": 1,
+      "persons_LAI": 5,
+      "persons_control": 1,
+      "published_HR": 5.17,
+      "published_HR_CI": [
+        0.6,
+        44.25
+      ],
+      "published_p": 0.13,
+      "LAI_pct": 2.127659574468085,
+      "control_pct": 0.4149377593360996,
+      "rd_pp": 1.7127218151319856,
+      "lo_pp": -0.5407888796481023,
+      "hi_pp": 4.489260822845637,
+      "rr": 5.127659574468085
+    },
+    {
+      "label": "Change in assigned regimen",
+      "events_LAI": null,
+      "events_control": null,
+      "persons_LAI": 13,
+      "persons_control": 0,
+      "published_HR": null,
+      "published_HR_CI": null,
+      "published_p": 0.0002,
+      "LAI_pct": 5.531914893617021,
+      "control_pct": 0,
+      "rd_pp": 5.531914893617021,
+      "lo_pp": 2.771752586480589,
+      "hi_pp": 9.233213033563374,
+      "rr": null
+    }
+  ],
+  "continuous": [
+    {
+      "label": "Total cholesterol 96w",
+      "displayed_subtraction": 0.5,
+      "published_difference": 0.49,
+      "absolute_delta": 0.010000000000000009,
+      "compatible": true
+    },
+    {
+      "label": "Total/HDL ratio 96w",
+      "displayed_subtraction": 0,
+      "published_difference": 0,
+      "absolute_delta": 0,
+      "compatible": true
+    },
+    {
+      "label": "eGFR 96w",
+      "displayed_subtraction": 13.41,
+      "published_difference": 13.41,
+      "absolute_delta": 0,
+      "compatible": true
+    },
+    {
+      "label": "CD4 48w",
+      "displayed_subtraction": -11.299999999999997,
+      "published_difference": -11.3,
+      "absolute_delta": 3.552713678800501e-15,
+      "compatible": true
+    },
+    {
+      "label": "CD4 96w",
+      "displayed_subtraction": -15.700000000000003,
+      "published_difference": -15.7,
+      "absolute_delta": 3.552713678800501e-15,
+      "compatible": true
+    },
+    {
+      "label": "CD4/CD8 48w",
+      "displayed_subtraction": 0.06,
+      "published_difference": 0.07,
+      "absolute_delta": 0.010000000000000009,
+      "compatible": true
+    },
+    {
+      "label": "CD4/CD8 96w",
+      "displayed_subtraction": 0.09,
+      "published_difference": 0.08,
+      "absolute_delta": 0.009999999999999995,
+      "compatible": true
+    },
+    {
+      "label": "Weight 48w",
+      "displayed_subtraction": 0.8300000000000001,
+      "published_difference": 0.84,
+      "absolute_delta": 0.009999999999999898,
+      "compatible": true
+    },
+    {
+      "label": "Weight 96w",
+      "displayed_subtraction": 1.0899999999999999,
+      "published_difference": 1.09,
+      "absolute_delta": 2.220446049250313e-16,
+      "compatible": true
+    },
+    {
+      "label": "BMI 48w",
+      "displayed_subtraction": 0.39999999999999997,
+      "published_difference": 0.4,
+      "absolute_delta": 5.551115123125783e-17,
+      "compatible": true
+    },
+    {
+      "label": "BMI 96w",
+      "displayed_subtraction": 0.59,
+      "published_difference": 0.59,
+      "absolute_delta": 0,
+      "compatible": true
+    }
+  ],
+  "regimen": {
+    "wald_CI_pp": [
+      2.60914610502973,
+      8.454683682204312
+    ],
+    "fisher_two_sided": 0.00008709921317136678
+  },
+  "checks": "interval containment, contrast tolerance, independent rational RD, Fisher symmetry passed"
+}

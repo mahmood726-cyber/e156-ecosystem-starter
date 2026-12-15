@@ -1,0 +1,6 @@
+outcome,LAI_events,LAI_persons,LAI_n,control_events,control_persons,control_n,published_adjusted_HR,published_HR_lo,published_HR_hi,published_p,source,review_status
+WHO stage 3–4 or death,3,3,235,2,2,241,1.5,0.25,8.99,0.66,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf#page=12,AI-transcribed; human pending
+Serious adverse event,14,14,235,18,12,241,1.16,0.54,2.51,0.71,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf#page=12,AI-transcribed; human pending
+Grade ≥3 adverse event,31,27,235,34,26,241,1.07,0.62,1.83,0.81,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf#page=12,AI-transcribed; human pending
+ART-modifying adverse event,5,5,235,1,1,241,5.17,0.6,44.25,0.13,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf#page=12,AI-transcribed; human pending
+Change in assigned regimen,,13,235,,0,241,,,,0.0002,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf#page=12,AI-transcribed; human pending
