@@ -3,7 +3,7 @@ task_id,title,task_status,latest_run_status,classification,upload_recovery_v2,gm
 Automation_b662d42328708191ab63bd59bdc48b70,PSX AF Flagship Paper,active,completed,completed latest run,yes,yes,no,no
 Automation_de5278e6599c819182f60cc630bfaaf4,Verify scheduled GitHub backups,active,never,awaiting first scheduled run,yes,yes,no,no
 6b1e8db0cce48191974fab8782278c3a,Hourly Synthesis Observatory,active,completed,completed latest run,yes,yes,no,no
-Automation_3a392c7be78c81918b28c347a00e4573,PSX Malaria Flagship,active,in_progress,in progress,yes,yes,no,no
+Automation_3a392c7be78c81918b28c347a00e4573,PSX Malaria Flagship,active,completed,completed latest run after final refresh,yes,yes,no,no
 Automation_45a54322359c81919395d40d9ca27d18,PSX flagship PMC paper,active,completed,completed latest run,yes,yes,no,no
 6b1f6492b4708191abf01212b4059836,Hourly Cardiology Synthesis Audit,active,completed,completed latest run,yes,yes,no,no
 6b1f58c8847081919da8cca0fa80a1b3,Hourly Lancet Synthesis Audit,active,completed,completed latest run,yes,yes,no,no
