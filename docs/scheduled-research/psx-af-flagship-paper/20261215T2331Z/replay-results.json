@@ -1,0 +1,58 @@
+{
+  "node": "v22.16.0",
+  "scope": "synthetic contract double; actual Node SHA256; not v0.1 integration or browser",
+  "results": [
+    {
+      "name": "sha256 known vector",
+      "pass": true
+    },
+    {
+      "name": "valid replay",
+      "pass": true
+    },
+    {
+      "name": "valid append",
+      "pass": true
+    },
+    {
+      "name": "rehashed unknown candidate",
+      "pass": true
+    },
+    {
+      "name": "rehashed original reviewer",
+      "pass": true
+    },
+    {
+      "name": "rehashed inspection missing",
+      "pass": true
+    },
+    {
+      "name": "rehashed invalid decision",
+      "pass": true
+    },
+    {
+      "name": "rehashed blank reason",
+      "pass": true
+    },
+    {
+      "name": "rehashed extra field",
+      "pass": true
+    },
+    {
+      "name": "stale manifest",
+      "pass": true
+    },
+    {
+      "name": "stale binding on new inputs",
+      "pass": true
+    },
+    {
+      "name": "history limit",
+      "pass": true
+    },
+    {
+      "name": "release stays blocked",
+      "pass": true
+    }
+  ]
+}

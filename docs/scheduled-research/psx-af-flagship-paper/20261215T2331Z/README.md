@@ -1,0 +1,5 @@
+# Draft semantic adjudication replay adapter
+
+15 December 2026. Generic research code, not clinical evidence, human approval, or release. Reconstruct the reconciliation using a separately trusted manifest, then replay each historical adjudication with the original semantic validator. A hash is not authentication. The caller must pin the base module and trusted manifest independently. This is an adapter, not a complete replacement. Complexity is quadratic; limit 5000 entries is a draft resource cap, not a study eligibility cap. Actual Node v22.16.0 tests: 13/13 with a synthetic contract double, including actual SHA-256 known vector. No execution with actual study v0.1 or browser exports yet. No clinical data or private links included. Run node replay-test.cjs in this directory.
+
+Local tested SHA-256: replay-v0.2.cjs 22dfe0b944e9b5803f4ef3ea924e3bcc4efe15153cc15cc83625d534918a5f0c; replay-test.cjs cbf1c15b634acc3aecbc8c323a70d72ad004b70840cb6bdd85115edb6409d4b4; replay-results.json 3c72c2ef32f9b21954c5d609ee1157d3f6c01b48d94b01526e4ea81b8586282c.
