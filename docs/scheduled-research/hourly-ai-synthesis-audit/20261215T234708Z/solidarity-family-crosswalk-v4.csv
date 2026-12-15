@@ -1,0 +1,6 @@
+family,report,endpoint,remdesivir_events,remdesivir_n,control_events,control_n,source,locator,status
+Solidarity,interim_reference,day28 benchmark,285,2743,289,2708,https://proceedings.mlr.press/v252/yun24a.html,Figure 2 prior transcription,carried prior checkpoint; fresh full figure image not retrieved
+Solidarity,interim,all in-hospital mortality,301,2743,303,2708,https://pmc.ncbi.nlm.nih.gov/articles/PMC7727327/,Abstract Results and Methods Outcomes,source text matched; human pending
+Solidarity,final,all in-hospital mortality,602,4146,643,4129,https://pubmed.ncbi.nlm.nih.gov/35512728/,Abstract Findings,source text matched; human pending
+Solidarity-CATCO,Canadian add-on,not pooled,,,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC8863204/,Methods randomization,partial overlap explicitly described; precise disjoint subset unavailable
+Solidarity-DisCoVeRy,French add-on,not pooled,,,,,https://pmc.ncbi.nlm.nih.gov/articles/PMC7507250/,Intertwinement with WHO Solidarity programme,dependency established; exact overlap not recovered
