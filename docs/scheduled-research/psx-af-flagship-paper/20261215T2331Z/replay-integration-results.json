@@ -1,0 +1,63 @@
+{
+  "node": "v22.16.0",
+  "baseBlob": "726d9ed14ad3a8b299cce4fbefb8aafa022c5ced",
+  "scope": "actual v0.1 and v0.2 modules; synthetic sessions; no browser or human records",
+  "results": [
+    {
+      "name": "actual base row requires adjudication",
+      "pass": true
+    },
+    {
+      "name": "actual valid replay",
+      "pass": true
+    },
+    {
+      "name": "original weakness reproduced with rehashed original reviewer",
+      "pass": true
+    },
+    {
+      "name": "reject rehashed reviewer",
+      "pass": true
+    },
+    {
+      "name": "reject rehashed decision",
+      "pass": true
+    },
+    {
+      "name": "reject rehashed id",
+      "pass": true
+    },
+    {
+      "name": "reject rehashed locator",
+      "pass": true
+    },
+    {
+      "name": "reject rehashed reason",
+      "pass": true
+    },
+    {
+      "name": "reject rehashed inspected",
+      "pass": true
+    },
+    {
+      "name": "reject rehashed utc",
+      "pass": true
+    },
+    {
+      "name": "reject rehashed extra",
+      "pass": true
+    },
+    {
+      "name": "reject stale manifest",
+      "pass": true
+    },
+    {
+      "name": "release false",
+      "pass": true
+    },
+    {
+      "name": "reject first-pass tampering",
+      "pass": true
+    }
+  ]
+}

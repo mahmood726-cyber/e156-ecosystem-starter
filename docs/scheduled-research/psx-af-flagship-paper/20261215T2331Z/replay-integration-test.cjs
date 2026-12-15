@@ -1,0 +1,14 @@
+'use strict';
+const assert=require('node:assert/strict');
+const base=require('./two-stage-reconciliation-v0.1.cjs');
+const {replay,append}=require('./replay-v0.2.cjs');
+const record={id:'SYNTHETIC'}, firstPin={protocol:'P',protocolBlob:'B',candidateLedgerBlob:'L'}, secondPin={protocol:'P',protocolBlob:'B',ledgerBlob:'L'};
+const manifest={firstPin,secondPin,firstRecords:[record],secondRecords:[record]};
+const times=['2026-12-15T00:00:00.000Z','2026-12-15T01:00:00.000Z','2026-12-15T02:00:00.000Z'];
+function session(reviewer,decision,stage){const initial=stage===1,pin=initial?firstPin:secondPin;const history=[{id:record.id,seq:1,reviewer,digest:base.sha256({pin,record}),utc:times[stage-1],decision,reason:'Synthetic test',release:false,...(initial?{inspected:true,locator:'synthetic'}:{originalChecked:true,proposition:'Agree'})}];const payload={schema:initial?'psx-af-first-pass-v0.1':'psx-af-screening-review-v0.1',reviewer,pin,history,release:false};return initial?{payload,sha256:base.sha256(payload)}:payload;}
+const first=[session('Reviewer One','Include',1),session('Reviewer Two','Exclude',1)],second=[session('Reviewer One','Include',2),session('Reviewer Two','Exclude',2)];
+const proposal={id:record.id,reviewer:'Reviewer Three',decision:'Include',reason:'synthetic',locator:'synthetic',inspected:true,utc:times[2],release:false};
+const result=base.reconcile(first,second,manifest);const h=append(base,first,second,manifest,[],proposal).history;
+const resign=patch=>{const {digest,...body}={...h[0],...patch};return {...body,digest:base.sha256(body)}};
+const checks=[['actual base row requires adjudication',()=>assert.equal(result.rows[0].status,'Adjudication required')],['actual valid replay',()=>assert.deepEqual(replay(base,first,second,manifest,h).history,h)],['original weakness reproduced with rehashed original reviewer',()=>assert.equal(base.appendAdjudication(result,[resign({reviewer:'Reviewer One'})],proposal).length,2)],...Object.entries({reviewer:'Reviewer One',decision:'Invalid',id:'Unknown',locator:'',reason:'',inspected:false,utc:times[0],extra:'unexpected'}).map(([key,value])=>['reject rehashed '+key,()=>assert.throws(()=>replay(base,first,second,manifest,[resign({[key]:value})]))]),['reject stale manifest',()=>assert.throws(()=>replay(base,first,second,{...manifest,firstRecords:[{...record,changed:true}]},h))],['release false',()=>assert.equal(replay(base,first,second,manifest,h).release,false)],['reject first-pass tampering',()=>assert.throws(()=>replay(base,[{...first[0],sha256:'bad'},first[1]],second,manifest,h))]];
+const results=checks.map(([name,test])=>{try{test();return {name,pass:true}}catch(e){return {name,pass:false,error:e.message}}});console.log(JSON.stringify({node:process.version,baseBlob:'726d9ed14ad3a8b299cce4fbefb8aafa022c5ced',scope:'actual v0.1 and v0.2 modules; synthetic sessions; no browser or human records',results},null,2));if(results.some(x=>!x.pass))process.exitCode=1;
