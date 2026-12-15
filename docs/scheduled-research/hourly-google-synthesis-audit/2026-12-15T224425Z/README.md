@@ -1,0 +1,11 @@
+# Google reconstruction v3 — HOLD
+15 December 2026 UTC. DOI [10.1016/j.media.2025.103556](https://doi.org/10.1016/j.media.2025.103556). Independent reconstruction draft; no release or human sign-off.
+## New work
+- First contiguous 32 of 1,947 released rows, all 419 classes, 1,000 draws per case at each of the five paper PrIRN temperatures (10,20,30,50,100; 160,000 case draws total). Pinned code weighting and alpha=.01; independently implemented gamma sampler, not JAX. This is a computational checkpoint, not a representative sample or a replicated figure.
+- Rechecked 160 mean and SD outputs from saved integer draw sums using the second-moment identity; maximum absolute difference 8.8e-15. This checks aggregation, not independent RNG implementation.
+- Reconfirmed released annotation histogram: 25 one-reader cases, 132 two-reader cases; 157/1,947 below three. Appendix D describes 1,939 test cases and at least three annotations. Different released cohort or preprocessing may explain both; original membership unavailable. No published performance error inferred.
+- Original Fig. 6 temperatures: Appendix D.3; sample count: Fig. 6 caption; cohort: Appendix D. [Preprint](https://arxiv.org/html/2307.02191v2). [Pinned repository](https://github.com/google-deepmind/uncertain_ground_truth/tree/98349d8fefc5b45f0a2fa5f28fed98ded4225368). Code license Apache-2.0, source annotations/predictions CC BY 4.0 per README; no patient-level data or source screenshots redistributed here.
+## Resume
+Run chunk-v3.cjs over consecutive case ranges, beginning 32–64, using pinned input files. Merge-v3.cjs combines integer draw-index sums across disjoint chunks before computing standard deviations. Do not compare partial figures to paper or average chunk SDs. Complete full PrIRN cohort, original JAX/PL, risk endpoints and figure reconciliation before advanced sensitivity. Full independent sampler verification, human review, permissions and clinical interpretation pending. AllMeta not applicable; no pooling.
+## Author reuse
+When a complete report is eligible, offer the original authors free reusable code, aggregate data, provenance, change log, unresolved decisions and reviewer exports, with appropriate attribution, permissions, AI disclosure and journal policy checks. Corrections may be preferable to a new paper for errors alone.
