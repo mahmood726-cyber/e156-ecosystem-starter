@@ -1,0 +1,5 @@
+trial,source,locator,population,time_label,arm,events,total,verification_status
+ACTT-1,https://www.fda.gov/media/144370/download,PDF page 26 Table 24,ITT,day 28,remdesivir,59,541,matched sum of strata; human pending
+ACTT-1,https://www.fda.gov/media/144370/download,PDF page 26 Table 24,ITT,day 28,placebo,77,521,matched sum of strata; human pending
+Wang,https://doi.org/10.1016/S0140-6736(20)31022-9,Table 3,ITT,day 28,remdesivir,22,158,indexed primary text matched; human pending
+Wang,https://doi.org/10.1016/S0140-6736(20)31022-9,Table 3,ITT,day 28,placebo,10,78,indexed primary text matched; human pending
