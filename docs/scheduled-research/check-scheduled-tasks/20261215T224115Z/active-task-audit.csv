@@ -1,0 +1,17 @@
+task,latest_classification,recovery_v2,gmail_fallback,backup_status,scientific_status
+Hourly Synthesis Observatory,completed,yes,yes,public GitHub verified,HOLD
+Verify scheduled GitHub backups,awaiting first scheduled run,yes,yes,no run yet,operational
+PSX Malaria Flagship,completed,yes,yes,public GitHub verified,HOLD
+PSX flagship PMC paper,completed,yes,yes,partial cumulative GitHub mirror,HOLD
+Hourly Cardiology Synthesis Audit,completed,yes,yes,public and private GitHub verified,HOLD
+PSX AF Flagship Paper,completed,yes,yes,public GitHub verified,HOLD
+PSX TB Flagship,completed,yes,yes,public GitHub verified,HOLD
+Hourly Lancet Synthesis Audit,completed,yes,yes,private GitHub verified,HOLD
+Hourly AI Synthesis Audit,completed,yes,yes,private GitHub verified,HOLD
+Hourly Regulatory Synthesis Audit,completed,yes,yes,current run predates recovery audit,HOLD
+Hourly Gulf Synthesis Audit,completed,yes,yes,public GitHub verified,HOLD
+Hourly Google Synthesis Audit,completed,yes,yes,private GitHub verified,HOLD
+Check scheduled tasks,in progress,yes,yes,this checkpoint,HOLD
+Improve PSX design,completed,yes,yes,public and private GitHub verified,HOLD
+Hourly African Synthesis Audit,completed,yes,yes,private GitHub verified,HOLD
+Non-medical evidence task,completed,yes,yes,not publicly inventoried,HOLD

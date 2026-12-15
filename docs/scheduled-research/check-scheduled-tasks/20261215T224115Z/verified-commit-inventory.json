@@ -1,0 +1,45 @@
+{
+  "version": "20261215T224115Z",
+  "status": "sampled GitHub recovery verified",
+  "public_commits": [
+    {
+      "project": "Synthesis Observatory",
+      "repository": "mahmood726-cyber/e156-ecosystem-starter",
+      "commit": "df889a27a2398b9269b51ef4b77e824b085afee5",
+      "files_checked": 5
+    },
+    {
+      "project": "MTEER staging recovery",
+      "repository": "mahmood726-cyber/e156-ecosystem-starter",
+      "commit": "aff9212abaee5e7cad71b345de50c706ff081a2e",
+      "files_checked": 2,
+      "status": "partial cumulative mirror"
+    },
+    {
+      "project": "Cardiology reconstruction",
+      "repository": "mahmood726-cyber/e156-ecosystem-starter",
+      "commit": "f9b77e8eacd9d7b7962e87770908eae943f055f2",
+      "files_checked": 2
+    },
+    {
+      "project": "Vericiguat checkpoint",
+      "repository": "mahmood726-cyber/mahmood726-cyber.github.io",
+      "commit": "82cc91cc17dabcfb890e2fd73f84ab0c7293cd14",
+      "files_checked": 7
+    },
+    {
+      "project": "PSX design recovery",
+      "repository": "mahmood726-cyber/e156-ecosystem-starter",
+      "commit": "b3d11d4009ab0b786cc746524a1dd73ddd9405b3",
+      "files_checked": 7
+    }
+  ],
+  "private_backup_commits_verified": 4,
+  "private_paths_omitted": true,
+  "limitations": [
+    "sampled commit existence and changed-file inventories",
+    "not a complete scientific reproduction",
+    "Library mirrors were not retried",
+    "no email was sent"
+  ]
+}
