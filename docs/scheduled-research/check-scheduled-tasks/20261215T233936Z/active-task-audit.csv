@@ -1,0 +1,18 @@
+task_id,title,task_status,latest_run_status,classification,upload_recovery_v2,gmail_fallback,latest_failure,requires_user_action
+6b207e932a808191a16b7d82b116d800,PSX TB Flagship,active,completed,completed latest run,yes,yes,no,no
+Automation_b662d42328708191ab63bd59bdc48b70,PSX AF Flagship Paper,active,completed,completed latest run,yes,yes,no,no
+Automation_de5278e6599c819182f60cc630bfaaf4,Verify scheduled GitHub backups,active,never,awaiting first scheduled run,yes,yes,no,no
+6b1e8db0cce48191974fab8782278c3a,Hourly Synthesis Observatory,active,completed,completed latest run,yes,yes,no,no
+Automation_3a392c7be78c81918b28c347a00e4573,PSX Malaria Flagship,active,in_progress,in progress,yes,yes,no,no
+Automation_45a54322359c81919395d40d9ca27d18,PSX flagship PMC paper,active,completed,completed latest run,yes,yes,no,no
+6b1f6492b4708191abf01212b4059836,Hourly Cardiology Synthesis Audit,active,completed,completed latest run,yes,yes,no,no
+6b1f58c8847081919da8cca0fa80a1b3,Hourly Lancet Synthesis Audit,active,completed,completed latest run,yes,yes,no,no
+Automation_bfb45fe1865c8191815660ee84b34545,Hourly AI Synthesis Audit,active,completed,completed latest run,yes,yes,no,no
+6b1f5944443c8191a1d22b15280c9c87,Hourly Regulatory Synthesis Audit,active,completed,completed latest run,yes,yes,no,no
+6b1f5953cacc8191a19253e620078605,Hourly Gulf Synthesis Audit,active,completed,completed latest run,yes,yes,no,no
+6b1f58e379f48191979bc700bfb329f3,Hourly Google Synthesis Audit,active,completed,completed latest run,yes,yes,no,no
+Automation_6e3e8816564c81919cc19c03fa8ce26d,Check scheduled tasks,active,in_progress,in progress,yes,yes,no,no
+Automation_4299ee47cdc081918f8b1ef86052789d,Improve PSX design,active,completed,completed latest run,yes,yes,no,no
+6b1f59626cdc81919e270e0d9296d092,Hourly African Synthesis Audit,active,completed,completed latest run,yes,yes,no,no
+6b1b7cd0f47c819187aedb677e1b43a1,UKLFI evidence audit,active,completed,completed latest run,yes,yes,no,no
+
