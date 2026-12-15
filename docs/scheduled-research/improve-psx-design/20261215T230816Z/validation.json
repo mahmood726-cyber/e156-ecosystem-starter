@@ -1,0 +1,38 @@
+{
+  "version": "20261215T230816Z",
+  "target_edition": "0.3",
+  "source_blob": "aef8d11f74a1cd2b681f0ed4bd6b7475323c1bf5",
+  "static_checks": {
+    "answer_deck_once": true,
+    "definition_value_once": true,
+    "risk_ratio_value_once": true,
+    "confidence_interval_value_once": true,
+    "human_review_hold_once": true,
+    "edition_marker_once": true,
+    "existing_scripts_identical": true,
+    "source_data_unchanged": true,
+    "private_links_absent": true,
+    "patient_data_absent": true
+  },
+  "independent_recalculation": {
+    "method": "log risk-ratio random effects using inverse-variance weights and DerSimonian-Laird heterogeneity",
+    "first_event": {
+      "rr": 0.9100458715665959,
+      "ci95": [0.7999139341744534, 1.0353407447641565],
+      "tau2": 0
+    },
+    "all_cv_deaths": {
+      "rr": 0.8970423246515363,
+      "ci95": [0.809549320773227, 0.9939912387890726],
+      "tau2": 0.0008471178568340619
+    },
+    "rounded_display_matches": true
+  },
+  "rendered_checks": {
+    "edition_0_2_desktop_before": true,
+    "edition_0_3_desktop_after": false,
+    "edition_0_3_narrow_after": false
+  },
+  "human_status": "pending",
+  "release_status": "hold until deployment and rendered checks"
+}
