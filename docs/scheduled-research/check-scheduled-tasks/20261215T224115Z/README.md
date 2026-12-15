@@ -38,6 +38,10 @@ The Vericiguat reconstruction now serves working edition 0.2. Live checks confir
 
 Rendered narrow-screen verification remains pending. This oversight run did not change scientific data, analytical choices or human status.
 
+## Tested pattern propagated
+
+The AF and TB flagship task instructions now point to the reusable source-trace guidance in this checkpoint. The additive instruction requires the fixed source comparison to appear immediately, accessible trial/outcome/arm/denominator labels, visibly distinct source/edited/invalid states, and testing of every export/download payload. It explicitly forbids treating edited values as verified. Both task schedules and all existing scientific and human-review gates were preserved.
+
 ## Cross-checks
 
 - Malaria cohort-overlap archive contains 16 passing synthetic/preflight cases and keeps release disallowed.
