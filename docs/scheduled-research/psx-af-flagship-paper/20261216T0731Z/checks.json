@@ -1,0 +1,67 @@
+{
+  "synthetic": true,
+  "passed": 10,
+  "total": 10,
+  "results": [
+    {
+      "name": "missing source",
+      "expected": "HOLD_SOURCE_ID",
+      "actual": "HOLD_SOURCE_ID",
+      "pass": true
+    },
+    {
+      "name": "different source",
+      "expected": "HOLD_SOURCE_ID",
+      "actual": "HOLD_SOURCE_ID",
+      "pass": true
+    },
+    {
+      "name": "missing supplements",
+      "expected": "HOLD_VERSION_CHECK",
+      "actual": "HOLD_VERSION_CHECK",
+      "pass": true
+    },
+    {
+      "name": "history pending",
+      "expected": "HOLD_VERSION_CHECK",
+      "actual": "HOLD_VERSION_CHECK",
+      "pass": true
+    },
+    {
+      "name": "no hash",
+      "expected": "HOLD_PROVENANCE",
+      "actual": "HOLD_PROVENANCE",
+      "pass": true
+    },
+    {
+      "name": "value changed",
+      "expected": "HOLD_CHANGED_VALUE",
+      "actual": "HOLD_CHANGED_VALUE",
+      "pass": true
+    },
+    {
+      "name": "confirmed correction",
+      "expected": "RESOLVED_HISTORICAL_REVIEW_REQUIRED",
+      "actual": "RESOLVED_HISTORICAL_REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "name": "bytes changed",
+      "expected": "HOLD_CHANGED_SOURCE_REVIEW_REQUIRED",
+      "actual": "HOLD_CHANGED_SOURCE_REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "name": "version changed",
+      "expected": "HOLD_CHANGED_SOURCE_REVIEW_REQUIRED",
+      "actual": "HOLD_CHANGED_SOURCE_REVIEW_REQUIRED",
+      "pass": true
+    },
+    {
+      "name": "same",
+      "expected": "SOURCE_MATCH_REVIEW_REQUIRED",
+      "actual": "SOURCE_MATCH_REVIEW_REQUIRED",
+      "pass": true
+    }
+  ]
+}
