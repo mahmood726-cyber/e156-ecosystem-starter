@@ -1,0 +1,31 @@
+outcome,figure,pdf_page,trial_arm,active_events,active_n,placebo_events,placebo_n,human_status
+SAE,2,5,VICTORIA,826,2519,876,2515,pending
+SAE,2,5,VICTOR,717,3049,751,3049,pending
+SAE,2,5,SOCRATES 1.25 mg,31,91,36,92,pending
+SAE,2,5,SOCRATES 2.5 mg,35,90,36,92,pending
+SAE,2,5,SOCRATES up to 10 mg,29,91,36,92,pending
+SAE,2,5,SOCRATES up to 5 mg,24,91,36,92,pending
+Any AE,3,6,VICTORIA,2027,2519,2036,2515,pending
+Any AE,3,6,VICTOR,1265,3049,1197,3049,pending
+Any AE,3,6,SOCRATES 1.25 mg,64,91,71,92,pending
+Any AE,3,6,SOCRATES 2.5 mg,71,90,71,92,pending
+Any AE,3,6,SOCRATES up to 10 mg,65,91,71,92,pending
+Any AE,3,6,SOCRATES up to 5 mg,67,91,71,92,pending
+Symptomatic hypotension,4,6,VICTORIA,229,2519,198,2515,pending
+Symptomatic hypotension,4,6,VICTOR,345,3049,281,3049,pending
+Symptomatic hypotension,4,6,SOCRATES 1.25 mg,3,91,5,92,pending
+Symptomatic hypotension,4,6,SOCRATES 2.5 mg,3,90,5,92,pending
+Symptomatic hypotension,4,6,SOCRATES up to 10 mg,10,91,5,92,pending
+Symptomatic hypotension,4,6,SOCRATES up to 5 mg,2,91,5,92,pending
+Syncope,5,6,VICTORIA,101,2519,87,2515,pending
+Syncope,5,6,SOCRATES 1.25 mg,0,91,1,92,pending
+Syncope,5,6,SOCRATES 2.5 mg,2,90,1,92,pending
+Syncope,5,6,SOCRATES up to 10 mg,4,91,1,92,pending
+Syncope,5,6,SOCRATES up to 5 mg,1,91,1,92,pending
+Anaemia,6,6,VICTORIA,192,2519,143,2515,pending
+Anaemia,6,6,VICTOR,233,3049,193,3049,pending
+AKI,7,7,VICTORIA,134,2519,127,2515,pending
+AKI,7,7,SOCRATES 1.25 mg,5,91,3,92,pending
+AKI,7,7,SOCRATES 2.5 mg,2,90,3,92,pending
+AKI,7,7,SOCRATES up to 10 mg,3,91,3,92,pending
+AKI,7,7,SOCRATES up to 5 mg,1,91,3,92,pending
