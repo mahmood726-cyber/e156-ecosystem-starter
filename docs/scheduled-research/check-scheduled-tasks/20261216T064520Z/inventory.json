@@ -1,0 +1,176 @@
+{
+  "version": "20261216T064520Z",
+  "status": "CHECKPOINT",
+  "captured_at_utc": "2026-12-16T06:45:20Z",
+  "counts": {
+    "returned": 25,
+    "active": 16,
+    "paused": 9,
+    "completed_other_active": 15,
+    "in_progress": 1,
+    "failed_latest": 0,
+    "user_action_latest": 0
+  },
+  "active_tasks": [
+    {
+      "title": "Improve PSX design",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T06:08:00Z",
+      "completed_at": "2026-12-16T06:24:50.410281Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "PSX flagship PMC paper",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T06:27:16Z",
+      "completed_at": "2026-12-16T06:36:23.129326Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "PSX AF Flagship Paper",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T06:35:00Z",
+      "completed_at": "2026-12-16T06:38:36.361122Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "PSX TB Flagship",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T06:39:00Z",
+      "completed_at": "2026-12-16T06:42:36.107043Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "PSX Malaria Flagship",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T06:36:00Z",
+      "completed_at": "2026-12-16T06:35:44.505355Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "Verify scheduled GitHub backups",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T03:44:43Z",
+      "completed_at": "2026-12-16T03:59:30.195301Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "Hourly Synthesis Observatory",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T06:21:04Z",
+      "completed_at": "2026-12-16T06:18:59.759834Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "Hourly Cardiology Synthesis Audit",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T06:37:54Z",
+      "completed_at": "2026-12-16T06:44:16.127365Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "Hourly Lancet Synthesis Audit",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T05:47:36Z",
+      "completed_at": "2026-12-16T05:48:07.825728Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "Hourly AI Synthesis Audit",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T05:49:16Z",
+      "completed_at": "2026-12-16T05:50:24.041437Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "Hourly Regulatory Synthesis Audit",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T05:50:00Z",
+      "completed_at": "2026-12-16T05:49:53.066740Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "Hourly Gulf Synthesis Audit",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T05:55:00Z",
+      "completed_at": "2026-12-16T05:55:45.202224Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "Hourly Google Synthesis Audit",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T05:47:00Z",
+      "completed_at": "2026-12-16T05:48:25.994915Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "Hourly African Synthesis Audit",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T05:56:10Z",
+      "completed_at": "2026-12-16T05:57:20.572160Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    },
+    {
+      "title": "UKLFI evidence audit",
+      "latest_status": "completed",
+      "scheduled_for": "2026-12-16T04:32:16Z",
+      "completed_at": "2026-12-16T05:05:32.381817Z",
+      "latest_failure_message": false,
+      "requires_user_action": false,
+      "recovery_v2_present": true,
+      "gmail_fallback_present": true
+    }
+  ],
+  "notes": [
+    "This oversight task is the in-progress task.",
+    "Paused tasks were left untouched.",
+    "Latest result text was not republished in this checkpoint."
+  ],
+  "holds": {
+    "scientific_task_specific": true,
+    "release_task_specific": true,
+    "outreach_authorized": false
+  }
+}
