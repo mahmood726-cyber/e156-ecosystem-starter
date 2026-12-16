@@ -1,0 +1,10 @@
+// Independent regression and extraction; node signed-fields-v12.cjs [pinned JSON]
+const assert=require('node:assert/strict'),fs=require('node:fs');
+function numeric(v){if(v===null||v===undefined)return null;const s=String(v).trim();if(!/^[+-]?(?:\d+(?:\.\d*)?|\.\d+)(?:e[+-]?\d+)?$/i.test(s))return null;const n=Number(s);return Number.isFinite(n)?n:null}
+function field(v,k){const n=numeric(v);return n===null?null:k==='mean'?n:k==='sd'?(n>=0?n:null):k==='n'?(Number.isSafeInteger(n)&&n>0?n:null):null}
+for(const [v,k,w] of [['-4.5','mean',-4.5],['0','mean',0],['-4.5','sd',null],['0','sd',0],['-2','n',null],['2.5','n',null],['0','n',null],['12','n',12],['x','mean',null],['Infinity','mean',null],['','mean',null],['1e-3','mean',.001]])assert.equal(field(v,k),w);
+console.log('12 synthetic field tests passed');
+if(process.argv[2]){
+const a=JSON.parse(fs.readFileSync(process.argv[2],'utf8'));const keys=['intervention','comparator'].flatMap(a=>['mean','standard_deviation','group_size'].map(f=>a+'_'+f));const num=v=>v==null||v==='x'||v===''||v==='unknown'?null:Number(String(v).replaceAll(',',''));const g=a=>{if(a.some(v=>v===null||!Number.isFinite(v)))return null;const [m,s,n,c,t,k]=a;return (1-3/(4*(n+k)-9))*(m-c)/Math.sqrt(((n-1)*s*s+(k-1)*t*t)/(n+k-2))};let out=[];
+for(const row of a){const m=row.output.trim().replace(/^```(?:yaml)?\s*/i,'').replace(/\s*```$/,'').match(/^intervention:\s*\n\s+mean:\s*([^\n]+)\n\s+standard_deviation:\s*([^\n]+)\n\s+group_size:\s*([^\n]+)\n\s*comparator:\s*\n\s+mean:\s*([^\n]+)\n\s+standard_deviation:\s*([^\n]+)\n\s+group_size:\s*([^\n]+)\s*$/i);const p=m?m.slice(1).map(num):[],ref=keys.map(k=>num(row[k]));if(p.length===6&&Number.isFinite(g(p))&&Number.isFinite(g(ref))&&(p[0]<0||p[3]<0))out.push({id:row.id,pmcid:row.pmcid,ref,p,match:p.every((v,i)=>v===ref[i])})}
+console.log(JSON.stringify({n:out.length,exact:out.filter(x=>x.match).length,unique:new Set(out.map(x=>x.pmcid)).size,meanMatches:out.reduce((s,x)=>s+Number(x.ref[0]===x.p[0])+Number(x.ref[3]===x.p[3]),0),out},null,2));}
