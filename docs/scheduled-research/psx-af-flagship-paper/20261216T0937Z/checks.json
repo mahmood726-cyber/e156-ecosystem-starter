@@ -1,0 +1,145 @@
+{
+  "engine": "V8",
+  "passed": 16,
+  "total": 16,
+  "results": [
+    {
+      "name": "exact synthetic match",
+      "expected": true,
+      "actual": true,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "name": "reordered components",
+      "expected": true,
+      "actual": true,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "name": "stroke plus bleeding composite",
+      "expected": false,
+      "actual": false,
+      "reasons": [
+        "endpoint components differ"
+      ],
+      "pass": true
+    },
+    {
+      "name": "MRI substitution",
+      "expected": false,
+      "actual": false,
+      "reasons": [
+        "endpoint components differ"
+      ],
+      "pass": true
+    },
+    {
+      "name": "clinical stroke alone",
+      "expected": false,
+      "actual": false,
+      "reasons": [
+        "endpoint components differ"
+      ],
+      "pass": true
+    },
+    {
+      "name": "event count not people",
+      "expected": false,
+      "actual": false,
+      "reasons": [
+        "participant event counts unverified"
+      ],
+      "pass": true
+    },
+    {
+      "name": "recurrence censoring",
+      "expected": false,
+      "actual": false,
+      "reasons": [
+        "recurrence censoring present or unknown"
+      ],
+      "pass": true
+    },
+    {
+      "name": "unknown recurrence censoring",
+      "expected": false,
+      "actual": false,
+      "reasons": [
+        "recurrence censoring present or unknown"
+      ],
+      "pass": true
+    },
+    {
+      "name": "as-treated",
+      "expected": false,
+      "actual": false,
+      "reasons": [
+        "assignment estimand unverified or incompatible"
+      ],
+      "pass": true
+    },
+    {
+      "name": "unverified source version",
+      "expected": false,
+      "actual": false,
+      "reasons": [
+        "source version unverified"
+      ],
+      "pass": true
+    },
+    {
+      "name": "missing result",
+      "expected": false,
+      "actual": false,
+      "reasons": [
+        "invalid or missing counts"
+      ],
+      "pass": true
+    },
+    {
+      "name": "unverified denominator",
+      "expected": false,
+      "actual": false,
+      "reasons": [
+        "denominator unverified"
+      ],
+      "pass": true
+    },
+    {
+      "name": "count exceeds denominator",
+      "expected": false,
+      "actual": false,
+      "reasons": [
+        "invalid or missing counts"
+      ],
+      "pass": true
+    },
+    {
+      "name": "valid zero count",
+      "expected": true,
+      "actual": true,
+      "reasons": [],
+      "pass": true
+    },
+    {
+      "name": "missing denominator",
+      "expected": false,
+      "actual": false,
+      "reasons": [
+        "invalid or missing counts"
+      ],
+      "pass": true
+    },
+    {
+      "name": "unknown components",
+      "expected": false,
+      "actual": false,
+      "reasons": [
+        "endpoint definition unknown"
+      ],
+      "pass": true
+    }
+  ]
+}

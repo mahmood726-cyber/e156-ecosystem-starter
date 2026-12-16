@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-16",
+  "candidate": "NCT01959425",
+  "evidenceLevel": "secondary registry mirror only",
+  "enrolledReported": 80,
+  "randomized": null,
+  "resultsPostedReported": "2020-12-17",
+  "lastUpdateReported": "2025-02-04",
+  "statusReported": "terminated",
+  "withdrawalEvents": null,
+  "continuationEvents": null,
+  "sourceVersionVerified": false,
+  "recurrenceExitReported": true,
+  "clinicalEstimand": "unknown",
+  "primaryCompositeCompatibility": "hold: mixed stroke and bleeding",
+  "humanSignoffs": 0,
+  "searchComplete": false,
+  "releaseAllowed": false,
+  "sourceLinks": [
+    "https://www.syfrah.com/trial/NCT01959425",
+    "https://inclinicaltrials.com/paroxysmal-atrial-fibrillation/NCT01959425/details/",
+    "https://clinicaltrials.gov/study/NCT01959425?tab=results"
+  ]
+}
