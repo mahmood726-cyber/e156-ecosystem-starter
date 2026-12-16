@@ -1,0 +1,63 @@
+{
+  "matched": 16,
+  "invalidRejected": 5,
+  "results": [
+    {
+      "window": "Primary completion (up to 36 months)",
+      "a": 717,
+      "c": 751,
+      "n": 3049,
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40897189/",
+      "status": "Primary article counts; registry-derived percentages corroborate",
+      "riskTreatment": 23.51590685470646,
+      "riskControl": 24.63102656608724,
+      "rr": 0.9547270306258323,
+      "rrLower": 0.8732695551323892,
+      "rrUpper": 1.043782756023635,
+      "rd1000": -11.151197113807799,
+      "rdLower": -32.610792288377375,
+      "rdUpper": 10.308398060761778
+    },
+    {
+      "window": "Study completion (up to 39 months)",
+      "a": 732,
+      "c": 766,
+      "n": 3049,
+      "source": "https://trialwatch.app/trials/225?run=1",
+      "status": "Secondary registry transcription, native record unavailable",
+      "riskTreatment": 24.007871433256806,
+      "riskControl": 25.122991144637584,
+      "rr": 0.9556135770234987,
+      "rrLower": 0.875116894042835,
+      "rrUpper": 1.0435146605076822,
+      "rd1000": -11.151197113807799,
+      "rdLower": -32.75863771708045,
+      "rdUpper": 10.456243489464848
+    }
+  ],
+  "python": [
+    [
+      23.51590685470646,
+      24.631026566087243,
+      0.9547270306258322,
+      0.8732695551323891,
+      1.043782756023635,
+      -11.151197113807806,
+      -32.610792288377375,
+      10.308398060761771
+    ],
+    [
+      24.007871433256806,
+      25.122991144637584,
+      0.9556135770234987,
+      0.875116894042835,
+      1.0435146605076822,
+      -11.151197113807806,
+      -32.758637717080454,
+      10.45624348946484
+    ]
+  ],
+  "renderedBrowser": false,
+  "allmeta": false,
+  "human": false
+}
