@@ -1,0 +1,51 @@
+trial,months,outcome,arm,events,denominator,source,locator,status,cutoff
+NCT03276962,21,severe malaria,R012-20,13,298,https://pmc.ncbi.nlm.nih.gov/articles/PMC9420828/,prior v07 Table 2 transcription,machine transcription; human pending,pre cutoff
+NCT03276962,21,severe malaria,R012-14,14,294,https://pmc.ncbi.nlm.nih.gov/articles/PMC9420828/,prior v07 Table 2 transcription,machine transcription; human pending,pre cutoff
+NCT03276962,21,severe malaria,Fx012-14,15,304,https://pmc.ncbi.nlm.nih.gov/articles/PMC9420828/,prior v07 Table 2 transcription,machine transcription; human pending,pre cutoff
+NCT03276962,21,severe malaria,Fx017,20,311,https://pmc.ncbi.nlm.nih.gov/articles/PMC9420828/,prior v07 Table 2 transcription,machine transcription; human pending,pre cutoff
+NCT03276962,21,severe malaria,rabies,31,293,https://pmc.ncbi.nlm.nih.gov/articles/PMC9420828/,prior v07 Table 2 transcription,machine transcription; human pending,pre cutoff
+NCT03276962,21,overall SAE,R012-20,48,298,https://pmc.ncbi.nlm.nih.gov/articles/PMC9420828/,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,21,overall SAE,R012-14,45,294,https://pmc.ncbi.nlm.nih.gov/articles/PMC9420828/,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,21,overall SAE,Fx012-14,47,304,https://pmc.ncbi.nlm.nih.gov/articles/PMC9420828/,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,21,overall SAE,Fx017,62,311,https://pmc.ncbi.nlm.nih.gov/articles/PMC9420828/,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,21,overall SAE,rabies,71,293,https://pmc.ncbi.nlm.nih.gov/articles/PMC9420828/,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,severe malaria,R012-20,18,298,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,severe malaria,R012-14,19,294,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,severe malaria,Fx012-14,21,304,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,severe malaria,Fx017,27,311,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,severe malaria,rabies,44,293,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,meningitis,R012-20,1,298,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,meningitis,R012-14,1,294,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,meningitis,Fx012-14,1,304,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,meningitis,Fx017,2,311,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,meningitis,rabies,2,293,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,seizure within 30 days post vaccination,R012-20,5,298,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,seizure within 30 days post vaccination,R012-14,1,294,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,seizure within 30 days post vaccination,Fx012-14,0,304,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,seizure within 30 days post vaccination,Fx017,4,311,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,33,seizure within 30 days post vaccination,rabies,4,293,https://doi.org/10.1093/infdis/jiae075,Table 2,machine transcription; human pending,pre cutoff
+NCT03276962,50,severe malaria,R012-20,29,298,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,severe malaria,R012-14,22,294,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,severe malaria,Fx012-14,25,304,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,severe malaria,Fx017,31,311,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,severe malaria,rabies,51,293,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,overall SAE,R012-20,73,298,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,overall SAE,R012-14,65,294,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,overall SAE,Fx012-14,64,304,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,overall SAE,Fx017,84,311,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,overall SAE,rabies,92,293,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,meningitis,R012-20,1,298,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,meningitis,R012-14,1,294,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,meningitis,Fx012-14,1,304,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,meningitis,Fx017,3,311,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,meningitis,rabies,3,293,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,seizure within 30 days post vaccination,R012-20,12,298,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,seizure within 30 days post vaccination,R012-14,6,294,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,seizure within 30 days post vaccination,Fx012-14,6,304,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,seizure within 30 days post vaccination,Fx017,13,311,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,seizure within 30 days post vaccination,rabies,12,293,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,death,R012-20,2,298,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,death,R012-14,1,294,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,death,Fx012-14,0,304,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,death,Fx017,4,311,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
+NCT03276962,50,death,rabies,1,293,https://doi.org/10.1016/S2214-109X(25)00272-4,Table 2,machine transcription; human pending,post cutoff
