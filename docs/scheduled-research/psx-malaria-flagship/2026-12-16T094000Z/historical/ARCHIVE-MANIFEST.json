@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-16",
+  "status": "HOLD; archival snapshots, not clinical approval or release. Existing historic discrepancy labels require current source-version checks before reuse.",
+  "entries": [
+    {
+      "path": "historical/extraction/fda-reconciliation-v0.1.json",
+      "original_blob": "2fad7d8980ae91065b40c2c9478d21e52ed9c098",
+      "status": "Historical AI-provisional research, not current adjudicated finding. Source bytes absent; numerical facts and summaries, no source images."
+    },
+    {
+      "path": "historical/extraction/hb-reconciliation-checks-v0.1.json",
+      "original_blob": "94e52abcb85f82ca0a3162c77079a0b809c92730",
+      "status": "Historical AI-provisional research, not current adjudicated finding. Source bytes absent; numerical facts and summaries, no source images."
+    },
+    {
+      "path": "historical/extraction/safety-crosswalk-v0.1.json",
+      "original_blob": "9bdca2da7087b605e1ca25cf07154707077b9cd2",
+      "status": "Historical AI-provisional research, not current adjudicated finding. Source bytes absent; numerical facts and summaries, no source images."
+    },
+    {
+      "path": "historical/extraction/safety-review-v0.2.json",
+      "original_blob": "b7a60e7f8d29e5a3b20ef1e06b6085ff8fece79f",
+      "status": "Historical AI-provisional research, not current adjudicated finding. Source bytes absent; numerical facts and summaries, no source images."
+    },
+    {
+      "path": "historical/rob2/detective3-hb-rob2-v0.1.json",
+      "original_blob": "a398ae797d404f110875eca91aa759804e1dc920",
+      "status": "Historical AI-provisional research, not current adjudicated finding. Source bytes absent; numerical facts and summaries, no source images."
+    },
+    {
+      "path": "historical/rob2/gather-hb-rob2-v0.1.json",
+      "original_blob": "e3047a8e434458989075d196ef30829c8361c626",
+      "status": "Historical AI-provisional research, not current adjudicated finding. Source bytes absent; numerical facts and summaries, no source images."
+    },
+    {
+      "path": "historical/rob2/safety-rob2-v0.1.json",
+      "original_blob": "23a906cc9847e120cc2ca8dbbf588c9fe5d36678",
+      "status": "Historical AI-provisional research, not current adjudicated finding. Source bytes absent; numerical facts and summaries, no source images."
+    },
+    {
+      "path": "historical/verification/baseline-no-review-v0.1.json",
+      "original_blob": "227e50efdc3e14af7a422b89823eefa1b5797c4b",
+      "status": "Historical AI-provisional research, not current adjudicated finding. Source bytes absent; numerical facts and summaries, no source images."
+    },
+    {
+      "path": "verification/reconcile.mjs",
+      "original_blob": "e35275629f7e15bec243511b524b45a90d7fda9f",
+      "status": "Previously public pinned dependency, placed in runnable relative layout"
+    },
+    {
+      "path": "workspace/effort-version-review-ledger-v0.2.json",
+      "original_blob": "1e81aae66c1840b562941dd6803774f45f7df8aa",
+      "status": "Previously public pinned dependency, placed in runnable relative layout"
+    }
+  ],
+  "withheld_count": 0
+}

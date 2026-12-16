@@ -1,0 +1,446 @@
+{
+  "schema": "psx-malaria-source-ledger-v0.2",
+  "protocol": "v1.0",
+  "status": "AI provisional; HOLD; supplemental proposal checks only; no human approval; no analysis transfer",
+  "revision": "EFF supplemental v0.2 — source version comparison",
+  "items": [
+    {
+      "id": "SUP-EFF-overall-final",
+      "trial": "EFF",
+      "field": "HR · all countries",
+      "proposed": "0.64 (0.39–1.05), 97.55% CI",
+      "evidence": "HR 0.64; lower 0.39; upper 1.05; p=0.041. TQ risk 12.6%; PQ risk 18.5%.",
+      "locator": "Table 2; Findings",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "registry": "NCT04411836",
+        "license": "Numerical facts and original summaries only; no publication image or source bytes redistributed"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-16",
+      "source_document_sha256": null,
+      "source_snapshot_status": "Rendered HTML available; appendix and original source bytes not archived; numbers carried from pinned prior registers",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Verify exact contrast, CI, population and risk estimand; nested strata must not enter a whole-cohort pool.",
+      "structured": {
+        "family": "HR",
+        "scope": "all countries",
+        "parent": "EFF",
+        "ci_level": 0.9755,
+        "hr": 0.64,
+        "lo": 0.39,
+        "hi": 1.05,
+        "analysis_allowed": false
+      },
+      "provenance": {
+        "prior_register_blob": "95864d0e43f16f8420ebf9a972cf51a4471fbaee",
+        "relationship": "Same randomized EFFORT cohort; not an independent effect"
+      }
+    },
+    {
+      "id": "SUP-EFF-ID-final",
+      "trial": "EFF",
+      "field": "HR · Indonesia",
+      "proposed": "5.47 (0.49–60.53), 97.55% CI",
+      "evidence": "HR 5.47; lower 0.49; upper 60.53; p=0.112. TQ risk 22.4%; PQ risk 5%.",
+      "locator": "Results, country subgroup paragraph; Figure 3; appendix 1 pp 54–56 referenced but inaccessible",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "registry": "NCT04411836",
+        "license": "Numerical facts and original summaries only; no publication image or source bytes redistributed"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-16",
+      "source_document_sha256": null,
+      "source_snapshot_status": "Rendered HTML available; appendix and original source bytes not archived; numbers carried from pinned prior registers",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Verify exact contrast, CI, population and risk estimand; nested strata must not enter a whole-cohort pool.",
+      "structured": {
+        "family": "HR",
+        "scope": "Indonesia",
+        "parent": "EFF",
+        "ci_level": 0.9755,
+        "hr": 5.47,
+        "lo": 0.49,
+        "hi": 60.53,
+        "analysis_allowed": false
+      },
+      "provenance": {
+        "prior_register_blob": "95864d0e43f16f8420ebf9a972cf51a4471fbaee",
+        "relationship": "Same randomized EFFORT cohort; not an independent effect"
+      }
+    },
+    {
+      "id": "SUP-EFF-KH-final",
+      "trial": "EFF",
+      "field": "HR · Cambodia",
+      "proposed": "0.72 (0.28–1.85), 97.55% CI",
+      "evidence": "HR 0.72; lower 0.28; upper 1.85; p=0.432. TQ risk 15.6%; PQ risk 22.1%.",
+      "locator": "Results, country subgroup paragraph; Figure 3; appendix 1 pp 54–56 referenced but inaccessible",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "registry": "NCT04411836",
+        "license": "Numerical facts and original summaries only; no publication image or source bytes redistributed"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-16",
+      "source_document_sha256": null,
+      "source_snapshot_status": "Rendered HTML available; appendix and original source bytes not archived; numbers carried from pinned prior registers",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Verify exact contrast, CI, population and risk estimand; nested strata must not enter a whole-cohort pool.",
+      "structured": {
+        "family": "HR",
+        "scope": "Cambodia",
+        "parent": "EFF",
+        "ci_level": 0.9755,
+        "hr": 0.72,
+        "lo": 0.28,
+        "hi": 1.85,
+        "analysis_allowed": false
+      },
+      "provenance": {
+        "prior_register_blob": "95864d0e43f16f8420ebf9a972cf51a4471fbaee",
+        "relationship": "Same randomized EFFORT cohort; not an independent effect"
+      }
+    },
+    {
+      "id": "SUP-EFF-CQ-gap",
+      "trial": "EFF",
+      "field": "Chloroquine-specific effects",
+      "proposed": "Exact subgroup values unavailable",
+      "evidence": "Ethiopia and Pakistan used chloroquine; exact subgroup HR and arm risks not recovered.",
+      "locator": "Methods; Results, appendix 1 pp 54–56 cited",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "registry": "NCT04411836",
+        "license": "Numerical facts and original summaries only; no publication image or source bytes redistributed"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-16",
+      "source_document_sha256": null,
+      "source_snapshot_status": "Rendered HTML available; appendix and original source bytes not archived; numbers carried from pinned prior registers",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "No graph digitization or derived combined CQ estimate.",
+      "structured": {
+        "country": [
+          "Ethiopia",
+          "Pakistan"
+        ],
+        "hr": null,
+        "analysis_allowed": false
+      },
+      "provenance": {
+        "prior_register_blob": "95864d0e43f16f8420ebf9a972cf51a4471fbaee",
+        "relationship": "Same randomized EFFORT cohort; not an independent effect"
+      }
+    },
+    {
+      "id": "SUP-EFF-GENO-PQ7high",
+      "trial": "EFF",
+      "field": "Genotyping count reconciliation · PQ7high",
+      "proposed": "34 first recurrences; 24 PCR-confirmed; 24 genotyped; 9 homologous",
+      "evidence": "Reported arm counts: 34, 24, 24, 9.",
+      "locator": "Results after Figure 3; appendices cited but not retrieved",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "registry": "NCT04411836",
+        "license": "Numerical facts and original summaries only; no publication image or source bytes redistributed"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-16",
+      "source_document_sha256": null,
+      "source_snapshot_status": "Rendered HTML available; appendix and original source bytes not archived; numbers carried from pinned prior registers",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Selected recurrence-conditioned counts, not randomized event risks; high-dose arm is contextual only.",
+      "structured": {
+        "family": "selected genotyping counts",
+        "arm": "PQ7high",
+        "eligible_contrast": false,
+        "first_recurrence": 34,
+        "pcr_confirmed_first_recurrence": 24,
+        "paired_genotyped": 24,
+        "homologous": 9,
+        "analysis_allowed": false
+      },
+      "provenance": {
+        "prior_register_blob": "1a617f8a7776ceeaf1178925e349d4c52fe2aadb",
+        "relationship": "Same randomized EFFORT cohort; not an independent effect"
+      }
+    },
+    {
+      "id": "SUP-EFF-GENO-TQ300",
+      "trial": "EFF",
+      "field": "Genotyping count reconciliation · TQ300",
+      "proposed": "35 first recurrences; 26 PCR-confirmed; 23 genotyped; 11 homologous",
+      "evidence": "Reported arm counts: 35, 26, 23, 11.",
+      "locator": "Results after Figure 3; appendices cited but not retrieved",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "registry": "NCT04411836",
+        "license": "Numerical facts and original summaries only; no publication image or source bytes redistributed"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-16",
+      "source_document_sha256": null,
+      "source_snapshot_status": "Rendered HTML available; appendix and original source bytes not archived; numbers carried from pinned prior registers",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Selected recurrence-conditioned counts, not randomized event risks; high-dose arm is contextual only.",
+      "structured": {
+        "family": "selected genotyping counts",
+        "arm": "TQ300",
+        "eligible_contrast": true,
+        "first_recurrence": 35,
+        "pcr_confirmed_first_recurrence": 26,
+        "paired_genotyped": 23,
+        "homologous": 11,
+        "analysis_allowed": false
+      },
+      "provenance": {
+        "prior_register_blob": "1a617f8a7776ceeaf1178925e349d4c52fe2aadb",
+        "relationship": "Same randomized EFFORT cohort; not an independent effect"
+      }
+    },
+    {
+      "id": "SUP-EFF-GENO-PQ14low",
+      "trial": "EFF",
+      "field": "Genotyping count reconciliation · PQ14low",
+      "proposed": "49 first recurrences; 35 PCR-confirmed; 31 genotyped; 12 homologous",
+      "evidence": "Reported arm counts: 49, 35, 31, 12.",
+      "locator": "Results after Figure 3; appendices cited but not retrieved",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "registry": "NCT04411836",
+        "license": "Numerical facts and original summaries only; no publication image or source bytes redistributed"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-16",
+      "source_document_sha256": null,
+      "source_snapshot_status": "Rendered HTML available; appendix and original source bytes not archived; numbers carried from pinned prior registers",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Selected recurrence-conditioned counts, not randomized event risks; high-dose arm is contextual only.",
+      "structured": {
+        "family": "selected genotyping counts",
+        "arm": "PQ14low",
+        "eligible_contrast": true,
+        "first_recurrence": 49,
+        "pcr_confirmed_first_recurrence": 35,
+        "paired_genotyped": 31,
+        "homologous": 12,
+        "analysis_allowed": false
+      },
+      "provenance": {
+        "prior_register_blob": "1a617f8a7776ceeaf1178925e349d4c52fe2aadb",
+        "relationship": "Same randomized EFFORT cohort; not an independent effect"
+      }
+    },
+    {
+      "id": "SUP-EFF-GENO-denom",
+      "trial": "EFF",
+      "field": "Paired sample denominator",
+      "proposed": "85 and 86 refer to potentially different populations",
+      "evidence": "Arm PCR-confirmed counts 24+26+35=85; paired PCR-positive samples reported as 86.",
+      "locator": "Results after Figure 3",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "registry": "NCT04411836",
+        "license": "Numerical facts and original summaries only; no publication image or source bytes redistributed"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-16",
+      "source_document_sha256": null,
+      "source_snapshot_status": "Rendered HTML available; appendix and original source bytes not archived; numbers carried from pinned prior registers",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Do not declare error or infer one missing participant without sample-level reconciliation.",
+      "structured": {
+        "arm_sum": 85,
+        "reported": 86,
+        "analysis_allowed": false
+      },
+      "provenance": {
+        "prior_register_blob": "1a617f8a7776ceeaf1178925e349d4c52fe2aadb",
+        "relationship": "Same randomized EFFORT cohort; not an independent effect"
+      }
+    },
+    {
+      "id": "SUP-EFF-GENO-round",
+      "trial": "EFF",
+      "field": "Genotyping percentage",
+      "proposed": "78/86 rounds to 90.7%, printed 90.6%",
+      "evidence": "Reported 78/86 and 90.6%.",
+      "locator": "Results after Figure 3",
+      "source": {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+        "doi": "10.1016/S1473-3099(25)00729-7",
+        "registry": "NCT04411836",
+        "license": "Numerical facts and original summaries only; no publication image or source bytes redistributed"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-16",
+      "source_document_sha256": null,
+      "source_snapshot_status": "Rendered HTML available; appendix and original source bytes not archived; numbers carried from pinned prior registers",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Minor arithmetic flag, retain printed value; no authorized correction.",
+      "structured": {
+        "n": 78,
+        "N": 86,
+        "printed": 90.6,
+        "calculated": 90.69767441860465,
+        "analysis_allowed": false
+      },
+      "provenance": {
+        "prior_register_blob": "1a617f8a7776ceeaf1178925e349d4c52fe2aadb",
+        "relationship": "Same randomized EFFORT cohort; not an independent effect"
+      }
+    },
+    {
+      "id": "SUP-EFF-KH-versions",
+      "trial": "EFF",
+      "field": "Cambodia recurrence · report versions",
+      "evidence": "Meeting report 3 Jan 2026: TQ 15.6%; low-dose PQ 27.3%; high-dose PQ 18.4%.",
+      "proposed": "Final trial 11 Feb 2026: TQ 15.6%; low-dose PQ 22.1%; high-dose PQ 17.1%. Differences 0.0, −5.2, −1.3 percentage points. Unresolved, not proven errors.",
+      "locator": "Background, Cambodia paragraph; ref 32",
+      "source": {
+        "url": "https://link.springer.com/article/10.1186/s12936-025-05691-1",
+        "doi": "10.1186/s12936-025-05691-1",
+        "registry": "NCT04411836",
+        "license": "Numerical facts and original summaries only; no source image or document redistributed"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-16",
+      "source_document_sha256": null,
+      "source_snapshot_status": "Rendered text or indexed abstract; original bytes absent; correction status incomplete",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Same cohort; do not infer data cut or count both reports. High-dose arm contextual only.",
+      "structured": {
+        "family": "cross-report reconciliation",
+        "parent": "EFF",
+        "scope": "Cambodia",
+        "earlier": {
+          "TQ300": 15.6,
+          "PQ14low": 27.3,
+          "PQ7high": 18.4
+        },
+        "current": {
+          "TQ300": 15.6,
+          "PQ14low": 22.1,
+          "PQ7high": 17.1
+        },
+        "earlier_ci_level": null,
+        "current_ci_level": 0.9755,
+        "analysis_allowed": false
+      },
+      "provenance": {
+        "relationship": "Same randomized cohort, not separate studies",
+        "corroboration": {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+          "locator": "Final Results, country subgroup paragraph",
+          "status": "Final report; supplementary files and source bytes unavailable."
+        }
+      }
+    },
+    {
+      "id": "SUP-EFF-overall-CI-versions",
+      "trial": "EFF",
+      "field": "Overall recurrence · CI versions",
+      "evidence": "Preprint 30 Aug 2025: TQ 12.6% (9.2–17.2); low-dose PQ 18.5% (14.3–23.8); high-dose PQ 13.0% (9.4–17.7); 95% CIs.",
+      "proposed": "Final trial: TQ 12.6% (8.8–18.0); low-dose PQ 18.5% (13.8–24.6); high-dose PQ 13.0% (9.0–18.5); 97.55% CIs.",
+      "locator": "Indexed abstract, Findings",
+      "source": {
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5409116",
+        "doi": "10.2139/ssrn.5409116",
+        "registry": "NCT04411836",
+        "license": "Numerical facts and original summaries only; no source image or document redistributed"
+      },
+      "source_type": "publication",
+      "representation": "numeric transcription and paraphrase, not screenshot",
+      "retrieved_date_utc": "2026-12-16",
+      "source_document_sha256": null,
+      "source_snapshot_status": "Rendered text or indexed abstract; original bytes absent; correction status incomplete",
+      "review_status": "AI provisional; human review pending",
+      "analysis_status": "HOLD",
+      "hold": "Never substitute preprint 95% bounds for final 97.55% bounds. Full preprint country data not recovered.",
+      "structured": {
+        "family": "cross-report reconciliation",
+        "parent": "EFF",
+        "scope": "all countries",
+        "earlier": {
+          "TQ300": 12.6,
+          "PQ14low": 18.5,
+          "PQ7high": 13
+        },
+        "current": {
+          "TQ300": 12.6,
+          "PQ14low": 18.5,
+          "PQ7high": 13
+        },
+        "earlier_intervals": {
+          "TQ300": [
+            9.2,
+            17.2
+          ],
+          "PQ14low": [
+            14.3,
+            23.8
+          ],
+          "PQ7high": [
+            9.4,
+            17.7
+          ]
+        },
+        "current_intervals": {
+          "TQ300": [
+            8.8,
+            18
+          ],
+          "PQ14low": [
+            13.8,
+            24.6
+          ],
+          "PQ7high": [
+            9,
+            18.5
+          ]
+        },
+        "earlier_ci_level": 0.95,
+        "current_ci_level": 0.9755,
+        "analysis_allowed": false
+      },
+      "provenance": {
+        "relationship": "Same randomized cohort, not separate studies",
+        "corroboration": {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+          "locator": "Final Table 2",
+          "status": "Final report; supplementary files and source bytes unavailable."
+        }
+      }
+    }
+  ]
+}

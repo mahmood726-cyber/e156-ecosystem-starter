@@ -1,0 +1,446 @@
+{
+  "schema": "psx-malaria-detective3-hb-rob2-v0.1",
+  "date": "2026-12-15",
+  "protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+  "parent_gather_rob2_blob": "e3047a8e434458989075d196ef30829c8361c626",
+  "parent_hb_reconciliation_blob": "ac90386ce0f02e93740d66170c06d87761040648",
+  "release_allowed": false,
+  "method": "Abbreviated RoB 2 parallel RCT effect-of-assignment proposal; not official algorithm",
+  "result": {
+    "result_id": "DETECTIVE3-HB-lab29",
+    "trial": "TAF112582-part2",
+    "contrast": "TQ300 vs PQ15mg/day x14 with CQ",
+    "target": "Laboratory maximum Hb decline >30 g/L or >=30% from baseline through day 29; observed maximum categories in safety set",
+    "TQ": {
+      "events": 14,
+      "n": 259,
+      "safety_n": 260
+    },
+    "PQ": {
+      "events": 3,
+      "n": 129,
+      "safety_n": 129
+    },
+    "questions": [
+      {
+        "id": "DETECTIVE3-HB-lab29-1.1",
+        "question_id": "1.1",
+        "question": "Random sequence generation",
+        "ai_answer": "Y",
+        "source_key": "a",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Randomization and Trial Regimen; Table 1",
+        "evidence": "Computer-generated allocation; matching placebos; similar reported baseline characteristics.",
+        "rationale": "Computer-generated schedule described.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-1.2",
+        "question_id": "1.2",
+        "question": "Concealment until assignment",
+        "ai_answer": "PY",
+        "source_key": "b",
+        "source_url": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=32",
+        "locator": "TGA p32, randomisation and analysis populations",
+        "evidence": "Centre-based allocation and masked design; safety set defined by received therapy if different from assignment.",
+        "rationale": "Centre-based assignment and masking support concealment, but implementation evidence missing.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-1.3",
+        "question_id": "1.3",
+        "question": "Baseline imbalance suggesting randomization defect",
+        "ai_answer": "PN",
+        "source_key": "a",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Randomization and Trial Regimen; Table 1",
+        "evidence": "Computer-generated allocation; matching placebos; similar reported baseline characteristics.",
+        "rationale": "No clear indication of randomization failure in reported baseline characteristics.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-2.1",
+        "question_id": "2.1",
+        "question": "Participants aware of assignment",
+        "ai_answer": "PN",
+        "source_key": "a",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Randomization and Trial Regimen; Table 1",
+        "evidence": "Computer-generated allocation; matching placebos; similar reported baseline characteristics.",
+        "rationale": "Matched placebo supports masking.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-2.2",
+        "question_id": "2.2",
+        "question": "Intervention staff aware of assignment",
+        "ai_answer": "PN",
+        "source_key": "a",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Randomization and Trial Regimen; Table 1",
+        "evidence": "Computer-generated allocation; matching placebos; similar reported baseline characteristics.",
+        "rationale": "Staff masked; actual breaches not independently verified.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-2.3",
+        "question_id": "2.3",
+        "question": "Trial-context departures from intended intervention",
+        "ai_answer": "NA",
+        "source_key": "a",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Randomization and Trial Regimen; Table 1",
+        "evidence": "Computer-generated allocation; matching placebos; similar reported baseline characteristics.",
+        "rationale": "Conditional on no/probably no awareness; no trial-context deviation inferred from intended outpatient PQ.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-2.4",
+        "question_id": "2.4",
+        "question": "Such departures could affect outcome",
+        "ai_answer": "NA",
+        "source_key": "a",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Randomization and Trial Regimen; Table 1",
+        "evidence": "Computer-generated allocation; matching placebos; similar reported baseline characteristics.",
+        "rationale": "Conditional branch not reached.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-2.5",
+        "question_id": "2.5",
+        "question": "Departures balanced across groups",
+        "ai_answer": "NA",
+        "source_key": "a",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Randomization and Trial Regimen; Table 1",
+        "evidence": "Computer-generated allocation; matching placebos; similar reported baseline characteristics.",
+        "rationale": "Conditional branch not reached.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-2.6",
+        "question_id": "2.6",
+        "question": "Analysis appropriate for effect of assignment",
+        "ai_answer": "NI",
+        "source_key": "b",
+        "source_url": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=32",
+        "locator": "TGA p32, randomisation and analysis populations",
+        "evidence": "Centre-based allocation and masked design; safety set defined by received therapy if different from assignment.",
+        "rationale": "Received-treatment safety definition differs from assignment estimand. Publication uses assigned-treatment language; reconcile actual mapping.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-2.7",
+        "question_id": "2.7",
+        "question": "Potential substantial effect of not analyzing as assigned",
+        "ai_answer": "NI",
+        "source_key": "c",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Figure 1, Methods and Table 1",
+        "evidence": "Safety population described by assigned treatment exposure; dosing and masking reported. Actual individual treatment mapping not independently verified.",
+        "rationale": "Magnitude unknown without individual treatment mapping.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-3.1",
+        "question_id": "3.1",
+        "question": "Outcome available for all or nearly all",
+        "ai_answer": "NI",
+        "source_key": "d",
+        "source_url": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=71",
+        "locator": "TGA p71 Table 63 and Table 64",
+        "evidence": "Day-29 laboratory maximum: TQ 14/259, PQ 3/129; safety N 260 and 129. AE-coded Hb decline: 14/260 and 2/129.",
+        "rationale": "259/260 and 129/129 have maximum categories, but serial observation may be incomplete.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-3.2",
+        "question_id": "3.2",
+        "question": "Evidence estimate robust to missingness",
+        "ai_answer": "NI",
+        "source_key": "e",
+        "source_url": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=70",
+        "locator": "TGA p70 Figures 9–10",
+        "evidence": "Serial Hb assessments have changing numbers at nominal visits; a maximum category does not establish full longitudinal observation.",
+        "rationale": "No missing-visit sensitivity analysis obtained. One missing category alone is not the full missingness problem.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-3.3",
+        "question_id": "3.3",
+        "question": "Missingness could depend on actual outcome",
+        "ai_answer": "PY",
+        "source_key": "e",
+        "source_url": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=70",
+        "locator": "TGA p70 Figures 9–10",
+        "evidence": "Serial Hb assessments have changing numbers at nominal visits; a maximum category does not establish full longitudinal observation.",
+        "rationale": "Missed samples could conceal transient threshold crossings.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-3.4",
+        "question_id": "3.4",
+        "question": "Missingness likely depends on actual outcome",
+        "ai_answer": "NI",
+        "source_key": "e",
+        "source_url": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=70",
+        "locator": "TGA p70 Figures 9–10",
+        "evidence": "Serial Hb assessments have changing numbers at nominal visits; a maximum category does not establish full longitudinal observation.",
+        "rationale": "Reasons for missing serial observations unknown.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-4.1",
+        "question_id": "4.1",
+        "question": "Inappropriate measurement method",
+        "ai_answer": "N",
+        "source_key": "f",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Procedures; Safety outcomes",
+        "evidence": "Common visit schedule, objective laboratory Hb, masked patients and staff.",
+        "rationale": "Objective laboratory measurement appropriate for laboratory endpoint, not symptomatic haemolysis.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-4.2",
+        "question_id": "4.2",
+        "question": "Measurement could differ by group",
+        "ai_answer": "PN",
+        "source_key": "f",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Procedures; Safety outcomes",
+        "evidence": "Common visit schedule, objective laboratory Hb, masked patients and staff.",
+        "rationale": "Same planned visit schedule; actual observation completeness remains D3 concern.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-4.3",
+        "question_id": "4.3",
+        "question": "Assessors aware of assignment",
+        "ai_answer": "PN",
+        "source_key": "a",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Randomization and Trial Regimen; Table 1",
+        "evidence": "Computer-generated allocation; matching placebos; similar reported baseline characteristics.",
+        "rationale": "Masking reported; laboratory assessor procedures not independently checked.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-4.4",
+        "question_id": "4.4",
+        "question": "Knowledge could influence assessment",
+        "ai_answer": "NA",
+        "source_key": "a",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Randomization and Trial Regimen; Table 1",
+        "evidence": "Computer-generated allocation; matching placebos; similar reported baseline characteristics.",
+        "rationale": "Conditional branch not reached.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-4.5",
+        "question_id": "4.5",
+        "question": "Knowledge likely influenced assessment",
+        "ai_answer": "NA",
+        "source_key": "a",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+        "locator": "Randomization and Trial Regimen; Table 1",
+        "evidence": "Computer-generated allocation; matching placebos; similar reported baseline characteristics.",
+        "rationale": "Conditional branch not reached.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-5.1",
+        "question_id": "5.1",
+        "question": "Analysis plan finalized before unmasked outcome data, analysis followed plan",
+        "ai_answer": "NI",
+        "source_key": "g",
+        "source_url": "https://www.gsk-studyregister.com/trials/112582",
+        "locator": "Secondary outcomes; study documents",
+        "evidence": "Sponsor lists Hb decline to day 29 separately from Hb-associated TEAEs to day 180; dated analysis plan execution unverified.",
+        "rationale": "Day-29 endpoint listed in sponsor register but dated SAP and unmasking chronology not obtained.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-5.2",
+        "question_id": "5.2",
+        "question": "Selection based on results among eligible outcome measurements",
+        "ai_answer": "PN",
+        "source_key": "h",
+        "source_url": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=71",
+        "locator": "TGA p71 Table 63, Table 64 and footnote 10",
+        "evidence": "Day-29 lab threshold >30 g/L or ≥30%; early SAE definition also includes absolute Hb <60 g/L through first 15 days.",
+        "rationale": "Separate lab and AE results available; difference is not proof of result-based selection.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "DETECTIVE3-HB-lab29-5.3",
+        "question_id": "5.3",
+        "question": "Selection based on results among eligible analyses",
+        "ai_answer": "NI",
+        "source_key": "g",
+        "source_url": "https://www.gsk-studyregister.com/trials/112582",
+        "locator": "Secondary outcomes; study documents",
+        "evidence": "Sponsor lists Hb decline to day 29 separately from Hb-associated TEAEs to day 180; dated analysis plan execution unverified.",
+        "rationale": "Analysis rules for missing visits and maximum derivation not retrieved.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      }
+    ],
+    "domain_proposals": {
+      "D1": "provisional low",
+      "D2": "unresolved assignment mapping",
+      "D3": "unresolved serial missingness",
+      "D4": "provisional low for laboratory endpoint",
+      "D5": "unresolved dated plan and derivation"
+    },
+    "overall_proposal": null,
+    "human_overall": null
+  },
+  "additional_safety_records": [
+    {
+      "id": "D3-AE-all",
+      "source": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=60",
+      "locator": "TGA Table 45, printed p60; entire study AE overview",
+      "TQ": {
+        "events": 164,
+        "n": 260
+      },
+      "PQ": {
+        "events": 76,
+        "n": 129
+      },
+      "note": "Separate from day-29 127/260 vs 60/129; no subtraction or double counting."
+    },
+    {
+      "id": "D3-AE-fatal",
+      "source": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=60",
+      "locator": "TGA Table 45, printed p60",
+      "TQ": {
+        "events": 0,
+        "n": 260
+      },
+      "PQ": {
+        "events": 0,
+        "n": 129
+      },
+      "note": "Reported fatal AEs; do not equate with complete all-cause mortality ascertainment."
+    },
+    {
+      "id": "D3-AE-discontinuation",
+      "source": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=60",
+      "locator": "TGA Table 45, printed p60",
+      "TQ": {
+        "events": 12,
+        "n": 260
+      },
+      "PQ": {
+        "events": 0,
+        "n": 129
+      },
+      "note": "Discontinuation of trial treatment; TQ given once, matching placebo continued; not proof of stopping active TQ."
+    }
+  ],
+  "baseline_unit_check": {
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657226/",
+    "locator": "Table 1; publisher PDF indexed text p221, visual PDF retrieval failed",
+    "printed_unit": "g/dl",
+    "TQ_female_mean": 121.5,
+    "PQ_female_mean": 121.9,
+    "TQ_male_mean": 135.8,
+    "PQ_male_mean": 135.7,
+    "note": "Likely g/L rather than g/dL, consistent with TGA laboratory scale. Preserve printed unit and HOLD conversion until authoritative confirmation; not confirmed by screenshot."
+  },
+  "source_document_sha256": null,
+  "representation": "Numerical transcription and concise source summaries only. No cropped or embedded copyrighted source material.",
+  "tests": [
+    {
+      "name": "22 question ids unique",
+      "pass": true
+    },
+    {
+      "name": "same question sequence",
+      "pass": true
+    },
+    {
+      "name": "all evidence pointers",
+      "pass": true
+    },
+    {
+      "name": "no approvals or hashes",
+      "pass": true
+    },
+    {
+      "name": "allowed answers",
+      "pass": true
+    },
+    {
+      "name": "all HOLD",
+      "pass": true
+    },
+    {
+      "name": "distinct lab counts",
+      "pass": true
+    },
+    {
+      "name": "valid safety counts",
+      "pass": true
+    },
+    {
+      "name": "single missing category",
+      "pass": true
+    },
+    {
+      "name": "distinct full-window and day29",
+      "pass": true
+    },
+    {
+      "name": "unit unresolved",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,592 @@
+{
+  "schema": "psx-malaria-reconciliation-v0.1",
+  "ledger_blob": "c245d4649cc51b54e9708c358ad48ce5fdf1c371",
+  "protocol": "v1.0",
+  "reviewer_identity": "self-entered; distinct names do not authenticate humans or prove independence",
+  "reviewer_names": {},
+  "history": [],
+  "counts": {
+    "awaiting_two_reviews": 36
+  },
+  "rows": [
+    {
+      "item_id": "INS-design",
+      "trial": "INS",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "INS-population",
+      "trial": "INS",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "INS-endpoint",
+      "trial": "INS",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "INS-counts",
+      "trial": "INS",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "INS-km",
+      "trial": "INS",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "INS-or",
+      "trial": "INS",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "INS-hr",
+      "trial": "INS",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "EFF-design",
+      "trial": "EFF",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "EFF-population",
+      "trial": "EFF",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "EFF-endpoint",
+      "trial": "EFF",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "EFF-km",
+      "trial": "EFF",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "EFF-hr",
+      "trial": "EFF",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "EFF-symp",
+      "trial": "EFF",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "EFF-symphr",
+      "trial": "EFF",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "EFF-sae",
+      "trial": "EFF",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "EFF-hb",
+      "trial": "EFF",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "EFF-g6pd",
+      "trial": "EFF",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "D2-design",
+      "trial": "D2",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "D2-population",
+      "trial": "D2",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "D2-km",
+      "trial": "D2",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "D2-safety",
+      "trial": "D2",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "D3-design",
+      "trial": "D3",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "D3-population",
+      "trial": "D3",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "D3-endpoint",
+      "trial": "D3",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "D3-km",
+      "trial": "D3",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "D3-counts",
+      "trial": "D3",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "D3-missingfailure",
+      "trial": "D3",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "D3-hrguard",
+      "trial": "D3",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "GAT-design",
+      "trial": "GAT",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "GAT-adherence",
+      "trial": "GAT",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "GAT-km",
+      "trial": "GAT",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "GAT-pp",
+      "trial": "GAT",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "GAT-missingfailure",
+      "trial": "GAT",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "GAT-hb",
+      "trial": "GAT",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "GAT-overlap",
+      "trial": "GAT",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    },
+    {
+      "item_id": "GAT-safetyoverlap",
+      "trial": "GAT",
+      "state": "awaiting_two_reviews",
+      "first": null,
+      "second": null,
+      "adjudication": null,
+      "source_pinned": false,
+      "proposal_consensus": false,
+      "analysis_status": "HOLD",
+      "reasons": [
+        "No affirmative reviewer consensus",
+        "Original source hash absent",
+        "Separate screening, estimand, search, provenance and investigator release gates not implemented here"
+      ]
+    }
+  ],
+  "adjudication_tasks": [],
+  "release_allowed": false,
+  "allmeta_export_allowed": false
+}

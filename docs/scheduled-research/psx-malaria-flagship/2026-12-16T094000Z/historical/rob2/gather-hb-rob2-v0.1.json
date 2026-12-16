@@ -1,0 +1,467 @@
+{
+  "schema": "psx-malaria-gather-hb-rob2-v0.1",
+  "date": "2026-12-15",
+  "protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+  "parent_safety_rob2_blob": "23a906cc9847e120cc2ca8dbbf588c9fe5d36678",
+  "parent_hb_reconciliation_blob": "ac90386ce0f02e93740d66170c06d87761040648",
+  "release_allowed": false,
+  "method": "Abbreviated RoB 2 parallel RCT effect-of-assignment proposal; not official algorithm",
+  "result": {
+    "result_id": "GATHER-HB-primary",
+    "trial": "TAF116564",
+    "contrast": "TQ300 vs PQ15mg/day x14 with CQ",
+    "target": "Protocol laboratory Hb composite: >3 g/dL or >=30% decline or absolute Hb <6 g/dL at post-dose visit; as-treated safety set, early missingness rule unresolved",
+    "TQ": {
+      "events": 4,
+      "n": 166
+    },
+    "PQ": {
+      "events": 1,
+      "n": 85
+    },
+    "questions": [
+      {
+        "id": "GATHER-HB-primary-1.1",
+        "question_id": "1.1",
+        "question": "Random sequence generation",
+        "ai_answer": "Y",
+        "source_key": "A",
+        "source_url": "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=37",
+        "locator": "Original protocol §5.2–5.3, PDF p37",
+        "evidence": "Computer-generated allocation schedule prepared before recruitment; double-dummy masking.",
+        "rationale": "Computer sequence described.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-1.2",
+        "question_id": "1.2",
+        "question": "Concealment until assignment",
+        "ai_answer": "PY",
+        "source_key": "A",
+        "source_url": "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=37",
+        "locator": "Original protocol §5.2–5.3, PDF p37",
+        "evidence": "Computer-generated allocation schedule prepared before recruitment; double-dummy masking.",
+        "rationale": "Masking and advance schedule support concealment; allocation implementation not independently verified.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-1.3",
+        "question_id": "1.3",
+        "question": "Baseline imbalance suggesting randomization defect",
+        "ai_answer": "PN",
+        "source_key": "B",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657225/",
+        "locator": "Methods; Table 1; Results",
+        "evidence": "Double-dummy design; broadly comparable baseline data; no explicit audit of emergency unmasking.",
+        "rationale": "No apparent baseline pattern indicating a randomization failure.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-2.1",
+        "question_id": "2.1",
+        "question": "Participants aware of assignment",
+        "ai_answer": "PN",
+        "source_key": "B",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657225/",
+        "locator": "Methods; Table 1; Results",
+        "evidence": "Double-dummy design; broadly comparable baseline data; no explicit audit of emergency unmasking.",
+        "rationale": "Matching placebos; emergency unmasking not audited.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-2.2",
+        "question_id": "2.2",
+        "question": "Intervention staff aware of assignment",
+        "ai_answer": "PN",
+        "source_key": "A",
+        "source_url": "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=37",
+        "locator": "Original protocol §5.2–5.3, PDF p37",
+        "evidence": "Computer-generated allocation schedule prepared before recruitment; double-dummy masking.",
+        "rationale": "Double-dummy staff masking planned.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-2.3",
+        "question_id": "2.3",
+        "question": "Trial-context departures from intended intervention",
+        "ai_answer": "NA",
+        "source_key": "B",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657225/",
+        "locator": "Methods; Table 1; Results",
+        "evidence": "Double-dummy design; broadly comparable baseline data; no explicit audit of emergency unmasking.",
+        "rationale": "Conditional on no/probably no awareness; reassess if unmasking found.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-2.4",
+        "question_id": "2.4",
+        "question": "Such departures could affect outcome",
+        "ai_answer": "NA",
+        "source_key": "B",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657225/",
+        "locator": "Methods; Table 1; Results",
+        "evidence": "Double-dummy design; broadly comparable baseline data; no explicit audit of emergency unmasking.",
+        "rationale": "Conditional branch not reached.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-2.5",
+        "question_id": "2.5",
+        "question": "Departures balanced across groups",
+        "ai_answer": "NA",
+        "source_key": "B",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657225/",
+        "locator": "Methods; Table 1; Results",
+        "evidence": "Double-dummy design; broadly comparable baseline data; no explicit audit of emergency unmasking.",
+        "rationale": "Conditional branch not reached.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-2.6",
+        "question_id": "2.6",
+        "question": "Analysis appropriate for effect of assignment",
+        "ai_answer": "NI",
+        "source_key": "C",
+        "source_url": "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=301",
+        "locator": "Final RAP §4, PDF p301",
+        "evidence": "Safety analysis includes dosed randomized subjects grouped by received treatment.",
+        "rationale": "As-treated safety analysis is not inherently assignment analysis. Equal randomized and safety totals support but do not prove individual assignment concordance.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-2.7",
+        "question_id": "2.7",
+        "question": "Potential substantial effect of not analyzing as assigned",
+        "ai_answer": "NI",
+        "source_key": "C",
+        "source_url": "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=301",
+        "locator": "Final RAP §4, PDF p301",
+        "evidence": "Safety analysis includes dosed randomized subjects grouped by received treatment.",
+        "rationale": "Need actual treatment crossover/exclusion list; magnitude cannot be inferred.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-3.1",
+        "question_id": "3.1",
+        "question": "Outcome available for all or nearly all",
+        "ai_answer": "NI",
+        "source_key": "D",
+        "source_url": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=73",
+        "locator": "TGA Table 66 and Figures 12–13, PDF p73",
+        "evidence": "4/166 vs 1/85 classified positive; zero missing categories; day 11 Hb plot includes 164/166 and 84/85.",
+        "rationale": "All participants categorized but early visit gaps exist; reconcile against explicit missing-data rule before declaring endpoint complete.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-3.2",
+        "question_id": "3.2",
+        "question": "Evidence estimate robust to missingness",
+        "ai_answer": "NI",
+        "source_key": "E",
+        "source_url": "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=334",
+        "locator": "Final RAP §13.6.3 PDF p334 and §13.7.2.3 PDF p344",
+        "evidence": "Early missing Hb measurements through day 17 trigger missing primary outcome under plan; sensitivity counts early missing as positive.",
+        "rationale": "Planned sensitivity table 3.2 has not been retrieved; no claim of robustness.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-3.3",
+        "question_id": "3.3",
+        "question": "Missingness could depend on actual outcome",
+        "ai_answer": "PY",
+        "source_key": "E",
+        "source_url": "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=334",
+        "locator": "Final RAP §13.6.3 PDF p334 and §13.7.2.3 PDF p344",
+        "evidence": "Early missing Hb measurements through day 17 trigger missing primary outcome under plan; sensitivity counts early missing as positive.",
+        "rationale": "Missed visits could conceal transient Hb decline; reasons and timing not verified.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-3.4",
+        "question_id": "3.4",
+        "question": "Missingness likely depends on actual outcome",
+        "ai_answer": "NI",
+        "source_key": "D",
+        "source_url": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=73",
+        "locator": "TGA Table 66 and Figures 12–13, PDF p73",
+        "evidence": "4/166 vs 1/85 classified positive; zero missing categories; day 11 Hb plot includes 164/166 and 84/85.",
+        "rationale": "No evidence establishing whether missingness depended on actual Hb decline.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-4.1",
+        "question_id": "4.1",
+        "question": "Inappropriate measurement method",
+        "ai_answer": "N",
+        "source_key": "H",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657225/",
+        "locator": "Methods, Procedures; original protocol §5.3",
+        "evidence": "Same scheduled assessment visits and laboratory outcome; masking planned.",
+        "rationale": "Objective serial Hb is appropriate for the specified lab composite, not a diagnosis of symptomatic haemolysis.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-4.2",
+        "question_id": "4.2",
+        "question": "Measurement could differ by group",
+        "ai_answer": "PN",
+        "source_key": "H",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657225/",
+        "locator": "Methods, Procedures; original protocol §5.3",
+        "evidence": "Same scheduled assessment visits and laboratory outcome; masking planned.",
+        "rationale": "Same scheduled visits; actual sampling completeness unresolved separately.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-4.3",
+        "question_id": "4.3",
+        "question": "Assessors aware of assignment",
+        "ai_answer": "PN",
+        "source_key": "B",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657225/",
+        "locator": "Methods; Table 1; Results",
+        "evidence": "Double-dummy design; broadly comparable baseline data; no explicit audit of emergency unmasking.",
+        "rationale": "Double-dummy design supports masking.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-4.4",
+        "question_id": "4.4",
+        "question": "Knowledge could influence assessment",
+        "ai_answer": "NA",
+        "source_key": "H",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657225/",
+        "locator": "Methods, Procedures; original protocol §5.3",
+        "evidence": "Same scheduled assessment visits and laboratory outcome; masking planned.",
+        "rationale": "Conditional branch not reached if assessor awareness remains probably no.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-4.5",
+        "question_id": "4.5",
+        "question": "Knowledge likely influenced assessment",
+        "ai_answer": "NA",
+        "source_key": "H",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657225/",
+        "locator": "Methods, Procedures; original protocol §5.3",
+        "evidence": "Same scheduled assessment visits and laboratory outcome; masking planned.",
+        "rationale": "Conditional branch not reached.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-5.1",
+        "question_id": "5.1",
+        "question": "Analysis plan finalized before unmasked outcome data, analysis followed plan",
+        "ai_answer": "NI",
+        "source_key": "I",
+        "source_url": "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=199",
+        "locator": "Original RAP title PDF p199; final RAP title p291; final §3.2 p301",
+        "evidence": "Original RAP 5 August 2016; amended 21 February 2017. Final analyses planned after database freeze; actual unmasking date not verified.",
+        "rationale": "Dated plans found and primary method aligns numerically; actual timing of outcome-data access and early missing-data rule execution unresolved.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-5.2",
+        "question_id": "5.2",
+        "question": "Selection based on results among eligible outcome measurements",
+        "ai_answer": "PN",
+        "source_key": "G",
+        "source_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657225/",
+        "locator": "Hematologic safety; Figure 2; Table S8 referenced",
+        "evidence": "Only one moderately deficient woman enrolled, assigned PQ. All five primary events were in men with normal G6PD; no clinical intervention.",
+        "rationale": "Composite in original protocol; subgroup recruitment failure explicitly disclosed rather than positive-only reporting.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      },
+      {
+        "id": "GATHER-HB-primary-5.3",
+        "question_id": "5.3",
+        "question": "Selection based on results among eligible analyses",
+        "ai_answer": "NI",
+        "source_key": "F",
+        "source_url": "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=306",
+        "locator": "Final RAP §7.1.2 PDF pp305–306; title PDF p291",
+        "evidence": "Final RAP dated 21 February 2017; Wilson arm intervals and Newcombe difference; reduced G6PD subgroup listed separately.",
+        "rationale": "Primary CI method matches; planned missingness sensitivity not located. No evidence proving result-based selection.",
+        "source_document_sha256": null,
+        "human_answer": null,
+        "status": "AI provisional; HOLD"
+      }
+    ],
+    "domain_proposals": {
+      "D1": "provisional low",
+      "D2": "unresolved assignment mapping",
+      "D3": "unresolved early missingness classification",
+      "D4": "provisional low for lab composite",
+      "D5": "unresolved plan implementation"
+    },
+    "overall_proposal": null,
+    "human_overall": null
+  },
+  "chronology": [
+    {
+      "date": "2013-11-26",
+      "locator": "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=3",
+      "type": "original protocol"
+    },
+    {
+      "date": "2016-08-05",
+      "locator": "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=199",
+      "type": "original RAP"
+    },
+    {
+      "date": "2017-02-21",
+      "locator": "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=291",
+      "type": "final RAP"
+    }
+  ],
+  "checks_of_source": [
+    {
+      "id": "G-HB-MISSING-RAP",
+      "source": [
+        "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=334",
+        "Final RAP §13.6.3 PDF p334 and §13.7.2.3 PDF p344",
+        "Early missing Hb measurements through day 17 trigger missing primary outcome under plan; sensitivity counts early missing as positive."
+      ],
+      "comparison": [
+        "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=73",
+        "TGA Table 66 and Figures 12–13, PDF p73",
+        "4/166 vs 1/85 classified positive; zero missing categories; day 11 Hb plot includes 164/166 and 84/85."
+      ],
+      "issue": "Table 66 zero missing categories vs early nominal Hb plot gaps and RAP rule; may reflect off-window data or derivation differences. Seek Table 3.2, visit windows, CSR and source records; no inferred patient-level missing count."
+    },
+    {
+      "id": "G-HB-G6PD",
+      "source": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6657225/",
+        "Hematologic safety; Figure 2; Table S8 referenced",
+        "Only one moderately deficient woman enrolled, assigned PQ. All five primary events were in men with normal G6PD; no clinical intervention."
+      ],
+      "issue": "Target of 50 moderate G6PD women not reached; one enrolled in PQ; no direct TQ safety evidence in that subgroup."
+    },
+    {
+      "id": "G-HB-CI",
+      "source": [
+        "https://media.tghn.org/medialibrary/2021/10/MAL-Malaria-2019-Llanos-Cuentas-Tafenoquine_vs._Primaquine_to.pdf#page=306",
+        "Final RAP §7.1.2 PDF pp305–306; title PDF p291",
+        "Final RAP dated 21 February 2017; Wilson arm intervals and Newcombe difference; reduced G6PD subgroup listed separately."
+      ],
+      "issue": "Numerically reproduces planned Wilson/Newcombe result; not evidence that all data derivation rules followed."
+    }
+  ],
+  "arithmetic_audit": {
+    "method": "Wilson 95% arm intervals and Newcombe independent proportions hybrid score CI; V8 Math",
+    "TQ_ci": [
+      0.009409601294356727,
+      0.06031105997949307
+    ],
+    "PQ_ci": [
+      0.002079787134664092,
+      0.06367170882493911
+    ],
+    "RD": 0.012331679659815735,
+    "RD_ci": [
+      -0.041613093822176254,
+      0.04981901479784244
+    ],
+    "source": "https://www.tga.gov.au/sites/default/files/auspar-tafenoquine-as-succinate-181115-cer.pdf#page=73",
+    "release_allowed": false
+  },
+  "source_document_sha256": null,
+  "representation": "Source summaries and numerical facts only; no crops or PDF copied; publicly posted author supplement marked copyrighted",
+  "tests": [
+    {
+      "name": "22 unique signalling questions",
+      "pass": true
+    },
+    {
+      "name": "source coverage",
+      "pass": true
+    },
+    {
+      "name": "answer vocabulary",
+      "pass": true
+    },
+    {
+      "name": "human fields empty and HOLD",
+      "pass": true
+    },
+    {
+      "name": "regulatory endpoint 0 within 0.00001",
+      "pass": true
+    },
+    {
+      "name": "regulatory endpoint 1 within 0.00001",
+      "pass": true
+    },
+    {
+      "name": "regulatory endpoint 2 within 0.00001",
+      "pass": true
+    },
+    {
+      "name": "regulatory endpoint 3 within 0.00001",
+      "pass": true
+    },
+    {
+      "name": "regulatory endpoint 4 within 0.00001",
+      "pass": true
+    },
+    {
+      "name": "regulatory endpoint 5 within 0.00001",
+      "pass": true
+    },
+    {
+      "name": "RD within regulatory rounding",
+      "pass": true
+    },
+    {
+      "name": "day 11 fewer measured in both groups",
+      "pass": true
+    },
+    {
+      "name": "one moderate deficiency enrolled not subgroup contrast",
+      "pass": true
+    }
+  ]
+}
