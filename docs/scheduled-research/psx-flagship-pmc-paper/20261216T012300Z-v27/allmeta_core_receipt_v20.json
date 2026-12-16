@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-15",
+  "scope": "Actual execution of retrieved AllMeta shared JavaScript pooling core, not production browser app or TruthCert receipt; provisional inputs, no human signoff",
+  "repository": "mahmood726-cyber/allmeta",
+  "path": "shared/ma-core.js",
+  "blob_sha": "9c24d9c908a475b961a708680906d35461673af1",
+  "computed_git_blob_sha": "9c24d9c908a475b961a708680906d35461673af1",
+  "retrieval": "Connected GitHub fetch_blob by exact SHA; computed SHA-1 of Git blob header and UTF-8 bytes matched; executed unmodified source in isolated JavaScript runtime with module.exports and standalone t quantile",
+  "app_html_blob_inspected_not_executed": "69b93bc6db892f342dd6d7e731ef7814b099ee38",
+  "trial_inputs": [["COAPT",0.62,0.46,0.82],["MITRA-FR",1.02,0.70,1.50],["RESHAPE-HF2",0.73,0.51,1.05]],
+  "ci_level": 0.95,
+  "methods": {"REML_modified_HK":{"method":"REML","knha":true,"knhaFloor":true},"REML_Wald":{"method":"REML"},"common_effect":{"method":"FE"}},
+  "full": {
+    "REML_modified_HK":{"HR":[0.75735781660121,0.4049844915301404,1.4163279690038786],"tau2":0.03299162990421757,"Q":4.169110465806454,"I2":52.03476394023946},
+    "REML_Wald":{"HR":[0.75735781660121,0.5696142959714581,1.0069811562378579],"tau2":0.03299162990421757,"Q":4.169110465806454,"I2":52.03476394023946},
+    "common_effect":{"HR":[0.7396569585879041,0.609127164201215,0.8981579685498735],"tau2":0,"Q":4.169110465806454,"I2":52.028136063957014}
+  },
+  "leave_one_out": {
+    "COAPT": {
+      "REML_modified_HK":{"HR":[0.8579322629125191,0.10257508789769755,7.175697168110521],"tau2":0.0200798913861387,"Q":1.5598008247949233,"I2":35.889250466868006},
+      "REML_Wald":{"HR":[0.8579322629125191,0.6182566142782218,1.1905214610691846],"tau2":0.0200798913861387,"Q":1.5598008247949233,"I2":35.889250466868006},
+      "common_effect":{"HR":[0.8551626622872008,0.6579916917458418,1.111417040889642],"tau2":0,"Q":1.5598008247949233,"I2":35.88925046686803}
+    },
+    "MITRA-FR": {
+      "REML_modified_HK":{"HR":[0.6608361110968157,0.15303654773182487,2.8535952502981594],"tau2":0,"Q":0.4790318122523265,"I2":0},
+      "REML_Wald":{"HR":[0.6608361110968157,0.5273480706715634,0.8281140863442088],"tau2":0,"Q":0.4790318122523265,"I2":0},
+      "common_effect":{"HR":[0.6608361110968157,0.5273480706715634,0.8281140863442088],"tau2":0,"Q":0.4790318122523265,"I2":0}
+    },
+    "RESHAPE-HF2": {
+      "REML_modified_HK":{"HR":[0.7825164659900199,0.03332602782129602,18.373987527977068],"tau2":0.0941466814703798,"Q":4.161951172952732,"I2":75.97280798249872},
+      "REML_Wald":{"HR":[0.7825164659900199,0.48090360860449904,1.2732947072749026],"tau2":0.0941466814703798,"Q":4.161951172952732,"I2":75.97280798249872},
+      "common_effect":{"HR":[0.7436217663204853,0.590661782366989,0.9361928397155481],"tau2":0,"Q":4.161951172952732,"I2":75.97280798249872}
+    }
+  }
+}
