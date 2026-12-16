@@ -1,0 +1,176 @@
+{
+  "execution": "V8 tool runtime; exact function bodies executed, native Node not run",
+  "checks": [
+    {
+      "name": "failure exact baseline projection rounds to SoF",
+      "pass": true
+    },
+    {
+      "name": "failure crude RD rounds to profile",
+      "pass": true
+    },
+    {
+      "name": "failure clinical transfer locked",
+      "pass": true
+    },
+    {
+      "name": "resistance exact baseline projection rounds to SoF",
+      "pass": true
+    },
+    {
+      "name": "resistance crude RD rounds to profile",
+      "pass": true
+    },
+    {
+      "name": "resistance clinical transfer locked",
+      "pass": true
+    },
+    {
+      "name": "failure profile interval excludes point",
+      "pass": true
+    },
+    {
+      "name": "failure SoF crosses zero",
+      "pass": true
+    },
+    {
+      "name": "resistance opposite direction",
+      "pass": true
+    },
+    {
+      "name": "resistance crude RR zero",
+      "pass": true
+    },
+    {
+      "name": "mirror cannot settle current source",
+      "pass": true
+    },
+    {
+      "name": "unknown version cannot settle",
+      "pass": true
+    },
+    {
+      "name": "different result cannot settle",
+      "pass": true
+    },
+    {
+      "name": "verified correction historical only",
+      "pass": true
+    },
+    {
+      "name": "verified persistence candidate only",
+      "pass": true
+    },
+    {
+      "name": "missing latest held",
+      "pass": true
+    },
+    {
+      "name": "invalid count rejected",
+      "pass": true
+    },
+    {
+      "name": "zero control risk RR undefined",
+      "pass": true
+    },
+    {
+      "name": "invalid projection rejected",
+      "pass": true
+    },
+    {
+      "name": "unordered CI rejected",
+      "pass": true
+    },
+    {
+      "name": "premature rounding changes failure lower bound",
+      "pass": true
+    }
+  ],
+  "results": [
+    {
+      "id": "failure",
+      "counts": [
+        7,
+        70,
+        11,
+        65
+      ],
+      "baseline": 169,
+      "rr": [
+        0.59,
+        0.24,
+        1.43
+      ],
+      "profile": [
+        -69,
+        -416,
+        -211
+      ],
+      "sof": [
+        -69,
+        -129,
+        73
+      ],
+      "crude": {
+        "rd": -69.23076923076924,
+        "rr": 0.5909090909090909
+      },
+      "projection": [
+        -69.38461538461539,
+        -128.6153846153846,
+        72.76923076923076
+      ],
+      "roundedBaselineProjection": [
+        -69.29,
+        -128.44,
+        72.66999999999999
+      ],
+      "profileContainsPoint": false,
+      "clinicalTransfer": false
+    },
+    {
+      "id": "resistance",
+      "counts": [
+        0,
+        70,
+        3,
+        65
+      ],
+      "baseline": 46,
+      "rr": [
+        1.7,
+        0.67,
+        4.34
+      ],
+      "profile": [
+        -46,
+        -321,
+        205
+      ],
+      "sof": [
+        32,
+        -15,
+        154
+      ],
+      "crude": {
+        "rd": -46.15384615384615,
+        "rr": 0
+      },
+      "projection": [
+        32.30769230769231,
+        -15.230769230769228,
+        154.15384615384613
+      ],
+      "roundedBaselineProjection": [
+        32.199999999999996,
+        -15.179999999999998,
+        153.64
+      ],
+      "profileContainsPoint": true,
+      "clinicalTransfer": false
+    }
+  ],
+  "versionStatus": "current-version-unresolved",
+  "humanVerified": false,
+  "clinicalTransfer": false
+}
