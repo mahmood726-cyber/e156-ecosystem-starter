@@ -1,0 +1,15 @@
+import {diagnose} from './ci-diagnostic.mjs';
+const base={"estimate":-29.2,"lower":-39.8,"upper":-18.6,"level":96.6,"scale":"linear","sides":2,"method":"normal-wald-confirmed","roundingTolerance":0.05};
+const checks=[]; const check=(name,ok)=>{checks.push({name,pass:!!ok});if(!ok)throw Error(name)};
+const d=diagnose(base);
+check('96.6 quantile',Math.abs(d.z-2.1200716897421508)<1e-12);
+check('SE scipy',Math.abs(d.se-4.999830926136843)<1e-12);
+check('wrong SE scipy',Math.abs(d.ifMisreadAs95-5.408262643401332)<1e-12);
+check('weight',Math.abs(d.relativeInverseVarianceWeight-0.8546633652931225)<1e-12);
+check('actual held',diagnose({...base,method:'unconfirmed'}).status==='HOLD');
+check('95 no inflation',diagnose({...base,level:95}).seInflationPercent===0);
+for(const [name,patch] of Object.entries({missingLevel:{level:undefined},oneSided:{sides:1},unknownMethod:{method:'unknown'},unsupportedLevel:{level:90},reversed:{lower:-10},asymmetry:{upper:-15},unsupportedScale:{scale:'unknown'},nonpositiveRatio:{scale:'log-ratio'},nan:{estimate:NaN},string:{level:'96.6'},negativeTolerance:{roundingTolerance:-1},hugeTolerance:{roundingTolerance:1},zeroWidth:{lower:-29.2,upper:-29.2}})) check(name,diagnose({...base,...patch}).status==='HOLD');
+check('log ratio symmetric',Math.abs(diagnose({...base,scale:'log-ratio',estimate:2,lower:1,upper:4}).se-Math.log(2)/d.z)<1e-12);
+check('no transfer',!d.clinicalTransfer&&!diagnose({...base,method:'unconfirmed'}).clinicalTransfer);
+check('absent record',diagnose(null).status==='HOLD');
+console.log(JSON.stringify({checks,diagnostic:d},null,2));

@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-16",
+  "runtime": "V8; equivalent runner assertions executed in connector isolate, not native Node",
+  "independent": "Python scipy.stats.norm.ppf(.983), norm.ppf(.975) and scalar calculations executed separately",
+  "tests": [
+    {
+      "name": "96.6 normal quantile",
+      "pass": true
+    },
+    {
+      "name": "independent scipy SE",
+      "pass": true
+    },
+    {
+      "name": "independent scipy wrong SE",
+      "pass": true
+    },
+    {
+      "name": "relative inverse variance weight",
+      "pass": true
+    },
+    {
+      "name": "actual source held",
+      "pass": true
+    },
+    {
+      "name": "95 no inflation",
+      "pass": true
+    },
+    {
+      "name": "missingLevel",
+      "pass": true
+    },
+    {
+      "name": "oneSided",
+      "pass": true
+    },
+    {
+      "name": "unknownMethod",
+      "pass": true
+    },
+    {
+      "name": "unsupportedLevel",
+      "pass": true
+    },
+    {
+      "name": "reversed",
+      "pass": true
+    },
+    {
+      "name": "asymmetry",
+      "pass": true
+    },
+    {
+      "name": "unsupportedScale",
+      "pass": true
+    },
+    {
+      "name": "nonpositiveRatio",
+      "pass": true
+    },
+    {
+      "name": "nan",
+      "pass": true
+    },
+    {
+      "name": "string",
+      "pass": true
+    },
+    {
+      "name": "negativeTolerance",
+      "pass": true
+    },
+    {
+      "name": "hugeTolerance",
+      "pass": true
+    },
+    {
+      "name": "zeroWidth",
+      "pass": true
+    },
+    {
+      "name": "log ratio symmetric",
+      "pass": true
+    },
+    {
+      "name": "no transfer",
+      "pass": true
+    },
+    {
+      "name": "absent record",
+      "pass": true
+    }
+  ],
+  "diagnostic": {
+    "status": "diagnostic-only",
+    "level": 96.6,
+    "scale": "linear",
+    "z": 2.1200716897421508,
+    "se": 4.999830926136842,
+    "ifMisreadAs95": 5.408262643401331,
+    "seInflationPercent": 8.168910575143528,
+    "relativeInverseVarianceWeight": 0.8546633652931223,
+    "clinicalTransfer": false
+  },
+  "actualSource": {
+    "status": "HOLD",
+    "reason": "unsupported or unconfirmed interval method/level",
+    "clinicalTransfer": false
+  }
+}
