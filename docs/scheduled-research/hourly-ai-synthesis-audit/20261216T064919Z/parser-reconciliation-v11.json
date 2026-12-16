@@ -1,0 +1,23 @@
+{
+  "status": "HOLD",
+  "human_review": "pending",
+  "input_blob": "20d08e1dd6b31e24f5f5116696bcaba67f34fe23",
+  "rows": 485,
+  "reference_computable": 242,
+  "native_regex_emulation": {
+    "predicted_computable": 173,
+    "paired": 154,
+    "mae": 0.2901837070292344,
+    "signed_population_se": 0.11189726585856496,
+    "absolute_population_se": 0.1102863068504
+  },
+  "strict_v10": {
+    "paired": 171,
+    "mae": 0.2801425553941372
+  },
+  "strict_only": 17,
+  "native_only": 0,
+  "strict_only_negative_mean": 17,
+  "raw_negative_numeric_field": 35,
+  "non_simple_retained_scalars": 0
+}
