@@ -1,0 +1,57 @@
+{
+  "diagnostic": {
+    "safOff": 93,
+    "safOn": 107,
+    "observedOff": 90,
+    "observedOn": 86,
+    "saeOff": 0.1935483870967742,
+    "saeOn": 0.3177570093457944,
+    "bleedOff": 0.010752688172043012,
+    "bleedOn": 0.018691588785046728,
+    "missingFailureOff": 0.10891089108910891,
+    "missingFailureOn": 0.15151515151515152,
+    "observedMRI_RD": -0.023255813953488372,
+    "missingFailure_RD": -0.04260426042604261,
+    "anyAE_total": 118
+  },
+  "checks": [
+    {
+      "name": "safety denominators",
+      "pass": true
+    },
+    {
+      "name": "total conserved",
+      "pass": true
+    },
+    {
+      "name": "MRI denominators",
+      "pass": true
+    },
+    {
+      "name": "SAE rounding",
+      "pass": true
+    },
+    {
+      "name": "missing as failure rounding",
+      "pass": true
+    },
+    {
+      "name": "AE total",
+      "pass": true
+    },
+    {
+      "name": "observed RD",
+      "pass": true
+    },
+    {
+      "name": "missing failure RD",
+      "pass": true
+    },
+    {
+      "name": "SAF bleed percent differs from displayed ITT rounding",
+      "pass": true
+    }
+  ],
+  "passed": 9,
+  "total": 9
+}
