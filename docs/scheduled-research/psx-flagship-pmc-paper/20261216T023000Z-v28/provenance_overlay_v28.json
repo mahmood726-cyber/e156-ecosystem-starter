@@ -1,0 +1,18 @@
+{
+  "schema": "psx-provenance-overlay-v1",
+  "base_sha256": "61dd9dad60879ac71d21e7679825ca88a83fd749b295238fa1791c6d7ef374c3",
+  "base_file": "candidate_v05.csv",
+  "changes": [
+    {
+      "nct": "NCT02444338",
+      "fields": {
+        "source_status": "October 4 2024 updated author-hosted copy Table 3 visually checked in prior run; later November 14 publisher update abstract only; final table and source bytes unavailable; human pending",
+        "source_url": "https://faustopinto.com/wp/wp-content/uploads/2024/10/NEJMoa2314328.pdf#page=9",
+        "mortality_source_locator": "October 4 2024 version Table 3 PDF page 9; see source_versions_v22.csv"
+      },
+      "human_verified": false
+    }
+  ],
+  "release_status": "HOLD",
+  "numeric_inputs_changed": false
+}
