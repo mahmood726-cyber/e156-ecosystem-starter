@@ -1,0 +1,2 @@
+-      const output=d.querySelector('#out')?.textContent?.trim()||'';
++      const output=d.querySelector('#result')?.textContent?.trim()||'';

@@ -1,0 +1,15 @@
+{
+  "version": "20261216T061206Z",
+  "checked_at": "2026-12-16T06:14:00Z",
+  "source_commit": "f8ea2005f91af0db385da30a941ad6e1092d877b",
+  "source_blob": "4a40eb6551933fc667764e3b4288f652122699c3",
+  "assertions": {
+    "exact_old_selector_count_before": 1,
+    "old_selector_absent_after": true,
+    "exact_new_selector_count_after": 1,
+    "remote_blob_matches": true,
+    "canonical_index_changed": false
+  },
+  "deployment_status": "queued",
+  "live_tests": "pending"
+}
