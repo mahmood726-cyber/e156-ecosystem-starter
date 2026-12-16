@@ -9,7 +9,7 @@ For a static PSX page, publish a versioned audit page beside the target and rend
 3. undersized buttons, selects, inputs, primary navigation links and review controls;
 4. an explicit reminder that visual and keyboard review are still required.
 
-Use 320 CSS pixels as a demanding baseline, then repeat at 360, 390, 768 and desktop widths. Do not count inline citation links as touch controls unless the interface presents them as controls.
+Use 320 CSS pixels as a demanding baseline, then repeat at 360, 390, 768 and desktop widths. Do not count inline citation links as touch controls unless the interface presents them as controls. A classic iframe scrollbar can reduce a 320-pixel frame to a 305-pixel content viewport; record both values rather than silently calling the content width 320.
 
 ## Release discipline
 

@@ -29,7 +29,7 @@ frame.addEventListener('load',()=>{
   try{
     const d=frame.contentDocument, root=d.documentElement, width=root.clientWidth;
     const overflow=[...d.querySelectorAll('body *')].map(el=>({el,r:el.getBoundingClientRect()})).filter(x=>x.r.right>width+1||x.r.left<-1);
-    const controls=[...d.querySelectorAll('button,select,input:not([type="checkbox"]),nav a,.statusRail a,#review a')].map(el=>({el,r:el.getBoundingClientRect()})).filter(x=>x.r.width<44||x.r.height<44);
+    const controls=[...d.querySelectorAll('button,select,input:not([type="checkbox"]),nav a,.statusRail a')].map(el=>({el,r:el.getBoundingClientRect()})).filter(x=>x.r.width<44||x.r.height<44);
     const labels=a=>a.slice(0,8).map(x=>(x.el.id?'#'+x.el.id:x.el.tagName.toLowerCase())+' '+Math.round(x.r.width)+'×'+Math.round(x.r.height)).join(', ');
     const ok=root.scrollWidth<=width+1&&overflow.length===0&&controls.length===0;
     result.className=ok?'pass':'fail';

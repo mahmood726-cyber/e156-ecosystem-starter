@@ -7,12 +7,28 @@
   "audit_harness": {
     "path": "reconstructions/vericiguat/audits/20261216T040618Z/mobile-320.html",
     "published_branch": "master",
-    "commit": "bace4043bb576487cba1a83c8eec8130054432dc",
-    "blob": "52d69564ccd068a51f4478dc35543dca59dd1fb7",
+    "commit": "1619d2d51cc84768be296ab1bf90c7b6f358607b",
+    "blob": "692213986a78734f1918ef6d675c9bf9a5bf6e98",
     "local_script_compile": "pass",
     "remote_blob_match": "pass",
-    "deployed_render": "hold_pending_pages_propagation",
+    "initial_deployed_render": {
+      "iframe_css_width": 320,
+      "content_viewport_width": 305,
+      "document_width": 305,
+      "overflowing_elements": 0,
+      "warning": "one false positive from an inline review-queue citation"
+    },
+    "deployed_render": "hold_refined_harness_pending_pages_propagation",
     "branch_correction": "initial_checkpoint_on_main_then_identical_blob_committed_to_master"
+  },
+  "interaction_checks": {
+    "keyboard": "ten sequential Tab targets followed the expected first-screen order",
+    "random_effects_result": "RR 0.897 (0.809–0.994)",
+    "fixed_mh_result": "RR 0.897 (0.816–0.985)",
+    "restored_random_effects_result": "RR 0.897 (0.809–0.994)",
+    "inputs_csv_bytes": 4108,
+    "inputs_csv_sha256": "55635e17bb52ba5ac99082267ac36d0206a7ffc0f7c048be5003fea1a2a9243d",
+    "receipt_hash_match": true
   },
   "source_link_checks": {
     "victor_pubmed": "reachable",
