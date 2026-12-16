@@ -1,0 +1,23 @@
+{
+  "tb": {
+    "failure_or_recurrence": {
+      "crude_rd_per_1000": -69.23076923076924,
+      "crude_rr": 0.5909090909090909,
+      "projected_rd_per_1000_from_exact_control_risk": [-69.38461538461539, -128.6153846153846, 72.76923076923076],
+      "rounded_projection": [-69, -129, 73]
+    },
+    "acquired_resistance": {
+      "crude_rd_per_1000": -46.15384615384615,
+      "crude_rr": 0.0,
+      "projected_rd_per_1000_from_exact_control_risk": [32.30769230769231, -15.230769230769228, 154.15384615384613],
+      "rounded_projection": [32, -15, 154]
+    }
+  },
+  "ai_parser": {
+    "native_coverage_pct": 63.63636363636363,
+    "strict_coverage_pct": 70.66115702479338,
+    "absolute_percentage_point_difference": 7.024793388429752,
+    "pair_difference": 17,
+    "scope": "aggregate arithmetic only; parser semantics and clinical truth remain unverified here"
+  }
+}

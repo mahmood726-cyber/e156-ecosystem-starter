@@ -1,0 +1,31 @@
+{
+  "version": "20261216T074036Z",
+  "status": "COMPLETED_WITH_IN_PROGRESS_PEER",
+  "inventory": {"total": 25, "active": 16, "paused": 9},
+  "active_prompt_safeguards": {
+    "upload_recovery_v2": "16/16",
+    "private_gmail_fallback": "16/16"
+  },
+  "active_tasks": [
+    {"title": "PSX Malaria Flagship", "state": "completed", "scientific_status": "HOLD"},
+    {"title": "PSX TB Flagship", "state": "completed_after_initial_queue_delay", "scientific_status": "HOLD"},
+    {"title": "PSX AF Flagship Paper", "state": "completed", "scientific_status": "HOLD"},
+    {"title": "PSX flagship PMC paper", "state": "completed", "scientific_status": "HOLD"},
+    {"title": "Improve PSX design", "state": "completed", "scientific_status": "presentation_only; release holds preserved"},
+    {"title": "Verify scheduled GitHub backups", "state": "completed", "scientific_status": "not_applicable"},
+    {"title": "Hourly Synthesis Observatory", "state": "completed", "scientific_status": "HOLD"},
+    {"title": "Hourly Cardiology Synthesis Audit", "state": "completed", "scientific_status": "PRESELECTION_HOLD_HISTORICAL_CLEARANCE"},
+    {"title": "Hourly Lancet Synthesis Audit", "state": "completed", "scientific_status": "HOLD"},
+    {"title": "Hourly AI Synthesis Audit", "state": "completed", "scientific_status": "HOLD"},
+    {"title": "Hourly Regulatory Synthesis Audit", "state": "completed", "scientific_status": "HOLD"},
+    {"title": "Hourly Gulf Synthesis Audit", "state": "completed", "scientific_status": "HOLD; reporting-window explanation provisional"},
+    {"title": "Hourly Google Synthesis Audit", "state": "completed", "scientific_status": "HOLD"},
+    {"title": "Check scheduled tasks", "state": "in_progress", "scientific_status": "not_applicable"},
+    {"title": "Hourly African Synthesis Audit", "state": "completed", "scientific_status": "HOLD"},
+    {"title": "UKLFI evidence audit", "state": "completed", "scientific_status": "HOLD"}
+  ],
+  "paused_tasks": {"count": 9, "action": "left untouched as directed"},
+  "outreach": "none",
+  "backup_email": "not needed",
+  "human_verification_created": false
+}
