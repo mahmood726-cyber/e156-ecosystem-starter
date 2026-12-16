@@ -1,0 +1,235 @@
+{
+  "edition": "psx-tb-semantic-0.1",
+  "runtime": "V8 JavaScript isolate; no browser or storage writes",
+  "synthetic": true,
+  "checks": [
+    {
+      "name": "complete key",
+      "pass": true
+    },
+    {
+      "name": "missing trialFamily",
+      "pass": true
+    },
+    {
+      "name": "missing contrast",
+      "pass": true
+    },
+    {
+      "name": "missing outcome",
+      "pass": true
+    },
+    {
+      "name": "missing definition",
+      "pass": true
+    },
+    {
+      "name": "missing population",
+      "pass": true
+    },
+    {
+      "name": "missing estimand",
+      "pass": true
+    },
+    {
+      "name": "missing anchor",
+      "pass": true
+    },
+    {
+      "name": "missing stratum",
+      "pass": true
+    },
+    {
+      "name": "missing strategy",
+      "pass": true
+    },
+    {
+      "name": "missing comparator",
+      "pass": true
+    },
+    {
+      "name": "missing measure",
+      "pass": true
+    },
+    {
+      "name": "missing adjustment",
+      "pass": true
+    },
+    {
+      "name": "missing unit",
+      "pass": true
+    },
+    {
+      "name": "valid structural pair",
+      "pass": true
+    },
+    {
+      "name": "never authorize",
+      "pass": true
+    },
+    {
+      "name": "source revision not distinct result",
+      "pass": true
+    },
+    {
+      "name": "source revision invalidates snapshot",
+      "pass": true
+    },
+    {
+      "name": "count changes snapshot",
+      "pass": true
+    },
+    {
+      "name": "duplicate both held",
+      "pass": true
+    },
+    {
+      "name": "same family alternate contrast held",
+      "pass": true
+    },
+    {
+      "name": "hold stratum \"B\"",
+      "pass": true
+    },
+    {
+      "name": "hold strategy \"individualized\"",
+      "pass": true
+    },
+    {
+      "name": "hold anchor \"treatment-end\"",
+      "pass": true
+    },
+    {
+      "name": "hold week 71",
+      "pass": true
+    },
+    {
+      "name": "hold measure \"OR\"",
+      "pass": true
+    },
+    {
+      "name": "hold adjustment \"adjusted\"",
+      "pass": true
+    },
+    {
+      "name": "hold unit \"events\"",
+      "pass": true
+    },
+    {
+      "name": "hold estimand \"per-protocol\"",
+      "pass": true
+    },
+    {
+      "name": "hold cells [11,10,4,10]",
+      "pass": true
+    },
+    {
+      "name": "hold cells [0,10,4,10]",
+      "pass": true
+    },
+    {
+      "name": "hold cells [2,0,4,10]",
+      "pass": true
+    },
+    {
+      "name": "hold cells [2.5,10,4,10]",
+      "pass": true
+    },
+    {
+      "name": "hold locator \"\"",
+      "pass": true
+    },
+    {
+      "name": "batch mismatch definition",
+      "pass": true
+    },
+    {
+      "name": "batch mismatch population",
+      "pass": true
+    },
+    {
+      "name": "batch mismatch comparator",
+      "pass": true
+    },
+    {
+      "name": "batch mismatch week",
+      "pass": true
+    },
+    {
+      "name": "review roundtrip",
+      "pass": true
+    },
+    {
+      "name": "edition present",
+      "pass": true
+    },
+    {
+      "name": "matching drafts hold",
+      "pass": true
+    },
+    {
+      "name": "case duplicate",
+      "pass": true
+    },
+    {
+      "name": "stale source",
+      "pass": true
+    },
+    {
+      "name": "stale edition",
+      "pass": true
+    },
+    {
+      "name": "forged authorization",
+      "pass": true
+    },
+    {
+      "name": "unsure",
+      "pass": true
+    },
+    {
+      "name": "wrong observed",
+      "pass": true
+    },
+    {
+      "name": "sidecar not bus",
+      "pass": true
+    },
+    {
+      "name": "sidecar JSON roundtrip",
+      "pass": true
+    }
+  ],
+  "upstream": {
+    "blob": "8a6daf86fd90efc12ff78b344921cb77e782e647",
+    "probes": [
+      {
+        "name": "upstream normalization discards trialFamily",
+        "pass": true
+      },
+      {
+        "name": "upstream normalization discards provenance and human status",
+        "pass": true
+      },
+      {
+        "name": "untagged rows do not block measureConsistency",
+        "pass": true
+      },
+      {
+        "name": "mixed explicit measures detected by separate helper",
+        "pass": true
+      },
+      {
+        "name": "buildEnvelope does not itself block mixed measures",
+        "pass": true
+      },
+      {
+        "name": "held schema rejected by upstream validate",
+        "pass": true
+      }
+    ]
+  },
+  "passed": 49,
+  "upstreamPassed": 6,
+  "humanVerified": 0
+}
