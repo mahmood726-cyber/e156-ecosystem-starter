@@ -1,0 +1,65 @@
+{
+  "status": "HOLD; AI simulated tests only; no human approval",
+  "date": "2026-12-16",
+  "scope": "Actual fetched ledger and reconciliation engine; V8 tests; Node test script prepared but not executed. Pin from GitHub response, not independently hashed in V8.",
+  "ledger_blob": "1e81aae66c1840b562941dd6803774f45f7df8aa",
+  "engine_blob": "e35275629f7e15bec243511b524b45a90d7fda9f",
+  "previous_cli_blob": "58c909c4163845898e1d6ef90f60687c3f409ca9",
+  "original_protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+  "tests": [
+    {
+      "name": "ledger pin matches expected",
+      "pass": true
+    },
+    {
+      "name": "all 11 items pending without reviews",
+      "pass": true
+    },
+    {
+      "name": "zero release and AllMeta export",
+      "pass": true
+    },
+    {
+      "name": "single reviewer pending",
+      "pass": true
+    },
+    {
+      "name": "two synthetic agreements remain held",
+      "pass": true
+    },
+    {
+      "name": "old export and old row rejected",
+      "pass": true
+    },
+    {
+      "name": "mixed fresh and stale export rejected",
+      "pass": true
+    },
+    {
+      "name": "same normalized reviewer refused",
+      "pass": true
+    },
+    {
+      "name": "disagreement requires adjudication",
+      "pass": true
+    },
+    {
+      "name": "fabricated source hash rejected",
+      "pass": true
+    },
+    {
+      "name": "unknown item rejected",
+      "pass": true
+    },
+    {
+      "name": "every item accepts a synthetic proposal check without release",
+      "pass": true
+    }
+  ],
+  "limitations": [
+    "No browser saved download readback",
+    "No native database search completion",
+    "No authenticated reviewer identity",
+    "No clinical pooling or release"
+  ]
+}

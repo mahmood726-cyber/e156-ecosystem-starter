@@ -1,0 +1,2 @@
+# PSX-MAL-01 — reviewer version reconciliation
+AI-provisional HOLD; synthetic review tests only. No investigator approval, clinical transfer or release. Reuse of existing reconciliation engine at pinned blob e35275629f7e15bec243511b524b45a90d7fda9f. Test reads the version ledger from the workspace directory; reconstruct directory layout with the prior archive. V8 tests executed; Node script not executed. No private links, named review records or restricted source bytes.
