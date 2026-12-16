@@ -1,0 +1,62 @@
+[
+  {
+    "id": "s23-hfh-window",
+    "trial": "RESHAPE-HF / HF2",
+    "label": "Eligibility time window",
+    "candidate": "12 months for prior HF admission; 90 days for natriuretic peptides, per Table 1.",
+    "source_data": "The design article abstract and narrative place both qualifying criteria within 90 days. Table 1 separates the admission window (12 months) from BNP ≥300 or NT-proBNP ≥1000 pg/mL (90 days).",
+    "locator": "Anker et al., 23 April 2024; Abstract Methods, Patient population, Table 1",
+    "url": "https://doi.org/10.1002/ejhf.3247",
+    "note": "Do not conflate the windows. Dated protocol/amendment and actual implementation still require confirmation.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "c3fc4bbdab47469136bb4b8ccf70177508a0a17f7d2dfaf6454a9af5a05c8d67"
+  },
+  {
+    "id": "s23-lvef-change",
+    "trial": "RESHAPE-HF / HF2",
+    "label": "Eligibility changed over recruitment",
+    "candidate": "Final reported LVEF range 20–50%; original ranges varied by NYHA class.",
+    "source_data": "Design article reports initial LVEF 15–35% in NYHA II and 15–45% in NYHA III/IV, later 20–50%.",
+    "locator": "Anker et al., 23 April 2024; Abstract Methods and Patient population",
+    "url": "https://doi.org/10.1002/ejhf.3247",
+    "note": "Dates, implementation and number of participants under each version unknown. Do not claim all participants had identical eligibility rules.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "0600453c695856e6596244787dc79e1ba7d00620aea48a2fe9099a088ca54b2c"
+  },
+  {
+    "id": "s23-version",
+    "trial": "RESHAPE-HF / HF2",
+    "label": "Outcome source version qualification",
+    "candidate": "October Table 3 checked previously; November publisher table not verified.",
+    "source_data": "Prior v22 source ledger documents HR 0.73 (0.51–1.05) in October 2024 copy, and later publisher update 14 November. Fresh publisher supplement and coauthor copy retrieval unsuccessful.",
+    "locator": "Prior source_versions_v22.csv; final publisher abstract / Notes",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2314328",
+    "note": "This qualifies older citable r-hr/r-time fields describing the final table as checked; agreement to old fields cannot certify the later version. Verify the later original Table 3 and appendix.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "c2bb5c31a336f27d640555c4a5aabc83c974cf555183129e9c0cfab984168610"
+  },
+  {
+    "id": "s23-legacy",
+    "trial": "RESHAPE-HF / HF2",
+    "label": "Legacy trial participant independence",
+    "candidate": "42 recruited; independent randomized cohort and outcomes not established.",
+    "source_data": "Prior v21 investigator interview links the original RESHAPE-HF recruitment to the revised investigator-sponsored programme; no participant-level disposition documented.",
+    "locator": "Cardiac Interventions Today, March/April 2017; prior v21 evidence ledger",
+    "url": "https://assets.bmctoday.net/citoday/pdfs/cit0317_5Q_vonBardeleben.pdf",
+    "note": "Do not add 42 to randomized denominators. Confirm original registry history, participant overlap and outcomes.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "66cf1407ee4e95df5673041d6331cdc6e0d35d89eddafd07b884a7de9ce2a040"
+  }
+]
