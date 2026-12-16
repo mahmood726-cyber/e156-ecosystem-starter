@@ -1,0 +1,19 @@
+{
+  "name": "pubmed-expanded",
+  "status": "failed",
+  "requests": [
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=%28%22Mitral+Valve+Insufficiency%22%5BMeSH+Terms%5D+OR+mitral+regurgitat%2A%5Btiab%5D+OR+mitral+insufficien%2A%5Btiab%5D%29+AND+%28MitraClip%5Btiab%5D+OR+%22mitra+clip%22%5Btiab%5D+OR+PASCAL%5Btiab%5D+OR+TEER%5Btiab%5D+OR+TMVr%5Btiab%5D+OR+%22edge-to-edge%22%5Btiab%5D+OR+%22edge+to+edge%22%5Btiab%5D+OR+%28%28transcatheter%5Btiab%5D+OR+percutaneous%5Btiab%5D%29+AND+mitral%5Btiab%5D+AND+repair%5Btiab%5D%29%29&retmode=json&retstart=0&retmax=10000",
+      "started": "2026-12-16T08:30:18.572027+00:00",
+      "file": "page-0.json",
+      "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))",
+      "finished": "2026-12-16T08:30:23.583655+00:00"
+    }
+  ],
+  "ids": null,
+  "count": null,
+  "kind": "pubmed",
+  "query": "(\"Mitral Valve Insufficiency\"[MeSH Terms] OR mitral regurgitat*[tiab] OR mitral insufficien*[tiab]) AND (MitraClip[tiab] OR \"mitra clip\"[tiab] OR PASCAL[tiab] OR TEER[tiab] OR TMVr[tiab] OR \"edge-to-edge\"[tiab] OR \"edge to edge\"[tiab] OR ((transcatheter[tiab] OR percutaneous[tiab]) AND mitral[tiab] AND repair[tiab]))",
+  "retrieval_schema": "psx-api-v2",
+  "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))"
+}
