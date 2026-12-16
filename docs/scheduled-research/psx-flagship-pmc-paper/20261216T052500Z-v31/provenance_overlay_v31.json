@@ -1,0 +1,17 @@
+{
+  "base_file": "candidate_PROVISIONAL_v28.csv",
+  "base_sha256": "e516d8fdfd48d11a71fdc6c12ca80479b06713e3626d3f4e58529981baaf342c",
+  "release_status": "HOLD",
+  "numeric_inputs_changed": false,
+  "changes": [
+    {
+      "nct": "NCT02444338",
+      "human_verified": false,
+      "fields": {
+        "source_status": "October 4 and November 14 2024 copies visually checked for Table 3 mortality; later copy publicly CME-hosted; original publisher bytes and appendix/SAP unavailable; human pending",
+        "source_url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=9",
+        "mortality_source_locator": "November 14 2024 update, printed p1807 PDF p9 Table 3 mortality row and Cox footnote; version declaration p1799 PDF p1"
+      }
+    }
+  ]
+}
