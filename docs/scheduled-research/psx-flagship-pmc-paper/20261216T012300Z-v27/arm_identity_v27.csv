@@ -1,0 +1,3 @@
+field,primary_report,linked_report,source_primary,source_linked,status
+device_randomized_n,250,255,https://pubmed.ncbi.nlm.nih.gov/39216092/,https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027,apparent reversal indexed text only
+control_randomized_n,255,250,https://pubmed.ncbi.nlm.nih.gov/39216092/,https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027,apparent reversal indexed text only
