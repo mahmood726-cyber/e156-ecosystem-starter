@@ -1,0 +1,42 @@
+{
+  "status": "HOLD; human review pending; annotation feasibility, not clinical verification",
+  "sourceCommit": "1bc768d4d098c727c9866eeff909297c38a3e84c",
+  "sourceBlob": "20d08e1dd6b31e24f5f5116696bcaba67f34fe23",
+  "results": {
+    "rows": 485,
+    "fields": [
+      "intervention_mean",
+      "intervention_standard_deviation",
+      "intervention_group_size",
+      "comparator_mean",
+      "comparator_standard_deviation",
+      "comparator_group_size"
+    ],
+    "unknown": [
+      189,
+      228,
+      42,
+      195,
+      229,
+      42
+    ],
+    "full": 242,
+    "finite": 242,
+    "valid": 242,
+    "nonfinite": 0,
+    "invalid": 0,
+    "zero": 1,
+    "reasons": {}
+  },
+  "savedUnknown": {
+    "intervention_mean": 189,
+    "intervention_standard_deviation": 228,
+    "intervention_group_size": 42,
+    "comparator_mean": 195,
+    "comparator_standard_deviation": 229,
+    "comparator_group_size": 42,
+    "total": 925
+  },
+  "savedCoverage": 0.6363636363636364,
+  "impliedUnderStrictDenominator": 154
+}
