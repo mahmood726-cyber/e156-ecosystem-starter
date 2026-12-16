@@ -337,6 +337,24 @@
       }
     },
     {
+      "id": "scripts/tested-after-edit.py",
+      "kind": "script",
+      "name": "tested-after-edit",
+      "stops": "A Claude Code session whose last code edit (Edit/Write/MultiEdit/NotebookEdit to a non-.md/.txt/.rst file) was not followed by a test command, or whose last test run after that edit failed or never returned (UNTESTED, exit 1); a missing or unreadable transcript, no tool calls, or no code edit is INCONCLUSIVE (exit 2), never a pass.",
+      "would_not_stop": [
+        "Weak tests: it checks that tests ran and passed, not what they assert (pair with scripts/blank-and-rerun.py and scripts/pass-to-pass.py).",
+        "A narrow test command (one file, -k filter) counted as a test run.",
+        "Code changed through the shell (sed, echo >, a script) rather than an edit tool.",
+        "A test command that exits 0 on failure (for example piped through `| tail`).",
+        "Subagent sessions, which are separate transcript files.",
+        "Anything, unless someone runs it: no CI job or hook calls it."
+      ],
+      "source": "scripts/tested-after-edit.py docstring 'WHAT IT DOES NOT CHECK'; docs/AGENT-TEST-INTEGRITY.md section 4.",
+      "seal": {
+        "scripts/tested-after-edit.py": "e41256b6ef0a91c27218668593b393ca3e20399b166a98d7228879b55687f884"
+      }
+    },
+    {
       "id": "scripts/check-i18n-parity.sh",
       "kind": "script",
       "name": "check-i18n-parity",
