@@ -1,0 +1,34 @@
+{
+  "edition": "20261216T0837Z",
+  "source": {
+    "trial": "ODIn-AF",
+    "outcome": "New cerebral microlesions",
+    "months": 12,
+    "withdrawal": {
+      "events": 0,
+      "n": 90,
+      "randomized": 101
+    },
+    "continuation": {
+      "events": 2,
+      "n": 86,
+      "randomized": 99
+    },
+    "publication": "https://doi.org/10.1007/s00392-023-02319-9",
+    "registry": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-003492-35/results",
+    "registryVersion": "v1, 2022-11-02",
+    "publicationVersion": "2023-11-03",
+    "sourceHash": null,
+    "versionHistoryComplete": false
+  },
+  "status": "source-count arithmetic",
+  "scenario": {
+    "withdrawalEvents": 0,
+    "continuationEvents": 2,
+    "differencePP": -2.3255813953488373
+  },
+  "sourceVersionHold": true,
+  "searchComplete": false,
+  "humanSignoffs": 0,
+  "releaseAllowed": false
+}

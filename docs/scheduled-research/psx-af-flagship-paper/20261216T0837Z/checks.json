@@ -1,0 +1,24 @@
+{
+  "html_sha256": "60e2f0ca57369e99fdd7bf2e4da821869cb7bf5afa88a314acbc30fd34c18cab",
+  "source_payload_checks": [
+    {
+      "state": "source",
+      "bytes": 873,
+      "sha256": "df6b370d2c482584c164b022ab430df935aa33d1bc72d93bb56659ea52341700",
+      "verification": "source payload only"
+    },
+    {
+      "state": "edited",
+      "bytes": 876,
+      "sha256": "ba9255c7826fcd226713c7905707a0af5ba31205d29667733abc01717c3d304d",
+      "verification": "source payload only"
+    },
+    {
+      "state": "invalid",
+      "bytes": 766,
+      "sha256": "8217869a30e36f6edb03e571cd50e13922b99573f39346230b59c1ce91155bed",
+      "verification": "source payload only"
+    }
+  ],
+  "browser": "blocked by administrator on file navigation; no download/readback or layout/keyboard tests"
+}
