@@ -1,0 +1,20 @@
+trial,report,outcome,time_months,arm,events,n,status,source,locator
+NCT00360230,Owusu-Agyei,SAE,10,AS01E 012,13,90,inferred_unique_from_14.4pct,https://doi.org/10.1371/journal.pone.0007302,Results Safety and participant flow
+NCT00360230,Owusu-Agyei,SAE,10,rabies 012,6,45,inferred_unique_from_13.3pct,https://doi.org/10.1371/journal.pone.0007302,Results Safety and participant flow
+NCT00360230,Owusu-Agyei,SAE,19,AS01E 012,22,90,inferred_unique_from_24.4pct,https://doi.org/10.1371/journal.pone.0007302,Results Safety and participant flow
+NCT00360230,Owusu-Agyei,SAE,19,rabies 012,7,45,inferred_unique_from_15.6pct,https://doi.org/10.1371/journal.pone.0007302,Results Safety and participant flow
+NCT03276962,Samuels,SAE,21,R012-20,48,298,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,severe malaria,21,R012-20,13,298,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,fatal SAE,21,R012-20,1,298,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,SAE,21,R012-14,45,294,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,severe malaria,21,R012-14,14,294,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,fatal SAE,21,R012-14,1,294,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,SAE,21,Fx012-14,47,304,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,severe malaria,21,Fx012-14,15,304,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,fatal SAE,21,Fx012-14,0,304,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,SAE,21,Fx017-20,62,311,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,severe malaria,21,Fx017-20,20,311,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,fatal SAE,21,Fx017-20,2,311,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,SAE,21,rabies,71,293,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,severe malaria,21,rabies,31,293,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote
+NCT03276962,Samuels,fatal SAE,21,rabies,0,293,machine_transcription_human_pending,https://stacks.cdc.gov/view/cdc/121151/cdc_121151_DS1.pdf,Table 2 p26 footnote

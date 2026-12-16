@@ -1,0 +1,6 @@
+trial,report,scenario,vaccine_events,vaccine_n,control_events,control_n,RR,lower95,upper95,risk_difference_per1000
+NCT00360230,Owusu-Agyei,published (label 19 months),13,90,6,45,1.083333,0.441009,2.661196,11.111111
+NCT00360230,Owusu-Agyei,primary month 10 inferred from rounded rates,13,90,6,45,1.083333,0.441009,2.661196,11.111111
+NCT00360230,Owusu-Agyei,primary month 19 inferred from rounded rates,22,90,7,45,1.571429,0.726430,3.399349,88.888889
+NCT03276962,Samuels,published Fig 2,48,298,71,292,0.662444,0.476831,0.920311,-82.076859
+NCT03276962,Samuels,primary month 21,48,298,71,293,0.664713,0.478431,0.923526,-81.246994

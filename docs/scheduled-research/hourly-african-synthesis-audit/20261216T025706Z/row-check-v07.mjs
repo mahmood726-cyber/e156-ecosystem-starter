@@ -1,0 +1,3 @@
+// Independent calculation; node row-check-v07.mjs. No AllMeta execution.
+const rows=[["NCT00360230","Owusu-Agyei","published (label 19 months)",13,90,6,45],["NCT00360230","Owusu-Agyei","primary month 10 inferred from rounded rates",13,90,6,45],["NCT00360230","Owusu-Agyei","primary month 19 inferred from rounded rates",22,90,7,45],["NCT03276962","Samuels","published Fig 2",48,298,71,292],["NCT03276962","Samuels","primary month 21",48,298,71,293]];
+for(const [id,report,scenario,a,n,b,m] of rows){if(!(a>0&&a<=n&&b>0&&b<=m))throw Error('invalid');const rr=(a/n)/(b/m),s=Math.sqrt(1/a-1/n+1/b-1/m);console.log(JSON.stringify({id,report,scenario,rr,lower:Math.exp(Math.log(rr)-1.96*s),upper:Math.exp(Math.log(rr)+1.96*s),rdPer1000:1000*(a/n-b/m)}));}
