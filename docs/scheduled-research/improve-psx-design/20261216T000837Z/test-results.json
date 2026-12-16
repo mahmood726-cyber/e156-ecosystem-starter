@@ -51,10 +51,18 @@
     "source_commit": "d7925e33f6181a07a9d6ad9d3fbfff7bb4fb53ef",
     "source_blob": "88b9cdb58bb57ed85312e2ccbc52bf7d66a8a587",
     "source_blob_read_back": true,
-    "build_workflow_status_at_final_check": "queued",
-    "pages_workflow_status_at_final_check": "queued",
-    "live_edition_0_4_verified": false,
-    "live_edition_observed": "0.3"
+    "build_workflow_status_at_final_check": "completed_success",
+    "pages_workflow_status_at_final_check": "completed_success",
+    "generated_site_commit": "8094c0280c70e065a811ce68fc4e2a694686a601",
+    "live_edition_0_4_verified": true,
+    "live_edition_observed": "0.4",
+    "static_source_target_blank_verified": true,
+    "dynamic_source_target_blank_verified": true,
+    "separate_source_tab_observed": true,
+    "review_json_download_read_back_edition": "0.4",
+    "personal_review_download_read_back_edition": "0.4",
+    "edition_0_4_keyboard_tab_sequence_steps": 8,
+    "page_origin_console_errors_observed": 0
   },
   "narrow_render": {
     "verified": false,

@@ -27,7 +27,7 @@ Edition 0.4 was committed as a presentation- and provenance-only change:
 
 The canonical source blob was read back successfully. Embedded data, downloadable research files and model code were byte-identical to edition 0.3; the updated browser script passed a syntax check.
 
-At the end-of-run deployment check, the GitHub Actions build and Pages deployment were queued and the live URL still served edition 0.3. Live edition 0.4 behaviour therefore remains a deployment hold, not a claimed test success.
+The build and Pages workflows subsequently completed successfully. The live page served edition 0.4. Static and dynamically rendered source links exposed `target="_blank"` and `rel="noopener"`; activating the first source created a separate browser tab. Both downloaded review files were read back and identified edition 0.4. Eight-step keyboard traversal remained logical. No page-origin console error was observed; browser-extension metadata errors were excluded from the page assessment.
 
 ## Human and release status
 
@@ -36,6 +36,7 @@ AI-assisted design check only. No independent human scientific sign-off, author 
 ## Commits
 
 - Canonical source: `d7925e33f6181a07a9d6ad9d3fbfff7bb4fb53ef`
+- Generated site build: `8094c0280c70e065a811ce68fc4e2a694686a601`
 - Canonical blob: `88b9cdb58bb57ed85312e2ccbc52bf7d66a8a587`
 - Initial public checkpoint: `f44e0e3405008273319473d76f2effd34fb70bc6`
 

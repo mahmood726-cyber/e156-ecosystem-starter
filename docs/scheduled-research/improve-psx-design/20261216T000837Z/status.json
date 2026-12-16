@@ -1,7 +1,7 @@
 {
   "task": "improve-psx-design",
   "version": "20261216T000837Z",
-  "status": "SOURCE_COMMITTED_WITH_DEPLOYMENT_HOLD",
+  "status": "LIVE_EDITION_0_4_VERIFIED_WITH_MOBILE_HOLD",
   "canonical": {
     "repository": "mahmood726-cyber/mahmood726-cyber.github.io",
     "branch": "master",
@@ -25,15 +25,17 @@
     "edition_0_4_script_syntax_valid": true,
     "data_analytic_code_and_embedded_files_unchanged": true,
     "edition_0_4_remote_source_verified": true,
-    "edition_0_4_live_render_verified": false,
+    "edition_0_4_live_render_verified": true,
+    "edition_0_4_external_source_tab_verified": true,
+    "edition_0_4_review_exports_read_back": true,
+    "edition_0_4_keyboard_sequence_verified": true,
     "narrow_render_verified": false
   },
   "holds": [
-    "GitHub Actions build and Pages deployment were still queued at the final check",
     "A permitted true narrow viewport was unavailable in this browser run",
     "Independent human scientific verification remains pending"
   ],
   "human_status": "No independent human sign-off or author adjudication recorded",
-  "next_action": "Recheck workflow completion and live edition 0.4, then test protected source links, edition-stamped downloads and a true narrow viewport."
+  "next_action": "Render edition 0.4 in a permitted true narrow viewport and retain independent human scientific verification gates."
 }
 
