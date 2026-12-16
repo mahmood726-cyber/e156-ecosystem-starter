@@ -1,0 +1,103 @@
+{
+  "case_id": "SYN-CN-STROKE-20261118-ATTENTION-eTICI-001",
+  "audit_date_utc": "2026-11-18",
+  "review_status": "Historical audit draft. No independent human sign-off or final adjudication. Recheck source versions before reuse.",
+  "target": {
+    "authors": "Huang J, Qin L-L, Tao P, Meng C, Chen W, Wu W-Y, Ran Y-Q, Zhou C-Q",
+    "title": "Intra-arterial thrombolysis agents following endovascular thrombectomy for acute ischemic stroke: a network meta-analysis",
+    "journal": "Frontiers in Pharmacology",
+    "doi": "10.3389/fphar.2026.1820597",
+    "published_date": "2026-07-01",
+    "publisher_version_accessed_utc": "2026-11-18",
+    "source_url": "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2026.1820597/full",
+    "registry": "CRD420251250195",
+    "trial_count": 7,
+    "participants_reported": 2131,
+    "primary_model_rerun": false
+  },
+  "primary_source": {
+    "trial": "ATTENTION-IA",
+    "authors": "Hu et al.",
+    "date": "2025-01-14",
+    "journal": "BMJ",
+    "doi": "10.1136/bmj-2024-080489",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11729139/",
+    "source_locator": "Results > Baseline characteristics > Table 1 > Final eTICI grade (2b50, 2b67, 2c, 3)",
+    "n_active": 104,
+    "n_control": 104,
+    "eTICI_counts": {
+      "active": {
+        "3": 72,
+        "2b50": 6,
+        "2b67": 14,
+        "2c": 12
+      },
+      "control": {
+        "3": 78,
+        "2b50": 2,
+        "2b67": 8,
+        "2c": 16
+      }
+    },
+    "source_version_accessed_utc": "2026-11-18"
+  },
+  "findings": [
+    {
+      "key": "10.3389/fphar.2026.1820597|ATTENTION-IA eTICI 2b50/67 misreporting|Table 1",
+      "classification": "Verified",
+      "review_locator": "Table 1, ATTENTION-IA study rows, eTICI after EVT 2b50/67 column",
+      "reported": {
+        "active_percent": 0,
+        "control_percent": 0
+      },
+      "original_source": {
+        "active_count": 20,
+        "active_n": 104,
+        "active_percent_corrected": 19.2,
+        "control_count": 10,
+        "control_n": 104,
+        "control_percent_corrected": 9.6
+      },
+      "detail": "The two other eTICI-grade percentages 2c=11.5%, 3=69.2% active and 2c=15.4%, 3=75.0% control match the original. Published rows with 0% for eTICI 2b50/67 sum to 80.7% and 90.4% rather than approximately 100%.",
+      "caveat": "A source-coding NA token rendered as zero is a possible transcription cause. Analytical input error is not established."
+    },
+    {
+      "key": "10.3389/fphar.2026.1820597|eTICI >=2c-restricted sensitivity inclusion of ATTENTION-IA|Methods 2.6 and Results 3.8",
+      "classification": "Suspected",
+      "review_locator": "Methods section 2.6, sensitivity analysis #3; Results section 3.8",
+      "reported": "Exclude CHOICE, ANGEL-TNK, PEARL and DATE, and describe remaining set as patients all achieving eTICI >=2c.",
+      "source_check": "ATTENTION-IA enrolled 30 of 208 patients with final eTICI 2b50 or 2b67; it does not appear in the four excluded trials.",
+      "counterevidence": "Authors may have used an unpublished patient-level eTICI >=2c subgroup (178 patients) or the exclusion-list wording may be incomplete.",
+      "status": "NOT_ENOUGH_INFO to establish that an erroneous full-trial aggregate entered the restricted Bayesian fit; no original NMA rerun"
+    }
+  ],
+  "independent_arithmetic_python": {
+    "active_count_reconciled": "6+14+12+72=104",
+    "control_count_reconciled": "2+8+16+78=104",
+    "active_2b_percent": "(6+14)/104*100=19.230769%",
+    "control_2b_percent": "(2+8)/104*100=9.615385%",
+    "below_2c": "20+10=30/208=14.4231%",
+    "retained_at_2c_or_higher": "12+72+16+78=178/208",
+    "published_table_percent_sums": {
+      "active": 80.7,
+      "control": 90.4
+    },
+    "seven_rct_total_negative_control": "113+534+540+208+255+324+157=2131; matches reported",
+    "original_model_rerun": false,
+    "statistical_inference": "Table reporting discrepancy verified; any effect on pooled ORs, CrIs, SUCRA or network connectivity not demonstrated"
+  },
+  "twelve_point_checklist": {
+    "01_protocol_version_lock": "Paper 2026-07-01; source RCT 2025-01-14; accessed 2026-11-18; PROSPERO CRD420251250195 registration revisions not fetched; no source SHA256 asserted",
+    "02_trial_family_overlap": "Seven unique named RCTs; no duplicate family established",
+    "03_PICO_endpoint_timepoint": "RCT ATTENTION-IA posterior circulation, eTICI >=2b50; meta primary 90-day mRS 0-1; sensitivity advertised eTICI >=2c only",
+    "04_trial_counts_denominator_SD_SE_scales": "Seven-trial 2131 total reconciles; ATTENTION-IA 104/104 correct; eTICI-grade 2b50/67 source percentages omitted/mislabeled",
+    "05_pairwise_estimator_CI_sensitivity": "Underlying trial data checked; no original Bayesian fit or pairwise model rerun",
+    "06_network_graph": "At least POST-UK/POST-TNK/ATTENTION-IA retained by authors' exclusion list; actual sensitivity graph not obtained",
+    "07_transitivity": "Posterior-vs-anterior stroke clinical differences acknowledged by NMA and examined separately",
+    "08_inconsistency": "Review declares no study-level closed loops for node splitting",
+    "09_multi_arm_covariance": "DATE three-arm trial 46/46/65 appears once; native model input unavailable; no error alleged",
+    "10_rankings": "SUCRA implications of potentially mis-specified restricted population are unknown",
+    "11_negative_control": "RCT original four eTICI grade counts sum exactly; seven-study sample sum matches 2131",
+    "12_cross_section_code_figure_correction": "Table 1 conflicts with original RCT; Methods 2.6 and Results 3.8 repeat four-trial exclusion list; original model inputs, complete supplement, published correction record remain unverified"
+  }
+}
