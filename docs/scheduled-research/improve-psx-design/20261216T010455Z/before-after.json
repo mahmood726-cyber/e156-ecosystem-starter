@@ -1,0 +1,28 @@
+{
+  "before": {
+    "edition": "0.4",
+    "verification_summary_at_first_answer": "distributed across hero warning and explanatory prose",
+    "live_download_edition_checked": true
+  },
+  "after": {
+    "edition": "0.5",
+    "verification_summary_at_first_answer": [
+      ["Source links", "Visible"],
+      ["Displayed arithmetic", "Reproduced"],
+      ["Search update", "Incomplete"],
+      ["Independent human sign-off", "Pending"]
+    ],
+    "semantic_structure": "ul aria-label=Verification status",
+    "narrow_layout_specification": "2 columns below 600 px; 1 column below 360 px"
+  },
+  "unchanged": [
+    "source counts",
+    "trial data",
+    "effect estimates",
+    "analysis methods",
+    "uncertainty wording",
+    "release gates",
+    "human verification status"
+  ]
+}
+

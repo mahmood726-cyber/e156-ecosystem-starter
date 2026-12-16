@@ -1,0 +1,14 @@
+.statusRail {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  list-style: none;
+}
+
+@media (max-width: 600px) {
+  .statusRail { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 360px) {
+  .statusRail { grid-template-columns: 1fr; }
+}
+

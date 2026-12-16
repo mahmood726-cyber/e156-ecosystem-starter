@@ -1,0 +1,65 @@
+{
+  "version": "20261216T010455Z",
+  "page_before": "edition 0.4",
+  "page_after": "edition 0.5",
+  "change_scope": "presentation and provenance only",
+  "desktop_live_before": {
+    "viewport_css_px": [1363, 936],
+    "document_client_width": 1348,
+    "document_scroll_width": 1348,
+    "horizontal_overflow": false,
+    "source_panel_visible": true,
+    "review_queue_visible": true,
+    "downloads_visible": true
+  },
+  "downloads_before_change": {
+    "review_json_read_back": true,
+    "review_json_edition": "0.4",
+    "review_json_status": "local self-report only",
+    "review_checks_true": 0,
+    "inputs_csv_read_back": true,
+    "inputs_csv_bytes": 4108
+  },
+  "source_links_before_change": {
+    "static_target": "_blank",
+    "static_rel": "noopener",
+    "dynamic_target": "_blank",
+    "dynamic_rel": "noopener"
+  },
+  "edition_0_5_static_checks": {
+    "status_list_count": 1,
+    "status_items": 4,
+    "review_export_edition_stamps": 2,
+    "footer_edition_stamps": 1,
+    "stale_export_or_footer_0_4_strings": 0,
+    "responsive_rule_600px": true,
+    "responsive_rule_360px": true,
+    "data_block_unchanged": true,
+    "external_noopener_links_preserved": 22
+  },
+  "canonical": {
+    "source_commit": "f440edf6a4b90061c1e450ca9aacac94cc3219d0",
+    "source_blob": "3450c07d1355db3323e19ac222022718e4cc0b2a",
+    "remote_blob_verified": true,
+    "generated_site_commit": "6181c60e52f38f309c899a878b176d32561d20c0",
+    "build_workflow": "success"
+  },
+  "live_deployment": {
+    "status_at_final_check": "success",
+    "public_page_observed_edition": "0.5",
+    "edition_0_5_claimed_live": true,
+    "status_list_accessible_name": "Verification status",
+    "desktop_status_grid_columns": 4,
+    "keyboard_positions_checked": 9,
+    "all_keyboard_targets_visible": true,
+    "review_json_bytes": 523,
+    "review_json_edition": "0.5",
+    "inputs_csv_bytes": 4108,
+    "page_origin_console_errors": 0
+  },
+  "holds": [
+    "true narrow viewport not available",
+    "independent human scientific verification pending"
+  ]
+}
+
