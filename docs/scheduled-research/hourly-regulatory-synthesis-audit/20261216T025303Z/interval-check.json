@@ -1,0 +1,41 @@
+{
+  "results": [
+    {
+      "counts": [
+        32,
+        59,
+        12,
+        58
+      ],
+      "ci": [
+        15.397757336406748,
+        51.697508589952115
+      ]
+    },
+    {
+      "counts": [
+        28,
+        59,
+        12,
+        58
+      ],
+      "ci": [
+        8.59535797293426,
+        44.940585919526285
+      ]
+    },
+    {
+      "counts": [
+        28,
+        59,
+        13,
+        58
+      ],
+      "ci": [
+        6.6750624009247,
+        43.41260562946688
+      ]
+    }
+  ],
+  "interpretation": "The ordinary Wald interval did not reproduce the ICE article CI. Adding the usual continuity correction, 0.5*(1/n+1/m), reproduces the published primary and protocol-sensitivity CI to one decimal percentage point, and the US label primary interval to whole percentage points. This is a numerical compatibility test, not confirmation of undocumented CI methods. PATH Newcombe score intervals reproduce all three abstract CI endpoints to whole percentage points; procedure not yet verified. PATH rows orient control minus treatment for positive absolute benefit; the recorded RR is control/treatment, not treatment/control."
+}
