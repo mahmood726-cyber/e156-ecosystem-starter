@@ -1,0 +1,17 @@
+"use strict";
+const {test}=require("node:test");
+const assert=require("node:assert/strict");
+const {spawnSync}=require("node:child_process");
+const {mkdtempSync,writeFileSync,rmSync}=require("node:fs");
+const {tmpdir}=require("node:os");
+const {join}=require("node:path");
+const {gitBlob,readPinned,run}=require("./hold-cli-v0.1.cjs");
+test("known Git empty blob",()=>assert.equal(gitBlob(Buffer.alloc(0)),"e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"));
+test("UTF-8 byte length rather than JS character length",()=>{const b=Buffer.from('{"text":"é"}\n');assert.deepEqual(readPinned(b,gitBlob(b)),{text:"é"});});
+test("trailing newline changes identity",()=>{const b=Buffer.from('{}\n');assert.throws(()=>readPinned(Buffer.from('{}'),gitBlob(b)),/pin mismatch/);});
+test("semantic equivalence does not bypass byte pin",()=>{const b=Buffer.from('{"a":1}');assert.throws(()=>readPinned(Buffer.from('{ "a": 1 }'),gitBlob(b)),/pin mismatch/);});
+test("invalid UTF-8 rejected even with matching pin",()=>{const b=Buffer.from([0xff]);assert.throws(()=>readPinned(b,gitBlob(b)),/encoded data/);});
+test("invalid JSON rejected even with matching pin",()=>{const b=Buffer.from('not JSON');assert.throws(()=>readPinned(b,gitBlob(b)),SyntaxError);});
+test("wrong bytes do not reach diagnostic",()=>{let out='',err='',called=false;const code=run(['fixture','EFF-overall-final'],{read:()=>Buffer.from('{}'),write:s=>out+=s,err:s=>err+=s,diagnose:()=>{called=true}});assert.equal(code,2);assert.equal(out,'');assert.match(err,/pin mismatch/);assert.equal(called,false);});
+test("real process rejects fixture and emits no stdout",()=>{const d=mkdtempSync(join(tmpdir(),'psx-hold-'));try{const p=join(d,'ledger.json');writeFileSync(p,'{}');const a=spawnSync(process.execPath,[join(__dirname,'hold-cli-v0.1.cjs'),p,'EFF-overall-final'],{encoding:'utf8'});assert.equal(a.status,2);assert.equal(a.stdout,'');assert.match(a.stderr,/pin mismatch/);}finally{rmSync(d,{recursive:true,force:true});}});
+test("real process rejects missing selection",()=>{const a=spawnSync(process.execPath,[join(__dirname,'hold-cli-v0.1.cjs'),'ledger.json'],{encoding:'utf8'});assert.equal(a.status,2);assert.equal(a.stdout,'');assert.match(a.stderr,/Usage/);});
