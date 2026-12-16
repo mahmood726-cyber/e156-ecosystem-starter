@@ -1,0 +1,47 @@
+[
+  {
+    "id": "s29-achilles",
+    "trial": "ACHILLES-HF",
+    "label": "ACHILLES-HF strategy and endpoint",
+    "candidate": "Potentially eligible ongoing trial, not an available result.",
+    "source_data": "Registry mirror: symptomatic HFrEF and moderate-to-severe/severe secondary MR; early TEER plus standardized GDMT vs initial GDMT alone; crossover after 12 weeks or earlier after HF admission; 24-month mortality HR planned.",
+    "locator": "Study arms; Inclusion criteria; Secondary outcomes; record updated 2 November 2026",
+    "url": "https://clinicaltrials.gg/study/NCT07758023",
+    "note": "Confirm official registry, assignment estimand, and comparator timing.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "0f16ff320a8ad54a348d7040aac8b6eec4006efed2e3cf71380751a4f442f8dc"
+  },
+  {
+    "id": "s29-attraction",
+    "trial": "ATTRACTION",
+    "label": "ATTRACTION comparator corroboration",
+    "candidate": "Provisional comparator exclusion; no final decision.",
+    "source_data": "Registry mirror: TEER plus AF ablation versus AF ablation alone.",
+    "locator": "Study design; registry update 4 August 2026",
+    "url": "https://opentrials.com/clinical-trials/NCT07744035/ablation-with-transcatheter-edge-to-edge-repair-for-atrial-functional",
+    "note": "Both mirrors derive from the same registry; confirm official record.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "26c143ef3c6c84e0ef79594db7013096c0d3382cb9d5093c19c0e11562672600"
+  },
+  {
+    "id": "s29-motor",
+    "trial": "MOTOR",
+    "label": "MOTOR design",
+    "candidate": "Provisional nonrandomized exclusion.",
+    "source_data": "Prospective case-only observational registry, nine participants; terminated.",
+    "locator": "Study design; record updated 30 July 2026",
+    "url": "https://clinicaltrials.gg/study/NCT06702527",
+    "note": "Confirm official record and independent decision.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "aee988b67d22d3a9977ae7242f3cfa898642fc74fffc9e3f3ad393b163dea9c2"
+  }
+]
