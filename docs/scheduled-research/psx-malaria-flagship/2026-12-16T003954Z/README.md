@@ -1,0 +1,9 @@
+# PSX-MAL-01: EFFORT supplemental source verification — 16 December 2026
+
+**HOLD — AI-provisional research development checkpoint; no human approval, clinical synthesis or manuscript release.** Nine proposal items from the previously extracted EFFORT country and genotyping registers, all belonging to the same randomized cohort. Original source hashes absent; numerical facts and original summaries only. Source: https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/ (DOI 10.1016/S1473-3099(25)00729-7). Country-specific chloroquine estimates and supplement remain unavailable. No pseudo-counts or causal subgroup inference.
+
+Open the HTML offline in separate browser profiles for first and second reviewer. Name fields are self-entered, not authentication. AI proposals are visible; not blinded independent extraction. Keep named exports private and outside Git. With Node.js 18+ use the new CLI alongside reconcile.mjs:
+`node reconcile-cli-v0.2.mjs effort-supplemental-review-v0.1.json new-report.json first.json second.json`
+The output must not already exist. The CLI checks exact Git blob bytes against an explicit allowlist; do not edit or migrate exports across versions. The updated CLI also accepts the previously pinned v0.2 and v0.3 primary ledgers (not included in this checkpoint). A distinct adjudicator can resolve current conflicting/unsure records using the core schema; all states remain HOLD. No actual reviewer exports are archived.
+
+15 assertions executed in V8 against the existing reconciliation function, static HTML/CLI checks and JS syntax compilation; all passed. No actual browser or Node CLI execution, no official source-document hash, no new formal searches or human decisions. Native PubMed/CT.gov access probes failed; search coverage incomplete. No formal PRISMA counts, no PMC readiness claim. See audit JSON for scope and source pins. This is a research archive, not a released review.
