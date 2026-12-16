@@ -1,0 +1,1 @@
+PSX-TB-01 iteration 29: dependency-bound reviewer drafts and export receipts. HOLD: no human verification, pooling, clinical transfer or release. Prior archive e6903c72435bf3e4d80c012abf924a4c0e71ceb9. Original protocol unchanged; no formal search complete. This checkpoint does not assert completed tests.
