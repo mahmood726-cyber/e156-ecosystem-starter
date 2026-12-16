@@ -1,0 +1,16 @@
+--- edition-0.6
++++ edition-0.7
+@@ export controls
+- Download buttons silently created local Blob URLs.
++ One shared export function encodes the exact UTF-8 payload.
++ The function calculates a SHA-256 digest and content-appropriate MIME type.
++ Worksheet and personal-review exports update separate polite live regions.
++ The receipt states that export is local and does not sign off or submit.
+
+@@ narrow layout
+- Worksheet buttons used right margins only.
++ The button group wraps with consistent gaps and unchanged minimum target height.
+
+@@ scientific boundary
+  Embedded scientific data block: unchanged, 80,752 bytes.
+  Analysis, source counts, search status and human-review state: unchanged.

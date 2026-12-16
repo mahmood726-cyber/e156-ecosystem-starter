@@ -1,0 +1,42 @@
+{
+  "version": "20261216T030343Z",
+  "edition": "0.7",
+  "canonical_commit": "1a25794626184ecda764a0ddfc507d9e0e7c593a",
+  "canonical_blob": "4dd81a1dbd20595b5f42edcc68f448f065810699",
+  "source_checks": {
+    "old_bytes": 122071,
+    "new_bytes": 123529,
+    "scientific_data_block_bytes": 80752,
+    "scientific_data_block_identical": true,
+    "inline_script_compiles": true,
+    "html_ids_unique": true,
+    "html_id_count": 33,
+    "external_blank_links": 22,
+    "external_blank_links_with_noopener": 22,
+    "static_download_files_parsed": 10,
+    "receipt_live_regions": 2,
+    "shared_export_function_definitions": 1,
+    "export_call_sites": 2,
+    "mime_extensions_covered": ["json", "csv", "md", "py"],
+    "narrow_button_wrapping_rule_present": true
+  },
+  "representative_utf8_payload_bytes": {
+    "inputs.csv": 4108,
+    "extraction.csv": 18404,
+    "model.py": 1273,
+    "protocol.md": 2285,
+    "results.json": 4475,
+    "review.json_fixed_fixture": 378
+  },
+  "deployment": {
+    "initial_live_check_utc": "2026-12-16T03:07:00Z",
+    "served_edition": "0.6",
+    "edition_0_7_live_verified": false
+  },
+  "holds": [
+    "edition 0.7 live receipt generation and downloaded-byte comparison pending",
+    "true narrow-screen rendered verification pending",
+    "independent human scientific verification pending"
+  ],
+  "emails_sent": 0
+}
