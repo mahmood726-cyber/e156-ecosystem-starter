@@ -1,0 +1,18 @@
+task,status_at_snapshot,latest_evidence_summary,principal_hold_or_next_step
+PSX TB Flagship,in_progress,"Iteration 24 completed previously; iteration 25 started; session-safety instruction propagated once","supplement and original plans; browser/statistical validation; human review"
+PSX AF Flagship Paper,completed,"OCEAN missing-data sensitivity analysis archived","native-database access; independent R and harness; human approvals"
+Verify scheduled GitHub backups,awaiting_first_run,"first scheduled run after 03:44 UTC","verify first result"
+Hourly Synthesis Observatory,completed,"200000-draw independent ranking-probability simulations","original R implementation and source verification"
+PSX Malaria Flagship,completed,"v0.3 ledger importer corrected; 15/15 validation assertions","scientific HOLD; human-approved results 0"
+PSX flagship PMC paper,completed,"v0.26 MITRA-FR risk-table reconciliation questions","not confirmed errors; human verification pending"
+Hourly Cardiology Synthesis Audit,completed,"three AF supplements recovered","historical suppression and protocol-registration reconciliation"
+Hourly Lancet Synthesis Audit,completed,"five safety outcomes and eleven continuous contrasts checked","adjusted-model reproduction and supplement access"
+Hourly AI Synthesis Audit,completed,"Solidarity trial-family overlap reconciled","human verification; no confirmed error"
+Hourly Regulatory Synthesis Audit,completed,"ADHERE and NICE economic-model checks","source-page image and exact model verification"
+Hourly Gulf Synthesis Audit,completed,"SOCRATES registry safety evidence checked","potential extraction issue not established as author error"
+Hourly Google Synthesis Audit,completed,"second computational batch reached 64 cases","original JAX/sampler/cohort reproduction incomplete"
+Check scheduled tasks,in_progress,"current oversight and archive preparation","complete and verify public/private saves"
+Improve PSX design,completed,"live edition 0.4 verified","true narrow viewport and human scientific review"
+Hourly African Synthesis Audit,completed,"malaria-vaccine treatment-arm reconstruction negative check","scientific HOLD and human review"
+UKLFI evidence audit,completed,"no new outreach; upstream numerical issue not a UKLFI transcription error","source screenshots and legal interpretation limits"
+
