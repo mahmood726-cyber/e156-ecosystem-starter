@@ -1,0 +1,121 @@
+{
+  "runtime": "V8 JavaScript isolate",
+  "tests": [
+    {
+      "name": "failure crude RD cross product",
+      "pass": true
+    },
+    {
+      "name": "resistance crude RD cross product",
+      "pass": true
+    },
+    {
+      "name": "failure RD outside interval flagged",
+      "pass": true
+    },
+    {
+      "name": "resistance RD inside interval",
+      "pass": true
+    },
+    {
+      "name": "failure RR direction consistent",
+      "pass": true
+    },
+    {
+      "name": "resistance RR direction flagged",
+      "pass": true
+    },
+    {
+      "name": "resistance crude RR zero",
+      "pass": true
+    },
+    {
+      "name": "half-cell RR remains below one",
+      "pass": true
+    },
+    {
+      "name": "reported RD rounded agrees with crude",
+      "pass": true
+    },
+    {
+      "name": "interval with point included not flagged",
+      "pass": true
+    },
+    {
+      "name": "rounding tolerance",
+      "pass": true
+    },
+    {
+      "name": "zero comparator events undefined",
+      "pass": true
+    },
+    {
+      "name": "reject experimentalEvents=-1",
+      "pass": true
+    },
+    {
+      "name": "reject experimentalEvents=71",
+      "pass": true
+    },
+    {
+      "name": "reject controlEvents=1.2",
+      "pass": true
+    },
+    {
+      "name": "reject controlN=0",
+      "pass": true
+    },
+    {
+      "name": "reject rr=Infinity",
+      "pass": true
+    },
+    {
+      "name": "reject rrLower=2",
+      "pass": true
+    },
+    {
+      "name": "reject rdUpper=-500",
+      "pass": true
+    },
+    {
+      "name": "source unchanged",
+      "pass": true
+    },
+    {
+      "name": "always locked",
+      "pass": true
+    }
+  ],
+  "passed": 21,
+  "total": 21,
+  "results": [
+    {
+      "id": "WHO-2026-PICO6b-failure",
+      "crudeRD": -69.23076923076924,
+      "independentRD": -69.23076923076923,
+      "crudeRR": 0.5909090909090909,
+      "illustrativeHalfCellRR": 0.6062461726883037,
+      "issues": [
+        "RD_POINT_OUTSIDE_REPORTED_INTERVAL"
+      ],
+      "status": "HOLD",
+      "humanVerified": false,
+      "analysisAuthorized": false,
+      "busEnvelope": null
+    },
+    {
+      "id": "WHO-2026-PICO6b-resistance",
+      "crudeRD": -46.15384615384615,
+      "independentRD": -46.15384615384615,
+      "crudeRR": 0,
+      "illustrativeHalfCellRR": 0.13279678068410464,
+      "issues": [
+        "RR_DIRECTION_DISAGREES_WITH_CRUDE_COUNTS"
+      ],
+      "status": "HOLD",
+      "humanVerified": false,
+      "analysisAuthorized": false,
+      "busEnvelope": null
+    }
+  ]
+}

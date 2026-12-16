@@ -1,0 +1,42 @@
+[
+  {
+    "id": "WHO-2026-PICO6b-failure",
+    "outcome": "Failure or recurrence",
+    "experimental": "BPaLC",
+    "control": "BPaL",
+    "experimentalEvents": 7,
+    "experimentalN": 70,
+    "controlEvents": 11,
+    "controlN": 65,
+    "rr": 0.59,
+    "rrLower": 0.24,
+    "rrUpper": 1.43,
+    "rdPer1000": -69,
+    "rdLower": -416,
+    "rdUpper": -211,
+    "rdAdjustment": "adjusted (footnote c)",
+    "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK625330/bin/annex5-et11.pdf",
+    "locator": "printed p477 row 1; p478 note c",
+    "status": "AI transcription of visually inspected guideline; human unverified"
+  },
+  {
+    "id": "WHO-2026-PICO6b-resistance",
+    "outcome": "Amplification of drug resistance",
+    "experimental": "BPaLC",
+    "control": "BPaL",
+    "experimentalEvents": 0,
+    "experimentalN": 70,
+    "controlEvents": 3,
+    "controlN": 65,
+    "rr": 1.7,
+    "rrLower": 0.67,
+    "rrUpper": 4.34,
+    "rdPer1000": -46,
+    "rdLower": -321,
+    "rdUpper": 205,
+    "rdAdjustment": "unadjusted (footnote d)",
+    "source": "https://www.ncbi.nlm.nih.gov/sites/books/NBK625330/bin/annex5-et11.pdf",
+    "locator": "printed p477 last row; p478 note d",
+    "status": "AI transcription of visually inspected guideline; human unverified"
+  }
+]
