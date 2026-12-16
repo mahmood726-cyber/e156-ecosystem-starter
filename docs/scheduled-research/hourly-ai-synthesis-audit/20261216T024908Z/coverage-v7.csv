@@ -1,0 +1,9 @@
+model,reference_denominator,implied_saved_numerator,chunked,missing_trailing_delimiter,chunk_count_mismatch
+gpt4,141,124,0,0,0
+gpt35,141,87,0,0,0
+mistral7B,141,123,0,0,0
+biomistral,141,0,143,0,0
+gemma7B,141,83,20,0,0
+olmo7B,141,34,126,0,13
+alpaca13B,141,13,91,0,0
+pmc-llama,141,10,148,0,0
