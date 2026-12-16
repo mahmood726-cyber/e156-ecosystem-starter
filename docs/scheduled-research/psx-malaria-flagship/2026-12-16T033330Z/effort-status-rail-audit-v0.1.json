@@ -1,0 +1,29 @@
+{
+  "status": "HOLD; AI provisional; no human approvals",
+  "source_html_blob": "c0c56269b72a890c8e5930359a0dc7fb2ef176e6",
+  "design_guidance": "edition 0.6, 2026-12-16",
+  "checks": {
+    "four_links": true,
+    "targets": true,
+    "focus": true,
+    "unchanged_ledger": true,
+    "unchanged_script": true,
+    "risk_difference": true,
+    "rounding": true,
+    "all_hold": true,
+    "no_private_urls": true,
+    "no_image_embeds": true
+  },
+  "method": "Executed V8 string/JSON and numeric assertions; not browser, keyboard, download or payload execution. Existing reviewer script and ledger byte strings unchanged.",
+  "search": {
+    "date": "2026-12-16",
+    "query": "EFFORT tafenoquine primaquine supplementary appendix Ethiopia Pakistan recurrence hazard ratio PMC13215974",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+    "api_probes": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=tafenoquine&retmode=json",
+      "https://clinicaltrials.gov/api/v2/studies/NCT04411836"
+    ],
+    "result": "rendered article available; both API probes inaccessible; no formal counts"
+  },
+  "limits": "No clinical inference, source archive, new human decisions, R, live browser or export payload test. Status rail adapted from PSX design; not claimed live-tested."
+}
