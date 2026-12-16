@@ -1,0 +1,436 @@
+{
+  "hold": true,
+  "human_confirmed": false,
+  "notes": "Synthetic only. SciPy 1.17.0 gammainc reference constants; two independent RNG streams using same scalar gamma routine for active shapes. Timings are environment-specific. No actual clinical data or production equivalence inferred.",
+  "cdf": [
+    {
+      "x": 1e-250,
+      "expected": 0.0031803232877622573,
+      "observed": 0.003180323287762259,
+      "pass": true
+    },
+    {
+      "x": 1e-100,
+      "expected": 0.10057065285003845,
+      "observed": 0.10057065285003851,
+      "pass": true
+    },
+    {
+      "x": 1e-20,
+      "expected": 0.6345579205489967,
+      "observed": 0.6345579205489971,
+      "pass": true
+    },
+    {
+      "x": 1e-8,
+      "expected": 0.836510254685233,
+      "observed": 0.836510254685233,
+      "pass": true
+    },
+    {
+      "x": 0.0001,
+      "expected": 0.9172143470922538,
+      "observed": 0.9172143470922539,
+      "pass": true
+    },
+    {
+      "x": 0.01,
+      "expected": 0.9603474235215095,
+      "observed": 0.9603474235215099,
+      "pass": true
+    },
+    {
+      "x": 0.1,
+      "expected": 0.9818646839490122,
+      "observed": 0.9818646839490123,
+      "pass": true
+    },
+    {
+      "x": 0.5,
+      "expected": 0.9943732438060326,
+      "observed": 0.9943732438060324,
+      "pass": true
+    },
+    {
+      "x": 1,
+      "expected": 0.9977837653767717,
+      "observed": 0.9977837653767713,
+      "pass": true
+    },
+    {
+      "x": 1.01,
+      "expected": 0.9978203981517484,
+      "observed": 0.9978203981517484,
+      "pass": true
+    },
+    {
+      "x": 2,
+      "expected": 0.9995033354627815,
+      "observed": 0.9995033354627815,
+      "pass": true
+    },
+    {
+      "x": 5,
+      "expected": 0.9999882464805873,
+      "observed": 0.9999882464805873,
+      "pass": true
+    },
+    {
+      "x": 10,
+      "expected": 0.9999999571829502,
+      "observed": 0.9999999571829502,
+      "pass": true
+    },
+    {
+      "x": 30,
+      "expected": 1,
+      "observed": 1,
+      "pass": true
+    },
+    {
+      "x": 100,
+      "expected": 1,
+      "observed": 1,
+      "pass": true
+    }
+  ],
+  "profiles": [
+    {
+      "name": "one active, 419",
+      "M": 10000,
+      "dense_ms": 5296,
+      "sparse_ms": 72,
+      "comparisons": [
+        {
+          "metric": "top1_in_prediction",
+          "dense": 0.9992,
+          "sparse": 0.9995,
+          "diff": 0.000300000000000078,
+          "tol": 0.003162698251345383,
+          "pass": true
+        },
+        {
+          "metric": "exact_set",
+          "dense": 0,
+          "sparse": 0,
+          "diff": 0,
+          "tol": 0.001,
+          "pass": true
+        },
+        {
+          "metric": "overlap_fraction",
+          "dense": 0.3364333333333732,
+          "sparse": 0.3362666666667067,
+          "diff": 0.0001666666666665373,
+          "tol": 0.0036786462092300793,
+          "pass": true
+        },
+        {
+          "metric": "top1_active",
+          "dense": 0.9992,
+          "sparse": 0.9995,
+          "diff": 0.000300000000000078,
+          "tol": 0.003162698251345383,
+          "pass": true
+        },
+        {
+          "metric": "top1_class0",
+          "dense": 0.9992,
+          "sparse": 0.9995,
+          "diff": 0.000300000000000078,
+          "tol": 0.003162698251345383,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "three active, 419",
+      "M": 10000,
+      "dense_ms": 5371,
+      "sparse_ms": 151,
+      "comparisons": [
+        {
+          "metric": "top1_in_prediction",
+          "dense": 1,
+          "sparse": 1,
+          "diff": 0,
+          "tol": 0.001,
+          "pass": true
+        },
+        {
+          "metric": "exact_set",
+          "dense": 0.96,
+          "sparse": 0.9603,
+          "diff": 0.000300000000000078,
+          "tol": 0.01759860317504869,
+          "pass": true
+        },
+        {
+          "metric": "overlap_fraction",
+          "dense": 0.9866666666666666,
+          "sparse": 0.9867666666666665,
+          "diff": 0.00009999999999987796,
+          "tol": 0.006532867725017848,
+          "pass": true
+        },
+        {
+          "metric": "top1_active",
+          "dense": 1,
+          "sparse": 1,
+          "diff": 0,
+          "tol": 0.001,
+          "pass": true
+        },
+        {
+          "metric": "top1_class0",
+          "dense": 0.8409,
+          "sparse": 0.841,
+          "diff": 0.00009999999999998899,
+          "tol": 0.032034152088619816,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "weak active, 419",
+      "M": 10000,
+      "dense_ms": 5255,
+      "sparse_ms": 145,
+      "comparisons": [
+        {
+          "metric": "top1_in_prediction",
+          "dense": 0.1457,
+          "sparse": 0.1367,
+          "diff": 0.009000000000000008,
+          "tol": 0.030547113821717334,
+          "pass": true
+        },
+        {
+          "metric": "exact_set",
+          "dense": 0.0005,
+          "sparse": 0.0004,
+          "diff": 0.00009999999999999999,
+          "tol": 0.002799679939541606,
+          "pass": true
+        },
+        {
+          "metric": "overlap_fraction",
+          "dense": 0.13196666666666534,
+          "sparse": 0.13116666666666507,
+          "diff": 0.0008000000000002727,
+          "tol": 0.01673636359880865,
+          "pass": true
+        },
+        {
+          "metric": "top1_active",
+          "dense": 0.2493,
+          "sparse": 0.2396,
+          "diff": 0.009699999999999986,
+          "tol": 0.037465899634913966,
+          "pass": true
+        },
+        {
+          "metric": "top1_class0",
+          "dense": 0.0216,
+          "sparse": 0.0213,
+          "diff": 0.00030000000000000165,
+          "tol": 0.013293990980207449,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "all exchangeable, 419",
+      "M": 10000,
+      "dense_ms": 5240,
+      "sparse_ms": 34,
+      "comparisons": [
+        {
+          "metric": "top1_in_prediction",
+          "dense": 0.0083,
+          "sparse": 0.0074,
+          "diff": 0.0008999999999999998,
+          "tol": 0.008488689341053257,
+          "pass": true
+        },
+        {
+          "metric": "exact_set",
+          "dense": 0,
+          "sparse": 0,
+          "diff": 0,
+          "tol": 0.001,
+          "pass": true
+        },
+        {
+          "metric": "overlap_fraction",
+          "dense": 0.00783333333333333,
+          "sparse": 0.00690000000000001,
+          "diff": 0.000933333333333319,
+          "tol": 0.005186819430748659,
+          "pass": true
+        },
+        {
+          "metric": "top1_active",
+          "dense": 0,
+          "sparse": 0,
+          "diff": 0,
+          "tol": 0.001,
+          "pass": true
+        },
+        {
+          "metric": "top1_class0",
+          "dense": 0.003,
+          "sparse": 0.002,
+          "diff": 0.001,
+          "tol": 0.0052373335365002785,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "two inactive, 4",
+      "M": 10000,
+      "dense_ms": 53,
+      "sparse_ms": 139,
+      "comparisons": [
+        {
+          "metric": "top1_in_prediction",
+          "dense": 0.9987,
+          "sparse": 0.9985,
+          "diff": 0.00019999999999997797,
+          "tol": 0.004172825662129634,
+          "pass": true
+        },
+        {
+          "metric": "exact_set",
+          "dense": 0.5069,
+          "sparse": 0.5068,
+          "diff": 0.00009999999999998899,
+          "tol": 0.04342454624639398,
+          "pass": true
+        },
+        {
+          "metric": "overlap_fraction",
+          "dense": 0.8356333333333856,
+          "sparse": 0.8356000000000504,
+          "diff": 0.00003333333333521704,
+          "tol": 0.015141515415432072,
+          "pass": true
+        },
+        {
+          "metric": "top1_active",
+          "dense": 0.9971,
+          "sparse": 0.9968,
+          "diff": 0.00029999999999996696,
+          "tol": 0.0056792146248008935,
+          "pass": true
+        },
+        {
+          "metric": "top1_class0",
+          "dense": 0.7466,
+          "sparse": 0.7507,
+          "diff": 0.0040999999999999925,
+          "tol": 0.037809674206810376,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "no inactive, 4",
+      "M": 10000,
+      "dense_ms": 49,
+      "sparse_ms": 201,
+      "comparisons": [
+        {
+          "metric": "top1_in_prediction",
+          "dense": 0.4302,
+          "sparse": 0.441,
+          "diff": 0.010799999999999976,
+          "tol": 0.04307262847275721,
+          "pass": true
+        },
+        {
+          "metric": "exact_set",
+          "dense": 0.0233,
+          "sparse": 0.021,
+          "diff": 0.0023,
+          "tol": 0.013488138026108452,
+          "pass": true
+        },
+        {
+          "metric": "overlap_fraction",
+          "dense": 0.674433333333413,
+          "sparse": 0.673666666666747,
+          "diff": 0.0007666666666660271,
+          "tol": 0.0051627126752119236,
+          "pass": true
+        },
+        {
+          "metric": "top1_active",
+          "dense": 1,
+          "sparse": 1,
+          "diff": 0,
+          "tol": 0.001,
+          "pass": true
+        },
+        {
+          "metric": "top1_class0",
+          "dense": 0.0231,
+          "sparse": 0.0286,
+          "diff": 0.005500000000000001,
+          "tol": 0.014463746701699521,
+          "pass": true
+        }
+      ]
+    },
+    {
+      "name": "one inactive, 2",
+      "M": 10000,
+      "dense_ms": 31,
+      "sparse_ms": 67,
+      "comparisons": [
+        {
+          "metric": "top1_in_prediction",
+          "dense": 1,
+          "sparse": 1,
+          "diff": 0,
+          "tol": 0.001,
+          "pass": true
+        },
+        {
+          "metric": "exact_set",
+          "dense": 1,
+          "sparse": 1,
+          "diff": 0,
+          "tol": 0.001,
+          "pass": true
+        },
+        {
+          "metric": "overlap_fraction",
+          "dense": 1,
+          "sparse": 1,
+          "diff": 0,
+          "tol": 0.001,
+          "pass": true
+        },
+        {
+          "metric": "top1_active",
+          "dense": 0.9944,
+          "sparse": 0.9929,
+          "diff": 0.0014999999999999458,
+          "tol": 0.0077401907255731164,
+          "pass": true
+        },
+        {
+          "metric": "top1_class0",
+          "dense": 0.9944,
+          "sparse": 0.9929,
+          "diff": 0.0014999999999999458,
+          "tol": 0.0077401907255731164,
+          "pass": true
+        }
+      ]
+    }
+  ],
+  "passed": true
+}
