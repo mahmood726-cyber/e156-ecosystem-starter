@@ -1,0 +1,4 @@
+# v14 retrospective amendment — 2026-12-16 08:24 UTC
+HOLD: draft archive, not release. Human verification pending.
+Prior knowledge: earlier checkpoints reproduced the published network and sensitivity scenarios; several original trial sources have been checked. This run will reconcile Crothers 2021 against the review's selected 2/6 vs 1/7 week-12 row, using openly available non-JAMA original sources. Before calculating, distinguish randomized, analyzed, and remission definitions. Retain matching checks and any missing fields. Calculate independent crude RR and risk difference with explicit intervals, not a corrected network. No inference of equivalence. Record search and source limits. No outreach or release.
+Review DOI 10.3389/fmed.2026.2008823; primary DOI 10.1186/s12876-021-01856-9 (to verify). No restricted source images or individual data.
