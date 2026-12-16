@@ -1,0 +1,229 @@
+{
+  "edition": "psx-tb-bound-0.1",
+  "syntheticOnly": true,
+  "checks": [
+    {
+      "name": "SHA256 abc known answer",
+      "pass": true
+    },
+    {
+      "name": "SHA256 empty known answer",
+      "pass": true
+    },
+    {
+      "name": "valid raw grouping",
+      "pass": true
+    },
+    {
+      "name": "source role recorded",
+      "pass": true
+    },
+    {
+      "name": "hold even valid",
+      "pass": true
+    },
+    {
+      "name": "matching is nonauthorizing",
+      "pass": true
+    },
+    {
+      "name": "uncertainty routes adjudication",
+      "pass": true
+    },
+    {
+      "name": "adjudication held",
+      "pass": true
+    },
+    {
+      "name": "stale sourceVersion",
+      "pass": true
+    },
+    {
+      "name": "stale sourceScope",
+      "pass": true
+    },
+    {
+      "name": "stale sourceUrl",
+      "pass": true
+    },
+    {
+      "name": "stale locator",
+      "pass": true
+    },
+    {
+      "name": "stale definition",
+      "pass": true
+    },
+    {
+      "name": "stale week",
+      "pass": true
+    },
+    {
+      "name": "stale population",
+      "pass": true
+    },
+    {
+      "name": "stale estimand",
+      "pass": true
+    },
+    {
+      "name": "stale comparator",
+      "pass": true
+    },
+    {
+      "name": "stale measure",
+      "pass": true
+    },
+    {
+      "name": "raw same value change invalidates",
+      "pass": true
+    },
+    {
+      "name": "format same value change invalidates",
+      "pass": true
+    },
+    {
+      "name": "cell locator change invalidates",
+      "pass": true
+    },
+    {
+      "name": "wrong role rejected",
+      "pass": true
+    },
+    {
+      "name": "wrong locale rejected",
+      "pass": true
+    },
+    {
+      "name": "derived count mutation rejected",
+      "pass": true
+    },
+    {
+      "name": "duplicate result hold",
+      "pass": true
+    },
+    {
+      "name": "adaptive stratum held",
+      "pass": true
+    },
+    {
+      "name": "missing independent access rejected",
+      "pass": true
+    },
+    {
+      "name": "same name normalization",
+      "pass": true
+    },
+    {
+      "name": "invalid observed value",
+      "pass": true
+    },
+    {
+      "name": "wrong observed locator",
+      "pass": true
+    },
+    {
+      "name": "tampered draft authorization",
+      "pass": true
+    },
+    {
+      "name": "tampered draft package digest",
+      "pass": true
+    },
+    {
+      "name": "tampered observation value",
+      "pass": true
+    },
+    {
+      "name": "adjudicator same reviewer",
+      "pass": true
+    },
+    {
+      "name": "adjudicator cannot approve",
+      "pass": true
+    },
+    {
+      "name": "adjudication prior timestamp rejected",
+      "pass": true
+    },
+    {
+      "name": "comparison tampered",
+      "pass": true
+    },
+    {
+      "name": "matching review no adjudication",
+      "pass": true
+    },
+    {
+      "name": "review JSON readback",
+      "pass": true
+    },
+    {
+      "name": "adjudication JSON readback",
+      "pass": true
+    },
+    {
+      "name": "edition on all outputs",
+      "pass": true
+    },
+    {
+      "name": "injected release flag ignored",
+      "pass": true
+    }
+  ],
+  "passed": 42,
+  "total": 42,
+  "fixturePackage": {
+    "edition": "psx-tb-bound-0.1",
+    "key": "[\"SYN-A\",\"short-long\",\"unfavorable-sustained\",\"synthetic composite\",\"synthetic eligible\",\"assignment\",\"randomization\",\"A\",\"fixed\",\"synthetic long\",\"RR\",\"unadjusted\",\"participants\",76]",
+    "source": {
+      "id": "SYN report",
+      "version": "v1",
+      "url": "https://example.invalid/source",
+      "locator": "synthetic Table 1",
+      "scope": "publisher-table"
+    },
+    "parsed": [
+      {
+        "role": "experimentalEvents",
+        "locator": "synthetic cell 0",
+        "raw": "3",
+        "format": "en-US",
+        "value": 3
+      },
+      {
+        "role": "experimentalTotal",
+        "locator": "synthetic cell 1",
+        "raw": "1,000",
+        "format": "en-US",
+        "value": 1000
+      },
+      {
+        "role": "controlEvents",
+        "locator": "synthetic cell 2",
+        "raw": "5",
+        "format": "en-US",
+        "value": 5
+      },
+      {
+        "role": "controlTotal",
+        "locator": "synthetic cell 3",
+        "raw": "1,000",
+        "format": "en-US",
+        "value": 1000
+      }
+    ],
+    "cells": [
+      3,
+      1000,
+      5,
+      1000
+    ],
+    "packageDigest": "61cdeb6447bea6072b800a419b6b8d3ec75cf486d0e69e71a592ef3281da5e5f",
+    "clinicalEligible": false,
+    "analysisAuthorized": false,
+    "busEnvelope": null,
+    "identityAuthenticated": false,
+    "sourceBytesVerified": false
+  }
+}
