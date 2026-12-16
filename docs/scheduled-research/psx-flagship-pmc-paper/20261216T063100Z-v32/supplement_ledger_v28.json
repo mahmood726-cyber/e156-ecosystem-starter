@@ -1,0 +1,47 @@
+[
+  {
+    "id": "s28-version",
+    "trial": "RESHAPE-HF2",
+    "label": "Mortality source version",
+    "candidate": "Prior visual check was October 4 2024 updated copy, not the November 14 update.",
+    "source_data": "October copy: Table 3 PDF page 9; November publisher indexed abstract confirms allocation only.",
+    "locator": "October copy Table 3 page 9",
+    "url": "https://faustopinto.com/wp/wp-content/uploads/2024/10/NEJMoa2314328.pdf#page=9",
+    "note": "Obtain final table and confirm unchanged HR; no original source bytes retained.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "6ff5ee00220999aafebf941408ab6a6a0f194ddd72dd4a88c3fb2812223d3e43"
+  },
+  {
+    "id": "s28-atrial",
+    "trial": "ATRIAL-MR",
+    "label": "ATRIAL-MR registry design",
+    "candidate": "Provisional exclude NCT06911099: observational, not randomized.",
+    "source_data": "Official indexed registry: retrospective cohort; treatment groups include TEER, GDMT and replacement.",
+    "locator": "Study Overview and Study Plan",
+    "url": "https://clinicaltrials.gov/study/NCT06911099",
+    "note": "Confirm source version and independent exclusion.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "a63d946b06713a43aec54a549ca5becd5ac958aa66ded927705b39a4495c789d"
+  },
+  {
+    "id": "s28-attraction",
+    "trial": "ATTRACTION",
+    "label": "ATTRACTION comparator",
+    "candidate": "Await primary confirmation NCT07744035: comparator appears to be catheter ablation alone.",
+    "source_data": "Secondary registry mirror describes TEER plus ablation versus ablation alone.",
+    "locator": "Secondary registry mirror; direct record unreadable",
+    "url": "https://tundraspace.com/directory/studies?condition=atrial-functional-mitral-regurgitation",
+    "note": "Confirm original protocol and arms; do not record final exclusion yet.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "d4f760bbba4ee977489da85342e68bbd42f0fa20f960f8ccd2079f9430ee0768"
+  }
+]

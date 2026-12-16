@@ -1,0 +1,19 @@
+{
+  "xml_well_formed": true,
+  "dtd_valid": true,
+  "dtd_name": "JATS-archivearticle1-3-mathml3.dtd",
+  "dtd_sha256": "3a0f284d2b9fe3edcd0825533bfaac0d560be904885fb8969bd339b0fa97fd23",
+  "dtd_errors": [],
+  "reference_count": 34,
+  "references_cited": 34,
+  "uncited_references": [],
+  "reference_text_exact": true,
+  "all_xrefs_resolve": true,
+  "missing_metadata_intentionally_omitted": true,
+  "figure_dpi_checked": 600,
+  "human_signoff": false,
+  "pmc_style_checker": "not run",
+  "deposit_ready": false,
+  "manuscript_sha256": "072339b9a4c1d013aa035dd8aa7e54590296f8f8b98b2291830f1da4d369828f",
+  "xml_sha256": "a8b77b146f1aac1a3065117be0e70dae95cf51ad6cb731045f27e0a8481bb30e"
+}

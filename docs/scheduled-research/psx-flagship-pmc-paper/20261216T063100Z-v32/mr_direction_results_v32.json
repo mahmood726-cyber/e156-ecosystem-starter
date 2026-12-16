@@ -1,0 +1,54 @@
+{
+  "COAPT": {
+    "teer": {
+      "assigned": 302,
+      "assessed": 210,
+      "le2": 199,
+      "gt2": 11,
+      "assessed_fraction": 0.695364238410596,
+      "le2_fraction": 0.9476190476190476,
+      "gt2_fraction": 0.05238095238095238,
+      "not_assessed": 92
+    },
+    "control": {
+      "assigned": 312,
+      "assessed": 175,
+      "le2": 82,
+      "gt2": 93,
+      "assessed_fraction": 0.5608974358974359,
+      "le2_fraction": 0.4685714285714286,
+      "gt2_fraction": 0.5314285714285715,
+      "not_assessed": 137
+    },
+    "rr_le2_observed": 2.022357723577236,
+    "rr_gt2_observed": 0.0985663082437276,
+    "ge2_identifiable": false,
+    "human_verified": false
+  },
+  "RESHAPE-HF2": {
+    "teer": {
+      "assigned": 250,
+      "assessed": 146,
+      "le2": 132,
+      "gt2": 14,
+      "assessed_fraction": 0.584,
+      "le2_fraction": 0.9041095890410958,
+      "gt2_fraction": 0.0958904109589041,
+      "not_assessed": 104
+    },
+    "control": {
+      "assigned": 255,
+      "assessed": 119,
+      "le2": 43,
+      "gt2": 76,
+      "assessed_fraction": 0.4666666666666667,
+      "le2_fraction": 0.36134453781512604,
+      "gt2_fraction": 0.6386554621848739,
+      "not_assessed": 136
+    },
+    "rr_le2_observed": 2.502070723160242,
+    "rr_gt2_observed": 0.15014419610670512,
+    "ge2_identifiable": false,
+    "human_verified": false
+  }
+}
