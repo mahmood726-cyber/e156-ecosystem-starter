@@ -1,0 +1,61 @@
+{
+  "version": "20261216T034109Z",
+  "scheduler_inventory": {
+    "returned_records": 25,
+    "active": 16,
+    "intentionally_paused": 9,
+    "finished_reported_in_aggregate": 3,
+    "latest_completed": 14,
+    "in_progress": 2,
+    "failed": 0,
+    "no_update": 0,
+    "requires_user_action": 0,
+    "missed": 0
+  },
+  "prompt_safeguards": {
+    "active_with_upload_recovery_v2": 16,
+    "active_with_restricted_gmail_fallback": 16,
+    "paused_or_finished_edited": 0,
+    "schedules_changed": 0
+  },
+  "live_psx": {
+    "edition": "0.7",
+    "presentation_marker": "source-trace-3",
+    "status_role": "status",
+    "aria_live": "polite",
+    "csv_export": {
+      "filename": "inputs.csv",
+      "bytes": 4108,
+      "receipt_sha256": "55635e17bb52ba5ac99082267ac36d0206a7ffc0f7c048be5003fea1a2a9243d",
+      "downloaded_sha256": "55635e17bb52ba5ac99082267ac36d0206a7ffc0f7c048be5003fea1a2a9243d",
+      "matched": true
+    }
+  },
+  "public_archive_cross_checks": {
+    "synthesis_observatory_reported_files": 5,
+    "synthesis_observatory_observed_files": 5,
+    "mteer_reported_recursive_files": 41,
+    "mteer_observed_recursive_files": 41,
+    "cardiology_checkpoint_present": true,
+    "improve_psx_reported_files": 5,
+    "improve_psx_observed_files": 5
+  },
+  "propagation": {
+    "marker": "Shared live-tested export-receipt pattern (oversight 20261216T0341Z)",
+    "updated_tasks": [
+      "PSX Malaria Flagship",
+      "PSX TB Flagship",
+      "PSX AF Flagship Paper",
+      "PSX flagship PMC paper"
+    ],
+    "readback_verified": true,
+    "schedules_unchanged": true
+  },
+  "holds": [
+    "true narrow-screen rendered verification pending",
+    "native database retrieval or search coverage incomplete in several projects",
+    "independent human scientific verification pending",
+    "optional Library mirrors queued for some earlier versions"
+  ],
+  "emails_sent": 0
+}
