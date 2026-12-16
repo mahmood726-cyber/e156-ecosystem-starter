@@ -1,0 +1,8 @@
+family,identifier,design,comparison,primary_endpoint_or_scope,sponsor_role,verification_status,source
+ADHERE,NCT04281472,randomized withdrawal after open-label response,efgartigimod vs placebo,time to relapse,anchor population,primary abstract and prior full text checks,https://pubmed.ncbi.nlm.nih.gov/39304241/
+ADHERE+,NCT04280718,open-label extension,efgartigimod single arm,long-term follow-up,dependent extension not independent trial,NICE Table 5 only,https://www.nice.org.uk/guidance/GID-TA11508/documents/committee-papers#page=47
+ADVANCE-CIDP 1,NCT02549170,parallel RCT,facilitated SCIg vs placebo,relapse at six months,main anchored comparator,primary abstract and prior SAP checks,https://pubmed.ncbi.nlm.nih.gov/37314318/
+PATH,NCT01545076,three-arm randomized withdrawal,SCIg low or high dose vs shared placebo,relapse or other withdrawal at 24 weeks,main MAIC excluded for median-only aINCAT reporting; sensitivity comparator,primary abstract; full aINCAT extraction pending,https://pubmed.ncbi.nlm.nih.gov/29122523/
+PIMPA,10.1016/j.clineuro.2020.106240,randomized two-period crossover,SCIg manual push vs pump,administration technique efficacy,not included in main MAIC; detailed reasons pending,primary abstract only,https://pubmed.ncbi.nlm.nih.gov/32971302/
+Katzberg 2013,10.1017/S0317167100014359,single-arm pilot,home IVIg maintenance,tolerability and clinical status,not included in main MAIC; detailed reasons pending,primary abstract only,https://pubmed.ncbi.nlm.nih.gov/23603176/
+ICE,PMID18178525,response-conditional crossover RCT plus extension,IVIg vs placebo,maintained adjusted INCAT improvement,identified by EAG and sensitivity comparator,primary abstract only,https://pubmed.ncbi.nlm.nih.gov/18178525/

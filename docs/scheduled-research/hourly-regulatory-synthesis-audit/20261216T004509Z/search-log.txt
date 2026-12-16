@@ -1,0 +1,19 @@
+2026-12-16 UTC, indexed web discovery; NOT native systematic search.
+NICE ID6409 efgartigimod CIDP company submission appendix systematic literature search ADHERE MAIC
+efgartigimod CIDP NICE ID6409 committee papers economic model appendix B search date
+site:nice.org.uk/guidance/gid-ta11508/documents "search" "2025" efgartigimod "SLR"
+site:nice.org.uk/guidance/gid-ta11508/documents "Appendix B" "search" CIDP
+site:pubmed.ncbi.nlm.nih.gov CIDP randomized placebo maintenance PIMPA Katzberg 2013 PATH ICE immunoglobulin
+site:clinicaltrials.gov CIDP PATH ICE PIMPA Katzberg immunoglobulin randomized
+ADVANCE CIDP 1 Bril HyQvia 12573 correction erratum R-ODS 5.2
+PIMPA Katzberg 2013 CIDP immunoglobulin pilot study aINCAT
+site:pubmed.ncbi.nlm.nih.gov "Home IVIG for CIDP" Katzberg
+site:pubmed.ncbi.nlm.nih.gov "manual push" "106240" CIDP
+site:pubmed.ncbi.nlm.nih.gov "Hyaluronidase-facilitated" CIDP Bril correction 12573
+site:clinicaltrials.gov "NCT02549170" "NCT01545076" CIDP
+site:pubmed.ncbi.nlm.nih.gov "10.1111/jns.12573" erratum correction
+Native attempts:
+https://pubmed.ncbi.nlm.nih.gov/?term=CIDP%20AND%20%28immunoglobulin%20OR%20efgartigimod%29%20AND%20randomized (access failure)
+https://clinicaltrials.gov/study/NCT02549170 (interface shell only)
+https://clinicaltrials.gov/study/NCT01545076 (interface shell only)
+No reliable total counts, native registry exports or original cutoff. Known-item mapping only.
