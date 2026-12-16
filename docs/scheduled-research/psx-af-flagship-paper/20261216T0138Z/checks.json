@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-16",
+  "runtime": "Python fractions.Fraction, actual execution",
+  "checks": {
+    "observed": true,
+    "min": true,
+    "max": true,
+    "neither": true,
+    "both": true,
+    "enumeration": true
+  },
+  "enumerated": 3996,
+  "diagnostics": {
+    "evaluable_randomized": 0.9018691588785047,
+    "evaluable_randomized_minus_candidate_deaths": 0.9139700078926598,
+    "conditional_implied_denominator": [
+      1189
+    ],
+    "reversed_rounded_all_stroke_RR": [
+      1.3888888888888888,
+      0.4444444444444444,
+      4.3478260869565215
+    ]
+  },
+  "human_approvals": 0,
+  "release": false
+}
