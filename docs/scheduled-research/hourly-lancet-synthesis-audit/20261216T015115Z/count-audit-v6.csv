@@ -1,0 +1,16 @@
+id,printed_page,label,numerator,denominator,printed_percent,unit,status,human_review,source
+C01,p7,Oral lead-in participants,93,235,40,participant,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C02,p7,On-window early dosing,461,480,96,dosing occasion,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C03,p7,On-window maintenance,2264,2282,99,dosing occasion,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C04,p7,Early off-window bridging,1,19,5,dosing occasion,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C05,p7,Maintenance off-window bridging,5,12,42,dosing occasion,pass within stated denominator; denominator crosswalk unresolved,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C06,p10,Any injection-site reaction,213,235,91,participant,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C07,p10,Grade 1 injection-site reactions,2058,2241,92,reaction,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C08,p10,Pain injection-site reactions,1852,2241,83,reaction,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C09,p10,Local reactions acceptable,216,228,95,respondent,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C10,p10,Oral adherence visits,1089,1185,92,visit,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C11,p11,Injectable much easier,215,228,94,respondent,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C12,p11,Injectable a little easier,11,228,5,respondent,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C13,p11,No difference,2,228,1,respondent,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C14,p11,EQ-5D no problems LAI,230,234,98,respondent,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf
+C15,p11,EQ-5D no problems oral,223,234,95,respondent,pass,pending,https://eprints.whiterose.ac.uk/id/eprint/245711/1/1-s2.0-S0140673626015370-main.pdf

@@ -1,0 +1,125 @@
+{
+  "percentages": [
+    {
+      "id": "C01",
+      "calculated": 39.57446808510638,
+      "rounded": 40,
+      "printed": 40,
+      "pass": true
+    },
+    {
+      "id": "C02",
+      "calculated": 96.04166666666667,
+      "rounded": 96,
+      "printed": 96,
+      "pass": true
+    },
+    {
+      "id": "C03",
+      "calculated": 99.21121822962314,
+      "rounded": 99,
+      "printed": 99,
+      "pass": true
+    },
+    {
+      "id": "C04",
+      "calculated": 5.2631578947368425,
+      "rounded": 5,
+      "printed": 5,
+      "pass": true
+    },
+    {
+      "id": "C05",
+      "calculated": 41.666666666666664,
+      "rounded": 42,
+      "printed": 42,
+      "pass": true
+    },
+    {
+      "id": "C06",
+      "calculated": 90.63829787234043,
+      "rounded": 91,
+      "printed": 91,
+      "pass": true
+    },
+    {
+      "id": "C07",
+      "calculated": 91.83400267737618,
+      "rounded": 92,
+      "printed": 92,
+      "pass": true
+    },
+    {
+      "id": "C08",
+      "calculated": 82.64167782240071,
+      "rounded": 83,
+      "printed": 83,
+      "pass": true
+    },
+    {
+      "id": "C09",
+      "calculated": 94.73684210526316,
+      "rounded": 95,
+      "printed": 95,
+      "pass": true
+    },
+    {
+      "id": "C10",
+      "calculated": 91.89873417721519,
+      "rounded": 92,
+      "printed": 92,
+      "pass": true
+    },
+    {
+      "id": "C11",
+      "calculated": 94.29824561403508,
+      "rounded": 94,
+      "printed": 94,
+      "pass": true
+    },
+    {
+      "id": "C12",
+      "calculated": 4.824561403508772,
+      "rounded": 5,
+      "printed": 5,
+      "pass": true
+    },
+    {
+      "id": "C13",
+      "calculated": 0.8771929824561403,
+      "rounded": 1,
+      "printed": 1,
+      "pass": true
+    },
+    {
+      "id": "C14",
+      "calculated": 98.2905982905983,
+      "rounded": 98,
+      "printed": 98,
+      "pass": true
+    },
+    {
+      "id": "C15",
+      "calculated": 95.2991452991453,
+      "rounded": 95,
+      "printed": 95,
+      "pass": true
+    }
+  ],
+  "identities": {
+    "earlyOffWindow": 19,
+    "maintenanceComplement": 18,
+    "maintenancePrintedOffWindow": 12,
+    "unresolvedGap": 6,
+    "pregnancyOutcomesLAI": 18,
+    "pregnancyOutcomesOral": 17,
+    "pregnancyTotal": 35,
+    "pregnantPeople": 31,
+    "pregnancyManagementCategoriesLAI": 18,
+    "preferenceTotal": 228
+  },
+  "snapshot": {
+    "week96KnownEventRD": -2.8939701597951797,
+    "note": "Previously reproduced v5. Published CMH region-adjusted -2.8 pp; region-specific cells unavailable."
+  }
+}
