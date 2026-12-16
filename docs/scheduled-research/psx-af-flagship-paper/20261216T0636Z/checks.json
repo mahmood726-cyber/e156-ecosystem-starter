@@ -1,0 +1,48 @@
+{
+  "engine": "actual V8 execution of exact saved code via function",
+  "checks": [
+    {
+      "label": "withdrawal noncompletion",
+      "pass": true
+    },
+    {
+      "label": "continuation noncompletion",
+      "pass": true
+    },
+    {
+      "label": "withdrawal MRI missing",
+      "pass": true
+    },
+    {
+      "label": "continuation MRI missing",
+      "pass": true
+    },
+    {
+      "label": "combined completion",
+      "pass": true
+    },
+    {
+      "label": "combined MRI",
+      "pass": true
+    },
+    {
+      "label": "completion and MRI distinct",
+      "pass": true
+    },
+    {
+      "label": "SAE conflict",
+      "pass": true
+    },
+    {
+      "label": "nonserious conflict",
+      "pass": true
+    },
+    {
+      "label": "invalid input rejected",
+      "pass": true
+    }
+  ],
+  "passed": 10,
+  "total": 10,
+  "scope": "arithmetic and conflict detection only; not source validation or model fitting"
+}
