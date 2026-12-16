@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-16",
+  "status": "AI provisional; HOLD; no human reviews",
+  "checks": {
+    "baseline_n": true,
+    "baseline_held": true,
+    "two_agree": true,
+    "no_release": true,
+    "conflict": true,
+    "same_name": true,
+    "wrong_pin": true,
+    "wrong_item": true,
+    "required_reason": true,
+    "adjudication": true,
+    "embedded_equal": true,
+    "pin_replaced": true,
+    "js_parses": true,
+    "cli_all_three": true,
+    "old_cli_mismatch": true
+  },
+  "runtime": "V8: executed existing reconciliation function with synthetic reviewer exports, embedded JSON check, JavaScript syntax parse and static CLI pin checks; not browser or Node CLI execution",
+  "source_pins": {
+    "renderer": "17ebfca16618d9f5d5d5d1c9cc468cdbf7b0ffe7",
+    "core": "e35275629f7e15bec243511b524b45a90d7fda9f",
+    "old_cli": "e89f51145b1f7b5204976d0a9f5653c3c006134a",
+    "ledger": "d83d78983264ee920c37bb0367541dd0457beacc"
+  },
+  "search": {
+    "supplementary_query": "EFFORT tafenoquine primaquine 2026 supplementary appendix Ethiopia Pakistan recurrence trial PMC13215974",
+    "native_probes_failed": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=tafenoquine%5Btiab%5D&retmode=json",
+      "https://clinicaltrials.gov/api/v2/studies/NCT04411836"
+    ],
+    "formal_counts": null
+  }
+}
