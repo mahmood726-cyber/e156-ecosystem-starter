@@ -1,0 +1,7 @@
+function analyze(){
+const D={name:"Deng",a:4,n:24,b:1,m:11},F={name:"Fang",a:9,n:10,b:5,m:10},B={name:"FACTU_mITT",a:12,n:21,b:8,m:22},I={...B,name:"FACTU_hypothetical_missing_failure",n:23};
+const rows=[D,F,B,I].map(x=>{let y=Math.log(x.a/x.n/(x.b/x.m)),v=1/x.a-1/x.n+1/x.b-1/x.m;return {...x,y,v,RR:Math.exp(y),CI:[Math.exp(y-1.95996398454*Math.sqrt(v)),Math.exp(y+1.95996398454*Math.sqrt(v))]};});
+function fit(label,ids){let a=ids.map(i=>rows[i]),k=a.length,w=a.map(x=>1/x.v),s=w.reduce((a,b)=>a+b),mu=a.reduce((t,x,i)=>t+w[i]*x.y,0)/s,Q=a.reduce((t,x,i)=>t+w[i]*(x.y-mu)**2,0),C=s-w.reduce((t,x)=>t+x*x,0)/s,tau=k>1?Math.max(0,(Q-k+1)/C):null;let wr=a.map(x=>1/(x.v+(tau??0))),sr=wr.reduce((a,b)=>a+b),mr=a.reduce((t,x,i)=>t+wr[i]*x.y,0)/sr,qr=a.reduce((t,x,i)=>t+wr[i]*(x.y-mr)**2,0);const ci=(m,se,z)=>[Math.exp(m-z*se),Math.exp(m+z*se)];return {label,k,weights:w.map(x=>x/s),Q,tau2_DL:tau,common:{RR:Math.exp(mu),CI:ci(mu,1/Math.sqrt(s),1.95996398454)},DL:{RR:Math.exp(mr),CI:ci(mr,1/Math.sqrt(sr),1.95996398454)},modified_KH:k>1?{RR:Math.exp(mr),CI:ci(mr,Math.sqrt(Math.max(1,qr/(k-1))/sr),k===2?12.706204736:4.30265273)}:null};}
+return {rows,scenarios:[fit("Published edge",[0,1]),fit("Without Fang",[0]),fit("Without Deng",[1]),fit("Candidate added",[0,1,2]),fit("Candidate added, missing=failure",[0,1,3]),fit("Candidate added, without Fang",[0,2]),fit("Candidate added, without Deng",[1,2])]};
+}
+console.log(JSON.stringify(analyze(),null,2));
