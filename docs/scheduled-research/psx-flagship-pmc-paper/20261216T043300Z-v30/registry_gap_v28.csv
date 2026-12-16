@@ -1,0 +1,4 @@
+record_id,trial_family,source_type,source_url,locator,source_version,design_or_comparator,decision,human_status
+NCT06911099,ATRIAL-MR,official registry indexed text,https://clinicaltrials.gov/study/NCT06911099,Study Overview and Study Plan,2025-04-06 update,Retrospective observational cohort; TEER GDMT and replacement cohorts,provisional exclusion: nonrandomized,pending
+NCT07744035,ATTRACTION,secondary registry mirror,https://tundraspace.com/directory/studies?condition=atrial-functional-mitral-regurgitation,study summary,2026-08-04 update per mirror,TEER plus catheter ablation versus catheter ablation alone,awaiting primary confirmation: comparator outside PICO,pending
+NCT07414225,STAR,secondary registry mirror,https://starfile.org/trials/trial/NCT07414225,Study summary and Dates,2026-09-11 update per mirror,TEER versus no device in symptomatic grade 3+/4+ AFMR on GDMT,existing candidate; no results per mirror; official record blocked,pending

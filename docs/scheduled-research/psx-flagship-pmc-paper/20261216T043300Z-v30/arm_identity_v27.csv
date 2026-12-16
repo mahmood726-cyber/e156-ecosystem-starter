@@ -1,0 +1,11 @@
+locator,arm,reported_n,benchmark_n,source,status,human_verified
+Primary abstract,device,250,250,https://pubmed.ncbi.nlm.nih.gov/39216092/,match,false
+Primary abstract,control,255,255,https://pubmed.ncbi.nlm.nih.gov/39216092/,match,false
+JACC Results paragraph,device,255,250,https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027,inconsistent denominator label,false
+JACC Results paragraph,control,250,255,https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027,inconsistent denominator label,false
+JACC Table 1 subgroup sum,device,250,250,https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027,match,false
+JACC Table 1 subgroup sum,control,255,255,https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027,match,false
+JACC Table 3 header,device,255,250,https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027,inconsistent denominator label,false
+JACC Table 3 header,control,250,255,https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027,inconsistent denominator label,false
+JACC Table 4 header,device,255,250,https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027,inconsistent denominator label,false
+JACC Table 4 header,control,250,255,https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027,inconsistent denominator label,false

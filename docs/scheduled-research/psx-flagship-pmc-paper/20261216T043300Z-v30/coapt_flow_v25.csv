@@ -1,0 +1,9 @@
+arm,stage,starting,death,withdrawal,lost,active_after,source_locator,human_verified
+TEER,pre-treatment,302,3,4,1,294,Figure 17.1 PDF page 125,false
+TEER,treatment_to_30d,294,7,0,0,287,Figure 17.1 PDF page 125,false
+TEER,30d_to_12m,287,49,3,0,235,Figure 17.1 PDF page 125,false
+TEER,12m_to_24m,235,19,5,2,209,Figure 17.1 PDF page 125,false
+control,pre-treatment,312,3,4,0,305,Figure 17.1 PDF page 125,false
+control,treatment_to_30d,305,7,1,0,297,Figure 17.1 PDF page 125,false
+control,30d_to_12m,297,65,16,0,216,Figure 17.1 PDF page 125,false
+control,12m_to_24m,216,40,8,3,165,Figure 17.1 PDF page 125,false
