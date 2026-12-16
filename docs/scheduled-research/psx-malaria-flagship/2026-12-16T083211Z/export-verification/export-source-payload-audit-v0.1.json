@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-16",
+  "status": "HOLD",
+  "scope": "Synthetic export source payload only, using exact v0.3/v0.4 serialization expression; invalid synthetic ledger ID and zero decisions deliberately; not an actual reviewer export",
+  "commands": [
+    "node generate-synthetic-export.cjs",
+    "python verify-source-payload.py"
+  ],
+  "runtime": "Node v22.16.0 and independent Python hashlib",
+  "source_payload_verified": true,
+  "source_payload_bytes": 307,
+  "source_payload_sha256": "4c7ab97c89123d8bc29b719bdd63cf056d9d49f61f02c3e0a1e9c3000d2e1b9b",
+  "local_script_sha256": {
+    "generate-synthetic-export.cjs": "60dcb1dc78cd5196f7c67f987db8b3446ad5cd2025dd71e91835fa62b3480d01",
+    "verify-source-payload.py": "dc8642cde4dcebd1bf5056d088d0f258e652d4fb51a2654b7695194b54f8cbe9"
+  },
+  "browser_attempt": {
+    "tool": "Playwright system Chromium",
+    "scope": "Isolated verbatim export function, synthetic data only",
+    "outcome": "Navigation blocked by administrator policy (ERR_BLOCKED_BY_ADMINISTRATOR) before export; no download produced",
+    "download_verified": false
+  },
+  "limitations": "Not full workspace browser test; no saved-file verification; no human approval or scientific validation."
+}

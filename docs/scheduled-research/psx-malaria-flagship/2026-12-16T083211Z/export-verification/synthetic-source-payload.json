@@ -1,0 +1,10 @@
+{
+  "schema": "psx-malaria-review-history-v0.2",
+  "protocol": "v1.0",
+  "ledger_blob": "SYNTHETIC-NOT-VALID",
+  "reviewer": "SYNTHETIC TEST ONLY",
+  "role": "first",
+  "exported_at": "2026-12-16T08:32:11.000Z",
+  "records": [],
+  "status": "synthetic fixture — not a human decision; no final approval"
+}
