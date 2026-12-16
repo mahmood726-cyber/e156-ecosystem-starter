@@ -1,0 +1,52 @@
+scenario,row,events_t,total_t,events_c,total_c,trial,source
+Figure 3 rows as printed,1,879,2526,972,2524,VICTORIA,Review pp 1114-15
+Figure 3 rows as printed,2,549,3053,584,3052,VICTOR,Review pp 1114-15
+Figure 3 rows as printed,3,17,91,18,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 3 rows as printed,4,18,91,18,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 3 rows as printed,5,10,91,18,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 3 rows as printed,6,11,91,18,92,SOCRATES-REDUCED,Review pp 1114-15
+Composite phase 3 only,1,897,2526,972,2524,VICTORIA,Phase 3 reports and pooled Table 2
+Composite phase 3 only,2,549,3053,584,3052,VICTOR,Phase 3 reports and pooled Table 2
+Figure 4 rows as printed,1,206,2526,225,2524,VICTORIA,Review pp 1114-15
+Figure 4 rows as printed,2,201,3053,222,3052,VICTOR,Review pp 1114-15
+Figure 4 rows as printed,3,4,91,3,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 4 rows as printed,4,5,91,6,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 4 rows as printed,5,2,91,3,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 4 rows as printed,6,4,91,6,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 4 rows as printed,7,2,91,3,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 4 rows as printed,8,4,91,6,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 4 rows as printed,9,2,91,3,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 4 rows as printed,10,2,91,6,92,SOCRATES-REDUCED,Review pp 1114-15
+CV death phase 3 only,1,414,2526,441,2524,VICTORIA,Phase 3 reports and pooled Table 2
+CV death phase 3 only,2,292,3053,346,3052,VICTOR,Phase 3 reports and pooled Table 2
+Figure 6 rows as printed,1,512,2526,534,2524,VICTORIA,Review pp 1114-15
+Figure 6 rows as printed,2,377,3053,440,3052,VICTOR,Review pp 1114-15
+Figure 6 rows as printed,3,4,91,3,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 6 rows as printed,4,6,91,6,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 6 rows as printed,5,3,91,3,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 6 rows as printed,6,5,91,6,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 6 rows as printed,7,2,91,3,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 6 rows as printed,8,4,91,6,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 6 rows as printed,9,3,91,3,92,SOCRATES-REDUCED,Review pp 1114-15
+Figure 6 rows as printed,10,3,91,6,92,SOCRATES-REDUCED,Review pp 1114-15
+All-cause death phase 3 only,1,512,2526,534,2524,VICTORIA,Phase 3 reports and pooled Table 2
+All-cause death phase 3 only,2,377,3053,440,3052,VICTOR,Phase 3 reports and pooled Table 2
+Figure 5 rows as printed,1,691,2526,747,2524,VICTORIA,Fig 5 p1115
+Figure 5 rows as printed,2,348,3053,362,3052,VICTOR,Fig 5 p1115
+Figure 5 rows as printed,3,14,91,16,92,SOCRATES-REDUCED,Fig 5 p1115
+Figure 5 rows as printed,4,16,91,16,92,SOCRATES-REDUCED,Fig 5 p1115
+Figure 5 rows as printed,5,10,91,16,92,SOCRATES-REDUCED,Fig 5 p1115
+Figure 5 rows as printed,6,10,91,16,92,SOCRATES-REDUCED,Fig 5 p1115
+HF admission phase 3 only,1,691,2526,747,2524,VICTORIA,Fig 5 and pooled Table 2
+HF admission phase 3 only,2,348,3053,362,3052,VICTOR,Fig 5 and pooled Table 2
+First CV death phase 3 only,1,206,2526,225,2524,VICTORIA,Fig 4 and pooled Table 2
+First CV death phase 3 only,2,201,3053,222,3052,VICTOR,Fig 4 and pooled Table 2
+CV death including phase 2,1,414,2526,441,2524,VICTORIA,Phase 3 reports and pooled Table 2
+CV death including phase 2,2,292,3053,346,3052,VICTOR,Phase 3 reports and pooled Table 2
+CV death including phase 2,3,15,364,6,92,SOCRATES-REDUCED,EU 2013-002287-11 clinical events at 16 weeks
+HF admission including phase 2,1,691,2526,747,2524,VICTORIA,Phase 3 reports and pooled Table 2
+HF admission including phase 2,2,348,3053,362,3052,VICTOR,Phase 3 reports and pooled Table 2
+HF admission including phase 2,3,57,364,21,92,SOCRATES-REDUCED,EU 2013-002287-11 clinical events at 16 weeks
+Registry serious adverse events,1,852,2519,897,2515,VICTORIA,NCT02861534 Results / Serious adverse events / Total
+Registry serious adverse events,2,732,3049,766,3049,VICTOR,NCT05093933 Results / Serious adverse events / Total
+Registry serious adverse events,3,97,363,30,92,SOCRATES-REDUCED,NCT01951625 Results / Serious adverse events / Total

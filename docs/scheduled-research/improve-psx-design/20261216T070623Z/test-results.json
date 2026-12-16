@@ -1,0 +1,41 @@
+{
+  "version": "20261216T070623Z",
+  "canonical_changed": false,
+  "responsive_cards": {
+    "360": "PASS",
+    "390": "PASS",
+    "768": "PASS"
+  },
+  "mobile_trace_360": {
+    "viewport_width": 358,
+    "viewport_height": 1098,
+    "figure_top": 505.4375,
+    "figure_bottom": 879.21875,
+    "horizontal_overflow": 0,
+    "yellow_values_visible": true,
+    "provenance_visible": true,
+    "provenance_text": "Table 2 · PDF p. 8"
+  },
+  "keyboard": {
+    "fixed_mh": "RR 0.897 (0.816–0.985)",
+    "restored_random": "RR 0.897 (0.809–0.994)"
+  },
+  "desktop": {
+    "viewport_width": 1363,
+    "horizontal_overflow": 0,
+    "download_buttons": 11,
+    "result": "RR 0.897 (0.809–0.994)"
+  },
+  "export": {
+    "name": "inputs.csv",
+    "bytes": 4108,
+    "sha256": "55635e17bb52ba5ac99082267ac36d0206a7ffc0f7c048be5003fea1a2a9243d",
+    "visible_receipt": true,
+    "independent_fixture_match": true,
+    "browser_download_path_available": false,
+    "browser_file_readback": false
+  },
+  "human_scientific_signoff": false,
+  "release_holds_preserved": true,
+  "outreach_sent": false
+}
