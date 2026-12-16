@@ -231,7 +231,9 @@ Three rules from it are worth internalising before you start:
 
 - **Every number carries a provenance line** naming which table it came from,
   written when you change it. Provenance reconstructed later is a guess wearing
-  a citation's clothes.
+  a citation's clothes. To check that every number in your write-up is in a
+  file your analysis saved, run `scripts/trace-numbers.py` (opt-in; see
+  [`docs/REPORT-NUMBER-TRACE.md`](docs/REPORT-NUMBER-TRACE.md)).
 - **Corrections go beside the original, never over it.** Overwriting destroys
   the evidence that a correction happened and leaves your reader unable to tell
   a transcription fix from a silent re-analysis.

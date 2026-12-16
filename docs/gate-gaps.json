@@ -482,6 +482,23 @@
       }
     },
     {
+      "id": "scripts/trace-numbers.py",
+      "kind": "script",
+      "name": "trace-numbers",
+      "stops": "A number in a report (Markdown or text) that no given output file holds at the precision the report shows it -- mistyped, sign-reversed, from an earlier run or invented: UNTRACED, exit 1. No readable output file, or no number to check, is INCONCLUSIVE (exit 2), never a pass.",
+      "would_not_stop": [
+        "A wrong number that happens to round to some unrelated output value: it finds A match, not THE match; coarse numbers (0.5, 12) match by coincidence. --show-sources lets a human look.",
+        "A hand-written or edited 'output' file: it trusts whatever files it is given.",
+        "Numbers it skips by design: whole numbers below 10, years, dates, identifiers, thresholds after < or >, 95% in '95% CI', fenced code, and <!-- no-trace --> lines.",
+        "Numbers in words, fractions, powers of ten, images or PDFs.",
+        "Anything, unless someone runs it: no CI job or hook calls it."
+      ],
+      "source": "scripts/trace-numbers.py docstring 'WHAT IT SKIPS' and 'WHAT IT DOES NOT CHECK'; docs/REPORT-NUMBER-TRACE.md 'Limits'.",
+      "seal": {
+        "scripts/trace-numbers.py": "c023526007d5e2e35a726be4842523a2319760947598c46a3efe284ca0e6fd45"
+      }
+    },
+    {
       "id": "scripts/honest-ratchet.py",
       "kind": "script",
       "name": "honest-ratchet (protective state may only get quieter with a named acknowledgement)",
