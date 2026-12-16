@@ -1,0 +1,86 @@
+[
+  {
+    "field": "Enrolment",
+    "earlier": 476,
+    "later": 476,
+    "difference": 0
+  },
+  {
+    "field": "Kenya",
+    "earlier": 77,
+    "later": 77,
+    "difference": 0
+  },
+  {
+    "field": "South Africa",
+    "earlier": 71,
+    "later": 71,
+    "difference": 0
+  },
+  {
+    "field": "Uganda",
+    "earlier": 200,
+    "later": 200,
+    "difference": 0
+  },
+  {
+    "field": "Zimbabwe",
+    "earlier": 128,
+    "later": 128,
+    "difference": 0
+  },
+  {
+    "field": "Male",
+    "earlier": 220,
+    "later": 220,
+    "difference": 0
+  },
+  {
+    "field": "Female",
+    "earlier": 256,
+    "later": 256,
+    "difference": 0
+  },
+  {
+    "field": "Asian",
+    "earlier": 2,
+    "later": 2,
+    "difference": 0
+  },
+  {
+    "field": "Black",
+    "earlier": 474,
+    "later": 474,
+    "difference": 0
+  },
+  {
+    "field": "Vertical acquisition",
+    "earlier": 466,
+    "later": 466,
+    "difference": 0
+  },
+  {
+    "field": "Nonvertical or unknown combined",
+    "earlier": 10,
+    "later": 10,
+    "difference": 0
+  },
+  {
+    "field": "Documented nonvertical/other",
+    "earlier": 4,
+    "later": 5,
+    "difference": 1
+  },
+  {
+    "field": "Unknown acquisition",
+    "earlier": 6,
+    "later": 5,
+    "difference": -1
+  },
+  {
+    "field": "TDF/3TC/DTG at entry",
+    "earlier": 473,
+    "later": 473,
+    "difference": 0
+  }
+]
