@@ -1,0 +1,97 @@
+{
+  "task": "PSX-MAL-01",
+  "date": "2026-12-16",
+  "status": "HOLD",
+  "human_approvals": 0,
+  "scope": "Actual connector V8 execution of original CLI run() and dependency modules with original ledger bytes, independently recomputed Git SHA-1 using pure JavaScript; Node fs/Buffer/crypto/TextDecoder shimmed, not a Node subprocess or browser. The new Node test file is authored but NOT executed.",
+  "ledger_bytes": 154767,
+  "ledger_blob": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b",
+  "dependency_blobs": {
+    "analysis/hold-cli-v0.1.cjs": "712fa20d8968f0032f8232a3f01ba7239abedcff",
+    "analysis/integrated-hold-v0.1.cjs": "217944180ea086e569b748cd832eb5324f83f42b",
+    "analysis/transfer-hold.cjs": "9d6f29b369e84f9a54e79ac0be35b056042fe11e",
+    "analysis/cohort-overlap-preflight.cjs": "556a4098ba3da7cfdd0b472d071d22dcd97f0fd4",
+    "analysis/cohort-overlap-catalog-v0.2.json": "2938e8f7e0bb90663539c2bd70489aee6516cff8"
+  },
+  "tests": [
+    {
+      "name": "SHA-1 abc known vector",
+      "pass": true
+    },
+    {
+      "name": "Original ledger base64 bytes match Git blob pin",
+      "pass": true
+    },
+    {
+      "name": "Exact source bytes: analysis/hold-cli-v0.1.cjs",
+      "pass": true
+    },
+    {
+      "name": "Exact source bytes: analysis/integrated-hold-v0.1.cjs",
+      "pass": true
+    },
+    {
+      "name": "Exact source bytes: analysis/transfer-hold.cjs",
+      "pass": true
+    },
+    {
+      "name": "Exact source bytes: analysis/cohort-overlap-preflight.cjs",
+      "pass": true
+    },
+    {
+      "name": "Exact source bytes: analysis/cohort-overlap-catalog-v0.2.json",
+      "pass": true
+    },
+    {
+      "name": "Production ledger single selection exit 0 structural only",
+      "pass": true
+    },
+    {
+      "name": "All 91 rows HOLD and missing original source hashes",
+      "pass": true
+    },
+    {
+      "name": "No clinical release or envelope",
+      "pass": true
+    },
+    {
+      "name": "Nested cohort rejected exit 3",
+      "pass": true
+    },
+    {
+      "name": "Mixed estimand rejected exit 3",
+      "pass": true
+    },
+    {
+      "name": "Changed raw bytes rejected exit 2 with no stdout",
+      "pass": true
+    }
+  ],
+  "results": {
+    "single": {
+      "exit": 0,
+      "counts": {
+        "items": 91,
+        "missing_hash": 91,
+        "hold": 91
+      },
+      "release": false,
+      "bus": false
+    },
+    "overlap_exit": 3,
+    "mixed_exit": 3,
+    "tampered_exit": 2
+  },
+  "clinical_limitations": [
+    "No original source hashes",
+    "No independent human review",
+    "No compatible clinical pool authorized",
+    "Not a completed search"
+  ],
+  "search": {
+    "query": "EFFORT tafenoquine primaquine supplementary appendix Ethiopia Pakistan recurrence hazard ratio 41690325",
+    "date": "2026-12-16",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41690325/",
+    "result": "Abstract rechecked; exact supplementary subgroup estimates not recovered; PubMed ESearch and ClinicalTrials.gov study API web probes inaccessible; not formal search counts."
+  }
+}
