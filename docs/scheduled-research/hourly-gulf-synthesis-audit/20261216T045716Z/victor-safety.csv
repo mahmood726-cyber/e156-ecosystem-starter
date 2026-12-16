@@ -1,0 +1,9 @@
+endpoint,events_vericiguat,n_vericiguat,events_placebo,n_placebo,source_page,source_status,human_status
+Reported adverse events,1265,3049,1197,3049,1347,visual primary report transcription,pending
+Serious adverse events,717,3049,751,3049,1347,visual primary report transcription,pending
+Symptomatic hypotension,345,3049,281,3049,1347,visual primary report transcription,pending
+Severe symptomatic hypotension,20,3049,20,3049,1347,visual primary report transcription,pending
+Anaemia,233,3049,193,3049,1347,visual primary report transcription,pending
+Drug-induced liver injury,9,3049,12,3049,1347,visual primary report transcription,pending
+Discontinuation due to adverse events,255,3049,224,3049,1343 figure 1,visual primary report transcription,pending
+Archived registry SAE (unverified this run),732,3049,766,3049,prior inputs.csv,prior archive not reverified,pending
