@@ -1,0 +1,9 @@
+id,claim,zimbabwe_registry,article,assessment,human_status,registry_locator,article_locator
+R14-01,Design,Parallel group No,Parallel randomised,Registry metadata conflict; not an article error,Pending,9.0 design,Printed p3 Study design
+R14-02,Endpoint time horizon,Week number missing,96 weeks,Registry endpoint field incomplete; title specifies 96 weeks,Pending,7.2 primary endpoints,Printed p4 Outcomes
+R14-03,Eligibility age,12 to 19 years,12 to younger than 20 years,Aligned,Pending,7.0 inclusion 2,Printed p3 Participants
+R14-04,Minimum weight,35 kg,35 kg,Aligned,Pending,7.0 inclusion 4,Printed p3 Participants
+R14-05,Prior suppression,12 months and screening,12 months,Aligned in broad definition; full visit rules not adjudicated,Pending,7.0 inclusion 7,Printed p3 Participants
+R14-06,Primary event threshold,Two consecutive values at least 50 copies/mL,Two consecutive values at least 50 copies/mL,Aligned,Pending,7.2 primary endpoints,Printed p4 Outcomes
+R14-07,Planned recruitment,460 worldwide and 130 Zimbabwe,476 worldwide and 128 Zimbabwe,Target versus observed; not an error,Pending,9.0 design,Printed p1 Findings
+R14-08,Masking,Open label in title,Open label with masked laboratory staff,Compatible; registry lacks lab detail,Pending,Scientific title and 9.0,Printed p3 Randomisation and masking
