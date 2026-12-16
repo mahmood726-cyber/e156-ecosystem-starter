@@ -1,0 +1,9 @@
+analysis,events,n,published_lower,published_upper,source,note
+ICE FDA historical,13,58,13.6,34.7,https://www.fda.gov/media/107550/download#page=6,FDA review
+ICE article historical,12,58,12.3,32.8,https://doi.org/10.1111/jns5.12017,PRIMA methods citing ICE
+PRIMA primary,17,28,42.4,76.4,https://doi.org/10.1111/jns5.12017,Table 2; FDA PDF p6
+PRIMA sustained sensitivity,15,28,35.8,70.5,https://www.fda.gov/media/107550/download#page=7,count inferred from 53.6% and N=28
+PRIMA naive,7,15,24.8,69.9,https://doi.org/10.1111/jns5.12017,Table 2
+PRIMA pretreated,10,13,49.7,91.8,https://doi.org/10.1111/jns5.12017,Table 2
+PRIMA per protocol,14,22,42.95,80.27,https://doi.org/10.1111/jns5.12017,Results
+PATH selected restabilization,137,151,,,https://www.fda.gov/media/107550/download#page=8,FDA review

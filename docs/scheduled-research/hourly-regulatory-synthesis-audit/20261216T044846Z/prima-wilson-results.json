@@ -1,0 +1,97 @@
+{
+  "status": "HOLD; machine checks only; no human adjudication",
+  "replay": [
+    {
+      "name": "ICE FDA historical",
+      "k": 13,
+      "n": 58,
+      "p": 22.413793103448278,
+      "lo": 13.593660611409742,
+      "hi": 34.66111763891869,
+      "compatible": true,
+      "source": "https://www.fda.gov/media/107550/download#page=6",
+      "note": "FDA review"
+    },
+    {
+      "name": "ICE article historical",
+      "k": 12,
+      "n": 58,
+      "p": 20.689655172413794,
+      "lo": 12.251483969490558,
+      "hi": 32.76921792148341,
+      "compatible": true,
+      "source": "https://doi.org/10.1111/jns5.12017",
+      "note": "PRIMA methods citing ICE"
+    },
+    {
+      "name": "PRIMA primary",
+      "k": 17,
+      "n": 28,
+      "p": 60.71428571428571,
+      "lo": 42.40904429659717,
+      "hi": 76.4343134584204,
+      "compatible": true,
+      "source": "https://doi.org/10.1111/jns5.12017",
+      "note": "Table 2; FDA PDF p6"
+    },
+    {
+      "name": "PRIMA sustained sensitivity",
+      "k": 15,
+      "n": 28,
+      "p": 53.57142857142857,
+      "lo": 35.812689234467896,
+      "hi": 70.46843001720462,
+      "compatible": true,
+      "source": "https://www.fda.gov/media/107550/download#page=7",
+      "note": "count inferred from 53.6% and N=28"
+    },
+    {
+      "name": "PRIMA naive",
+      "k": 7,
+      "n": 15,
+      "p": 46.666666666666664,
+      "lo": 24.809535365737386,
+      "hi": 69.88301997450161,
+      "compatible": true,
+      "source": "https://doi.org/10.1111/jns5.12017",
+      "note": "Table 2"
+    },
+    {
+      "name": "PRIMA pretreated",
+      "k": 10,
+      "n": 13,
+      "p": 76.92307692307693,
+      "lo": 49.7436240532725,
+      "hi": 91.82047128150143,
+      "compatible": true,
+      "source": "https://doi.org/10.1111/jns5.12017",
+      "note": "Table 2"
+    },
+    {
+      "name": "PRIMA per protocol",
+      "k": 14,
+      "n": 22,
+      "p": 63.63636363636363,
+      "lo": 42.951708090131014,
+      "hi": 80.26679532963387,
+      "compatible": true,
+      "source": "https://doi.org/10.1111/jns5.12017",
+      "note": "Results"
+    },
+    {
+      "name": "PATH selected restabilization",
+      "k": 137,
+      "n": 151,
+      "p": 90.72847682119205,
+      "lo": 85.03936243159845,
+      "hi": 94.39672718987275,
+      "compatible": true,
+      "source": "https://www.fda.gov/media/107550/download#page=8",
+      "note": "FDA review"
+    }
+  ],
+  "descriptive_rd_FDA": 38.30049261083743,
+  "descriptive_rd_journal": 40.02463054187192,
+  "threshold_margin": 7.409044296597173,
+  "sustained_margin": 0.8126892344678964
+}
