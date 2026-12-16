@@ -1,0 +1,2 @@
+# PSX-TB-01 — 16 Dec 2026 checkpoint
+HOLD; no human sign-off, pooling or manuscript release. Registry history confirms category-level revisions in 2019 and 2021; field-level historical text not accessible. Published 2022 protocol (https://doi.org/10.1186/s13063-022-06331-8) describes July/August 2020 protocol editions; publication follows trial stopping and is not proof of pre-interim SAP. Official WHO download and PubMed/registry API diagnostics failed again. No formal search counts. Further source reconciliation and tests pending in this version.
