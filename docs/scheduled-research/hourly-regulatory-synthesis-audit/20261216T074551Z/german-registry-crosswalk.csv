@@ -1,0 +1,6 @@
+identifier,study,reported_decision,reason,printed_page,human_status
+NCT04280718,ADHERE+,exclude,open-label extension,273-274,pending
+NCT04281472,ADHERE,include,randomized withdrawal,273-274,pending
+NCT06637072,transition study,exclude,single-arm open-label,273-274,pending
+2019-003076-39,ADHERE,include,same trial as NCT04281472,273-274,pending
+2019-003107-35,ADHERE+,exclude,same extension as NCT04280718,273-274,pending
