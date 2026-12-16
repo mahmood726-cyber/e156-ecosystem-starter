@@ -1,0 +1,23 @@
+// Independent sparse PrIRN rank sampler, validation prototype; HOLD, human unconfirmed.
+function rng(seed){let s=seed>>>0||1;return()=>{s^=s<<13;s^=s>>>17;s^=s<<5;return ((s>>>0)+.5)/4294967296}}
+
+function gamma(a,u){const d=(a<1?a+1:a)-1/3,c=1/Math.sqrt(9*d);while(true){const x=Math.sqrt(-2*Math.log(u()))*Math.cos(2*Math.PI*u());let v=1+c*x;if(v<=0)continue;v=v*v*v;const z=u();if(z<1-.0331*x**4||Math.log(z)<.5*x*x+d*(1-v+Math.log(v)))return a<1?d*v*Math.exp(Math.log(u())/a):d*v}}
+
+function logcdf(x){const a=.01,lg=4.599479878042022;if(x===0)return -Infinity;if(x===Infinity)return 0;if(!(x>0))throw Error("gamma input");const logpre=a*Math.log(x)-x-lg;if(x<a+1){let ap=a,del=1/a,sum=del;for(let i=1;i<=10000;i++){ap++;del*=x/ap;sum+=del;if(Math.abs(del)<=Math.abs(sum)*1e-15)return Math.min(0,logpre+Math.log(sum))}throw Error("CDF series convergence")}let b=x+1-a,c=1e300,d=1/b,h=d;for(let i=1;i<=10000;i++){const an=-i*(i-a);b+=2;d=an*d+b;if(Math.abs(d)<1e-300)d=1e-300;c=b+an/c;if(Math.abs(c)<1e-300)c=1e-300;d=1/d;const delta=d*c;h*=delta;if(Math.abs(delta-1)<1e-15){const Q=Math.exp(logpre+Math.log(h));return Math.log1p(-Q)}}throw Error("CDF fraction convergence")}
+
+function dense(shapes,u){return shapes.map((a,k)=>[gamma(a,u),k]).sort((a,b)=>b[0]-a[0]||a[1]-b[1]).slice(0,Math.min(3,shapes.length)).map(x=>x[1])}
+
+function prepare(shapes){if(!shapes.length||shapes.some(a=>!Number.isFinite(a)||a<.01))throw Error("shapes");return {active:shapes.flatMap((a,k)=>a===.01?[]:[[a,k]]),inactive:shapes.flatMap((a,k)=>a===.01?[k]:[]),K:shapes.length}}
+
+function sparse(p,u){const a=p.active.map(([s,k])=>[gamma(s,u),k]).sort((x,y)=>y[0]-x[0]||x[1]-y[1]).slice(0,3).map(([x,k])=>[logcdf(x),k]);const z=[];let logU=0,n=p.inactive.length;const picked=new Set();for(let j=0;j<Math.min(3,n);j++){logU+=Math.log(u())/(n-j);let k;do{k=Math.floor(u()*n)}while(picked.has(k));picked.add(k);z.push([logU,p.inactive[k]])}return a.concat(z).sort((x,y)=>y[0]-x[0]||x[1]-y[1]).slice(0,Math.min(3,p.K)).map(x=>x[1])}
+
+function metrics(q,pred,active){const k=Math.min(3,pred.length),top=q.slice(0,k),overlap=top.filter(x=>pred.includes(x)).length;return [Number(pred.includes(q[0])),Number(overlap===k),overlap/k,Number(active.has(q[0])),Number(q[0]===0)]}
+
+function evaluate(draw,M,pred,active){const sums=Array(5).fill(0),ss=Array(5).fill(0);for(let i=0;i<M;i++){const r=metrics(draw(),pred,active);for(let j=0;j<5;j++){sums[j]+=r[j];ss[j]+=r[j]*r[j]}}return sums.map((x,j)=>({mean:x/M,var:Math.max(0,(ss[j]-x*x/M)/(M-1))}))}
+
+function validate(){const refs=[[1e-250,.0031803232877622573],[1e-100,.10057065285003845],[1e-20,.6345579205489967],[1e-8,.836510254685233],[.0001,.9172143470922538],[.01,.9603474235215095],[.1,.9818646839490122],[.5,.9943732438060326],[1,.9977837653767717],[1.01,.9978203981517484],[2,.9995033354627815],[5,.9999882464805873],[10,.9999999571829502],[30,1],[100,1]];
+const cdf=refs.map(([x,expected])=>{const observed=Math.exp(logcdf(x));return {x,expected,observed,pass:Math.abs(observed-expected)<2e-13}});
+const profiles=[["one active, 419",Array.from({length:419},(_,i)=>i===0?10.01:.01)],["three active, 419",Array.from({length:419},(_,i)=>[15.01,10.01,5.01][i]??.01)],["weak active, 419",Array.from({length:419},(_,i)=>[.11,.21,.31,.41][i]??.01)],["all exchangeable, 419",Array(419).fill(.01)],["two inactive, 4",[2.01,.01,1.01,.01]],["no inactive, 4",[1.01,2.01,3.01,4.01]],["one inactive, 2",[1.01,.01]]],M=10000,results=[];
+for(let i=0;i<profiles.length;i++){const [name,sh]=profiles[i],p=prepare(sh),pred=Array.from({length:Math.min(3,sh.length)},(_,j)=>j),active=new Set(p.active.map(x=>x[1])),u=rng(10101+i*137),v=rng(424242+i*199);let t=Date.now();const a=evaluate(()=>dense(sh,u),M,pred,active),dense_ms=Date.now()-t;t=Date.now();const b=evaluate(()=>sparse(p,v),M,pred,active),sparse_ms=Date.now()-t;const comparisons=a.map((x,j)=>{const y=b[j],diff=Math.abs(x.mean-y.mean),tol=6*Math.sqrt((x.var+y.var)/M)+.001;return {metric:["top1_in_prediction","exact_set","overlap_fraction","top1_active","top1_class0"][j],dense:x.mean,sparse:y.mean,diff,tol,pass:diff<=tol}});results.push({name,M,dense_ms,sparse_ms,comparisons})}
+return {hold:true,human_confirmed:false,notes:"Synthetic only. SciPy 1.17.0 gammainc reference constants; two independent RNG streams using same scalar gamma routine for active shapes. Timings are environment-specific. No actual clinical data or production equivalence inferred.",cdf,profiles:results,passed:cdf.every(x=>x.pass)&&results.every(x=>x.comparisons.every(y=>y.pass))}}
+if(typeof module!=='undefined'){module.exports={rng,gamma,logcdf,dense,prepare,sparse,validate};if(require.main===module)console.log(JSON.stringify(validate(),null,2))}
