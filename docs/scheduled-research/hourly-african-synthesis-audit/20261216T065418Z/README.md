@@ -1,0 +1,25 @@
+# RTS,S review reconstruction v0.11 — HOLD
+Recorded 2026-12-16T06:54:18Z. DOI 10.1371/journal.pgph.0004387. Retrospective continuation; protocol recorded previously 2026-12-15T20:58:19Z. No human sign-off, AllMeta execution, corrected pooling or release. No new selection. This research checkpoint is not a clinical recommendation.
+
+## Parent–extension registration crosswalk
+ClinicalTrials.gov NCT00872963 researcher view, eligibility criteria explicitly require prior enrollment and vaccination in NCT00380393: https://clinicaltrials.gov/study/NCT00872963?tab=table (retrieved 2026-12-16). The new registration is a follow-up, not a new randomization. The record lists 450 estimated enrollment, not an actual observed denominator. The 2016 primary report (Trial Design and Trial Participants, https://doi.org/10.1056/NEJMoa1515257) identifies Kilifi as the sole site of its extended follow-up, with 447 originally enrolled and 312 completing all extensions (164 vaccine, 148 control). The 2013 report (https://doi.org/10.1056/NEJMoa1207564, Study Participants; PMID 23514288) describes 223 vaccine and 224 control children, 320 completing four years, and the same extension registration. This report is not among the review's 11 included reports; its safety endpoint eligibility is unresolved, not a confirmed omission. Original parent randomized 894: https://pubmed.ncbi.nlm.nih.gov/19064627/.
+
+The prior forest extraction (v02, Figure 2) has three full-parent report denominators of 447+447 each (Bejon 2008, Lusingu 2010, Olotu 2011) and 223+224 for Olotu 2016. These sum to 3129 report-level participant entries, of which 2235 exceed the original 894 unique randomized participants. This is denominator bookkeeping, not a corrected sample size for the complete review. It assumes the earlier mapping of those three reports to the same parent cohort; no individual-level identity data. Longitudinal measures should not be combined as independent trials. Four-year completion 320/447; seven-year completion 312/447, vaccine 164/223 vs control 148/224. Outcome-specific missingness and censoring require evaluation before RoB judgment. Seven-year SAE counts and endpoint denominators from the review remain primary-source unverified.
+
+## Targeted gap search log (not exhaustive)
+On 2026-12-16 web-indexed PubMed/registry queries:
+- site:pubmed.ncbi.nlm.nih.gov RTS S malaria vaccine randomized trial children safety 2023 2024 2025 2026 follow up
+- RTS S AS01E seasonal malaria chemoprevention Chandramohan 2021 trial 5 17 months control vaccine NCT03143218 safety
+- RTS S AS01E randomized children 5 17 months malaria vaccine trial safety 2023 Dicko seasonal vaccination five years
+- Olotu 2013 four year efficacy RTS S AS01E serious adverse events 223 224 safety table deaths
+- NCT00872963 NCT00380393 follow up Kilifi trial registry
+- NCT00360230 106367 clinical study report serious adverse events Kintampo Agogo RTS S Ghana results
+- direct https://clinicaltrials.gov/api/v2/studies/NCT00360230 failed; site counts still unavailable.
+
+Pre-cutoff (2025-02-12): Chandramohan 2021 (PMID 34432975, NCT03143218) and Dicko 2024 (online 2023-08-22, PMID 37625434) concern seasonal vaccination and chemoprevention. Retain as a related family, not eligible under current schedule/comparator without protocol clarification. Original review explicitly discusses exclusion of Chandramohan in Discussion; not a newly missed study. The 2013 Olotu extension warrants checking SAE availability. Post-cutoff Osei-Tutu 2025 is already logged. EPI-MAL-003 (PMID 40288377, NCT03855995) is cohort monitoring rather than eligible individual randomized vaccine versus active control. 2026 implementation evaluation PMID 42107373 uses cluster assignment to rollout, not the stipulated individual vaccine comparator; separate context only. 2026 reviews PMID 42204567 and 42715783 are citation maps, not primary RCTs. Do not infer complete database counts from these targeted searches. Native exports, original supplement and exact screening decisions still required.
+
+## Abstract consistency check
+Original review HTML abstract reports severe malaria OR 0.61 with CI 0.53–1.26 and p<0.00001; section 3.2.3 gives OR 0.61, CI 0.51–0.72, p<0.00001. The abstract interval matches the pneumonia interval in the body. Source https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0004387 . This is an internal reporting inconsistency, not a source-corrected effect estimate. The review also labels mortality OR 1.08 as a percentage in the abstract; OR is unitless. Check prior log before counting as new.
+
+## Limitations
+Registry protocol fields retrieved for extension only, not numerical results. No sponsor CSR obtained. No new images redistributed; factual transcriptions and links only. No corrected pooling, comprehensive native searches, human review, RoB/GRADE, suppression clearance or dispatch. Next: retrieve primary Olotu SAE source and exact age/schedule fields in phase III, complete full search and resolve outcome units, then assess eligibility and dependence before analysis.
