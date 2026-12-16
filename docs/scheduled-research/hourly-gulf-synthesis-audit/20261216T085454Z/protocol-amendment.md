@@ -1,0 +1,3 @@
+# SOCRATES-REDUCED safety source reconciliation
+
+16 December 2026. Retrospective amendment to the existing vericiguat reconstruction, DOI 10.24911/amem.15-3231. Prior knowledge includes the unresolved AKI discrepancy and the newly inspected EU register versions and EMA report. Before new calculations, freeze an arm-keyed comparison of serious AKI subject counts, exposure denominators, source dates and reporting scope. Contrast EMA narrative separately; do not equate serious and all AKI, infer missing non-serious counts or pool dependent versions. Use independent within-trial RR and RD illustrations only; no new meta-analysis or AllMeta claim. Preserve prior protocol. HOLD; human verification and release clearance pending.
