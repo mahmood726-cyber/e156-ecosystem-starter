@@ -1,0 +1,9 @@
+id,analysis,required_inputs,locator,status
+"M01","Primary ITT adjusted failure risk","Event or censoring time, arm, centre; standardisation weights; Cox specification and tie handling","Printed p5; appendix 1","Blocked: aggregate totals do not identify centre-specific risk sets"
+"M02","Primary interval and superiority test","Resampling strata, seed, bias correction details, 10,000 replicates, exact hierarchical test","Printed p5; appendix 1","Blocked: cannot substitute a Wald interval or Fisher test"
+"M03","SAFE non-inferiority frontier","Exact frontier and selected control risk, alpha rule, original dated protocol and amendments","Printed p5; appendix 3 p11","Published decision rule described; independent frontier implementation pending"
+"M04","Per-protocol sensitivity","Eligibility and stratum flags; dates of deviations and treatment interruption or bridging","Printed p5; appendix 3 p60","Blocked: per-protocol censoring not recoverable from group counts"
+"M05","Snapshot and cross-sectional outcomes","Regional contingency tables and definition of snapshot categories; exact adjusted proportion method","Printed p5; appendix 1 p51","Blocked: crude totals do not reconstruct regional adjustment"
+"M06","Time-to-first safety outcomes","First event time, censoring, arm and exact Cox specification; close-out and 96-week populations","Printed p5; appendix 3 pp45–53","Blocked: recurrent event counts and crude participant risks are different estimands"
+"M07","Continuous outcomes","Longitudinal observations, baseline measure, visit, group, truncation scope and pregnancy exclusions","Printed pp4–5; appendix 1","Blocked: published contrasts cannot recover within-person covariance"
+"M08","Injection timing denominator","Window categories, maintenance visit definitions and eligible oral bridging occasions","Printed p4; appendix 3 p60","Blocked: prior 18 versus 12 observation remains unresolved"
