@@ -1,0 +1,22 @@
+{
+  "status": "EXACT RECONSTRUCTION TESTED; original binary not directly uploaded",
+  "date": "2026-12-16",
+  "source_png_url": "https://github.com/mahmood726-cyber/e156-ecosystem-starter/blob/62c1319cce01714eef018196fba0138700e3d61f/docs/scheduled-research/psx-flagship-pmc-paper/20261216T063100Z-v32/forest_provisional_v12.png",
+  "source_png_git_blob_sha": "6a44e4bc2f81f416a13e78f9721cb86baab0e768",
+  "source_png_sha256": "f3f4d89811a5797c8e7d6675dd147727332f59d2f784139587bdb6b2184c7520",
+  "source_png_remote_blob_sha_matched_local": true,
+  "original_tiff_bytes": 37785806,
+  "original_tiff_sha256": "72d30b4a0c95ef8e15ebab52d1fe4f21ead5e1f7a48e0d521db1fa2490e90ada",
+  "original_tiff_git_blob_sha": "b66dd25bb537069a5e0a63a79d2a397fbb0e0ca2",
+  "reconstructed_tiff_sha256": "72d30b4a0c95ef8e15ebab52d1fe4f21ead5e1f7a48e0d521db1fa2490e90ada",
+  "local_byte_comparison": "PASS",
+  "pixel_sha256": "2e86ad1ef5149fd64d25f531ddd46df38c15de2cb5ad78cf69bc26223a289fda",
+  "width": 4920,
+  "height": 1920,
+  "mode": "RGBA",
+  "dpi": 600,
+  "pillow_version": "12.3.0",
+  "compression": "raw",
+  "command": "python recover_forest_tiff_v34.py forest_provisional_v12.png forest_provisional_v12.tif",
+  "note": "Source PNG already verified remotely; the exact original TIFF can be reconstructed from it using the pinned environment. No claim that TIFF bytes are directly stored on GitHub. This is a held provisional figure; not scientific validation or release."
+}
