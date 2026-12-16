@@ -1,0 +1,208 @@
+{
+  "edition": "PSX-TB-01 dependency review 0.2",
+  "environment": "Executed V8 JavaScript; no DOM, actual downloads or authenticated humans",
+  "passed": 50,
+  "total": 50,
+  "tests": [
+    {
+      "name": "24 dependencies and exact result",
+      "passed": true
+    },
+    {
+      "name": "order independent digest",
+      "passed": true
+    },
+    {
+      "name": "hash abc",
+      "passed": true
+    },
+    {
+      "name": "hash empty",
+      "passed": true
+    },
+    {
+      "name": "UTF8 Unicode length",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B|success-n|experimental",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B|success-n|control",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|success-total|experimental",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|success-total|control",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|unsuccessful-eot|experimental",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|unsuccessful-eot|control",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|unsuccessful-eof|experimental",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|unsuccessful-eof|control",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|failed-eot|experimental",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|failed-eot|control",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|ltfu-eot|experimental",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|ltfu-eot|control",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|death-eot|experimental",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|death-eot|control",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|not-evaluated|experimental",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|not-evaluated|control",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|recurrence-after-cure|experimental",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|recurrence-after-cure|control",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|death-after-cure|experimental",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|death-after-cure|control",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|cured-followup|experimental",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|cured-followup|control",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|cured-last-seen|experimental",
+      "passed": true
+    },
+    {
+      "name": "source locator change invalidates B26|cured-last-seen|control",
+      "passed": true
+    },
+    {
+      "name": "balanced count revision passes arithmetic but invalidates draft",
+      "passed": true
+    },
+    {
+      "name": "extra approval field rejected",
+      "passed": true
+    },
+    {
+      "name": "partial agreement rejected",
+      "passed": true
+    },
+    {
+      "name": "duplicate observation rejected",
+      "passed": true
+    },
+    {
+      "name": "false independent access rejected for Agree",
+      "passed": true
+    },
+    {
+      "name": "wrong count rejected for Agree",
+      "passed": true
+    },
+    {
+      "name": "same normalized reviewer rejected",
+      "passed": true
+    },
+    {
+      "name": "injected authorization rejected",
+      "passed": true
+    },
+    {
+      "name": "matching drafts remain held",
+      "passed": true
+    },
+    {
+      "name": "uncertainty requires adjudication",
+      "passed": true
+    },
+    {
+      "name": "same adjudicator rejected",
+      "passed": true
+    },
+    {
+      "name": "adjudicator cannot authorize",
+      "passed": true
+    },
+    {
+      "name": "adjudication retains reviews",
+      "passed": true
+    },
+    {
+      "name": "altered comparison rejected",
+      "passed": true
+    },
+    {
+      "name": "export roundtrip untrusted reviewer draft Agree",
+      "passed": true
+    },
+    {
+      "name": "export roundtrip untrusted reviewer draft Disagree",
+      "passed": true
+    },
+    {
+      "name": "export roundtrip untrusted reviewer draft Unsure",
+      "passed": true
+    },
+    {
+      "name": "export roundtrip untrusted comparison matching untrusted drafts; hold",
+      "passed": true
+    },
+    {
+      "name": "export roundtrip untrusted comparison adjudication required",
+      "passed": true
+    },
+    {
+      "name": "export roundtrip untrusted adjudication unresolved",
+      "passed": true
+    },
+    {
+      "name": "export injected approval rejected",
+      "passed": true
+    }
+  ]
+}
