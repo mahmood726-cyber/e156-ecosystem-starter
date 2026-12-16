@@ -1,0 +1,3 @@
+trial,source,location,endpoint,time,arm,events,analysis_n,randomized_n,human_status
+NCT03104036,https://pmc.ncbi.nlm.nih.gov/articles/PMC8268406/,Table 2 and section 3,clinical remission,12 weeks,FMT,12,21,23,pending
+NCT03104036,https://pmc.ncbi.nlm.nih.gov/articles/PMC8268406/,Table 2 and section 3,clinical remission,12 weeks,mesalamine,8,22,22,pending
