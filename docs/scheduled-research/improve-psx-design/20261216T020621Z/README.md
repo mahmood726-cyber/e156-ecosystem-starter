@@ -1,6 +1,6 @@
 # Improve PSX design — 2026-12-16 02:06:21 UTC
 
-Status: **edition 0.6 source committed; deployment verification pending at initial capture**
+Status: **edition 0.6 source committed and archived; live deployment pending**
 
 ## Focused improvement
 
@@ -47,5 +47,6 @@ Canonical source blob: `cd802822f12bdccbcc66326e1c373385e8bcf667`
 ## Holds
 
 - Independent human scientific verification remains pending.
-- A true narrow-screen rendered check remains pending unless completed later in this run.
+- At the final 02:17 UTC check, the public URL still served edition 0.5. Edition 0.6 live behaviour, keyboard order and downloads therefore could not be claimed.
+- A true narrow-screen rendered check remains pending.
 - Public release and outreach remain unauthorized.

@@ -17,6 +17,8 @@
   },
   "live_checks": {
     "deployment_verified": false,
+    "served_edition_at_final_check": "0.5",
+    "final_check_utc": "2026-12-16T02:17:00Z",
     "desktop_checked": false,
     "keyboard_checked": false,
     "downloads_checked": false,
