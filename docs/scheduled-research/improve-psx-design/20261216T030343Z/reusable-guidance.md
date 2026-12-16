@@ -1,6 +1,6 @@
 # Reusable PSX export-receipt pattern
 
-Status: source-tested; live edition 0.7 deployment pending at the initial check.
+Status: source-tested and live-tested with downloaded-byte comparison for two representative JSON exports.
 
 For every reviewer-facing export:
 

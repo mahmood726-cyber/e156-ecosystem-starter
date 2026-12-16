@@ -30,11 +30,30 @@
   },
   "deployment": {
     "initial_live_check_utc": "2026-12-16T03:07:00Z",
-    "served_edition": "0.6",
-    "edition_0_7_live_verified": false
+    "initial_served_edition": "0.6",
+    "final_live_check_utc": "2026-12-16T03:14:00Z",
+    "final_served_edition": "0.7",
+    "presentation_marker": "source-trace-3",
+    "edition_0_7_live_verified": true,
+    "live_external_blank_links": 23,
+    "live_external_blank_links_with_noopener": 23,
+    "keyboard_next_target_after_personal_export": "Retrospective protocol and search plan"
+  },
+  "downloaded_export_checks": {
+    "review.json": {
+      "bytes": 523,
+      "receipt_sha256": "dff3469985dffbbdca3055e56a36a9a9a1413001bb1e045a6a9e74487de51437",
+      "downloaded_sha256": "dff3469985dffbbdca3055e56a36a9a9a1413001bb1e045a6a9e74487de51437",
+      "matched": true
+    },
+    "psx-personal-review.json": {
+      "bytes": 71,
+      "receipt_sha256": "b172c5e7695731820c1fd455b6b79f1830747421ebbd5ef17c36fd8fdd1a557b",
+      "downloaded_sha256": "b172c5e7695731820c1fd455b6b79f1830747421ebbd5ef17c36fd8fdd1a557b",
+      "matched": true
+    }
   },
   "holds": [
-    "edition 0.7 live receipt generation and downloaded-byte comparison pending",
     "true narrow-screen rendered verification pending",
     "independent human scientific verification pending"
   ],

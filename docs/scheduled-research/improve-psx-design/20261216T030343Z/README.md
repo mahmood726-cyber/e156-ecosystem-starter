@@ -1,6 +1,6 @@
 # Improve PSX design — 16 December 2026 03:03:43 UTC
 
-Status: **edition 0.7 source committed and remotely verified; live deployment pending at the initial check**
+Status: **edition 0.7 source, deployment and two representative export receipts verified**
 
 ## Focused improvement
 
@@ -40,13 +40,17 @@ Canonical source blob: 4dd81a1dbd20595b5f42edcc68f448f065810699
 - One shared export function serves both worksheet and personal-review downloads.
 - Representative payload byte counts were independently calculated for CSV, JSON, Markdown and Python outputs.
 
-## Initial deployment check
+## Deployment and export checks
 
-At the first cache-busted live check, GitHub Pages still served edition 0.6. Edition 0.7 export receipts were therefore not yet claimed as live-tested.
+The first cache-busted live check still served edition 0.6. After the GitHub Pages build completed, a fresh reload served edition 0.7 (`source-trace-3`) with both polite status regions. Two representative exports were then downloaded and independently hashed:
+
+- `review.json`: 523 UTF-8 bytes; SHA-256 `dff3469985dffbbdca3055e56a36a9a9a1413001bb1e045a6a9e74487de51437`.
+- `psx-personal-review.json`: 71 UTF-8 bytes; SHA-256 `b172c5e7695731820c1fd455b6b79f1830747421ebbd5ef17c36fd8fdd1a557b`.
+
+For both files, the downloaded byte count and independently calculated digest matched the live receipt exactly. The next keyboard target after the personal export control was the retrospective protocol/search disclosure, confirming continued sequential keyboard navigation. All 23 live external blank-target links retained `rel=noopener`.
 
 ## Holds
 
-- Live edition 0.7 receipt generation and downloaded-byte comparison remain pending deployment.
 - A true narrow-screen rendered check remains pending.
 - Independent human scientific verification remains pending.
 - Public release, submission and outreach remain unauthorized.
