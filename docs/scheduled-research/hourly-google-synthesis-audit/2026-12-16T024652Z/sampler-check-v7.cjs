@@ -1,0 +1,4 @@
+// Standalone limited analytic gamma moment check, Node.js. No source data.
+function rng(seed){let state=seed>>>0;if(!state)state=1;return function(){state^=state<<13;state^=state>>>17;state^=state<<5;return ((state>>>0)+0.5)/4294967296}}
+function gamma(a,d,c,u){while(true){let x=Math.sqrt(-2*Math.log(u()))*Math.cos(2*Math.PI*u()),v=1+c*x;if(v<=0)continue;v=v*v*v;let q=u();if(q<1-0.0331*x*x*x*x||Math.log(q)<0.5*x*x+d*(1-v+Math.log(v)))return a<1?d*v*Math.exp(Math.log(u())/a):d*v}}
+for(const a of [.01,.1,1,2,30,100]){const u=rng(874123+Math.round(a*100));let sum=0,sq=0,n=100000,d=(a<1?a+1:a)-1/3,c=1/Math.sqrt(9*d);for(let i=0;i<n;i++){let x=gamma(a,d,c,u);sum+=x;sq+=x*x}let mean=sum/n,variance=sq/n-mean*mean,z=(mean-a)/Math.sqrt(a/n);if(Math.abs(z)>5)throw Error("gamma mean failed");console.log({shape:a,n,mean,variance,z})}

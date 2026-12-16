@@ -1,0 +1,9 @@
+# Dermatology reference-label uncertainty: reconstruction v7 (HOLD)
+
+DOI 10.1016/j.media.2025.103556; [arXiv v2](https://arxiv.org/html/2307.02191v2), Figure 6 and Appendix D.3; [pinned source](https://github.com/google-deepmind/uncertain_ground_truth/tree/98349d8fefc5b45f0a2fa5f28fed98ded4225368). Independent partial reconstruction; no human sign-off or author response. This is an archive, not a release.
+
+Rows 128–191 added to four prior disjoint checkpoints; 192 of 1947 ordered cases, five settings (10,20,30,50,100), 1000 draws each. 960000 case-setting draws. 80 merged variance identities passed (maximum absolute difference 2.924228784464966e-16). The draws' SD is conditional reference-label uncertainty, not a population confidence interval. The previous v3 executable algorithm is unchanged: [runner](../2026-12-15T224425Z/chunk-v3.cjs). Prediction slices checked against connector blob identifiers, not independently rehashed in full. No patient-level data published.
+
+New 64-case batch took 175.614 seconds in the execution environment. Six synthetic gamma mean checks (100000 draws each) passed a prespecified-in-code 5 Monte Carlo SE threshold; this is a limited analytic moment check, not independent sampler replication or a full distributional test. The variance estimates are recorded descriptively. Original JAX and PL, cohort mismatch (1939 vs 1947), figure-level reconciliation, reviewer confirmation and browser checks remain open. No pooling/AllMeta applicable.
+
+Next: resume row 192, compare sampler independently and seek faster execution without altering estimand or random streams. Reuse offer: original authors may freely take over derived work subject to source rights, independent verification, attribution, AI disclosure and journal policy; correction may be preferable to a new paper. No outreach authorized by this archive.
