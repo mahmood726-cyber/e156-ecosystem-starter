@@ -27,7 +27,7 @@ This message is a private storage-failure notice, not outreach, approval, releas
 
 1. The vericiguat edition 0.7 page and its live 320 px audit both loaded independently. The audit visibly reported no width overflow and 44×44 px audited controls.
 2. The actual GitHub Pages branch mismatch was corrected by the design task (`master`, not `main`). Shared guidance now requires verifying the real deployment branch before claiming deployment.
-3. Export-integrity receipt propagation is confirmed in M-TEER, TB and malaria. AF has not yet implemented it and correctly says so.‘no duplicate prompt addition was made.
+3. Export-integrity receipt propagation is confirmed in M-TEER, TB and malaria. AF has not yet implemented it and correctly says so; no duplicate prompt addition was made.
 4. Lancet v9 reports a source-first first viewport and improved mobile forest-plot labels, but also reports a residual axis-label alignment issue and no completed browser re-test. It remains HOLD and was not treated as a completed design propagation.
 5. The backup-verification task reports 160 Library files restored, 739 public GitHub files verified and 43 additional research files published. The complete M-TEER v24 ZIP remains queued.
 
