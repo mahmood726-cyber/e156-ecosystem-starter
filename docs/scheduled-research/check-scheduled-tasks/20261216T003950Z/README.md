@@ -7,8 +7,8 @@ Public-safe oversight snapshot of the user's scheduled research tasks. This is a
 - Visible tasks: **25**
 - Active: **16**
 - Intentionally paused: **9**
-- Active tasks with a completed latest run at the final snapshot: **13**
-- Active tasks currently in progress: **2** (PSX TB Flagship and this oversight task)
+- Active tasks with a completed latest run at the final snapshot: **14**
+- Active tasks currently in progress: **1** (this oversight task)
 - Active tasks awaiting their first scheduled run: **1** (Verify scheduled GitHub backups; first planned run after 03:44 UTC)
 - Failed or `no_update` records found in the available active histories: **0**
 - Latest active results marked as requiring user action: **0**
@@ -23,6 +23,7 @@ All 16 active prompts contained Upload recovery v2 and the restricted private Gm
 4. **Hourly Synthesis Observatory:** the latest simulation batch used 200,000 draws across two model settings; it is explicitly an independent JavaScript analysis, not an exact reproduction of the unavailable original R implementation.
 5. **PSX flagship PMC paper:** version 0.26 added MITRA-FR survival-risk-table reconciliation questions, explicitly not confirmed errors; human verification and exact source reconciliation remain pending.
 6. **Hourly Cardiology Synthesis Audit:** access to all three AF supplements was recovered, but the historical suppression and protocol-registration questions remain unresolved.
+7. **PSX TB Flagship:** iteration 25 completed during this oversight run with a new numerical gate, 43/43 checks and 508/508 scenario JSON/CSV payload validations. Human-confirmed extractions remain zero; the gate is not yet integrated end to end.
 
 ## Focused propagation
 

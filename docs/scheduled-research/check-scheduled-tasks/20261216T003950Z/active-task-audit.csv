@@ -1,5 +1,5 @@
 task,status_at_snapshot,latest_evidence_summary,principal_hold_or_next_step
-PSX TB Flagship,in_progress,"Iteration 24 completed previously; iteration 25 started; session-safety instruction propagated once","supplement and original plans; browser/statistical validation; human review"
+PSX TB Flagship,completed,"Iteration 25: numerical gate; 43/43 checks and 508/508 JSON/CSV validations; session-safety instruction propagated once for the next relevant page update","end-to-end integration; supplement and original plans; browser/AllMeta validation; human review"
 PSX AF Flagship Paper,completed,"OCEAN missing-data sensitivity analysis archived","native-database access; independent R and harness; human approvals"
 Verify scheduled GitHub backups,awaiting_first_run,"first scheduled run after 03:44 UTC","verify first result"
 Hourly Synthesis Observatory,completed,"200000-draw independent ranking-probability simulations","original R implementation and source verification"
