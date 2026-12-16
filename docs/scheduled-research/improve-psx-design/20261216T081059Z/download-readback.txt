@@ -1,0 +1,6 @@
+downloaded_file=<browser-returned path redacted>
+bytes=4108
+sha256=55635e17bb52ba5ac99082267ac36d0206a7ffc0f7c048be5003fea1a2a9243d
+expected_bytes=4108
+expected_sha256=55635e17bb52ba5ac99082267ac36d0206a7ffc0f7c048be5003fea1a2a9243d
+PASS: actual saved browser file matches the displayed receipt
