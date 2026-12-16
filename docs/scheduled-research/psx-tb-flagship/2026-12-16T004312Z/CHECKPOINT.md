@@ -1,0 +1,2 @@
+# PSX-TB-01 — 16 December 2026 checkpoint
+Research hold; no manuscript, no human approvals, no clinical pooling. Existing protocol unchanged. Synthesis v1.33 (15 Dec) adds/contains C13 numeric parsing and D18 separate analysis eligibility gates. This iteration targets explicit numeric format and fail-closed row routing, plus exhaustive prior scenario CSV/JSON verification. Official known-item API probes inaccessible on 16 Dec; not formal search. Full supplement and actual SAP remain pending. This checkpoint is a plan, not test results.
