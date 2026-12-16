@@ -1,0 +1,50 @@
+[
+  {
+    "label": "A prior Ig",
+    "n": 165,
+    "N": 322,
+    "percent": 51.2422
+  },
+  {
+    "label": "B prior Ig",
+    "n": 96,
+    "N": 221,
+    "percent": 43.4389
+  },
+  {
+    "label": "A prior Ig or corticosteroids",
+    "n": 228,
+    "N": 322,
+    "percent": 70.8075
+  },
+  {
+    "label": "B prior Ig or corticosteroids",
+    "n": 143,
+    "N": 221,
+    "percent": 64.7059
+  },
+  {
+    "label": "A no confirmed ECI prior Ig",
+    "n": 68,
+    "N": 165,
+    "percent": 41.2121
+  },
+  {
+    "label": "A confirmed ECI prior Ig",
+    "n": 97,
+    "N": 165,
+    "percent": 58.7879
+  },
+  {
+    "label": "A early discontinuation prior Ig",
+    "n": 53,
+    "N": 165,
+    "percent": 32.1212
+  },
+  {
+    "label": "A fewer than four doses prior Ig",
+    "n": 42,
+    "N": 165,
+    "percent": 25.4545
+  }
+]

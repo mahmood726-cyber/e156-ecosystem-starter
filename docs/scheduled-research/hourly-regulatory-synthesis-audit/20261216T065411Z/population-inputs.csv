@@ -1,0 +1,9 @@
+stage,category,n,N,source,location,status
+A,prior Ig,165,322,https://doi.org/10.1016/S1474-4422(24)00309-0,Table 1 p1019,AI visual check
+A,prior corticosteroid,63,322,https://doi.org/10.1016/S1474-4422(24)00309-0,Table 1 p1019,AI visual check
+B,prior Ig,96,221,https://doi.org/10.1016/S1474-4422(24)00309-0,Table 1 p1019 combined arms,AI visual check
+B,prior corticosteroid,47,221,https://doi.org/10.1016/S1474-4422(24)00309-0,Table 1 p1019 combined arms,AI visual check
+A,confirmed ECI prior Ig,97,165,https://doi.org/10.1016/S1474-4422(24)00309-0,p1018,AI visual check
+A,no confirmed ECI prior Ig,68,165,https://www.nice.org.uk/guidance/gid-ta11508/documents/1#page=17,slide 17,derived complement also reported
+A,early discontinuations excluding ongoing at trial completion prior Ig,53,165,https://doi.org/10.1016/S1474-4422(24)00309-0,p1018,AI visual check
+A,fewer than four doses prior Ig,42,165,https://doi.org/10.1016/S1474-4422(24)00309-0,p1018,AI visual check
