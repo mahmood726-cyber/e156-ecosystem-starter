@@ -1,0 +1,2 @@
+# PSX-MAL-01 — version comparison pilot
+AI provisional; HOLD; no clinical transfer or human approval. Eleven proposal items, two new version comparisons. Prior nine-item reviewer records are not migrated. Existing CLI not yet validated for new ledger. Numeric facts and original summaries only, no source images, private links or reviewer records. Search and version history incomplete. Public archive is not manuscript release.

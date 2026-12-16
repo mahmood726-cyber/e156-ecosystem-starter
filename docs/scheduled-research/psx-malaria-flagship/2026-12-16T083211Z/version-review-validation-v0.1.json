@@ -1,0 +1,40 @@
+{
+  "version": "2026-12-16T083211Z",
+  "status": "HOLD; no human decisions; no clinical transfer",
+  "source_version_audit_blob": "70a430079c8b2bec46f013d31f069cb5f1a920e0",
+  "prior_workspace_blob": "2e0e4c087a34c2500bc5aeecad280aea89f198f4",
+  "ledger_blob": "1e81aae66c1840b562941dd6803774f45f7df8aa",
+  "checks": {
+    "old_items_unchanged": true,
+    "unique_ids": true,
+    "all_held": true,
+    "missing_source_hashes": true,
+    "new_identity": true,
+    "embedded_equal": true,
+    "comparison": true,
+    "receipt_unchanged": true,
+    "no_private_urls": true,
+    "four_destinations": true,
+    "arithmetic": true,
+    "ci_levels": true
+  },
+  "executed": 12,
+  "runtime": "V8 structural checks; no full browser test",
+  "fresh_search": {
+    "queries": [
+      "EFFORT tafenoquine primaquine Cambodia stakeholder report 15.6 27.3 22.1 correction erratum 41690325 supplementary",
+      "EFFORT tafenoquine primaquine preprint 5409116 97.55 confidence interval Cambodia recurrence",
+      "\"5409116\" \"Cambodia\" \"27\" tafenoquine recurrence EFFORT preprint",
+      "\"EFFORT\" \"Cambodia\" \"27·3\" tafenoquine preprint",
+      "\"10.1016/S1473-3099(25)00729-7\" correction erratum",
+      "\"10.1186/s12936-025-05691-1\" correction erratum"
+    ],
+    "native_probes": "PubMed ESearch and CT.gov API inaccessible; registry history CAPTCHA; full SSRN PDF inaccessible; rendered PMC and Springer confirm values; no correction located, not proof absent."
+  },
+  "limitations": [
+    "Original source hashes missing",
+    "Existing importer not validated on new ledger; old exports separate",
+    "No full browser or native formal search",
+    "Historical archive incomplete"
+  ]
+}
