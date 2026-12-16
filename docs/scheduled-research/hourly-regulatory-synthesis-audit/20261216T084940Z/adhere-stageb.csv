@@ -1,0 +1,3 @@
+population,active_events,active_n,placebo_events,placebo_n,reported_hr,ci_lower,ci_upper,printed_page,table,source,human_status
+ITT,31,111,59,110,0.39,0.253,0.614,108,4-34,https://www.g-ba.de/downloads/92-975-9008/2025_08_01_Modul4A_Efgartigimod_alfa.pdf#page=109,pending
+ProReAcT,13,48,32,47,0.27,0.138,0.523,109,4-35,https://www.g-ba.de/downloads/92-975-9008/2025_08_01_Modul4A_Efgartigimod_alfa.pdf#page=110,pending
