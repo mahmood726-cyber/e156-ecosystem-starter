@@ -1,0 +1,7 @@
+trial,month,arm,site,denominator,events,status,source
+NCT00360230,10,AS01E 0-1-2,combined,90,13,inferred uniquely from rounded percent,10.1371/journal.pone.0007302 Results safety
+NCT00360230,19,AS01E 0-1-2,combined,90,22,inferred uniquely from rounded percent,10.1371/journal.pone.0007302 Results safety
+NCT00360230,10,rabies,Kintampo,45,6,inferred uniquely from rounded percent,10.1371/journal.pone.0007302 Results safety
+NCT00360230,19,rabies,Kintampo,45,7,inferred uniquely from rounded percent,10.1371/journal.pone.0007302 Results safety
+NCT00360230,10,AS01E 0-1-2,Kintampo,45,,unavailable,10.1371/journal.pone.0007302 Methods
+NCT00360230,19,AS01E 0-1-2,Kintampo,45,,unavailable,10.1371/journal.pone.0007302 Methods
