@@ -1,0 +1,6 @@
+320px: track/axis aligned; zero tick offset 0.000px; no horizontal overflow
+390px: track/axis aligned; zero tick offset 0.000px; no horizontal overflow
+600px: track/axis aligned; zero tick offset 0.000px; no horizontal overflow
+601px: track/axis aligned; zero tick offset 0.000px; no horizontal overflow
+768px: track/axis aligned; zero tick offset 0.000px; no horizontal overflow
+1280px: track/axis aligned; zero tick offset 0.000px; no horizontal overflow
