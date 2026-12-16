@@ -1,0 +1,124 @@
+{
+  "series_checks": [
+    {
+      "panel": "C",
+      "arm": "vericiguat",
+      "version": "original",
+      "status": "pass"
+    },
+    {
+      "panel": "C",
+      "arm": "vericiguat",
+      "version": "corrected",
+      "status": "pass"
+    },
+    {
+      "panel": "C",
+      "arm": "placebo",
+      "version": "original",
+      "status": "pass"
+    },
+    {
+      "panel": "C",
+      "arm": "placebo",
+      "version": "corrected",
+      "status": "pass"
+    },
+    {
+      "panel": "D",
+      "arm": "vericiguat",
+      "version": "original",
+      "status": "pass"
+    },
+    {
+      "panel": "D",
+      "arm": "vericiguat",
+      "version": "corrected",
+      "status": "pass"
+    },
+    {
+      "panel": "D",
+      "arm": "placebo",
+      "version": "original",
+      "status": "pass"
+    },
+    {
+      "panel": "D",
+      "arm": "placebo",
+      "version": "corrected",
+      "status": "pass"
+    }
+  ],
+  "common_time_checks": [
+    {
+      "panel": "C",
+      "arm": "vericiguat",
+      "month": 0,
+      "risk_delta": 0,
+      "event_delta": 0
+    },
+    {
+      "panel": "C",
+      "arm": "vericiguat",
+      "month": 20,
+      "risk_delta": 0,
+      "event_delta": 0
+    },
+    {
+      "panel": "C",
+      "arm": "placebo",
+      "month": 0,
+      "risk_delta": 0,
+      "event_delta": 0
+    },
+    {
+      "panel": "C",
+      "arm": "placebo",
+      "month": 20,
+      "risk_delta": 0,
+      "event_delta": 0
+    },
+    {
+      "panel": "D",
+      "arm": "vericiguat",
+      "month": 0,
+      "risk_delta": 0,
+      "event_delta": 0
+    },
+    {
+      "panel": "D",
+      "arm": "vericiguat",
+      "month": 20,
+      "risk_delta": 11,
+      "event_delta": 0
+    },
+    {
+      "panel": "D",
+      "arm": "placebo",
+      "month": 0,
+      "risk_delta": 0,
+      "event_delta": 0
+    },
+    {
+      "panel": "D",
+      "arm": "placebo",
+      "month": 20,
+      "risk_delta": 18,
+      "event_delta": 0
+    }
+  ],
+  "negative_tests": [
+    {
+      "month": 5,
+      "status": "rejected: not shared"
+    },
+    {
+      "month": 28,
+      "status": "rejected: not shared"
+    },
+    {
+      "month": 30,
+      "status": "rejected: not shared"
+    }
+  ]
+}
