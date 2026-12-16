@@ -1,0 +1,10 @@
+# Google dermatology reconstruction v6 — HOLD
+16 December 2026 UTC. [DOI 10.1016/j.media.2025.103556](https://doi.org/10.1016/j.media.2025.103556). Human verification unconfirmed. No release or outreach approval.
+
+## Progress
+- Resumed rows 96–127 (zero-based), merged four contiguous batches to 128/1947 ordered released cases. 1000 draws per case at each of five published settings; 640000 cumulative case-level draws. Not a representative sample or completed figure replication.
+- Same independent gamma sampler and seed scheme as [v3](../2026-12-15T224425Z/chunk-v3.cjs). Pinned source commit 98349d8fefc5b45f0a2fa5f28fed98ded4225368. Annotation and prediction blob identifiers matched; prediction row ranges only, no complete byte rehash. No source-level records redistributed.
+- [Merge code](../2026-12-15T224425Z/merge-v3.cjs). All 80 aggregate SD moment checks passed (maximum absolute difference 1.0239205316953104e-14). Not independent RNG validation. SD describes variation of cohort means across sampled plausible labels, not sampling confidence interval.
+- [Manuscript](https://arxiv.org/html/2307.02191v2), [source repository](https://github.com/google-deepmind/uncertain_ground_truth/tree/98349d8fefc5b45f0a2fa5f28fed98ded4225368), [Synthesis checklist](https://github.com/mahmood726-cyber/e156-ecosystem-starter). Manuscript cohort (1939, at least three readers) vs released cohort (1947, 157 below three) unresolved; no published error inferred. Original JAX and PL not yet reproduced. AllMeta not applicable to this non-meta benchmark.
+- Continue rows 128 onward under unchanged protocol; validate sampler and metric definitions, reconcile cohort, reproduce full reported figures before sensitivity or release. No new viewer; prior v4 viewer remains a working draft.
+- Author reuse: offer free code, aggregate data, provenance, change log and reviewer decisions only after completion and clearance, with independent human checking, AI disclosure, attribution, permissions and journal-policy review. Correction may be preferable to new publication.
