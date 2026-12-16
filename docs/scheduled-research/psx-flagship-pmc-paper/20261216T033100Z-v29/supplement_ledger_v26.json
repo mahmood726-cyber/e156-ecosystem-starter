@@ -1,0 +1,47 @@
+[
+  {
+    "id": "s26-baseline",
+    "trial": "MITRA-FR",
+    "label": "Baseline risk set versus analysis cohort",
+    "candidate": "All four displayed plots start at 151 TEER / 152 control; reported analysis cohort 152 / 152.",
+    "source_data": "Figures 1, 2A, 2B and 3 show the same baseline counts. Results report 307 randomized and three consent exclusions, all control; final analysis 152 per arm.",
+    "locator": "Figures 1–3, printed pages 1623–1625; Results, Patients and procedures",
+    "url": "https://doi.org/10.1002/ejhf.1616",
+    "note": "Confirm whether one TEER subject had zero-time censoring, plotting omission or a different analytic denominator. Do not adjust the reported HR or allocation.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "e985f509b4de5031bbf312a80137e9ff44bacf223260f5d273c260b293bd83a6"
+  },
+  {
+    "id": "s26-24month",
+    "trial": "MITRA-FR",
+    "label": "Mortality risk set versus follow-up availability",
+    "candidate": "Month 24 mortality risk set 63 TEER / 56 control; general follow-up data 149 / 140.",
+    "source_data": "Figure 2B: 63 / 56 at month 24. Results: follow-up data 149 / 140 and deaths 53 / 52; Discussion says surviving participants followed for 24 months.",
+    "locator": "Figure 2B and Results Efficacy outcomes; Discussion p1623",
+    "url": "https://doi.org/10.1002/ejhf.1616",
+    "note": "At-risk counts depend on event and censoring times; do not classify the difference as missing vital status. Verify censoring convention, visit windows and mortality ascertainment.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "100b281e27017b46d0e250635550aa9371c17ec38f9eb34950c530675f4c7fb9"
+  },
+  {
+    "id": "s26-duplicate",
+    "trial": "MITRA-FR",
+    "label": "Displayed risk tables repeated across endpoints",
+    "candidate": "Figure 1 and Figure 2A show identical risk-set counts at all nine times in both arms. Figure 2B and Figure 3 also match.",
+    "source_data": "The composite and first-HF plots share all 18 displayed risk entries; mortality and recurrent-HF plots share all 18 entries.",
+    "locator": "Figures 1–3, printed pages 1623–1625",
+    "url": "https://doi.org/10.1002/ejhf.1616",
+    "note": "Identical tables may reflect endpoint-specific censoring or plotting conventions. Obtain plot-generating risk sets; not proof of a copied or invalid table. Do not reconstruct individual data.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "ab260460b59b28adeebc3ba78b8f85a3bee9065db3c23ab85fdb116ba6f49a65"
+  }
+]
