@@ -1,0 +1,5 @@
+trial_id,outcome,horizon,design_hierarchy,pooling_status,human_verified,source
+NCT02444338,all_cause_mortality,all_available_followup,key_secondary_Hochberg_conditional,not_common_24_month_horizon,false,https://doi.org/10.1002/ejhf.3247
+NCT02444338,all_cause_mortality,24_months,not_established_as_key_secondary_hypothesis,existing_provisional_candidate,false,https://doi.org/10.1056/NEJMoa2314328
+NCT02444338,NYHA_I_II,12_months,key_secondary_Hochberg_conditional,context_only,false,https://doi.org/10.1002/ejhf.3247
+NCT02444338,NYHA_I_II,24_months,additional_timepoint_not_automatically_confirmatory,context_only,false,https://doi.org/10.1016/j.jacc.2024.08.027
