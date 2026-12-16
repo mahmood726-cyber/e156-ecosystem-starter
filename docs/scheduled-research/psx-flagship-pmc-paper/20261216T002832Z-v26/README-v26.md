@@ -1,0 +1,3 @@
+# PSX-MTEER v0.26 — scientific HOLD
+Known-results replication/update pilot; not prospective registration or article release. Current manuscript, risk-set transcription and supplementary review are provisional; no human signoff. Prior archive: https://github.com/mahmood726-cyber/e156-ecosystem-starter/tree/d3e05024d58c9d482d8c16191ba3fb0951e4f208/docs/scheduled-research/psx-flagship-pmc-paper/20261215T232716Z-v25
+This is a partial cumulative archive. Previous dependencies may be accessed at the prior archive; the complete local ZIP contains additional historical material. Four live search requests failed DNS. No complete database export, final SAP or human approval. See source_audit_v26.md.
