@@ -1,0 +1,350 @@
+{
+  "runtime": "V8 code mode; independent Python scipy.stats.norm and math calculation executed separately",
+  "tests": [
+    {
+      "name": "BPaLM-mITT valid diagnostic",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-mITT cell 0",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-mITT cell 1",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-mITT cell 2",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-mITT cell 3",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-mITT cell 4",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-mITT cell 5",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-mITT wrong level held",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-mITT changed reported value held",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-PP valid diagnostic",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-PP cell 0",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-PP cell 1",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-PP cell 2",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-PP cell 3",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-PP cell 4",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-PP cell 5",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-PP wrong level held",
+      "pass": true
+    },
+    {
+      "name": "BPaLM-PP changed reported value held",
+      "pass": true
+    },
+    {
+      "name": "BPaLC-mITT valid diagnostic",
+      "pass": true
+    },
+    {
+      "name": "BPaLC-mITT cell 0",
+      "pass": true
+    },
+    {
+      "name": "BPaLC-mITT cell 1",
+      "pass": true
+    },
+    {
+      "name": "BPaLC-mITT cell 2",
+      "pass": true
+    },
+    {
+      "name": "BPaLC-mITT cell 3",
+      "pass": true
+    },
+    {
+      "name": "BPaLC-mITT cell 4",
+      "pass": true
+    },
+    {
+      "name": "BPaLC-mITT cell 5",
+      "pass": true
+    },
+    {
+      "name": "BPaLC-mITT wrong level held",
+      "pass": true
+    },
+    {
+      "name": "BPaLC-mITT changed reported value held",
+      "pass": true
+    },
+    {
+      "name": "BPaL-mITT valid diagnostic",
+      "pass": true
+    },
+    {
+      "name": "BPaL-mITT cell 0",
+      "pass": true
+    },
+    {
+      "name": "BPaL-mITT cell 1",
+      "pass": true
+    },
+    {
+      "name": "BPaL-mITT cell 2",
+      "pass": true
+    },
+    {
+      "name": "BPaL-mITT cell 3",
+      "pass": true
+    },
+    {
+      "name": "BPaL-mITT cell 4",
+      "pass": true
+    },
+    {
+      "name": "BPaL-mITT cell 5",
+      "pass": true
+    },
+    {
+      "name": "BPaL-mITT wrong level held",
+      "pass": true
+    },
+    {
+      "name": "BPaL-mITT changed reported value held",
+      "pass": true
+    },
+    {
+      "name": "invalid {\"x\":-1}",
+      "pass": true
+    },
+    {
+      "name": "invalid {\"x\":0}",
+      "pass": true
+    },
+    {
+      "name": "invalid {\"x\":1.5}",
+      "pass": true
+    },
+    {
+      "name": "invalid {\"n\":0}",
+      "pass": true
+    },
+    {
+      "name": "invalid {\"x\":138}",
+      "pass": true
+    },
+    {
+      "name": "invalid {\"m\":null}",
+      "pass": true
+    },
+    {
+      "name": "invalid {\"week\":108}",
+      "pass": true
+    },
+    {
+      "name": "invalid {\"control\":\"other\"}",
+      "pass": true
+    },
+    {
+      "name": "invalid {\"family\":\"other\"}",
+      "pass": true
+    },
+    {
+      "name": "invalid {\"locator\":\"\"}",
+      "pass": true
+    },
+    {
+      "name": "invalid {\"sourceVersion\":\"\"}",
+      "pass": true
+    },
+    {
+      "name": "invalid {\"level\":90}",
+      "pass": true
+    },
+    {
+      "name": "shared family held",
+      "pass": true
+    },
+    {
+      "name": "duplicate held",
+      "pass": true
+    },
+    {
+      "name": "single result no authorization",
+      "pass": true
+    },
+    {
+      "name": "fake approval flags ignored",
+      "pass": true
+    }
+  ],
+  "passed": 52,
+  "total": 52,
+  "calculated": [
+    {
+      "id": "BPaLM-mITT",
+      "status": "arithmetic-match-only",
+      "values": [
+        -29.1970802919708,
+        -39.83334042259662,
+        -18.560820161344978,
+        0.2857142857142857,
+        0.16589133967894226,
+        0.49208507942133806
+      ],
+      "rounded": [
+        -29.2,
+        -39.8,
+        -18.6,
+        0.29,
+        0.17,
+        0.49
+      ],
+      "match": true,
+      "seRD": 0.05016934182975404,
+      "seLogRR": 0.25643440235498327,
+      "clinicalTransfer": false
+    },
+    {
+      "id": "BPaLM-PP",
+      "status": "arithmetic-match-only",
+      "values": [
+        -3.228915662650602,
+        -10.308790831936898,
+        3.8509595066356934,
+        0.5533333333333333,
+        0.1588218206244065,
+        1.9278067495640252
+      ],
+      "rounded": [
+        -3.2,
+        -10.3,
+        3.9,
+        0.55,
+        0.16,
+        1.93
+      ],
+      "match": true,
+      "seRD": 0.033394508325081076,
+      "seLogRR": 0.5887431306568106,
+      "clinicalTransfer": false
+    },
+    {
+      "id": "BPaLC-mITT",
+      "status": "arithmetic-match-only",
+      "values": [
+        -17.397651539193905,
+        -28.701582037788974,
+        -6.093721040598838,
+        0.5743788819875777,
+        0.3902266086995356,
+        0.8454346595501454
+      ],
+      "rounded": [
+        -17.4,
+        -28.7,
+        -6.1,
+        0.57,
+        0.39,
+        0.85
+      ],
+      "match": true,
+      "seRD": 0.057674174565242174,
+      "seLogRR": 0.19722894728531648,
+      "clinicalTransfer": false
+    },
+    {
+      "id": "BPaL-mITT",
+      "status": "arithmetic-match-only",
+      "values": [
+        -27.36239889524561,
+        -37.7649295448317,
+        -16.95986824565952,
+        0.33059845559845563,
+        0.19814500310563535,
+        0.5515927080220961
+      ],
+      "rounded": [
+        -27.4,
+        -37.8,
+        -17,
+        0.33,
+        0.2,
+        0.55
+      ],
+      "match": true,
+      "seRD": 0.05307511123489985,
+      "seLogRR": 0.2611810300190422,
+      "clinicalTransfer": false
+    }
+  ],
+  "independentPythonValues": [
+    [
+      -29.1970802919708,
+      -39.83334042259662,
+      -18.560820161344978,
+      0.2857142857142857,
+      0.16589133967894226,
+      0.49208507942133806
+    ],
+    [
+      -3.228915662650602,
+      -10.308790831936898,
+      3.8509595066356934,
+      0.5533333333333333,
+      0.1588218206244065,
+      1.9278067495640252
+    ],
+    [
+      -17.397651539193905,
+      -28.701582037788974,
+      -6.093721040598838,
+      0.5743788819875777,
+      0.3902266086995356,
+      0.8454346595501454
+    ],
+    [
+      -27.36239889524561,
+      -37.7649295448317,
+      -16.95986824565952,
+      0.33059845559845563,
+      0.19814500310563535,
+      0.5515927080220961
+    ]
+  ],
+  "maxAbsoluteDifference": 0,
+  "humanConfirmations": 0,
+  "clinicalTransfer": false
+}
