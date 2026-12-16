@@ -1,0 +1,39 @@
+{
+  "runtime": "V8 JavaScript; executed exact diagnostic function",
+  "tests": [
+    {
+      "name": "conditional MRI",
+      "pass": true
+    },
+    {
+      "name": "small-lesion denominator",
+      "pass": true
+    },
+    {
+      "name": "population difference not overlap",
+      "pass": true
+    },
+    {
+      "name": "conditional noncompletion",
+      "pass": true
+    },
+    {
+      "name": "clinical count orientation",
+      "pass": true
+    },
+    {
+      "name": "HR inversion",
+      "pass": true
+    },
+    {
+      "name": "invalid counts",
+      "pass": true
+    },
+    {
+      "name": "invalid interval",
+      "pass": true
+    }
+  ],
+  "source_confirmation": "AI-only visual inspection, not human verification",
+  "human_approvals": 0
+}
