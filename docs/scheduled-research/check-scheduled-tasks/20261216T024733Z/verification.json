@@ -1,0 +1,23 @@
+{
+  "version": "20261216T024733Z",
+  "vericiguat_live": {
+    "url": "https://mahmood726-cyber.github.io/reconstructions/vericiguat/",
+    "observed_edition": "0.6",
+    "four_state_links_present": true,
+    "fragment_destinations": ["source", "reproduce", "methods", "review"],
+    "fragment_destinations_worked": "4/4",
+    "keyboard_order_observed": ["source", "displayed arithmetic", "search completeness", "human sign-off"],
+    "review_export_control_activated": true,
+    "review_export_bytes_verified": false,
+    "true_narrow_viewport_verified": false,
+    "independent_human_scientific_verification": false
+  },
+  "remote_artifacts": [
+    {"label": "AF source trace", "commit": "4097546f9954269b9d5b5183b6979e7a330fc779", "blob": "0d04b305ec4f570e79787d551fd3b8f031e0912a", "bytes": 5780},
+    {"label": "TB README", "commit": "7e72a5de6a43f1377b2794a346aefb646b5b6e7f", "blob": "f53b38f99dd99cccd451d739da8cb27d81aff35c", "bytes": 4573},
+    {"label": "Malaria README", "commit": "da9373da970448a4e5fd560b02bc31354ef26e29", "blob": "68ff82f4bf45ffbe23c61858bd6994d8e456441b", "bytes": 1071},
+    {"label": "Improve PSX verification", "commit": "430297d8cb521c890f55db1aa991886bea1fb926", "blob": "4785bdd39e86eb200e56fe5b631a66a19b64f96d", "bytes": 892}
+  ],
+  "scope_limit": "Artifact presence, public gate language and interface behaviour were checked. Scientific results were not comprehensively re-replicated.",
+  "emails_sent": 0
+}

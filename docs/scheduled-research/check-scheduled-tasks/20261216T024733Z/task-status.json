@@ -1,0 +1,48 @@
+{
+  "version": "20261216T024733Z",
+  "snapshot_utc": "2026-12-16T02:54:00Z",
+  "records_returned": 25,
+  "active_records": 16,
+  "paused_records_returned": 9,
+  "finished_count_reported_aggregate": 3,
+  "latest_run_summary": {
+    "completed": 13,
+    "in_progress_excluding_oversight": 1,
+    "current_oversight_in_progress": 1,
+    "awaiting_first_scheduled_run": 1,
+    "failed": 0,
+    "no_update": 0,
+    "requires_user_action": 0
+  },
+  "active_tasks": [
+    {"title": "PSX Malaria Flagship", "classification": "completed", "holds": ["production-ledger execution", "browser validation", "human verification"]},
+    {"title": "PSX TB Flagship", "classification": "completed", "holds": ["workspace integration", "browser/download validation", "human verification"]},
+    {"title": "PSX AF Flagship Paper", "classification": "completed", "holds": ["original table and definition verification", "formal search", "browser/download validation", "human verification"]},
+    {"title": "Verify scheduled GitHub backups", "classification": "awaiting_first_scheduled_run", "missed": false},
+    {"title": "Hourly Synthesis Observatory", "classification": "completed", "holds": ["fresh database retrieval", "source verification", "dispatch clearance"]},
+    {"title": "PSX flagship PMC paper", "classification": "completed", "holds": ["database retrieval", "supplement/SAP access", "human adjudication"]},
+    {"title": "Hourly Cardiology Synthesis Audit", "classification": "completed", "holds": ["suppression clearance", "cross-campaign deduplication", "native database retrieval"]},
+    {"title": "Hourly Lancet Synthesis Audit", "classification": "completed", "holds": ["full supplements", "adjusted-model reproduction", "browser testing", "human verification"]},
+    {"title": "Hourly AI Synthesis Audit", "classification": "completed", "holds": ["matched-record sensitivity", "primary-source adjudication", "human verification"]},
+    {"title": "Hourly Regulatory Synthesis Audit", "classification": "in_progress"},
+    {"title": "Hourly Gulf Synthesis Audit", "classification": "completed", "holds": ["native searches", "RoB 2", "GRADE", "human verification"]},
+    {"title": "Hourly Google Synthesis Audit", "classification": "completed", "holds": ["independent sampler validation", "cohort reconciliation", "human verification"]},
+    {"title": "Check scheduled tasks", "classification": "in_progress_current_run"},
+    {"title": "Improve PSX design", "classification": "completed", "deployment_rechecked": "edition_0.6_live"},
+    {"title": "Hourly African Synthesis Audit", "classification": "completed", "holds": ["complete search", "RoB", "GRADE", "human verification"]},
+    {"title": "UKLFI evidence audit", "classification": "completed", "holds": ["earlier expired uploads", "incomplete historical ledger rows"]}
+  ],
+  "safeguards": {
+    "upload_recovery_v2_present": "16/16 active prompts",
+    "restricted_gmail_fallback_present": "16/16 active prompts",
+    "fallback_email_required": false,
+    "fallback_email_sent": false
+  },
+  "propagation": {
+    "tested_pattern": "linked four-state verification rail with visible keyboard focus",
+    "updated_tasks": ["PSX TB Flagship", "PSX Malaria Flagship"],
+    "already_present_no_edit": ["PSX AF Flagship Paper"],
+    "duplicate_guidance_blocks_after_readback": 0
+  },
+  "human_status": "No human scientific sign-off inferred or created"
+}
