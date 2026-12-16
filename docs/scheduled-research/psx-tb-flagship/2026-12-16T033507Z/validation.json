@@ -1,0 +1,178 @@
+{
+  "runtime": "JavaScript tool runtime; not native Node or browser",
+  "tests": [
+    {
+      "name": "actual ledger partition 28 each",
+      "pass": true
+    },
+    {
+      "name": "independent cross-product RD",
+      "pass": true
+    },
+    {
+      "name": "deaths not total mortality",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B|success-n|experimental",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B|success-n|control",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|success-total|experimental",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|success-total|control",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|unsuccessful-eot|experimental",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|unsuccessful-eot|control",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|unsuccessful-eof|experimental",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|unsuccessful-eof|control",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|failed-eot|experimental",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|failed-eot|control",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|ltfu-eot|experimental",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|ltfu-eot|control",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|death-eot|experimental",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|death-eot|control",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|not-evaluated|experimental",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|not-evaluated|control",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|recurrence-after-cure|experimental",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|recurrence-after-cure|control",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|death-after-cure|experimental",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|death-after-cure|control",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|cured-followup|experimental",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|cured-followup|control",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|cured-last-seen|experimental",
+      "pass": true
+    },
+    {
+      "name": "single-count mutation B26|cured-last-seen|control",
+      "pass": true
+    },
+    {
+      "name": "reject unit events",
+      "pass": true
+    },
+    {
+      "name": "reject version preprint",
+      "pass": true
+    },
+    {
+      "name": "reject arm wrong",
+      "pass": true
+    },
+    {
+      "name": "reject value 1.5",
+      "pass": true
+    },
+    {
+      "name": "reject value -1",
+      "pass": true
+    },
+    {
+      "name": "reject status verified",
+      "pass": true
+    },
+    {
+      "name": "reject source https://example.com",
+      "pass": true
+    },
+    {
+      "name": "reject locator ",
+      "pass": true
+    },
+    {
+      "name": "reject duplicate",
+      "pass": true
+    },
+    {
+      "name": "reject missing",
+      "pass": true
+    },
+    {
+      "name": "draft readback Agree",
+      "pass": true
+    },
+    {
+      "name": "draft readback Disagree",
+      "pass": true
+    },
+    {
+      "name": "draft readback Unsure",
+      "pass": true
+    },
+    {
+      "name": "invalid reviewer rejected",
+      "pass": true
+    },
+    {
+      "name": "invalid decision rejected",
+      "pass": true
+    }
+  ],
+  "passed": 42,
+  "total": 42,
+  "source": "existing actual field ledger, allowlisted facts only",
+  "downloadPayloadReadback": "JSON serialization roundtrip for three draft decisions; actual browser download not exercised",
+  "clinicalAuthorization": false
+}
