@@ -1,0 +1,3 @@
+# Protocol amendment v11 — HOLD
+2026-12-16T06:49:19Z (run start UTC). Retrospective; human review pending.
+Prior knowledge: v10 strict replay yielded 171 paired SMDs; saved GPT-4 coverage implies 154. Pinned tree now identifies v10 input as GPT-4. Before new numerical replay, compare native regex and YAML semantics with strict parser on the same 485 records, quantify coverage, exact matches and MAE, distinguish parser effects from source errors. No new model inference, no clinical adjudication or outreach. Use aggregate diagnostics only; no restricted source text copied. If native Python unavailable, explicitly label emulation. Preserve negative findings. Upstream commit 1bc768d4d098c727c9866eeff909297c38a3e84c.
