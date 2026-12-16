@@ -1,0 +1,2 @@
+# PSX-MTEER v0.31 — scientific HOLD
+Open review_index_v31.html (eight ledgers, 93 records, no human decisions). November 14 2024 RESHAPE-HF2 Table 3 visually corroborated through a public CME copy; see source_audit_v31.md and candidate_PROVISIONAL_v31.csv. No numerical change. Manuscript v31 and staging JATS v31 are not for deposit. Search API exports still unavailable. Use the full local package for all dependencies; prior GitHub archive v30 contains historical review materials. No article release or outreach.
