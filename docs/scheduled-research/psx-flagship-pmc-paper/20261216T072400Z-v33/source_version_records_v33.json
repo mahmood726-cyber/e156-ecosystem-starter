@@ -1,0 +1,23 @@
+[
+  {
+    "issue_id": "RESHAPE-HF2-MR-threshold",
+    "original": {"version_id": "NEJM-2024-11-14-CME-copy", "locator": "Methods and Table 2; earlier v31/v32 visual inspection", "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=6", "version_date": "2024-11-14", "observation": "Methods threshold worse; table threshold lower; 132/146 vs 43/119"},
+    "current": {"version_id": "NEJM-publisher-attempt-2026-12-16", "locator": "Methods, Table 2, supplementary appendix and correction notices", "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2314328", "access": "blocked", "version_date": null, "sha256": null},
+    "checks": {"publisher_notices": "search_only", "corrected_figure_or_table": "blocked", "supplements": "blocked", "registry_history": "blocked"},
+    "comparison": "unknown", "human_verified": false
+  },
+  {
+    "issue_id": "Bendaham-MR-threshold",
+    "original": {"version_id": "2026-03-article-indexed-v32", "locator": "Indexed Results, Figure 6 and conclusion; not directly visually inspected", "url": "https://doi.org/10.1016/j.jscai.2025.104165", "version_date": "2026-03", "observation": "Counts described as recurrence at grade 2 or above"},
+    "current": {"version_id": "PubMed-41868764-attempt-2026-12-16", "locator": "PubMed metadata and correction links; current full figure not obtained", "url": "https://pubmed.ncbi.nlm.nih.gov/41868764/", "access": "metadata_only", "version_date": null, "sha256": null},
+    "checks": {"publisher_notices": "search_only", "corrected_figure_or_table": "blocked", "supplements": "not_retrieved", "registry_history": "documented_not_applicable"},
+    "comparison": "unknown", "human_verified": false
+  },
+  {
+    "issue_id": "COAPT-registry-allocation",
+    "original": {"version_id": "NCT01626079-indexed-v32", "locator": "Participant Flow and Baseline Characteristics", "url": "https://clinicaltrials.gov/study/NCT01626079?tab=results", "version_date": "2023-11-27", "observation": "302/312 vs narrative 302/314; 162 CAS"},
+    "current": {"version_id": "NCT01626079-indexed-2026-12-16", "locator": "Participant Flow recruitment narrative, Started and Baseline rows", "url": "https://clinicaltrials.gov/study/NCT01626079?tab=results", "access": "official_indexed_only", "version_date": "2023-11-27", "sha256": null, "observation": "Same reported values in fresh index, not proof of current version"},
+    "checks": {"publisher_notices": "documented_not_applicable", "corrected_figure_or_table": "indexed_only", "supplements": "documented_not_applicable", "registry_history": "blocked"},
+    "comparison": "unknown", "human_verified": false
+  }
+]
