@@ -1,0 +1,7 @@
+# v0.28 scientific audit — 16 December 2026
+
+Scientific HOLD; retrospective known-results pilot.
+
+The supplementary discovery check on 16 December 2026 identified two additional registry records, neither contributing a randomized estimate. ATRIAL-MR (NCT06911099) is a retrospective observational cohort, despite including TEER and medical-therapy groups; the indexed official record supports provisional exclusion for study design. ATTRACTION (NCT07744035) appears to compare TEER plus atrial fibrillation ablation with ablation alone; the primary registry text could not be retrieved, so comparator eligibility remains awaiting confirmation. STAR (NCT07414225) was already identified and remains an ongoing candidate per secondary registry mirror; no result or official record confirmation was obtained. See registry_gap_v28.csv. These observations are not complete database search counts. A stale provenance label in historical candidate_v05.csv implied final RESHAPE-HF2 Table 3 verification; the accessible October 4 version predates the November 14 publisher update. A hash-bound metadata-only overlay now generates candidate_PROVISIONAL_v28.csv, preserving all numerical inputs and original reviewer hashes. The derived view remains provisional; no original source bytes or final table verification were obtained.
+
+Four official searches attempted at 02:28 UTC; all failed DNS. No formal IDs or counts. No new AllMeta execution; current core blob unchanged. No genuine reviewer signoff.

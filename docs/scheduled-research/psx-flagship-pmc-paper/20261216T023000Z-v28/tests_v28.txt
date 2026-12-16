@@ -1,0 +1,11 @@
+test_bad_hash (test_increment_v28.V28.test_bad_hash) ... ok
+test_duplicate_target (test_increment_v28.V28.test_duplicate_target) ... ok
+test_exact_numeric_and_other_fields (test_increment_v28.V28.test_exact_numeric_and_other_fields) ... ok
+test_numeric_override (test_increment_v28.V28.test_numeric_override) ... ok
+test_registry_disposition (test_increment_v28.V28.test_registry_disposition) ... ok
+test_signoff_override (test_increment_v28.V28.test_signoff_override) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.002s
+
+OK
