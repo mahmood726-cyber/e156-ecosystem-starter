@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vericiguat reconstruction · responsive audit matrix</title>
+<style>
+  :root{color-scheme:light;font:16px/1.45 system-ui,sans-serif;color:#14211f;background:#dfe4e2}
+  *{box-sizing:border-box}
+  body{margin:0;padding:18px}
+  header,.summary,.case{max-width:980px;margin:0 auto 16px;background:#fff;border:1px solid #b9c1bd}
+  header,.summary{padding:16px}
+  h1{font:600 25px/1.15 Georgia,serif;margin:0 0 8px}
+  h2{font:600 20px/1.2 Georgia,serif;margin:0}
+  p{margin:7px 0}
+  .summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .result{min-height:86px;padding:12px;border:1px solid #b9c1bd;background:#fffef9}
+  .result strong{display:block;font-size:20px}
+  .pass{color:#126544}.fail{color:#a43824}.hold{color:#825000}
+  .case>header{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0;padding:12px;border:0;border-bottom:1px solid #b9c1bd}
+  .viewport{overflow:auto;padding:12px;background:#eef1ef}
+  iframe{display:block;height:1100px;border:1px solid #84908a;background:#fff}
+  code{font-size:13px;overflow-wrap:anywhere}
+  .note{font-size:13px;color:#485754}
+  a:focus-visible,iframe:focus-visible{outline:3px solid #a74708;outline-offset:3px}
+  @media(max-width:720px){body{padding:10px}.summary{grid-template-columns:1fr}.case>header{align-items:flex-start;flex-direction:column}}
+</style>
+<header>
+  <h1>Live responsive audit matrix</h1>
+  <p><b>Target:</b> <code>/reconstructions/vericiguat/</code> at 360, 390 and 768 CSS pixels.</p>
+  <p>The result cards appear immediately. Each same-origin frame checks page-width overflow, actionable controls, essential PSX landmarks and source-link availability. Human visual, keyboard and scientific review remain separate.</p>
+</header>
+<section class="summary" aria-label="Responsive audit results">
+  <div class="result hold" id="result-360" aria-live="polite"><strong>360 px</strong><span>Waiting for live page…</span></div>
+  <div class="result hold" id="result-390" aria-live="polite"><strong>390 px</strong><span>Waiting for live page…</span></div>
+  <div class="result hold" id="result-768" aria-live="polite"><strong>768 px</strong><span>Waiting for live page…</span></div>
+</section>
+<main>
+  <section class="case" id="case-360"><header><h2>Phone · 360 px</h2><a href="#case-390">Next viewport →</a></header><div class="viewport"><iframe id="page-360" title="Vericiguat reconstruction at 360 CSS pixels" width="360" src="../../?responsive-audit=20261216T050340Z-360"></iframe></div></section>
+  <section class="case" id="case-390"><header><h2>Phone · 390 px</h2><a href="#case-768">Next viewport →</a></header><div class="viewport"><iframe id="page-390" title="Vericiguat reconstruction at 390 CSS pixels" width="390" src="../../?responsive-audit=20261216T050340Z-390"></iframe></div></section>
+  <section class="case" id="case-768"><header><h2>Tablet · 768 px</h2><a href="#case-360">Back to 360 px ↑</a></header><div class="viewport"><iframe id="page-768" title="Vericiguat reconstruction at 768 CSS pixels" width="768" src="../../?responsive-audit=20261216T050340Z-768"></iframe></div></section>
+</main>
+<script>
+const widths=[360,390,768];
+function audit(width){
+  const frame=document.getElementById('page-'+width), card=document.getElementById('result-'+width), text=card.querySelector('span');
+  frame.addEventListener('load',()=>{
+    try{
+      const d=frame.contentDocument, root=d.documentElement, viewport=root.clientWidth;
+      const overflow=[...d.querySelectorAll('body *')].map(el=>({el,r:el.getBoundingClientRect()})).filter(x=>x.r.right>viewport+1||x.r.left<-1);
+      const controls=[...d.querySelectorAll('button,select,input:not([type="checkbox"]),nav a,.statusRail a')].map(el=>({el,r:el.getBoundingClientRect()})).filter(x=>x.r.width<44||x.r.height<44);
+      const landmarks=['.hero h1','.statusRail','#source','#review','#downloads'].filter(selector=>!d.querySelector(selector));
+      const sourceLinks=[...d.querySelectorAll('#source a[href]')].filter(a=>/^https?:/.test(a.href));
+      const output=d.querySelector('#out')?.textContent?.trim()||'';
+      const ok=root.scrollWidth<=viewport+1&&overflow.length===0&&controls.length===0&&landmarks.length===0&&sourceLinks.length>0&&output.startsWith('RR ');
+      card.className='result '+(ok?'pass':'fail');
+      card.querySelector('strong').textContent=width+' px · '+(ok?'PASS':'CHECK');
+      text.textContent=`viewport ${viewport}px · document ${root.scrollWidth}px · overflow ${overflow.length} · small controls ${controls.length} · source links ${sourceLinks.length}`+(landmarks.length?' · missing '+landmarks.join(', '):'')+(!output.startsWith('RR ')?' · output unavailable':'');
+    }catch(error){card.className='result fail';card.querySelector('strong').textContent=width+' px · CHECK';text.textContent='Same-origin inspection failed: '+String(error)}
+  });
+}
+widths.forEach(audit);
+</script>
+</html>

@@ -1,0 +1,16 @@
+{
+  "checks": {
+    "doctype": true,
+    "viewport": true,
+    "widths": true,
+    "sameOrigin": true,
+    "overflowCheck": true,
+    "touchCheck": true,
+    "landmarks": true,
+    "sourceLinks": true,
+    "outputCheck": true,
+    "humanHold": true
+  },
+  "passed": 10,
+  "failed": []
+}
