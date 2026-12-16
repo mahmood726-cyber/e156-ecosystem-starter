@@ -1,0 +1,47 @@
+[
+  {
+    "id": "s31-final-table",
+    "trial": "RESHAPE-HF2",
+    "label": "November 2024 mortality source",
+    "candidate": "The November 14 updated copy corroborates the earlier 24-month mortality HR and counts.",
+    "source_data": "250/255; deaths 51/67; KM 22.3%/29.6%; HR 0.73 (0.51–1.05); Cox adjusted for country and HF cause.",
+    "locator": "Printed pp1799,1807; PDF pp1,9; Table 3 and mortality footnote",
+    "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=9",
+    "note": "Check first page update declaration and Table 3 independently. No original publisher bytes, appendix or SAP. This is source-version corroboration, not a human approval.",
+    "status": "eligibility/missing-evidence; independent adjudication pending",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "85e0f59ebdca176ff06834e731b0ef7d5897e75c86b78b18a7e2d06791a5dd5d"
+  },
+  {
+    "id": "s31-threshold",
+    "trial": "RESHAPE-HF2",
+    "label": "MR grade threshold inconsistency",
+    "candidate": "Primary Table 2 and narrative use MR grade 2+ or lower; Methods describes grade 2+ or worse.",
+    "source_data": "Table 2 (12 months): 132/146 vs 43/119. COAPT registry outcome 29 likewise uses grade 2+ or lower: 199/210 vs 82/175. Bendaham 2026 Figure 6 indexed description labels these same counts as grade II or higher.",
+    "locator": "Printed pp1801,1804; PDF pp3,6; Methods and Table 2",
+    "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=6",
+    "note": "Check https://clinicaltrials.gov/study/NCT01626079?tab=results and https://doi.org/10.1016/j.jscai.2025.104165 independently. Secondary Figure 6 direct visual verification pending. Do not combine into mortality analysis.",
+    "status": "eligibility/missing-evidence; independent adjudication pending",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "f9a9a29eded752bd86ec9a8427398c2d5f4826bf07ea715890e777ee11c413fd"
+  },
+  {
+    "id": "s31-eligibility",
+    "trial": "RESHAPE-HF2",
+    "label": "Eligibility window in November update",
+    "candidate": "November Methods still reports 90 days for either qualifying admission or natriuretic peptide criterion.",
+    "source_data": "Design Table 1 and trial site distinguish 12 months for admission from 90 days for peptides; later main report Methods retains combined 90 days.",
+    "locator": "Printed p1801 PDF p3; Patients, Randomization, and Follow-up",
+    "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=3",
+    "note": "Dated protocol and appendix Table S1 required to resolve actual enrollment criteria.",
+    "status": "eligibility/missing-evidence; independent adjudication pending",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "2800d3d1041c152e09342ea328aa0e12f2cefe17989b790dda8ff807cdfa8528"
+  }
+]
