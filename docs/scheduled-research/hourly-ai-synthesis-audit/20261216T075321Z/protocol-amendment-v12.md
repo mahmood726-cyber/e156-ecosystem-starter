@@ -1,0 +1,2 @@
+# Retrospective amendment v12 — 2026-12-16T07:53:21Z
+HOLD; human review pending. Prior v11 established a signed-mean parser sensitivity (154 vs 171 paired comparisons). Before new analyses: recover affected records from the pinned GPT-4 dataset, distinguish prediction/reference sign agreement, seek public primary sources for clinical adjudication and test field-specific signed-number validation on synthetic inputs. Do not interpret prediction-reference agreement as clinical truth. No release or outreach. Preserve all negative checks and unresolved source access.
