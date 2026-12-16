@@ -1,0 +1,44 @@
+{
+  "version": "20261216T000837Z",
+  "tested_live_edition": "0.3",
+  "browser_viewport": {
+    "width_css_px": 1363,
+    "height_css_px": 936,
+    "device_pixel_ratio": 1,
+    "mobile_media_query_max_600_matched": false
+  },
+  "keyboard": {
+    "tab_steps_checked": 8,
+    "logical_sequence_observed": true,
+    "sequence": [
+      "Table 2 source",
+      "estimate explanation",
+      "Compare estimates",
+      "Trace the counts",
+      "Check the search",
+      "Test uncertainty",
+      "Review a record",
+      "Reuse this work"
+    ]
+  },
+  "downloads": {
+    "inputs_csv_completed": true,
+    "review_json_completed": true,
+    "browser_local_paths_published": false
+  },
+  "source_links": {
+    "static_external_links_without_new_tab_protection": 20,
+    "dynamic_source_link_without_new_tab_protection": 1
+  },
+  "export_provenance": {
+    "personal_review_declared_edition": "0.2",
+    "live_page_edition": "0.3",
+    "review_json_had_edition_field": false
+  },
+  "narrow_render": {
+    "verified": false,
+    "reason": "The available controlled browser did not expose a permitted narrow-viewport operation"
+  },
+  "human_status": "independent scientific verification pending"
+}
+
