@@ -1,0 +1,7 @@
+analysis,responders,n,published_lo_pct,published_hi_pct,source,locator
+ICE historical experienced placebo,0,12,0,24,https://pubmed.ncbi.nlm.nih.gov/18178525/,FDA statistical review p12; rounded whole percentage
+FDA primary,15,15,79.61,100,https://www.fda.gov/media/175889/download#page=17,Table 4
+FDA combined,17,18,74.24,99.01,https://www.fda.gov/media/175889/download#page=17,Table 4
+FDA composite combined,18,18,82.41,100,https://www.fda.gov/media/175889/download#page=18,Table 5
+Journal primary,16,16,80.6,100,https://pubmed.ncbi.nlm.nih.gov/40247653/,Abstract
+Journal combined,19,20,76.4,99.1,https://pubmed.ncbi.nlm.nih.gov/40247653/,Abstract; numerator inferred from 95% of 20

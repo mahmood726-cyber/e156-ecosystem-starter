@@ -1,0 +1,80 @@
+{
+  "status": "HOLD; machine arithmetic only",
+  "rows": [
+    {
+      "label": "ICE historical experienced placebo",
+      "x": 0,
+      "n": 12,
+      "rate": 0,
+      "lo": 2.7755575615628914e-15,
+      "hi": 24.249400665524085,
+      "compatible": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18178525/",
+      "locator": "FDA statistical review p12; rounded whole percentage"
+    },
+    {
+      "label": "FDA primary",
+      "x": 15,
+      "n": 15,
+      "rate": 100,
+      "lo": 79.61166989641515,
+      "hi": 100,
+      "compatible": true,
+      "url": "https://www.fda.gov/media/175889/download#page=17",
+      "locator": "Table 4"
+    },
+    {
+      "label": "FDA combined",
+      "x": 17,
+      "n": 18,
+      "rate": 94.44444444444444,
+      "lo": 74.2426992181274,
+      "hi": 99.0124809021697,
+      "compatible": true,
+      "url": "https://www.fda.gov/media/175889/download#page=17",
+      "locator": "Table 4"
+    },
+    {
+      "label": "FDA composite combined",
+      "x": 18,
+      "n": 18,
+      "rate": 100,
+      "lo": 82.41207763533424,
+      "hi": 100,
+      "compatible": true,
+      "url": "https://www.fda.gov/media/175889/download#page=18",
+      "locator": "Table 5"
+    },
+    {
+      "label": "Journal primary",
+      "x": 16,
+      "n": 16,
+      "rate": 100,
+      "lo": 80.63923194655636,
+      "hi": 100,
+      "compatible": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40247653/",
+      "locator": "Abstract"
+    },
+    {
+      "label": "Journal combined",
+      "x": 19,
+      "n": 20,
+      "rate": 95,
+      "lo": 76.3868806553258,
+      "hi": 99.11185511992046,
+      "compatible": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40247653/",
+      "locator": "Abstract; numerator inferred from 95% of 20"
+    }
+  ],
+  "exactSensitivity": {
+    "x": 15,
+    "n": 15,
+    "lo": 78.1980639089466,
+    "hi": 100,
+    "compatible": true
+  },
+  "noPooling": true,
+  "allMetaExecuted": false
+}
