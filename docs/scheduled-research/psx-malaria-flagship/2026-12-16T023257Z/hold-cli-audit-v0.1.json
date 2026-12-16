@@ -1,0 +1,34 @@
+{
+  "task": "PSX-MAL-01",
+  "date": "2026-12-16",
+  "status": "HOLD",
+  "human_approvals": 0,
+  "command": "node --test test-hold-cli-v0.1.cjs",
+  "node": "v22.16.0",
+  "tests": 9,
+  "passed": 9,
+  "failed": 0,
+  "exit_code": 0,
+  "git_hash_object": {
+    "hold-cli-v0.1.cjs": "712fa20d8968f0032f8232a3f01ba7239abedcff",
+    "test-hold-cli-v0.1.cjs": "b6200b20e86db4ffe448e904b736a5cf9cd210bf"
+  },
+  "scope": "Actual Node unit tests and spawned CLI negative paths using synthetic bytes; positive production-ledger CLI path NOT executed; private ledger bytes available to connector but not transferred to Node container. No browser or R execution, no clinical output.",
+  "search": {
+    "query": "EFFORT tafenoquine primaquine supplementary appendix Ethiopia Pakistan recurrence hazard ratio 41690325",
+    "date": "2026-12-16",
+    "source": "https://pubmed.ncbi.nlm.nih.gov/41690325/",
+    "finding": "Abstract accessible, confirms HR and risk set; no new exact CQ subgroup estimates extracted.",
+    "connectivity_probes": [
+      "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=tafenoquine&retmode=json",
+      "https://clinicaltrials.gov/api/v2/studies/NCT04411836"
+    ],
+    "result": "Both web retrievals inaccessible; both direct curl probes failed DNS; no formal search counts."
+  },
+  "limitations": [
+    "Git blob identity is not source authenticity or clinical approval",
+    "Dependencies not independently pinned by CLI",
+    "Actual ledger positive path, browser and R tests remain outstanding",
+    "No clinical transfer"
+  ]
+}
