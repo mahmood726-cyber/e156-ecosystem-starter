@@ -35,10 +35,32 @@
     "live_page_edition": "0.3",
     "review_json_had_edition_field": false
   },
+  "edition_0_4_static_verification": {
+    "script_syntax_valid": true,
+    "embedded_data_block_unchanged": true,
+    "embedded_downloadable_files_unchanged": true,
+    "meta_analysis_model_code_unchanged": true,
+    "static_external_links_with_new_tab_protection": 20,
+    "static_external_links_without_new_tab_protection": 0,
+    "dynamic_source_link_protected": true,
+    "internal_section_links_forced_to_new_tab": 0,
+    "review_json_edition": "0.4",
+    "personal_review_export_edition": "0.4"
+  },
+  "deployment": {
+    "source_commit": "d7925e33f6181a07a9d6ad9d3fbfff7bb4fb53ef",
+    "source_blob": "88b9cdb58bb57ed85312e2ccbc52bf7d66a8a587",
+    "source_blob_read_back": true,
+    "build_workflow_status_at_final_check": "queued",
+    "pages_workflow_status_at_final_check": "queued",
+    "live_edition_0_4_verified": false,
+    "live_edition_observed": "0.3"
+  },
   "narrow_render": {
     "verified": false,
     "reason": "The available controlled browser did not expose a permitted narrow-viewport operation"
   },
   "human_status": "independent scientific verification pending"
 }
+
 

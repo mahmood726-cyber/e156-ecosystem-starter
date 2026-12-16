@@ -1,0 +1,39 @@
+{
+  "task": "improve-psx-design",
+  "version": "20261216T000837Z",
+  "status": "SOURCE_COMMITTED_WITH_DEPLOYMENT_HOLD",
+  "canonical": {
+    "repository": "mahmood726-cyber/mahmood726-cyber.github.io",
+    "branch": "master",
+    "path": "reconstructions/vericiguat/index.html",
+    "commit": "d7925e33f6181a07a9d6ad9d3fbfff7bb4fb53ef",
+    "blob": "88b9cdb58bb57ed85312e2ccbc52bf7d66a8a587",
+    "edition": "0.4",
+    "remote_blob_verified": true
+  },
+  "change": [
+    "External evidence links open in a new tab with noopener",
+    "Dynamic source links use the same session-safe behaviour",
+    "The source interface explains that external links leave the reconstruction open",
+    "Both review exports carry the visible edition 0.4 identifier"
+  ],
+  "checks": {
+    "desktop_edition_0_3_inspected": true,
+    "keyboard_focus_sequence_tested": true,
+    "inputs_csv_downloaded_and_read": true,
+    "review_json_downloaded_and_read": true,
+    "edition_0_4_script_syntax_valid": true,
+    "data_analytic_code_and_embedded_files_unchanged": true,
+    "edition_0_4_remote_source_verified": true,
+    "edition_0_4_live_render_verified": false,
+    "narrow_render_verified": false
+  },
+  "holds": [
+    "GitHub Actions build and Pages deployment were still queued at the final check",
+    "A permitted true narrow viewport was unavailable in this browser run",
+    "Independent human scientific verification remains pending"
+  ],
+  "human_status": "No independent human sign-off or author adjudication recorded",
+  "next_action": "Recheck workflow completion and live edition 0.4, then test protected source links, edition-stamped downloads and a true narrow viewport."
+}
+
