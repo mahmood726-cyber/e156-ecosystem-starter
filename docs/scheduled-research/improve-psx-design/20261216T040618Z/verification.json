@@ -18,7 +18,7 @@
       "overflowing_elements": 0,
       "warning": "one false positive from an inline review-queue citation"
     },
-    "deployed_render": "hold_refined_harness_pending_pages_propagation",
+    "deployed_render": "pass_zero_overflow_zero_undersized_audited_controls",
     "branch_correction": "initial_checkpoint_on_main_then_identical_blob_committed_to_master"
   },
   "interaction_checks": {

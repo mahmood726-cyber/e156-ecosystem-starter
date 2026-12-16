@@ -6,7 +6,7 @@ Run: `20261216T040618Z`
 
 No canonical scientific or presentation content was changed in this run. Edition 0.7 remained byte-identical while a versioned, public-safe 320 CSS-pixel layout audit harness was added beside the reconstruction. The harness is intended to make the narrow-layout check reproducible rather than relying on a manually resized desktop window.
 
-The harness was compiled locally and its remote blob was verified. After Pages propagated, its 320-pixel iframe produced a 305-pixel content viewport because of the iframe scrollbar. The document width was also 305 pixels and no element overflowed. The first run raised one false touch-target warning because the harness classified an inline source citation as a control. That selector was narrowed and redeployed; final confirmation of the refined build remains pending.
+The harness was compiled locally and its remote blob was verified. After Pages propagated, its 320-pixel iframe produced a 305-pixel content viewport because of the iframe scrollbar. The document width was also 305 pixels and no element overflowed. The first run raised one false touch-target warning because the harness classified an inline source citation as a control. That selector was narrowed and redeployed. The final live harness passed: no page-width overflow and all audited controls met 44×44 pixels.
 
 ## Public artefact
 
@@ -37,6 +37,6 @@ The harness was compiled locally and its remote blob was verified. After Pages p
 - DOI redirects: not adjudicated by the available web checker.
 - The initial checkpoint was mistakenly placed on `main`; repository metadata showed that the public site is built from the default `master` branch. The identical verified blob was then committed to `master` with an expected-head lease. This branch check should precede future deployment assertions.
 - Initial deployed narrow render: 305-pixel content viewport, 305-pixel document width, zero overflowing elements; visual first screen was clean.
-- Refined harness result after removing the inline-citation false positive: hold while commit `1619d2d…` propagates to GitHub Pages.
+- Refined harness result after removing the inline-citation false positive: pass on the deployed blob `69221398…`.
 
 See `persona-review.md`, `reusable-guidance.md` and `verification.json` in this directory.
