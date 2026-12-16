@@ -1,0 +1,32 @@
+{
+  "fields_compared": 27,
+  "changed": [
+    [
+      "ITT placebo",
+      3053,
+      3052
+    ]
+  ],
+  "old": {
+    "screening": true,
+    "allocation": true,
+    "receiptV": true,
+    "receiptP": true,
+    "ittV": true,
+    "ittP": false,
+    "ittTotal": false
+  },
+  "corrected": {
+    "screening": true,
+    "allocation": true,
+    "receiptV": true,
+    "receiptP": true,
+    "ittV": true,
+    "ittP": true,
+    "ittTotal": true
+  },
+  "tests_passed": 10,
+  "human_status": "pending",
+  "browser": "not tested",
+  "release": "HOLD"
+}
