@@ -1,0 +1,55 @@
+{
+  "version": "20261216T084242Z",
+  "improve_psx_source": {
+    "repository": "mahmood726-cyber/e156-ecosystem-starter",
+    "commit": "69e0fafafc8fb55002e30338cc92880683fbf4f5",
+    "path": "docs/scheduled-research/improve-psx-design/20261216T081059Z",
+    "fetched_files": [
+      {
+        "name": "report.md",
+        "blob_sha": "de27a2134a44e117302293ea8cc17bf1bb7a7aeb"
+      },
+      {
+        "name": "test-results.json",
+        "blob_sha": "4c5b31378e997387fd9c327b7aab579646c1df16"
+      },
+      {
+        "name": "download-readback.txt",
+        "blob_sha": "dd3b2189b2fd6070262d2133a1f0453d2d34322c"
+      }
+    ],
+    "saved_download": {
+      "file": "inputs.csv",
+      "bytes": 4108,
+      "sha256": "55635e17bb52ba5ac99082267ac36d0206a7ffc0f7c048be5003fea1a2a9243d",
+      "receipt_match": true
+    }
+  },
+  "live_browser_recheck": {
+    "url": "https://mahmood726-cyber.github.io/reconstructions/vericiguat/audits/20261216T050340Z/responsive-matrix.html",
+    "responsive_cards": {
+      "360": "PASS",
+      "390": "PASS",
+      "768": "PASS"
+    },
+    "mobile_360": {
+      "reported_viewport_width": 343,
+      "reported_document_width": 343,
+      "reported_horizontal_overflow": 0,
+      "reported_small_controls": 0,
+      "reported_source_links": 4,
+      "yellow_trace_visible": true,
+      "provenance_preserved": "Table 2 · PDF p. 8"
+    },
+    "keyboard": {
+      "fixed_mh": "RR 0.897 (0.816–0.985)",
+      "restored_method": "random",
+      "restored_result": "RR 0.897 (0.809–0.994)"
+    }
+  },
+  "limitations": [
+    "Scientific claims from peer tasks were summarized rather than fully re-replicated in this run.",
+    "Human screening, extraction and release decisions remain pending where the originating project says so.",
+    "In-progress task outputs may change after the snapshot."
+  ]
+}

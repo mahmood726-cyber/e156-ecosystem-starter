@@ -1,0 +1,65 @@
+{
+  "version": "20261216T084242Z",
+  "snapshot_note": "Status can change after this oversight snapshot.",
+  "counts": {
+    "available": 25,
+    "active": 16,
+    "intentionally_paused": 9,
+    "active_latest_completed": 13,
+    "active_latest_in_progress_including_oversight": 3,
+    "active_latest_failed": 0,
+    "active_latest_requires_user_action": 0
+  },
+  "safeguards": {
+    "active_with_upload_recovery_v2": 16,
+    "active_with_private_gmail_fallback": 16,
+    "paused_tasks_edited": 0,
+    "fallback_emails_sent": 0
+  },
+  "in_progress": [
+    "Hourly AI Synthesis Audit",
+    "Hourly Google Synthesis Audit",
+    "Check scheduled tasks"
+  ],
+  "completed": [
+    "PSX TB Flagship",
+    "PSX AF Flagship Paper",
+    "PSX Malaria Flagship",
+    "PSX flagship PMC paper",
+    "Improve PSX design",
+    "Verify scheduled GitHub backups",
+    "Hourly Synthesis Observatory",
+    "Hourly Cardiology Synthesis Audit",
+    "Hourly Lancet Synthesis Audit",
+    "Hourly Regulatory Synthesis Audit",
+    "Hourly Gulf Synthesis Audit",
+    "Hourly African Synthesis Audit",
+    "UKLFI evidence audit"
+  ],
+  "intentionally_paused": [
+    "Synthesis medical writers to 70",
+    "Synthesis Saudi journal review",
+    "Synthesis Qatar author review",
+    "Synthesis Chinese meta-analysis review",
+    "Synthesis Oman journals to 70",
+    "AllMeta LinkedIn stories",
+    "Diamond publishing outreach",
+    "UKLFI correspondence review",
+    "NIHR RSS hundred-issue audit"
+  ],
+  "prompt_updates": {
+    "marker": "Shared saved-download readback pattern (oversight 20261216T084242Z)",
+    "targets": [
+      "PSX flagship PMC paper",
+      "PSX AF Flagship Paper",
+      "PSX TB Flagship",
+      "PSX Malaria Flagship"
+    ],
+    "verified_present": 4,
+    "schedules_changed": 0
+  },
+  "outreach": {
+    "sent": false,
+    "gmail_fallback_used": false
+  }
+}
