@@ -1,0 +1,58 @@
+[
+  {
+    "source": "publication",
+    "phase": "efficacy",
+    "subgroup": "naive",
+    "p": 0.024471599965794823,
+    "rd_pp": 25.19509476031215
+  },
+  {
+    "source": "publication",
+    "phase": "efficacy",
+    "subgroup": "experienced",
+    "p": 0.0006145057566927278,
+    "rd_pp": 60
+  },
+  {
+    "source": "US_label",
+    "phase": "efficacy",
+    "subgroup": "all",
+    "p": 0.006444934191591074,
+    "rd_pp": 25.04383401519579
+  },
+  {
+    "source": "US_label",
+    "phase": "efficacy",
+    "subgroup": "naive",
+    "p": 0.17432991675605242,
+    "rd_pp": 15.3288740245262
+  },
+  {
+    "source": "US_label",
+    "phase": "efficacy",
+    "subgroup": "experienced",
+    "p": 0.0016360616217945619,
+    "rd_pp": 55.00000000000001
+  },
+  {
+    "source": "US_label",
+    "phase": "rescue",
+    "subgroup": "all",
+    "p": 0.038357762245045904,
+    "rd_pp": 29.468599033816428
+  },
+  {
+    "source": "US_label",
+    "phase": "rescue",
+    "subgroup": "naive",
+    "p": 0.1440722307475062,
+    "rd_pp": 24.24242424242425
+  },
+  {
+    "source": "US_label",
+    "phase": "rescue",
+    "subgroup": "experienced",
+    "p": 0.10229476405946994,
+    "rd_pp": 50
+  }
+]
