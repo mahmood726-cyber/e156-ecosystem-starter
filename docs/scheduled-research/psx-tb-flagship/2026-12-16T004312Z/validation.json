@@ -1,0 +1,193 @@
+{
+  "gate": {
+    "checks": [
+      {
+        "name": "[\"−29.2\",\"plain\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"-29.2\",\"plain\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"-1,234.5\",\"en-US\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"−1.234,5\",\"de-DE\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1,234\",\"en-US\",\"count\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1.234\",\"de-DE\",\"count\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1,234\",\"de-DE\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1e-3\",\"plain\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"−1E+2\",\"plain\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"0\",\"plain\",\"count\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1,234\",null,\"count\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1,23\",\"en-US\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1.23\",\"de-DE\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1,234\",\"plain\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1.2.3\",\"plain\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1e309\",\"plain\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1e-999\",\"plain\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"NaN\",\"plain\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"Infinity\",\"plain\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"-1\",\"plain\",\"count\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1.0\",\"plain\",\"count\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1e2\",\"plain\",\"count\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"9007199254740992\",\"plain\",\"count\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"9007199254740991\",\"plain\",\"count\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"0.0000000000000000001\",\"plain\",\"count\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1.00000000000000001\",\"plain\",\"count\"]",
+        "pass": true
+      },
+      {
+        "name": "[\" 1\",\"plain\",\"count\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1%\",\"plain\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"1−2\",\"plain\",\"decimal\"]",
+        "pass": true
+      },
+      {
+        "name": "[\"0x10\",\"plain\",\"count\"]",
+        "pass": true
+      },
+      {
+        "name": "preserve every row",
+        "pass": true
+      },
+      {
+        "name": "valid arithmetic survives invalid neighbors",
+        "pass": true
+      },
+      {
+        "name": "invalid cells held",
+        "pass": true
+      },
+      {
+        "name": "adaptive separate",
+        "pass": true
+      },
+      {
+        "name": "PP separate",
+        "pass": true
+      },
+      {
+        "name": "conflict retained",
+        "pass": true
+      },
+      {
+        "name": "AI status held",
+        "pass": true
+      },
+      {
+        "name": "both duplicate keys held",
+        "pass": true
+      },
+      {
+        "name": "malformed row retained",
+        "pass": true
+      },
+      {
+        "name": "exchangeability held",
+        "pass": true
+      },
+      {
+        "name": "forged flags never authorize",
+        "pass": true
+      },
+      {
+        "name": "no effect values emitted",
+        "pass": true
+      },
+      {
+        "name": "original raw retained",
+        "pass": true
+      }
+    ],
+    "passed": 43,
+    "failed": 0,
+    "scope": "synthetic fixtures only; actual V8 execution; no clinical approval"
+  },
+  "previousExports": {
+    "sourceBlob": "b586f6a3decf4e1c74e8dd765e6cb740f4c4eadf",
+    "scenarioPairs": 254,
+    "JSONPayloads": 254,
+    "CSVPayloads": 254,
+    "failed": [],
+    "independentFormula": "integer cross-product RD",
+    "tolerance": 1e-14
+  },
+  "browser": false,
+  "node": false,
+  "humanVerified": false
+}
