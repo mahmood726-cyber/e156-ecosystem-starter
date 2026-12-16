@@ -1,0 +1,165 @@
+{
+  "schema": "psx-malaria-companion-reports-v0.1",
+  "date": "2026-12-16",
+  "status": "AI provisional HOLD; no human decisions; not final screening or clinical analysis",
+  "protocol_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845",
+  "formal_search_counts": null,
+  "source_mode": "Indexed HTML abstracts and registry rendering; factual paraphrases and numbers only; no source bytes, images or verified JSON paths",
+  "source_document_sha256": null,
+  "release_allowed": false,
+  "human_decisions": [],
+  "reports": [
+    {
+      "id": "PMID:41484619",
+      "doi": "10.1186/s12936-025-05691-1",
+      "date": "2026-01-03",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12763851/",
+      "cohort": "EFF",
+      "nct": "NCT04411836",
+      "role": "Cambodia stakeholder companion report; not independent RCT",
+      "locator": "Paragraph summarizing Cambodian six-month recurrence; publication date from publisher",
+      "values": {
+        "TQ300": 15.6,
+        "PQ14low": 27.3,
+        "PQ7high": 18.4
+      },
+      "ci_level": null
+    },
+    {
+      "id": "PMID:41690325",
+      "doi": "10.1016/S1473-3099(25)00729-7",
+      "date": "2026-02-11",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "cohort": "EFF",
+      "nct": "NCT04411836",
+      "role": "Version of record; Cambodia subgroup, not independent RCT",
+      "locator": "Results, country-specific estimates preceding PCR sensitivity paragraph",
+      "values": {
+        "TQ300": 15.6,
+        "PQ14low": 22.1,
+        "PQ7high": 17.1
+      },
+      "ci_level": 0.9755,
+      "intervals": {
+        "TQ300": [
+          8,
+          29.3
+        ],
+        "PQ14low": [
+          12.4,
+          37.4
+        ],
+        "PQ7high": [
+          8.7,
+          31.8
+        ]
+      }
+    },
+    {
+      "id": "PMID:42204711",
+      "doi": "10.1186/s12936-026-05948-3",
+      "date": "2026-05-27",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13214447/",
+      "cohort": "EFF",
+      "nct": "NCT04411836",
+      "role": "Indonesia stakeholder companion report; metadata update to prior report map; not independent RCT",
+      "locator": "Tafenoquine and ACTs section; Table 1; PubMed date",
+      "notes": "Describes approximately 25% six-month recurrence for TQ in Indonesia versus 22.4% in final RCT report. Approximation, not proven error or new estimate."
+    },
+    {
+      "id": "PMID:42538532",
+      "doi": "10.1186/s12936-026-06050-4",
+      "date": "2026-07-31",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13425933/",
+      "cohort": "EFF",
+      "nct": "NCT04411836",
+      "role": "Ethiopia stakeholder companion report; contextual EFFORT citation, not independent RCT",
+      "locator": "Discussion of molecular classification and EFFORT; PubMed date",
+      "notes": "No exact Ethiopia-specific eligible contrast extracted."
+    }
+  ],
+  "reconciliation": {
+    "unit": "percentage points, differences between reports, not treatment effects",
+    "final_minus_meeting": {
+      "TQ300": 0,
+      "PQ14low": -5.2,
+      "PQ7high": -1.3
+    },
+    "interpretation": "Different analysis populations, data cuts or rounding may explain some differences; cause unknown. Preserve both versions. Use final report for its defined estimand only after independent verification. No conclusion of error, no independent cohort, no pooling.",
+    "cutoff": "2026-01-31",
+    "cutoff_note": "Cambodia meeting report preceded prior review cutoff; actual use by review unknown."
+  },
+  "registry_leads": [
+    {
+      "nct": "NCT04704999",
+      "url": "https://clinicaltrials.gov/study/NCT04704999",
+      "snapshot_last_update": "2026-07-29",
+      "locator": "Rendered Study Plan > Arms and Interventions; Detailed Description",
+      "observed": "SEADOT: standard and higher TQ doses; Indonesia-only PQ arm is 7 mg/kg over 7 days, not 14-day low dose. Recruiting in indexed snapshot.",
+      "proposal": "Wrong comparator in retrieved version; retain for human review and registry history check.",
+      "human_decision": null,
+      "final_exclusion": false,
+      "json_path_verified": false
+    },
+    {
+      "nct": "NCT05788094",
+      "url": "https://clinicaltrials.gov/study/NCT05788094",
+      "snapshot_last_update": "2025-05-16",
+      "locator": "Rendered Study Overview > Intervention/Treatment; Study Plan; Record History",
+      "observed": "ACTQ: three companion treatments with 450 mg adult TQ, no low-dose PQ arm in retrieved version.",
+      "proposal": "Wrong intervention dose and comparator; retain for human review and update check.",
+      "human_decision": null,
+      "final_exclusion": false,
+      "json_path_verified": false
+    }
+  ],
+  "queries": [
+    "EFFORT tafenoquine primaquine supplementary appendix Ethiopia Pakistan chloroquine recurrence trial 41690325",
+    "EFFORT trial protocol NCT04411836 tafenoquine primaquine study protocol primary secondary endpoint day 15 statistical analysis plan interim analysis",
+    "EFFORT malaria trial protocol tafenoquine primaquine NCT04411836 protocol publication 2021 2022",
+    "site:pmc.ncbi.nlm.nih.gov/articles/PMC13215974 EFFORT mixed infection baseline Indonesia day 7 day 14 additional visits adverse events",
+    "site:pmc.ncbi.nlm.nih.gov/articles/PMC13215974 EFFORT 4.0 mg/kg primaquine 5.3 dose provided loss follow-up before day 15",
+    "EFFORT trial Ethiopia stakeholder meeting report tafenoquine primaquine recurrence Ethiopia 2026",
+    "EFFORT Pakistan stakeholder report tafenoquine recurrence 6 months percentage Pakistan Ethiopia",
+    "site:pmc.ncbi.nlm.nih.gov/articles/PMC13215974 \"22·1\" \"15·6\" Cambodia EFFORT",
+    "site:pmc.ncbi.nlm.nih.gov/articles/PMC13214447 Indonesia EFFORT recurrence \"22\" \"5\" tafenoquine",
+    "site:pmc.ncbi.nlm.nih.gov/articles/PMC12606953 Pakistan EFFORT recurrence percentage tafenoquine",
+    "EFFORT Degaga tafenoquine Cambodia \"22.1\" \"15.6\" recurrence",
+    "EFFORT Degaga Cambodia \"22·1%\" \"15·6%\" recurrence tafenoquine 2026",
+    "site:clinicaltrials.gov/study NCT04704999 NCT05788094 tafenoquine primaquine arms",
+    "Cambodia moving towards high dose primaquine single dose tafenoquine stakeholder meeting report PMC12763851 publication date PMID doi"
+  ],
+  "native_probes": [
+    {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04411836",
+      "status": "web inaccessible"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=tafenoquine&retmode=json",
+      "status": "web inaccessible"
+    }
+  ],
+  "limitations": [
+    "Native formal queries not executed to completion; no counts/pagination/raw payloads.",
+    "Direct PMC open returned CAPTCHA; indexed article text retrieved. No appendix, no PDF used, no original source hash.",
+    "No screenshots or copied source text; numerical facts and original paraphrases only.",
+    "No human review, clinical pooling or change to candidate cohort count."
+  ],
+  "validation": {
+    "runtime": "V8 JavaScript; structural and arithmetic checks only",
+    "checks": {
+      "unique_reports": true,
+      "one_cohort": true,
+      "all_dates": true,
+      "cutoff": true,
+      "all_diffs": true,
+      "ci_correct": true,
+      "intervals_contain_points": true,
+      "no_final_exclusion": true,
+      "no_release": true,
+      "source_bytes_missing": true,
+      "formal_counts_missing": true
+    },
+    "passed": 11
+  }
+}
