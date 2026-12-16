@@ -1,0 +1,4 @@
+outcome,time_origin,lower_TET_events,lower_TET_n,upper_NJT_events,upper_NJT_n,source,location,human_status
+clinical_response_week2,post-FMT,5,5,2,4,https://doi.org/10.1111/1751-2980.12938,Table 4,pending
+clinical_remission_week12,post-FMT,4,5,1,4,https://doi.org/10.1111/1751-2980.12938,Table 4,pending
+endoscopic_remission_week12,post-FMT,3,5,0,4,https://doi.org/10.1111/1751-2980.12938,Table 4,pending
