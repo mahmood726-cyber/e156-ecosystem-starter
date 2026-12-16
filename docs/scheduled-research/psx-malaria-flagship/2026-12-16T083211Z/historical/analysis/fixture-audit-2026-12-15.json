@@ -1,0 +1,197 @@
+{
+  "scope": "synthetic fixtures and source interval QA only; no clinical pooling",
+  "passed": 150,
+  "effort": {
+    "level": 0.9755,
+    "z": 2.2491964527422335,
+    "se": 0.22016722968337807,
+    "default95": 0.2526573732578802,
+    "relativeInflation": 0.14757029745628403
+  },
+  "fits": [
+    {
+      "y": [
+        -0.4,
+        0.2,
+        0.8
+      ],
+      "knha": true,
+      "floor": true,
+      "tau2": 0.3200000000000001,
+      "se": 0.3464101615137755
+    },
+    {
+      "y": [
+        -0.4,
+        0.2,
+        0.8
+      ],
+      "knha": true,
+      "floor": false,
+      "tau2": 0.3200000000000001,
+      "se": 0.3464101615137755
+    },
+    {
+      "y": [
+        -0.4,
+        0.2,
+        0.8
+      ],
+      "knha": false,
+      "floor": false,
+      "tau2": 0.3200000000000001,
+      "se": 0.3464101615137755
+    },
+    {
+      "y": [
+        0.2,
+        0.21,
+        0.19
+      ],
+      "knha": true,
+      "floor": true,
+      "tau2": 0,
+      "se": 0.11547005383792516
+    },
+    {
+      "y": [
+        0.2,
+        0.21,
+        0.19
+      ],
+      "knha": true,
+      "floor": false,
+      "tau2": 0,
+      "se": 0.0057735026918962545
+    },
+    {
+      "y": [
+        0.2,
+        0.21,
+        0.19
+      ],
+      "knha": false,
+      "floor": false,
+      "tau2": 0,
+      "se": 0.11547005383792516
+    },
+    {
+      "y": [
+        0,
+        0,
+        0
+      ],
+      "knha": true,
+      "floor": true,
+      "tau2": 0,
+      "se": 0.11547005383792516
+    },
+    {
+      "y": [
+        0,
+        0,
+        0
+      ],
+      "knha": true,
+      "floor": false,
+      "tau2": 0,
+      "se": 0
+    },
+    {
+      "y": [
+        0,
+        0,
+        0
+      ],
+      "knha": false,
+      "floor": false,
+      "tau2": 0,
+      "se": 0.11547005383792516
+    },
+    {
+      "y": [
+        0.1,
+        0.2,
+        0.5,
+        0.8
+      ],
+      "knha": true,
+      "floor": true,
+      "tau2": 0.06000000000000002,
+      "se": 0.15811388300841897
+    },
+    {
+      "y": [
+        0.1,
+        0.2,
+        0.5,
+        0.8
+      ],
+      "knha": true,
+      "floor": false,
+      "tau2": 0.06000000000000002,
+      "se": 0.15811388300841897
+    },
+    {
+      "y": [
+        0.1,
+        0.2,
+        0.5,
+        0.8
+      ],
+      "knha": false,
+      "floor": false,
+      "tau2": 0.06000000000000002,
+      "se": 0.15811388300841897
+    },
+    {
+      "y": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5
+      ],
+      "knha": true,
+      "floor": true,
+      "tau2": 0,
+      "se": 0.08944271909999159
+    },
+    {
+      "y": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5
+      ],
+      "knha": true,
+      "floor": false,
+      "tau2": 0,
+      "se": 0.07071067811865475
+    },
+    {
+      "y": [
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5
+      ],
+      "knha": false,
+      "floor": false,
+      "tau2": 0,
+      "se": 0.08944271909999159
+    }
+  ],
+  "narrowTau": 3.819165332714939,
+  "held": 91,
+  "execution": "Executed in V8 JavaScript runtime with require mapping to exact GitHub read-back vendored files and JSON ledger; standalone Node command not run",
+  "date_utc": "2026-12-15",
+  "vendor_blobs": {
+    "core": "9c24d9c908a475b961a708680906d35461673af1",
+    "bus": "8a6daf86fd90efc12ff78b344921cb77e782e647"
+  },
+  "test_commit": "456089c7c488ad4f1fa94c994ca039a50ea06918",
+  "ledger_blob": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+}

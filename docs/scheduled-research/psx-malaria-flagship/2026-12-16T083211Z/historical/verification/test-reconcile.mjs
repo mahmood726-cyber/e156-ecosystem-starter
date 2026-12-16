@@ -1,0 +1,34 @@
+import {readFileSync} from "node:fs";
+import {reconcile} from "./reconcile.mjs";
+const ledger=JSON.parse(readFileSync(new URL("../extraction/primary-source-ledger-v0.2.json",import.meta.url),"utf8"));
+const pin="c245d4649cc51b54e9708c358ad48ce5fdf1c371",id=ledger.items[0].id;
+const make=(role,name,decision="agree",time="2026-12-15T02:30:00.000Z",item=id)=>({schema:"psx-malaria-review-history-v0.2",protocol:"v1.0",ledger_blob:pin,reviewer:name,role,exported_at:"2026-12-15T03:00:00.000Z",records:[{item_id:item,reviewer:name,role,decision,reason:decision==="agree"?"":"Fixture only",timestamp:time,protocol:"v1.0",ledger_blob:pin,source_document_sha256:null,status:"proposal check only; adjudication pending"}]});
+const first=make("first","Fixture A"),second=make("second","Fixture B"),dis=make("second","Fixture B","disagree"),unsure=make("second","Fixture B","unsure");
+const run=(e,a=null)=>reconcile(ledger,pin,e,a);
+const ad=(e,decision="agree",reviewer="Fixture C")=>({schema:"psx-malaria-adjudication-v0.1",protocol:"v1.0",ledger_blob:pin,reviewer,exported_at:"2026-12-15T03:30:00.000Z",records:[{item_id:id,decision,reason:"Synthetic adjudication rationale",timestamp:"2026-12-15T03:10:00.000Z",first:e[0].records[0],second:e[1].records[0]}]});
+const tests=[];
+function check(name,fn){try{if(!fn())throw Error("false");tests.push({name,pass:true})}catch(e){tests.push({name,pass:false,error:String(e)})}}
+function rejects(fn){try{fn();return false}catch{return true}}
+check("empty actual ledger: 36 pending, no release",()=>run([]).counts.awaiting_two_reviews===36&&!run([]).release_allowed);
+check("single reviewer remains pending",()=>run([first]).rows[0].state==="awaiting_two_reviews");
+check("dual agreement cannot release missing original source",()=>{const r=run([first,second]);return r.rows[0].proposal_consensus&&!r.rows[0].source_pinned&&!r.allmeta_export_allowed});
+check("case/whitespace normalized self-review refused",()=>rejects(()=>run([first,make("second","  FIXTURE   A ")])));
+check("third independent name for same role refused",()=>rejects(()=>run([first,make("first","Fixture C")])));
+check("disagreement task",()=>run([first,dis]).adjudication_tasks.length===1);
+check("two unsure still require adjudication",()=>run([make("first","Fixture A","unsure"),unsure]).counts.needs_adjudication===1);
+check("two disagree require revised proposal",()=>run([make("first","Fixture A","disagree"),dis]).rows[0].state==="proposal_rejected_revision_required");
+check("distinct adjudicator agreement not release",()=>{const r=run([first,dis],ad([first,dis]));return r.rows[0].state==="adjudicator_agrees"&&!r.release_allowed});
+check("adjudicator cannot be independent reviewer",()=>rejects(()=>run([first,dis],ad([first,dis],"agree","FIXTURE B"))));
+check("adjudication on agreed item refused",()=>rejects(()=>run([first,second],ad([first,second]))));
+check("stale adjudication after changed review refused",()=>rejects(()=>run([first,dis,make("second","Fixture B","unsure","2026-12-15T02:31:00.000Z")],ad([first,dis]))));
+check("duplicate repeated export idempotent",()=>run([first,first,second]).history.length===2);
+check("same timestamp contradictory record refused",()=>rejects(()=>run([second,dis])));
+check("stale ledger pin refused",()=>rejects(()=>run([{...first,ledger_blob:"0".repeat(40)}])));
+check("unknown item refused",()=>rejects(()=>run([make("first","Fixture A","agree","2026-12-15T02:30:00.000Z","unknown")])));
+check("blank reason refused",()=>rejects(()=>run([{...dis,records:[{...dis.records[0],reason:" "}]}])));
+check("invalid calendar date refused",()=>rejects(()=>run([make("first","Fixture A","agree","2026-02-30T02:30:00.000Z")])));
+check("review after export refused",()=>rejects(()=>run([make("first","Fixture A","agree","2026-12-15T04:00:00.000Z")])));
+check("fabricated source hash refused",()=>rejects(()=>run([{...first,records:[{...first.records[0],source_document_sha256:"a".repeat(64)}]}])));
+check("adjudicator unsure remains unresolved",()=>run([first,dis],ad([first,dis],"unsure")).rows[0].state==="adjudication_unsure");
+check("newest record wins, history retained",()=>{const r=run([first,second,make("second","Fixture B","disagree","2026-12-15T02:31:00.000Z")]);return r.history.length===3&&r.rows[0].state==="needs_adjudication"});
+console.log(JSON.stringify(tests,null,2));if(tests.some(t=>!t.pass))process.exitCode=1;

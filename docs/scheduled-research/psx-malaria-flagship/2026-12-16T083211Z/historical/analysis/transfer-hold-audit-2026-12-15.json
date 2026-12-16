@@ -1,0 +1,55 @@
+{
+  "assertions": 40,
+  "hold_audit": {
+    "schema": "psx-malaria-transfer-hold-v0.1",
+    "ledger_blob": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b",
+    "protocol": "v1.0",
+    "counts": {
+      "items": 91,
+      "missing_hash": 91,
+      "hold": 91
+    },
+    "by_trial": {
+      "INS": {
+        "items": 7,
+        "missing_hash": 7,
+        "hold": 7
+      },
+      "EFF": {
+        "items": 10,
+        "missing_hash": 10,
+        "hold": 10
+      },
+      "D2": {
+        "items": 25,
+        "missing_hash": 25,
+        "hold": 25
+      },
+      "D3": {
+        "items": 25,
+        "missing_hash": 25,
+        "hold": 25
+      },
+      "GAT": {
+        "items": 24,
+        "missing_hash": 24,
+        "hold": 24
+      }
+    },
+    "release_allowed": false,
+    "bus_export_allowed": false,
+    "blockers": [
+      "Formal search incomplete; record/report/study screening unresolved",
+      "Protocol not investigator approved",
+      "Original source bytes not verified by archive hashes",
+      "Independent reviewer and adjudication authority not established",
+      "Outcome-specific compatible estimand and model not adjudicated",
+      "Clinical independent statistical replication not completed"
+    ],
+    "note": "This is a fixed HOLD-only audit, not a mechanism for authenticating approval. A future reviewed implementation must replace it; no input flag can enable clinical transfer."
+  },
+  "execution": "V8 function execution against retrieved vendor contents and current ledger; Node CLI not executed",
+  "ledger_blob": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b",
+  "vendor_blob": "8a6daf86fd90efc12ff78b344921cb77e782e647",
+  "clinical_release": false
+}

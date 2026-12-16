@@ -1,0 +1,72 @@
+{
+  "status": "AI provisional, historical archive only; no protocol registration, clinical transfer, manuscript release or human approval",
+  "source": "Prior PSX-MAL-01 research file versions; exact content retained, no original source documents, reviewer exports or correspondence",
+  "license": "Vendored AllMeta code includes original MIT license. Source ledger data are numeric facts and concise original paraphrases with source links; no restricted images or source full text. Original protocol remains unapproved and immutable in project.",
+  "files": [
+    {
+      "path": "PROTOCOL-v1.0.md",
+      "git_blob": "18e675b919f02d92d4a9e0a1116e9ac1d374e845"
+    },
+    {
+      "path": "analysis/ALLMETA-INTEGRATION-v0.1.md",
+      "git_blob": "5c8a7b5350194641679c22e7db7e8c5ed4c390d7"
+    },
+    {
+      "path": "analysis/fixture-audit-2026-12-15.json",
+      "git_blob": "cb8d4271de21d98625bf34060ec9648934d9f6e7"
+    },
+    {
+      "path": "analysis/fixture-audit.cjs",
+      "git_blob": "6536eb86fff98c75e6ed924ba4de6bb94349390c"
+    },
+    {
+      "path": "analysis/test-transfer-hold.cjs",
+      "git_blob": "169c87993bdbbe0911196d22601f3aa2f14630ee"
+    },
+    {
+      "path": "analysis/transfer-hold-audit-2026-12-15.json",
+      "git_blob": "6da97403d0b0b333e1ef7c2fc549cbe240a3cd88"
+    },
+    {
+      "path": "analysis/vendor/allmeta/LICENSE",
+      "git_blob": "79542999a30ac4e2e976d671f579635aa1172bbd"
+    },
+    {
+      "path": "analysis/vendor/allmeta/ma-core.cjs",
+      "git_blob": "9c24d9c908a475b961a708680906d35461673af1"
+    },
+    {
+      "path": "analysis/vendor/allmeta/ma-studies-v1.cjs",
+      "git_blob": "8a6daf86fd90efc12ff78b344921cb77e782e647"
+    },
+    {
+      "path": "extraction/estimand-crosswalk-v0.1.md",
+      "git_blob": "c5a1ac976401500762a3aca94f9949808edfc622"
+    },
+    {
+      "path": "extraction/primary-source-ledger-v0.1.json",
+      "git_blob": "bb1a02b26c91e42ff68d2cef0f4c2eb5eaf73329"
+    },
+    {
+      "path": "extraction/primary-source-ledger-v0.2.json",
+      "git_blob": "c245d4649cc51b54e9708c358ad48ce5fdf1c371"
+    },
+    {
+      "path": "extraction/primary-source-ledger-v0.3.json",
+      "git_blob": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+    },
+    {
+      "path": "search/2026-12-15-gap-check.md",
+      "git_blob": "253657e246ad6a42bd5b7d59fb89092161d59edb"
+    },
+    {
+      "path": "verification/reconcile-cli.mjs",
+      "git_blob": "e89f51145b1f7b5204976d0a9f5653c3c006134a"
+    },
+    {
+      "path": "verification/test-reconcile.mjs",
+      "git_blob": "4c75c8772b3176ddfe5c23671c8b48693b6f3163"
+    }
+  ],
+  "remaining": "Historical audit not exhaustive. Operational progress log stays private. Other research files still require individual rights/privacy review."
+}
