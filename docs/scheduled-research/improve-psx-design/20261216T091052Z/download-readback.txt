@@ -1,0 +1,8 @@
+downloaded_file=<browser-returned path redacted>
+name=results.json
+bytes=4475
+sha256=1fa836d622a0e3f1b2cd1efd31b7d9eef33eb743393561fa672d0a7838f9d9f1
+expected_bytes=4475
+expected_sha256=1fa836d622a0e3f1b2cd1efd31b7d9eef33eb743393561fa672d0a7838f9d9f1
+PASS: actual saved browser file matches the displayed receipt
+LIMIT: transport integrity only; scientific validity and human sign-off remain pending

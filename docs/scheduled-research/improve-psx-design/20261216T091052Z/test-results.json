@@ -1,0 +1,76 @@
+{
+  "version": "20261216T091052Z",
+  "canonical_changed": false,
+  "site_head": "cd8e38c816200b2c67803017b4d9dd8acc58dc8c",
+  "canonical_blob_sha": "4dd81a1dbd20595b5f42edcc68f448f065810699",
+  "matrix_blob_sha": "4a40eb6551933fc667764e3b4288f652122699c3",
+  "responsive_cards": {
+    "360": {
+      "status": "PASS",
+      "viewport_width": 343,
+      "document_width": 343,
+      "horizontal_overflow": 0,
+      "small_controls": 0,
+      "source_links": 4
+    },
+    "390": {
+      "status": "PASS",
+      "viewport_width": 373,
+      "document_width": 373,
+      "horizontal_overflow": 0,
+      "small_controls": 0,
+      "source_links": 4
+    },
+    "768": {
+      "status": "PASS",
+      "viewport_width": 751,
+      "document_width": 751,
+      "horizontal_overflow": 0,
+      "small_controls": 0,
+      "source_links": 4
+    }
+  },
+  "mobile_trace_360": {
+    "viewport_height": 1098,
+    "figure_top": 505.4375,
+    "figure_bottom": 879.21875,
+    "yellow_values_present": ["407 + 447", "706 + 787"],
+    "provenance_present": "Table 2 · PDF p. 8",
+    "inside_initial_viewport": true
+  },
+  "keyboard": {
+    "fixed_mh": "RR 0.897 (0.816–0.985)",
+    "restored_method": "random",
+    "restored_result": "RR 0.897 (0.809–0.994)"
+  },
+  "desktop_768": {
+    "horizontal_overflow": 0,
+    "links": 37,
+    "export_controls": 11,
+    "canonical_result": "RR 0.897 (0.809–0.994)"
+  },
+  "fresh_saved_export": {
+    "name": "results.json",
+    "browser_download_event": true,
+    "browser_path_available": true,
+    "bytes": 4475,
+    "sha256": "1fa836d622a0e3f1b2cd1efd31b7d9eef33eb743393561fa672d0a7838f9d9f1",
+    "visible_receipt_match": true,
+    "independent_readback_match": true
+  },
+  "source_link_checks": {
+    "page8_link_present": true,
+    "pooled_report_resolved": true,
+    "pooled_report_pages": 13,
+    "pubmed_href_present": true,
+    "clinicaltrials_href_present": true,
+    "external_fetch_limitation": "PubMed and ClinicalTrials.gov returned browser-check pages to the external fetcher; href presence was verified without claiming automated resolution."
+  },
+  "holds": {
+    "human_screening": "pending",
+    "human_extraction": "pending",
+    "human_interpretation": "pending",
+    "human_release_signoff": "pending",
+    "outreach_authorized": false
+  }
+}
