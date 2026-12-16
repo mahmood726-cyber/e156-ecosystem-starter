@@ -1,0 +1,2 @@
+# PSX-MAL-01 transfer diagnostics
+16 December 2026. AI provisional; HOLD, no named human approval, no clinical pooling or manuscript release. Source code and synthetic mutation tests only; private primary ledger not included. V8 test results record the read-back ledger blob, not source-document hashes. No restricted evidence or correspondence. The diagnostic requires trusted byte verification by the caller and does not generate a clinical AllMeta envelope.

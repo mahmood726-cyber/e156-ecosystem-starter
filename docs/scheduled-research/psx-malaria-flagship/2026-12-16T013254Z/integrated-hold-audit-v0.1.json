@@ -1,0 +1,127 @@
+{
+  "status": "HOLD; AI development; no human approval or clinical pooling",
+  "date": "2026-12-16",
+  "runtime": "V8 JavaScript; actual read-back source evaluated as CommonJS with mapped requires, not Node CLI/browser",
+  "checks": [
+    {
+      "name": "EFF mapped, no transfer",
+      "pass": true
+    },
+    {
+      "name": "INS mapped OR alone still held",
+      "pass": true
+    },
+    {
+      "name": "mixed HR and OR",
+      "pass": true
+    },
+    {
+      "name": "GATHER HR cannot enter EFFORT pool",
+      "pass": true
+    },
+    {
+      "name": "country overlaps trial",
+      "pass": true
+    },
+    {
+      "name": "preprint comparator rejected",
+      "pass": true
+    },
+    {
+      "name": "pooled registration trial overlaps GATHER",
+      "pass": true
+    },
+    {
+      "name": "phase 2b and phase 3 distinct",
+      "pass": true
+    },
+    {
+      "name": "unknown candidate retained as issue",
+      "pass": true
+    },
+    {
+      "name": "empty selection blocked",
+      "pass": true
+    },
+    {
+      "name": "duplicate selection blocked",
+      "pass": true
+    },
+    {
+      "name": "actual ledger CI mismatch",
+      "pass": true
+    },
+    {
+      "name": "actual ledger direction mismatch",
+      "pass": true
+    },
+    {
+      "name": "invalid interval",
+      "pass": true
+    },
+    {
+      "name": "wrong mapped cohort",
+      "pass": true
+    },
+    {
+      "name": "forged approval remains held",
+      "pass": true
+    },
+    {
+      "name": "stale pin throws",
+      "pass": true
+    },
+    {
+      "name": "actual ledger 91 held, all source hashes absent",
+      "pass": true
+    },
+    {
+      "name": "no envelope in diagnostic",
+      "pass": true
+    }
+  ],
+  "inputs": {
+    "guard_blob": "556a4098ba3da7cfdd0b472d071d22dcd97f0fd4",
+    "hold_blob": "9d6f29b369e84f9a54e79ac0be35b056042fe11e",
+    "previous_catalog_blob": "6be9e0d2afb7ad04a9dda7c3bbc25d1604c5660c",
+    "ledger_blob": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b"
+  },
+  "baseline": {
+    "schema": "psx-malaria-integrated-hold-v0.1",
+    "ledger_blob": "5ed77a99864a13d52a6ea0609b9edc3dc026e40b",
+    "selection": [
+      "EFF-overall-final"
+    ],
+    "issues": [],
+    "evidence": [
+      {
+        "catalog_id": "EFF-overall-final",
+        "ledger_item_id": "EFF-hr",
+        "cohort": "EFF",
+        "source_pinned": false
+      }
+    ],
+    "hold_counts": {
+      "items": 91,
+      "missing_hash": 91,
+      "hold": 91
+    },
+    "blockers": [
+      "Formal search incomplete; record/report/study screening unresolved",
+      "Protocol not investigator approved",
+      "Original source bytes not verified by archive hashes",
+      "Independent reviewer and adjudication authority not established",
+      "Outcome-specific compatible estimand and model not adjudicated",
+      "Clinical independent statistical replication not completed"
+    ],
+    "structural_diagnostics_clear": true,
+    "release_allowed": false,
+    "bus_export_allowed": false,
+    "note": "No clinical envelope. Structural clearance does not prove eligibility, comparability, source authenticity or human approval."
+  },
+  "limitations": [
+    "Caller must verify ledger bytes against supplied blob before use; pure diagnostic does not hash bytes.",
+    "No actual AllMeta clinical transfer or clinical statistical model.",
+    "GATHER direct HR provenance from prior source ledger; no new source verification."
+  ]
+}

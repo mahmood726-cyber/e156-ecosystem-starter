@@ -1,0 +1,161 @@
+{
+  "schema": "psx-malaria-overlap-catalog-v0.2",
+  "status": "AI provisional; HOLD; not an exhaustive trial list",
+  "source_notes": [
+    "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+    "https://www.nejm.org/doi/full/10.1056/NEJMoa1802537",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10533414/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+    "https://doi.org/10.2139/ssrn.5409116",
+    "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2018/210795Orig1s000MultidisciplineR.pdf#page=100"
+  ],
+  "rows": {
+    "D2-composite": {
+      "parents": [
+        "D2"
+      ],
+      "scope": "whole",
+      "family": "D2-reported-composite",
+      "measure": "risk",
+      "contrast": "TQ300/PQ14low",
+      "valid": false,
+      "ci_level": null
+    },
+    "D3-composite": {
+      "parents": [
+        "D3"
+      ],
+      "scope": "whole",
+      "family": "D3-reported-composite",
+      "measure": "risk",
+      "contrast": "TQ300/PQ14low",
+      "valid": false,
+      "ci_level": null
+    },
+    "GAT-composite": {
+      "parents": [
+        "GAT"
+      ],
+      "scope": "whole",
+      "family": "GAT-reported-composite",
+      "measure": "risk",
+      "contrast": "TQ300/PQ14low",
+      "valid": false,
+      "ci_level": null
+    },
+    "GAT-D3-PP-pooled": {
+      "parents": [
+        "GAT",
+        "D3"
+      ],
+      "scope": "pooled",
+      "family": "PP-recurrence-OR",
+      "measure": "OR",
+      "contrast": "TQ300/PQ14low",
+      "valid": true,
+      "ci_level": null
+    },
+    "D2-D3-GAT-safety-pooled": {
+      "parents": [
+        "D2",
+        "D3",
+        "GAT"
+      ],
+      "scope": "pooled",
+      "family": "integrated-safety",
+      "measure": "risk",
+      "contrast": "TQ300/PQ14low",
+      "valid": true,
+      "ci_level": null
+    },
+    "INS-direct-OR": {
+      "parents": [
+        "INS"
+      ],
+      "scope": "whole",
+      "family": "adjusted-logistic-relapse-OR",
+      "measure": "OR",
+      "contrast": "TQ300/PQ14low",
+      "valid": true,
+      "ci_level": 0.95
+    },
+    "INS-direct-HR": {
+      "parents": [
+        "INS"
+      ],
+      "scope": "whole",
+      "family": "HR",
+      "measure": "HR",
+      "contrast": "TQ300/PQ14low",
+      "valid": false,
+      "ci_level": 0.95
+    },
+    "EFF-overall-final": {
+      "parents": [
+        "EFF"
+      ],
+      "scope": "whole",
+      "family": "day15-mITT-recurrence-HR",
+      "measure": "HR",
+      "contrast": "TQ300/PQ14low",
+      "valid": true,
+      "ci_level": 0.9755
+    },
+    "EFF-ID-final": {
+      "parents": [
+        "EFF"
+      ],
+      "scope": "country",
+      "family": "day15-mITT-recurrence-HR",
+      "measure": "HR",
+      "contrast": "TQ300/PQ14low",
+      "valid": true,
+      "ci_level": 0.9755
+    },
+    "EFF-KH-final": {
+      "parents": [
+        "EFF"
+      ],
+      "scope": "country",
+      "family": "day15-mITT-recurrence-HR",
+      "measure": "HR",
+      "contrast": "TQ300/PQ14low",
+      "valid": true,
+      "ci_level": 0.9755
+    },
+    "EFF-PCR-sensitivity": {
+      "parents": [
+        "EFF"
+      ],
+      "scope": "sensitivity",
+      "family": "PCR-recurrence-risk",
+      "measure": "risk",
+      "contrast": "TQ300/PQ14low",
+      "valid": true,
+      "ci_level": null
+    },
+    "EFF-preprint-high-dose-HR": {
+      "parents": [
+        "EFF"
+      ],
+      "scope": "report-version",
+      "family": "HR",
+      "measure": "HR",
+      "contrast": "TQ300/PQ7high",
+      "valid": false,
+      "ci_level": 0.95
+    },
+    "GAT-direct-HR": {
+      "parents": [
+        "GAT"
+      ],
+      "scope": "whole",
+      "family": "micro-ITT-recurrence-HR-unreconciled",
+      "measure": "HR",
+      "contrast": "TQ300/PQ14low",
+      "valid": false,
+      "ci_level": 0.95
+    }
+  }
+}
