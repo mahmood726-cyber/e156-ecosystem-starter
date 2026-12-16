@@ -1,0 +1,26 @@
+title,task_id,schedule_status,latest_run_class,last_run_utc,next_run_utc,upload_recovery_v2,restricted_gmail_fallback,oversight_action
+PSX AF Flagship Paper,Automation_b662d42328708191ab63bd59bdc48b70,active,completed,2026-12-16T01:40:12Z,2026-12-16T02:35:00Z,yes,yes,consolidated tested verification-rail guidance; schedule preserved
+PSX TB Flagship,6b207e932a808191a16b7d82b116d800,active,completed,2026-12-16T01:43:49Z,2026-12-16T02:39:00Z,yes,yes,none
+Verify scheduled GitHub backups,Automation_de5278e6599c819182f60cc630bfaaf4,active,awaiting first scheduled run,,2026-12-16T03:44:43Z,yes,yes,none
+Hourly Synthesis Observatory,6b1e8db0cce48191974fab8782278c3a,active,completed,2026-12-16T01:30:09Z,2026-12-16T02:21:04Z,yes,yes,none
+PSX Malaria Flagship,Automation_3a392c7be78c81918b28c347a00e4573,active,completed,2026-12-16T01:34:56Z,2026-12-16T02:36:00Z,yes,yes,none
+PSX flagship PMC paper,Automation_45a54322359c81919395d40d9ca27d18,active,completed,2026-12-16T01:28:42Z,2026-12-16T02:27:16Z,yes,yes,none
+Hourly Cardiology Synthesis Audit,6b1f6492b4708191abf01212b4059836,active,completed with blocker,2026-12-16T01:37:53Z,2026-12-16T02:37:54Z,yes,yes,no checkpoint; blocker recorded
+Hourly Lancet Synthesis Audit,6b1f58c8847081919da8cca0fa80a1b3,active,completed,2026-12-16T00:46:52Z,2026-12-16T01:47:36Z,yes,yes,none
+Hourly AI Synthesis Audit,Automation_bfb45fe1865c8191815660ee84b34545,active,completed,2026-12-16T01:47:30Z,2026-12-16T02:49:16Z,yes,yes,none
+Hourly Regulatory Synthesis Audit,6b1f5944443c8191a1d22b15280c9c87,active,completed,2026-12-16T00:47:14Z,2026-12-16T01:50:00Z,yes,yes,none
+Hourly Gulf Synthesis Audit,6b1f5953cacc8191a19253e620078605,active,completed,2026-12-16T01:01:37Z,2026-12-16T01:55:00Z,yes,yes,none
+Hourly Google Synthesis Audit,6b1f58e379f48191979bc700bfb329f3,active,completed,2026-12-16T01:45:19Z,2026-12-16T02:47:00Z,yes,yes,none
+Check scheduled tasks,Automation_6e3e8816564c81919cc19c03fa8ce26d,active,in progress,2026-12-16T01:45:06Z,2026-12-16T01:43:00Z,yes,yes,current oversight run
+Improve PSX design,Automation_4299ee47cdc081918f8b1ef86052789d,active,completed,2026-12-16T01:16:48Z,2026-12-16T02:08:00Z,yes,yes,live edition 0.5 independently rechecked
+Hourly African Synthesis Audit,6b1f59626cdc81919e270e0d9296d092,active,completed,2026-12-16T00:58:06Z,2026-12-16T01:56:10Z,yes,yes,none
+UKLFI evidence audit,6b1b7cd0f47c819187aedb677e1b43a1,active,completed prior run,2026-12-15T05:07:29Z,2026-12-16T04:32:16Z,yes,yes,none
+Synthesis medical writers to 70,Automation_76744725acec8191a8cce1f0f6b70bdb,paused,intentionally paused,2026-11-17T23:34:08Z,2026-12-16T02:32:45Z,yes,not assessed while paused,left untouched
+Synthesis Saudi journal review,Automation_51de4a0f113081919250f6c2bd017a63,paused,intentionally paused,2026-11-17T23:42:57Z,2026-12-16T02:35:01Z,yes,not assessed while paused,left untouched
+Synthesis Qatar author review,Automation_383e693d50f481919cd680935f44a703,paused,intentionally paused,2026-11-17T23:44:59Z,2026-12-16T02:36:05Z,yes,not assessed while paused,left untouched
+Synthesis Chinese meta-analysis review,Automation_d2edd3a6e0cc8191aa3298865f191d7a,paused,intentionally paused,2026-11-18T00:14:16Z,2026-12-16T02:06:49Z,yes,not assessed while paused,left untouched
+Synthesis Oman journals to 70,Automation_1168c3ef16708191887ceb5bb40bdc3a,paused,intentionally paused,2026-11-18T00:19:03Z,2026-12-16T02:06:29Z,yes,not assessed while paused,left untouched
+AllMeta LinkedIn stories,Automation_703143295408819193ea5ad043e3a91e,paused,intentionally paused,2026-11-25T10:00:41Z,2026-12-16T09:00:00Z,yes,not assessed while paused,left untouched
+Diamond publishing outreach,Automation_acdb2a5adcb48191961b5d314b92d987,paused,intentionally paused,2026-11-29T08:16:58Z,2026-12-16T08:00:00Z,yes,not assessed while paused,left untouched
+UKLFI correspondence review,Automation_da00bff0ab4c8191a269bfe0913833b4,paused,intentionally paused,2026-12-12T07:33:18Z,2026-12-16T02:21:26Z,yes,not assessed while paused,left untouched
+NIHR RSS hundred-issue audit,Automation_01cccbae9fb881919a2c4ff479b813f0,paused,intentionally paused,2026-12-08T17:50:42Z,2026-12-16T02:09:30Z,yes,not assessed while paused,left untouched
