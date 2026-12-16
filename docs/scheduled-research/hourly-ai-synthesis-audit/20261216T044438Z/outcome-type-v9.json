@@ -1,0 +1,294 @@
+{
+  "sourceCommit": "1bc768d4d098c727c9866eeff909297c38a3e84c",
+  "results": [
+    {
+      "model": "gpt4",
+      "n": 656,
+      "unique": 656,
+      "matrix": [
+        [
+          114,
+          8,
+          49
+        ],
+        [
+          25,
+          354,
+          106
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "acc": 0.7134146341463414,
+      "unknown": 155,
+      "correct": 468,
+      "f1": [
+        0.7354838709677419,
+        0.8358913813459268,
+        0
+      ],
+      "coverage": 0.7637195121951219,
+      "conditionalAccuracy": 0.9341317365269461,
+      "maxDelta": 1.1102230246251565e-16,
+      "referenceMatch": true,
+      "sourceBlob": "575ec1a452a3a1d4e220651758a7cd0a42d55ade",
+      "metricBlob": "d203898c0e5a25e3e563f8769bb2516e9eb8554d"
+    },
+    {
+      "model": "gpt35",
+      "n": 656,
+      "unique": 656,
+      "matrix": [
+        [
+          139,
+          7,
+          25
+        ],
+        [
+          99,
+          259,
+          127
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "acc": 0.6067073170731707,
+      "unknown": 152,
+      "correct": 398,
+      "f1": [
+        0.6797066014669927,
+        0.6897470039946738,
+        0
+      ],
+      "coverage": 0.7682926829268293,
+      "conditionalAccuracy": 0.7896825396825397,
+      "maxDelta": 1.1102230246251565e-16,
+      "referenceMatch": true,
+      "sourceBlob": "dfe286aac476128f45e62b68877dbf71d13709d5",
+      "metricBlob": "0c6aa6d40c8b24d58530ae6a529604a9a9eb5a94"
+    },
+    {
+      "model": "mistral7B",
+      "n": 656,
+      "unique": 656,
+      "matrix": [
+        [
+          83,
+          1,
+          87
+        ],
+        [
+          34,
+          49,
+          402
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "acc": 0.20121951219512196,
+      "unknown": 489,
+      "correct": 132,
+      "f1": [
+        0.5763888888888888,
+        0.18317757009345795,
+        0
+      ],
+      "coverage": 0.25457317073170727,
+      "conditionalAccuracy": 0.7904191616766467,
+      "maxDelta": 1.1102230246251565e-16,
+      "referenceMatch": true,
+      "sourceBlob": "42de4e073bbe8b4ece50caf69478c8c88b8da0f9",
+      "metricBlob": "b97f2e4734e2c9feb0a43036c3971a188561a37d"
+    },
+    {
+      "model": "gemma7B",
+      "n": 656,
+      "unique": 656,
+      "matrix": [
+        [
+          158,
+          13,
+          0
+        ],
+        [
+          207,
+          278,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "acc": 0.6646341463414634,
+      "unknown": 0,
+      "correct": 436,
+      "f1": [
+        0.5895522388059702,
+        0.7164948453608248,
+        0
+      ],
+      "coverage": 1,
+      "conditionalAccuracy": 0.6646341463414634,
+      "maxDelta": 1.1102230246251565e-16,
+      "referenceMatch": true,
+      "sourceBlob": "2c30718cbc805cb99f3e2aa172cd490ea5998b6b",
+      "metricBlob": "a8534f05661b9ae3e31849ec3f0a8c3a8e3d1ac2"
+    },
+    {
+      "model": "olmo7B",
+      "n": 656,
+      "unique": 656,
+      "matrix": [
+        [
+          170,
+          0,
+          1
+        ],
+        [
+          461,
+          20,
+          4
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "acc": 0.2896341463414634,
+      "unknown": 5,
+      "correct": 190,
+      "f1": [
+        0.4239401496259352,
+        0.07920792079207921,
+        0
+      ],
+      "coverage": 0.9923780487804879,
+      "conditionalAccuracy": 0.29185867895545314,
+      "maxDelta": 5.551115123125783e-17,
+      "referenceMatch": true,
+      "sourceBlob": "9b78385d88d99c5683ec3b8bbe50cf5706422493",
+      "metricBlob": "37eda8ba47bd839c644841ea6f3c5fdb1b112ee1"
+    },
+    {
+      "model": "alpaca13B",
+      "n": 656,
+      "unique": 656,
+      "matrix": [
+        [
+          0,
+          170,
+          1
+        ],
+        [
+          0,
+          485,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "acc": 0.739329268292683,
+      "unknown": 1,
+      "correct": 485,
+      "f1": [
+        0,
+        0.8508771929824561,
+        0
+      ],
+      "coverage": 0.9984756097560976,
+      "conditionalAccuracy": 0.7404580152671756,
+      "maxDelta": 0,
+      "referenceMatch": true,
+      "sourceBlob": "d5f68777c6f29a65727a490ffde8f88e725496fe",
+      "metricBlob": "91f718cb43fd0bca2b7abc8f1ed0b513ec3911b5"
+    },
+    {
+      "model": "pmc-llama",
+      "n": 656,
+      "unique": 656,
+      "matrix": [
+        [
+          12,
+          151,
+          8
+        ],
+        [
+          10,
+          468,
+          7
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "acc": 0.7317073170731707,
+      "unknown": 15,
+      "correct": 480,
+      "f1": [
+        0.12435233160621761,
+        0.8478260869565217,
+        0
+      ],
+      "coverage": 0.9771341463414634,
+      "conditionalAccuracy": 0.748829953198128,
+      "maxDelta": 0,
+      "referenceMatch": true,
+      "sourceBlob": "8a1408b03da11584553997e34b4f8fc3c96df2fa",
+      "metricBlob": "5a12148cef7e022157fde89a575e52f01dda36be"
+    },
+    {
+      "model": "biomistral",
+      "n": 656,
+      "unique": 656,
+      "matrix": [
+        [
+          51,
+          11,
+          109
+        ],
+        [
+          149,
+          36,
+          300
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "acc": 0.1326219512195122,
+      "unknown": 409,
+      "correct": 87,
+      "f1": [
+        0.2749326145552561,
+        0.13533834586466165,
+        0
+      ],
+      "coverage": 0.3765243902439024,
+      "conditionalAccuracy": 0.3522267206477733,
+      "maxDelta": 0,
+      "referenceMatch": true,
+      "sourceBlob": "f0443dc30845fc801922d8d79f46a0e0fd6ce81b",
+      "metricBlob": "0adcfee6c661b454e09407975af05fd1a2fdc330"
+    }
+  ],
+  "failures": []
+}
