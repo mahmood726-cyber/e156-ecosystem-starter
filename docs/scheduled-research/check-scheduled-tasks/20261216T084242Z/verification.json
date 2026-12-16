@@ -50,6 +50,6 @@
   "limitations": [
     "Scientific claims from peer tasks were summarized rather than fully re-replicated in this run.",
     "Human screening, extraction and release decisions remain pending where the originating project says so.",
-    "In-progress task outputs may change after the snapshot."
+    "Later task runs may change states or outputs after the snapshot."
   ]
 }

@@ -5,8 +5,8 @@
     "available": 25,
     "active": 16,
     "intentionally_paused": 9,
-    "active_latest_completed": 13,
-    "active_latest_in_progress_including_oversight": 3,
+    "active_latest_completed": 15,
+    "active_latest_in_progress_including_oversight": 1,
     "active_latest_failed": 0,
     "active_latest_requires_user_action": 0
   },
@@ -16,11 +16,7 @@
     "paused_tasks_edited": 0,
     "fallback_emails_sent": 0
   },
-  "in_progress": [
-    "Hourly AI Synthesis Audit",
-    "Hourly Google Synthesis Audit",
-    "Check scheduled tasks"
-  ],
+  "in_progress": ["Check scheduled tasks"],
   "completed": [
     "PSX TB Flagship",
     "PSX AF Flagship Paper",
@@ -31,8 +27,10 @@
     "Hourly Synthesis Observatory",
     "Hourly Cardiology Synthesis Audit",
     "Hourly Lancet Synthesis Audit",
+    "Hourly AI Synthesis Audit",
     "Hourly Regulatory Synthesis Audit",
     "Hourly Gulf Synthesis Audit",
+    "Hourly Google Synthesis Audit",
     "Hourly African Synthesis Audit",
     "UKLFI evidence audit"
   ],
