@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-16",
+  "status": "AI-only diagnostic, not human verified; no final analysis",
+  "runtime": "V8 JavaScript function execution in tool; not a browser or AllMeta run",
+  "inputs": {
+    "withdrawal": {
+      "randomized": 643,
+      "evaluable": 590,
+      "events": 26
+    },
+    "continuation": {
+      "randomized": 641,
+      "evaluable": 568,
+      "events": 22
+    }
+  },
+  "source": "https://pubmed.ncbi.nlm.nih.gov/41211931/ (abstract Methods/Results); source bytes not available",
+  "outcome": "OCEAN new cerebral MRI infarcts <15 mm; not clinical stroke",
+  "calculation": {
+    "missing": {
+      "withdrawal": 53,
+      "continuation": 73
+    },
+    "observed": {
+      "withdrawal": 0.04406779661016949,
+      "continuation": 0.03873239436619718,
+      "rd": 0.005335402243972311
+    },
+    "hypothetical": {
+      "min": -0.10777046945019325,
+      "max": 0.08854021345923821,
+      "neither": 0.006114085932022041,
+      "both": -0.02534434192297709
+    },
+    "analysis_release": false
+  },
+  "checks": [
+    {
+      "name": "candidate missing counts",
+      "pass": true
+    },
+    {
+      "name": "complete data reduces to observed RD",
+      "pass": true
+    },
+    {
+      "name": "bounds by exhaustive enumeration of actual candidate missing counts",
+      "pass": true
+    },
+    {
+      "name": "arm reversal",
+      "pass": true
+    },
+    {
+      "name": "zero evaluated",
+      "pass": true
+    },
+    {
+      "name": "events exceed assessed",
+      "pass": true
+    },
+    {
+      "name": "assessed exceed randomized",
+      "pass": true
+    },
+    {
+      "name": "fractional count",
+      "pass": true
+    },
+    {
+      "name": "negative",
+      "pass": true
+    },
+    {
+      "name": "null",
+      "pass": true
+    },
+    {
+      "name": "double zero complete",
+      "pass": true
+    },
+    {
+      "name": "never releases",
+      "pass": true
+    }
+  ]
+}
