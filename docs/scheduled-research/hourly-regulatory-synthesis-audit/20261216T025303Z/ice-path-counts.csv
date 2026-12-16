@@ -1,0 +1,9 @@
+analysis,active_events,active_n,control_events,control_n,source,locator,dependency
+ICE_article_primary,32,59,12,58,https://doi.org/10.1016/S1474-4422(07)70329-0,p140,ICE_first_period
+ICE_article_protocol_sensitivity,28,59,12,58,https://doi.org/10.1016/S1474-4422(07)70329-0,p140,ICE_first_period
+ICE_US_label_primary,28,59,13,58,https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4fe97dac-d952-40f5-9c6a-67cda048ad8f&version=3,Table11,ICE_first_period
+ICE_article_rescue,26,45,5,23,https://doi.org/10.1016/S1474-4422(07)70329-0,p140,ICE_selected_rescue
+ICE_US_label_rescue,25,45,6,23,https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=4fe97dac-d952-40f5-9c6a-67cda048ad8f&version=3,Rescue table,ICE_selected_rescue
+PATH_low_vs_placebo,36,57,22,57,https://pubmed.ncbi.nlm.nih.gov/29122523/,abstract,PATH_composite_control_minus_treatment
+PATH_high_vs_placebo,36,57,19,58,https://pubmed.ncbi.nlm.nih.gov/29122523/,abstract,PATH_composite_control_minus_treatment
+PATH_high_vs_low,22,57,19,58,https://pubmed.ncbi.nlm.nih.gov/29122523/,abstract,PATH_composite_control_minus_treatment
