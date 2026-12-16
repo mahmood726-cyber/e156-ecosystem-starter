@@ -1,0 +1,103 @@
+{
+  "version": "20261216T0234Z",
+  "source": {
+    "trial": "OCEAN",
+    "endpoint": "Major bleeding (secondary reproduced Table 3; primary report confirmation pending)",
+    "arms": [
+      {
+        "name": "Aspirin",
+        "events": 4,
+        "n": 643
+      },
+      {
+        "name": "Rivaroxaban",
+        "events": 10,
+        "n": 641
+      }
+    ],
+    "followup": "3 years; raw participant proportions, not Kaplan–Meier risks",
+    "sourceLinks": [
+      "https://pubmed.ncbi.nlm.nih.gov/41211931/",
+      "https://www.russocme.com/sites/default/files/2026-11/Friday%202%20-%20%20Wallace.pdf#page=36"
+    ],
+    "reportedCompositeHR": {
+      "continuationVsAspirin": 2.51,
+      "lower": 0.79,
+      "upper": 7.95
+    },
+    "humanSignoffs": 0
+  },
+  "pythonReference": {
+    "aspirinPercent": 0.6220839813374806,
+    "rivaroxabanPercent": 1.5600624024960998,
+    "differencePP": -0.9379784211586193
+  },
+  "actualV8Checks": [
+    {
+      "name": "Python Fraction aspirin agreement",
+      "pass": true
+    },
+    {
+      "name": "Python Fraction rivaroxaban agreement",
+      "pass": true
+    },
+    {
+      "name": "Python Fraction RD agreement",
+      "pass": true
+    },
+    {
+      "name": "negative invalid",
+      "pass": true
+    },
+    {
+      "name": "above denominator invalid",
+      "pass": true
+    },
+    {
+      "name": "noninteger invalid",
+      "pass": true
+    },
+    {
+      "name": "empty invalid",
+      "pass": true
+    },
+    {
+      "name": "zero denominator invalid",
+      "pass": true
+    },
+    {
+      "name": "serialized source-count arithmetic",
+      "pass": true
+    },
+    {
+      "name": "serialized hypothetical edited scenario",
+      "pass": true
+    },
+    {
+      "name": "serialized invalid",
+      "pass": true
+    },
+    {
+      "name": "static safe link attributes",
+      "pass": true
+    },
+    {
+      "name": "semantic labelled status rail",
+      "pass": true
+    },
+    {
+      "name": "label associations",
+      "pass": true
+    }
+  ],
+  "passed": 14,
+  "browserTests": 0,
+  "holds": [
+    "original table and definitions",
+    "formal search",
+    "independent humans",
+    "clinical analysis",
+    "publication"
+  ],
+  "sourceImageRedistribution": false
+}
