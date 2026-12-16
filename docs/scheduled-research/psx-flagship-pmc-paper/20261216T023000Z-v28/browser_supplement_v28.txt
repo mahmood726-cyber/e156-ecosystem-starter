@@ -1,0 +1,1 @@
+PASS: three visible panels, mobile, two named synthetic exports, reason gate, version reconciliation, open issues retained

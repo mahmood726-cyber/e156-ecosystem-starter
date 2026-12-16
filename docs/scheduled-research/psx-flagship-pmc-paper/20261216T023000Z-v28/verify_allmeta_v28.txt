@@ -1,0 +1,5 @@
+{
+  "fits": 12,
+  "max_abs_log_difference": 1.53631933841325e-08,
+  "scope": "Fresh Python comparison against recovered v0.20 receipt; no new JS execution"
+}

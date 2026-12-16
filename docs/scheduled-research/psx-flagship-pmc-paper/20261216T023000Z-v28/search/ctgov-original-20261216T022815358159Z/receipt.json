@@ -1,0 +1,19 @@
+{
+  "name": "ctgov-original",
+  "status": "failed",
+  "requests": [
+    {
+      "url": "https://clinicaltrials.gov/api/v2/studies?format=json&countTotal=true&pageSize=100&query.cond=mitral+regurgitation&query.intr=MitraClip+OR+edge-to-edge+repair+OR+transcatheter+mitral+valve+repair&filter.advanced=AREA%5BStudyType%5DINTERVENTIONAL",
+      "started": "2026-12-16T02:28:15.358445+00:00",
+      "file": "page-0.json",
+      "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))",
+      "finished": "2026-12-16T02:28:15.359474+00:00"
+    }
+  ],
+  "ids": null,
+  "count": null,
+  "kind": "ct",
+  "query": "MitraClip OR edge-to-edge repair OR transcatheter mitral valve repair",
+  "retrieval_schema": "psx-api-v2",
+  "error": "URLError(gaierror(-3, 'Temporary failure in name resolution'))"
+}
