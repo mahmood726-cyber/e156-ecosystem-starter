@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "c-pico",
+    "trial": "COAPT",
+    "label": "Eligibility",
+    "candidate": "Candidate include",
+    "source_data": "Randomized TEER + medical therapy vs medical therapy; symptomatic HF with secondary MR.",
+    "locator": "2018 original report, methods",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806640",
+    "note": "Full eligibility review still pending.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "3b1e2b94a5e3dc418d588b05a2d321cc1c6e822091a4731ded669fcddb44c233"
+  },
+  {
+    "id": "c-registry",
+    "trial": "COAPT",
+    "label": "Registry cohort",
+    "candidate": "776 total = 614 randomized + 162 CAS",
+    "source_data": "Enrollment 776; masking description distinguishes 614 randomized and 162 continued access.",
+    "locator": "Registry Study Overview / Study Plan; last update 2023-11-27",
+    "url": "https://clinicaltrials.gov/study/NCT01626079",
+    "note": "CAS is a separate nonrandomized cohort, not an additional RCT arm.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "fa846b5ca6c48b66b625f62d88438ce86cc28d4a702f794c29bbff166896add3"
+  },
+  {
+    "id": "c-rand",
+    "trial": "COAPT",
+    "label": "Randomized arms",
+    "candidate": "302 / 312",
+    "source_data": "Participant Flow: Started — MitraClip 302; Control 312; CAS 162.",
+    "locator": "Registry results / Participant Flow / Started, last update 2023-11-27",
+    "url": "https://clinicaltrials.gov/study/NCT01626079?tab=results",
+    "note": "Recruitment text also contains 314 for control. 302 + 314 = 616, inconsistent with 614. Original trial report supports 312.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806640",
+        "label": "Original trial report: 302 / 312"
+      }
+    ],
+    "field_sha256": "28416a28d5d9a597cb96b554fa9b0ea26329deab59fdd38dbe192cb2a8aafed4"
+  },
+  {
+    "id": "c-time",
+    "trial": "COAPT",
+    "label": "Endpoint & horizon",
+    "candidate": "All-cause mortality over 24 months",
+    "source_data": "Any-cause death through 24 months; HR reported.",
+    "locator": "2018 report, Results",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806640",
+    "note": "",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "4d0e8789de761c0d585ba0aa1b6a32253b56efde8446f669dc070ae725e831f1"
+  },
+  {
+    "id": "c-hr",
+    "trial": "COAPT",
+    "label": "HR (95% CI)",
+    "candidate": "0.62 (0.46–0.82)",
+    "source_data": "Death: HR 0.62; limits 0.46 and 0.82.",
+    "locator": "2018 report, Table 2 mortality row and triple-dagger footnote",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806640",
+    "note": "Observed deaths are 80 vs 121, distinct from Kaplan–Meier mortality 29.1% vs 46.1%.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "e99f2ba87789c434e23af1b1979baa8936ce474730197726b28e6b78ae6ad31d"
+  },
+  {
+    "id": "c-model",
+    "trial": "COAPT",
+    "label": "Mortality model and population",
+    "candidate": "Treatment-only Cox; randomized assignment",
+    "source_data": "Table 2 reports the mortality HR with a treatment-only Cox model in the intention-to-treat population.",
+    "locator": "Stone 2018 Table 2, mortality row and triple-dagger footnote",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806640",
+    "note": "Unlike MITRA-FR (centre-stratified) and RESHAPE-HF2 (adjusted), the main estimate is unadjusted. HR noncollapsibility limits strict equivalence of model-specific estimands.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "ba8bfeb76a4e7a9ff4ac55fd9ec7e4cde3714570ef48bca62dad333001ae8ccf"
+  },
+  {
+    "id": "c-deaths",
+    "trial": "COAPT",
+    "label": "Observed mortality events versus KM",
+    "candidate": "80 / 302 vs 121 / 312",
+    "source_data": "Table 2: deaths 80 and 121; KM estimates 29.1% and 46.1%.",
+    "locator": "Stone 2018 Table 2 and Table 3",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806640",
+    "note": "Crude proportions 26.5% and 38.8% are not 24-month Kaplan–Meier risks. Do not multiply KM estimates by denominators.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "31602d0946eca635c37add2664ff232baa96ebde89649a6b8efba09f6b1da78c"
+  },
+  {
+    "id": "c-followup",
+    "trial": "COAPT",
+    "label": "Mortality follow-up and withdrawal",
+    "candidate": "Median follow-up 22.7 vs 16.5 months",
+    "source_data": "Data cutoff 3 Aug 2018; 1-year data available 97.7% vs 94.2%; control withdrawals more frequent.",
+    "locator": "Stone 2018 Primary and Secondary End Points; Discussion",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806640",
+    "note": "Some follow-up difference reflects mortality itself; general availability is not mortality-specific ascertainment. Need supplement and censoring details before D3 rating.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "ec87745bb9936b9ec46de8a48caf785242c40289361f5eff1dbb808b0b155907"
+  },
+  {
+    "id": "c-sap",
+    "trial": "COAPT",
+    "label": "Mortality prespecification and horizon",
+    "candidate": "SAP v8.3, 4 June 2018: assignment-based survival analysis through 24 months",
+    "source_data": "SAP section 5.5.2.2 describes a conditional superiority analysis using available follow-up through month 24; section 5.9 specifies the sequential testing hierarchy.",
+    "locator": "COAPT SAP v8.3 PDF p12 (visually checked), section 5.5.2.2; section 5.9",
+    "url": "https://cdn.clinicaltrials.gov/large-docs/79/NCT01626079/SAP_001.pdf#page=12",
+    "note": "Plan predates reported cutoff but is not necessarily the earliest plan; compare prior versions. No restricted page image redistributed.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "836455489c1f928905fe9252937a16eb93305761a95a6fe00517f602496d2451"
+  },
+  {
+    "id": "c-adjusted",
+    "trial": "COAPT",
+    "label": "Alternative adjusted mortality HR",
+    "candidate": "0.65 (0.49–0.86); sensitivity only",
+    "source_data": "Original report separately gives the mortality estimate adjusted for baseline medication differences.",
+    "locator": "Stone 2018 Additional Outcome Measures",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806640",
+    "note": "Keep primary HR 0.62. Use this as a labelled post hoc model-choice sensitivity, not an additional independent trial or harmonized adjusted estimand.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "dc44f6101b0db86e0f3e1daf423f9443d3e46833370dd7ce2efd16e9fa3f7700"
+  },
+  {
+    "id": "m-pico",
+    "trial": "MITRA-FR",
+    "label": "Eligibility",
+    "candidate": "Candidate include",
+    "source_data": "Severe secondary MR, symptomatic HF; random assignment to repair plus medical therapy or medical therapy alone.",
+    "locator": "Original 2018 report, methods",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1805374",
+    "note": "",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "8e09989027b5ccbd43b62342daaeee49fd1bc39447703c20deccc3f69aeed781"
+  },
+  {
+    "id": "m-rand",
+    "trial": "MITRA-FR",
+    "label": "True randomized arms",
+    "candidate": "152 / 155 = 307",
+    "source_data": "152 assigned repair; 155 assigned control.",
+    "locator": "Original report, Results / Patients / Figure 1",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1805374",
+    "note": "Three control participants excluded after randomization for consent issues; cannot relabel 304 as the original randomized total.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "ec80bfc8b474b785e32a7ab62fc9cbf2f1db5393acf223a1f71b06031d1a723d"
+  },
+  {
+    "id": "m-anal",
+    "trial": "MITRA-FR",
+    "label": "Analysis cohort",
+    "candidate": "152 / 152 = 304",
+    "source_data": "Three postrandomization consent exclusions in control group; follow-up report uses 152 per arm.",
+    "locator": "Original report, Patients; 2019 follow-up abstract",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1805374",
+    "note": "Distinguish analyzed population from allocation. RoB 2 missing-data/deviations questions require human appraisal.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31476260/",
+        "label": "24-month follow-up"
+      }
+    ],
+    "field_sha256": "68b22b3cd7ba6926f3ad1b98485d837d7a1a4aacd842793b553499ae3678750a"
+  },
+  {
+    "id": "m-time",
+    "trial": "MITRA-FR",
+    "label": "Endpoint & horizon",
+    "candidate": "All-cause mortality over 24 months",
+    "source_data": "24-month follow-up reports any-cause death separately from death/HF admission.",
+    "locator": "2019 follow-up abstract",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31476260/",
+    "note": "",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "06fe8db3a0a7efd0b9a2825a8f481b7adbb3b69dd283dfc427df0299d7b94737"
+  },
+  {
+    "id": "m-hr",
+    "trial": "MITRA-FR",
+    "label": "HR (95% CI)",
+    "candidate": "1.02 (0.70–1.50)",
+    "source_data": "Mortality 53/152 vs 52/152; HR 1.02 (0.70–1.50).",
+    "locator": "2019 follow-up abstract, Methods and Results",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31476260/",
+    "note": "",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "3cfa19511a587a519f7197fba89e90f2333971a57d6c8096c6652f25b593783c"
+  },
+  {
+    "id": "r-pico",
+    "trial": "RESHAPE-HF2",
+    "label": "Eligibility",
+    "candidate": "Candidate include",
+    "source_data": "Symptomatic HF and moderate-to-severe functional MR; TEER plus medical therapy vs medical therapy alone.",
+    "locator": "2024 primary abstract, Methods",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39216092/",
+    "note": "",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "262be8297634919024d62fd2b967d4ba844225351f39066a65a00be16ced60b4"
+  },
+  {
+    "id": "r-anal",
+    "trial": "RESHAPE-HF2",
+    "label": "Reported outcome cohort",
+    "candidate": "250 / 255 = 505",
+    "source_data": "Primary abstract assigns device 250, control 255.",
+    "locator": "2024 primary abstract, Results",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39216092/",
+    "note": "A secondary publication reverses N in its indexed Results text and Table 3 header (device 255, control 250). Do not use that report to remap arms; inspect original publisher version and corrections.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027",
+        "label": "Secondary report Table 3; inspect publisher version"
+      }
+    ],
+    "field_sha256": "8e84ce9f24085dc7c4eb16f3973b22e7b429023900ad7692a737ff9c93b8c7df"
+  },
+  {
+    "id": "r-rand",
+    "trial": "RESHAPE-HF2",
+    "label": "Recruitment discrepancy",
+    "candidate": "506 earlier vs 505 final",
+    "source_data": "Design and baseline papers state 506 randomized; final abstract reports 505.",
+    "locator": "2024 design and baseline abstracts",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38654139/",
+    "note": "Indexed third-party copy of Figure S1 suggests one mistaken allocation after death before allocation. Original publisher supplement remains inaccessible; confirm original Figure S1 before resolving. Do not assign the excluded arm.",
+    "status": "open conflict; do not approve as resolved",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38847420/",
+        "label": "Baseline report: 506"
+      },
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39216092/",
+        "label": "Final report: 505"
+      }
+    ],
+    "field_sha256": "07ffde4ffe98f8b8fc29a751dacaa6e204b3c23e95e2f402cdbf35e082c29153"
+  },
+  {
+    "id": "r-time",
+    "trial": "RESHAPE-HF2",
+    "label": "Endpoint & horizon",
+    "candidate": "All-cause death through 24 months",
+    "source_data": "Final primary report Table 3: Cox regression adjusted for country and HF cause; Kaplan–Meier event percentages.",
+    "locator": "NEJM 391:1807, Table 3 footnote double dagger; PDF page 9 visually inspected",
+    "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=9",
+    "note": "Different covariate adjustments across trials may affect comparability; do not substitute crude risk ratios.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39216092/",
+        "label": "Publisher record"
+      }
+    ],
+    "field_sha256": "e0cb066851a519f0bc2e496c1ff375efd85ec860335087fd0161b21d8a27292b"
+  },
+  {
+    "id": "r-hr",
+    "trial": "RESHAPE-HF2",
+    "label": "HR (95% CI)",
+    "candidate": "0.73 (0.51–1.05)",
+    "source_data": "Device: 51 deaths, KM 22.3%; control: 67 deaths, KM 29.6%; HR 0.73 (0.51–1.05).",
+    "locator": "Final primary report, NEJM 391:1807, Table 3, first outcome row; PDF page 9 visually inspected",
+    "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=9",
+    "note": "Do not divide deaths by cohort sizes to recreate Kaplan–Meier estimates. Original copyright image not bundled.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://clinicaltrialresults.org/wp-content/uploads/2024/08/Anker_Stefan.pdf#page=15",
+        "label": "Investigator presentation (corroboration)"
+      }
+    ],
+    "field_sha256": "501ea9cddd54b9ad456849ebf8f349226639ec9533766bb09cda130799a9702d"
+  },
+  {
+    "id": "r-legacy",
+    "trial": "SEARCH GAP",
+    "label": "Legacy RESHAPE-HF",
+    "candidate": "Awaiting classification — NCT01772108",
+    "source_data": "Secondary RESHAPE-HF2 report explicitly cites the earlier Abbott registration as well as NCT02444338. Registry mirrors list 42 enrolled and early Abbott sponsorship termination for slow recruitment. The secondary report describes NCT01772108 as an earlier registration.",
+    "locator": "2024 JACC secondary report, Methods",
+    "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027",
+    "note": "Do not double count or assume no participants. Registration linkage is supported, but participant overlap is unproven. Obtain official history, disposition, and linkage; distinguish enrollment from randomization.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://clinicaltrials.gov/study/NCT01772108",
+        "label": "Official record (access blocked this run)"
+      },
+      {
+        "url": "https://www.syfrah.com/trial/NCT01772108",
+        "label": "Unverified secondary registry mirror"
+      }
+    ],
+    "field_sha256": "8698378f54d4d5ea37bd0a120791093eb3b7d63fdef0a96e5958e524fc4c6b7a"
+  },
+  {
+    "id": "r-arm-check",
+    "trial": "RESHAPE-HF2",
+    "label": "Independent arm-label consistency",
+    "candidate": "Device 250; control 255",
+    "source_data": "Secondary report Table 1: device 165+85=250; control 168+87=255. Results narrative and Tables 3–4 headers invert sizes.",
+    "locator": "JACC 2024 secondary report, Table 1, Results and Tables 3–4",
+    "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027",
+    "note": "Within-report arithmetic supports primary Table 3; check correction history. No outcomes remapped from suspect headers.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=9",
+        "label": "Final primary report Table 3"
+      }
+    ],
+    "field_sha256": "fbd5c682ec1921a0b6a81102c1524bb19e151e549a102cf7239ce92737a45632"
+  },
+  {
+    "id": "r-endpoint-change",
+    "trial": "RESHAPE-HF2",
+    "label": "Protocol change",
+    "candidate": "February 2024 revised primary endpoints",
+    "source_data": "Design report describes reinstatement of recurrent HF hospitalization/CV death composite and addition of recurrent HF hospitalization and KCCQ; Hochberg adjustment.",
+    "locator": "Eur J Heart Fail 2024;26:984–993, primary endpoint/power section",
+    "url": "https://doi.org/10.1002/ejhf.3247",
+    "note": "Mortality-specific analysis selection still needs protocol/SAP history; endpoint change alone does not prove selective mortality reporting.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "0cf748d350c1946c244e41847413b439c78a646166670cf05243112ee143922b"
+  },
+  {
+    "id": "m-model",
+    "trial": "MITRA-FR · mortality-specific appraisal",
+    "label": "Model and observed deaths",
+    "candidate": "Centre-stratified Cox HR; 53 vs 52 deaths",
+    "source_data": "2019 paper reports centre-stratified Cox regression, secondary endpoint CIs without multiplicity adjustment; 53 and 52 deaths, 230 and 229 patient-years.",
+    "locator": "Statistical analysis; Results efficacy outcomes; Table 1",
+    "url": "https://doi.org/10.1002/ejhf.1616",
+    "note": "No substitution of unstratified risk ratios or person-time rate ratios. Proportional hazards and mortality-specific censoring still need review.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "76b51770f25b694dee626da99222fd7f52fb935718d0109a7004cb8749cf0a2e"
+  },
+  {
+    "id": "m-followup",
+    "trial": "MITRA-FR · mortality-specific appraisal",
+    "label": "Follow-up and consent exclusions",
+    "candidate": "149/152 vs 140/152 with 24-month follow-up data",
+    "source_data": "3 vs 12 without reported general 24-month follow-up data; 3 more control patients excluded following randomization for consent reasons.",
+    "locator": "Results: Patients and procedures; Efficacy outcomes",
+    "url": "https://doi.org/10.1002/ejhf.1616",
+    "note": "98.0% vs 92.1% availability; 5.9 percentage-point difference. This is not proven vital-status missingness. Determine timing, reason and mortality ascertainment before RoB 2 D3 judgement.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "ca844e47878eef3af14f1212ad8e75dec2b431d163a4281638990325413a5422"
+  },
+  {
+    "id": "m-deviation",
+    "trial": "MITRA-FR · mortality-specific appraisal",
+    "label": "Assignment and deviations",
+    "candidate": "14/152 did not receive successful intervention",
+    "source_data": "Paper reports 14 assigned device group without repair owing to crossover or procedure failure; retained assignment analysis except three consent exclusions.",
+    "locator": "Patients and procedures; Limitations; Statistical analysis",
+    "url": "https://doi.org/10.1002/ejhf.1616",
+    "note": "Procedure failure does not by itself imply bias for assignment estimand. Do not replace assignment effect with per-protocol HR 0.99 (0.64–1.52).",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "33f60ab98a36418559395782dfefc677a0e053f1c0196532103e48ca25c965d6"
+  },
+  {
+    "id": "gap-v04-1",
+    "trial": "Additional trial candidates",
+    "label": "MITRADVANCE-HF · NCT05292716",
+    "candidate": "PICO-compatible candidate — Unknown; last known recruiting",
+    "source_data": "Official registry: 1:1 MitraClip + optimal medical therapy vs optimal medical therapy in advanced HF with secondary MR; planned visits at 3, 6 and 12 months.",
+    "locator": "Study Overview, Eligibility, Study Plan and Study Record Dates",
+    "url": "https://clinicaltrials.gov/study/NCT05292716",
+    "note": "Estimated completion 2026-04-21 has passed; no results located in targeted search. Verify actual enrolment, status, unpublished outcomes and whether any 24-month HR exists. Do not assume completed or missing eligible 24-month HR.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "1ca59150e40804b753cca37a42d083ae05df11c4222481151774c7354c41fc92"
+  },
+  {
+    "id": "gap-v04-2",
+    "trial": "Additional trial candidates",
+    "label": "EDGEFIRM · DRKS00039479",
+    "candidate": "PICO-compatible candidate; verify exact MR grades — Design report; recruitment status unverified",
+    "source_data": "Prospective 2:1 randomized M-TEER + GDMT vs GDMT in symptomatic HFpEF with atrial functional MR; primary hierarchical composite at 12 months.",
+    "locator": "Study design and primary/secondary endpoints; trial registration",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13412382/",
+    "note": "Check DRKS primary record and enrolment. Published protocol only; atrial MR is secondary MR, not a reason for automatic exclusion.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "063617e5254b22aef6f2f32df6343b24a9a693d5389dd0e4fd2e79386528c439"
+  },
+  {
+    "id": "gap-v04-3",
+    "trial": "Additional trial candidates",
+    "label": "TIMER · NCT07197021",
+    "candidate": "Awaiting severity scope adjudication — Design report; mirror lists not yet recruiting",
+    "source_data": "Accepted manuscript describes 1:1 TEER + GDMT vs GDMT; moderate MR at rest with stress-induced severe functional MR, 20 sites in China. No efficacy results in abstract.",
+    "locator": "Abstract: aims, methods, trial registration; accepted 2026-10-03",
+    "url": "https://doi.org/10.1093/ehjvshd/xwag090",
+    "note": "Do not interpret article title as completed RCT. Review protocol criterion of moderate-to-severe/severe MR and clarify stress-only disease without post hoc outcome-driven exclusions. Official registry page CAPTCHA.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "0bf0e1f78557a26f8538293cae28bf411c954dca5ca6e450c9f3cdbe2c0aae4d"
+  },
+  {
+    "id": "gap-v04-4",
+    "trial": "Additional trial candidates",
+    "label": "STAR · NCT07414225",
+    "candidate": "PICO-compatible candidate — Recruiting per registry mirror",
+    "source_data": "Registry mirror reports randomized device vs no-device assignment, symptomatic moderate-to-severe/severe atrial FMR despite medical therapy; planned 400, estimated completion 2030-02-25.",
+    "locator": "Mirror summary and dates; official record did not render",
+    "url": "https://starfile.org/trials/trial/NCT07414225",
+    "note": "Verify against primary registry; no results posted per mirror. Do not treat planned N as actual enrolment.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "6e9e4149df576bb20c6576adc6b7158333904d07b9d8089bfcc1c88ba5cc5fab"
+  },
+  {
+    "id": "gap-v04-5",
+    "trial": "Additional trial candidates",
+    "label": "ACHILLES-HF · NCT07758023",
+    "candidate": "Awaiting strategy and MR severity adjudication — Recruiting per newer mirror; older mirror not yet recruiting",
+    "source_data": "Registry mirrors describe early TEER + standardized GDMT titration vs identical titration without early TEER. Control can cross over after 12 weeks or earlier if hospitalized.",
+    "locator": "Registry mirror: Study overview and arm descriptions; older snapshot",
+    "url": "https://trial.medpath.com/clinical-trial/883a0eb6e6a8ce45/nct07758023-percutaneous-treatment-secondary-mitral-regurgitation-hfref",
+    "note": "Check official record; distinguish early-vs-deferred TEER strategy from a sustained medical-only comparator. Newer status mirror: https://cardio.openmedicalatlas.org/studies/nct07758023/ .",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "b6d9fcf50e50daffdf38942874f63f2c0b98e14231542bfe2af511045ce1ea95"
+  },
+  {
+    "id": "gap-v04-6",
+    "trial": "Additional trial candidates",
+    "label": "MARCER · NCT07709208",
+    "candidate": "Awaiting severity scope adjudication — Recruiting per registry mirror",
+    "source_data": "Mirror describes randomized PASCAL + GDMT vs GDMT in HF and stress-induced severe SMR, nonsevere at rest; 12-month hierarchical composite.",
+    "locator": "Registry mirror study overview, study groups and outcome",
+    "url": "https://trials.publicdato.com/study/NCT07709208",
+    "note": "Verify official registry and stress-only severity criterion; estimated primary completion June 2029, not a result report.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "f3f8b0f93315b2814c4f2f4c7735aa9247b9804bf5f7135eddc33b85429e33bc"
+  },
+  {
+    "id": "c-fda-pop",
+    "trial": "COAPT · FDA corroboration",
+    "label": "Analysis populations",
+    "candidate": "ITT 302 / 312; PP 270 / 289; AT 294 / 320; safety 293 device attempts",
+    "source_data": "FDA SSED separates efficacy by randomized assignment from other populations.",
+    "locator": "P100009/S028, p11 Table 3 (text retrieval)",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=11",
+    "note": "Never substitute per-protocol, as-treated or attempted procedure denominators for ITT. Same trial, not new participants.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "f9c782f6b9e958bdc17b5ec741b33c0320d7628e772c4a9d1b10b4aba33f813a"
+  },
+  {
+    "id": "c-fda-hr",
+    "trial": "COAPT · FDA corroboration",
+    "label": "Regulatory precision",
+    "candidate": "HR 0.615 (0.463–0.816)",
+    "source_data": "24-month mortality KM 29.1% vs 46.1%; HR 0.615 with CI 0.463–0.816.",
+    "locator": "FDA SSED p21 Table 7, endpoint 9 (visually checked)",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=21",
+    "note": "Consistent with rounded publication estimate; primary analysis unchanged. Separate post hoc precision sensitivity; not an extra trial.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "475c0b92f1cd0ad6e0e415de1f079358030f17dc52a90a32c07f0c998697dda4"
+  },
+  {
+    "id": "c-fda-vital",
+    "trial": "COAPT · FDA corroboration",
+    "label": "Mortality ascertainment",
+    "candidate": "National death registry plus adjudicated deaths",
+    "source_data": "Table 8 records 80 and 121 deaths at 24 months; mortality footnote describes tracing withdrawn/lost patients via national death registry.",
+    "locator": "FDA SSED pp28–29, Table 8 mortality row (p28 visually checked; p29 text only)",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf10/P100009S028B.pdf#page=29",
+    "note": "Do not assume all lost patients were traced. Table heading refers to safety population; use original ITT mortality report for assignment result. Arm-level completeness unresolved.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "10c6d1bfbc3fc2eadeb8c7c3265684037ed32190e20751d2846a9c93e2833b16"
+  },
+  {
+    "id": "r-crossovers",
+    "trial": "RESHAPE-HF2 · mortality appraisal",
+    "label": "Control crossover",
+    "candidate": "37 patients; 38 procedures before 2 years",
+    "source_data": "Secondary JACC report describes TEER in 37 control participants before two years.",
+    "locator": "JACC 2024 secondary report, Results",
+    "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027",
+    "note": "Keep randomization assignment in mortality analysis. Establish reasons, timing and any deviations driven by trial context before judging RoB 2 D2.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "5a6bbbba63362ad120e11dda7e8b25bfcea9e68a355fe3f3fd5c4fc19bb5b579"
+  },
+  {
+    "id": "r-horizon",
+    "trial": "RESHAPE-HF2 · mortality appraisal",
+    "label": "Mortality horizon selection",
+    "candidate": "All available follow-up in design vs 24-month Table 3 in final report",
+    "source_data": "Design Table 2 lists mortality across available follow-up; statistical section specifies Cox regression.",
+    "locator": "Eur J Heart Fail 2024;26:984–993, Table 2 and statistical analyses",
+    "url": "https://doi.org/10.1002/ejhf.3247",
+    "note": "The review targets 24 months; do not substitute longer follow-up. Check dated SAP for exact analysis prespecification.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=9",
+        "label": "Final Table 3: 24-month mortality"
+      }
+    ],
+    "field_sha256": "9bf2f5e5f152b83832865153c8d38594680f950350f2e017a1bd3fe8c385807c"
+  },
+  {
+    "id": "r-sequence",
+    "trial": "RESHAPE-HF2 · mortality appraisal",
+    "label": "Randomization method",
+    "candidate": "Central service; permuted blocks; stratified by site and HF etiology",
+    "source_data": "Design report describes centrally administered randomization with site and etiology stratification.",
+    "locator": "2024 design, Randomization and trial conduct",
+    "url": "https://doi.org/10.1002/ejhf.3247",
+    "note": "Verify concealment implementation; reporting a plan does not prove execution.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "7bee8b72a4d6825ca96d86d580e61b1c0d0d6bdbfaf741d75a049703dd0f300c"
+  },
+  {
+    "id": "r-consent-horizon",
+    "trial": "RESHAPE-HF2 · mortality appraisal",
+    "label": "Consent and follow-up",
+    "candidate": "Cause-specific follow-up beyond two years restricted",
+    "source_data": "Design report describes limits on ascertainment of cause of death and hospitalization beyond two years for most participants.",
+    "locator": "2024 design, sample size and follow-up changes",
+    "url": "https://doi.org/10.1002/ejhf.3247",
+    "note": "Do not equate cause-specific restrictions beyond 24 months with missing all-cause mortality at 24 months.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "ce6e2809d1032e2e9b7c606f81a322f45042cb60b854573bb64c145a2301a932"
+  },
+  {
+    "id": "grade-baseline-r",
+    "trial": "GRADE · absolute effects",
+    "label": "24-month comparator risk",
+    "candidate": "29.6% (RESHAPE-HF2 Kaplan–Meier estimate)",
+    "source_data": "ACC summary reports all-cause mortality 22.3% versus 29.6%; final primary Table 3 checked in v0.3.",
+    "locator": "ACC trial summary; original Table 3 p1807",
+    "url": "https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2024/08/29/19/14/reshape-hf2",
+    "note": "Illustrative baseline only; not 67/255 and not pooled control risk. Assess transportability.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "4b3f738a7c7e58d925611051ded36ed72a004bd5527ace769732cdda47ce23e4"
+  },
+  {
+    "id": "grade-baseline-c",
+    "trial": "GRADE · absolute effects",
+    "label": "24-month comparator risk",
+    "candidate": "46.1% (COAPT Kaplan–Meier estimate)",
+    "source_data": "Original 2018 report reports 29.1% versus 46.1% all-cause mortality at 24 months.",
+    "locator": "Original COAPT Table 2; FDA SSED Table 7 corroboration",
+    "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806640",
+    "note": "Illustrative baseline only; not 121/312 and not pooled control risk.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "97395bace3640f926883925cb24d7452f2b26c85cb453c25e53af3b21186fb45"
+  },
+  {
+    "id": "legacy-2017",
+    "trial": "SEARCH GAP",
+    "label": "Legacy trial recruitment corroboration",
+    "candidate": "42 recruited before sponsorship conversion; overlap unresolved",
+    "source_data": "A 2017 investigator interview describes conversion in 2015 following recruitment of 42 participants in RESHAPE-HF.",
+    "locator": "Cardiac Interventions Today March/April 2017, p82 (PDF text; screenshot unavailable)",
+    "url": "https://assets.bmctoday.net/citoday/pdfs/cit0317_5Q_vonBardeleben.pdf",
+    "note": "Recruitment does not prove randomized count or inclusion in the final 505. Keep legacy trial awaiting classification.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "e93f908a70a1410bca7a207ca232b87723a75f21b45732102bccc97e589ee553"
+  },
+  {
+    "id": "mitradvance-horizon",
+    "trial": "SEARCH GAP",
+    "label": "MITRADVANCE-HF planned outcome horizon",
+    "candidate": "12-month planned follow-up; status unknown",
+    "source_data": "Official indexed registry: planned 172 (86 per arm); KCCQ primary at 3 months, visits at 3, 6, 12 months. Last updated 5 Aug 2024; estimated study completion 21 Apr 2026.",
+    "locator": "ClinicalTrials.gov NCT05292716 Study Overview and Detailed Description",
+    "url": "https://clinicaltrials.gov/study/NCT05292716",
+    "note": "The trial is a PICO candidate; absence of 24-month planned follow-up is not proof of suppressed data. Confirm actual recruitment and results.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "4ddd0f61e3a81489a5df8495571b9f6377542c4d614bc2d99eed7d0e408f878e"
+  },
+  {
+    "id": "r-flow-lead",
+    "trial": "RESHAPE-HF2 · participant reconciliation",
+    "label": "Candidate explanation of 506 vs 505",
+    "candidate": "One erroneous randomization; death predates allocation (unconfirmed)",
+    "source_data": "Publicly indexed third-party reproduction of Appendix Figure S1 p7: 621 screened, 115 excluded, 506 allocation records, one patient reported dead before allocation, 505 valid assignments (250/255).",
+    "locator": "Indexed search text only; publisher Appendix Figure S1 p7 not directly accessible",
+    "url": "https://www.nejm.org/doi/suppl/10.1056/NEJMoa2314328/suppl_file/nejmoa2314328_appendix.pdf",
+    "note": "Treat this as a retrieval lead, not source verification. No arm inferred. If confirmed, pre-allocation death is not missing post-allocation mortality; check rule and chronology.",
+    "status": "open source issue; primary supplement confirmation required",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=9",
+        "label": "Primary report supports final cohort only"
+      }
+    ],
+    "field_sha256": "abdc49262a644e3bb730688346a63779576267ec6721e287342531a8ab933c20"
+  },
+  {
+    "id": "r-recruitment-window",
+    "trial": "SEARCH GAP",
+    "label": "Legacy cohort time boundary",
+    "candidate": "March 2015–October 2023 in final report",
+    "source_data": "Final report p1802 records screening in March 2015–October 2023; trial website describes recruitment beginning 2015, target 420 reached 2019, extension recruitment beginning May 2021.",
+    "locator": "Anker 2024 Results / Patients p1802 (visually inspected); trial website Status",
+    "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=4",
+    "note": "Strengthens the need to check pre-2015 legacy cohort independently. Recruitment window does not prove participant independence or exclude rollover; extension not automatically a separate RCT.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://reshapehf2.org/status/",
+        "label": "Trial website recruitment and extension"
+      }
+    ],
+    "field_sha256": "ba3f14d05c7341a0093c58e3f8b52b38f016d4436b6e4195b97a40de12f0677e"
+  },
+  {
+    "id": "r-lvef-version",
+    "trial": "RESHAPE-HF2 · eligibility",
+    "label": "Version-sensitive LVEF threshold",
+    "candidate": "Final eligibility 20–50%; older website thresholds differ",
+    "source_data": "Investigator website lists NYHA-specific thresholds of 15–35% or 15–45%; 2024 design report identifies these as initial thresholds, revised to 20–50%.",
+    "locator": "Trial website For Investigators; 2024 design Methods",
+    "url": "https://reshapehf2.org/for-investigators/",
+    "note": "Do not overwrite historical eligibility with undated website information; date exact protocol amendments and assess indirectness across recruitment periods.",
+    "status": "open source issue; amendment dates pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/38654139/",
+        "label": "Design report: initial vs revised LVEF criteria"
+      }
+    ],
+    "field_sha256": "8c9087fcdb541274e4517ca06a44acd8ef98c89dae4aa723f6d4f76bf8299130"
+  },
+  {
+    "id": "r-horizon-compare",
+    "trial": "RESHAPE-HF2 · mortality appraisal",
+    "label": "Separate complete-follow-up mortality estimate",
+    "candidate": "HR 0.90 (0.71–1.13), not the target 24-month HR",
+    "source_data": "Final report Table 2: 142 deaths in each arm during complete follow-up; accompanying Results text explicitly identifies HR 0.90. Table 3 gives the 24-month estimate 0.73.",
+    "locator": "Anker 2024 Table 2 and Results p1804; visual check; Table 3 p1807 prior check",
+    "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=6",
+    "note": "Do not rely on Table 2 generic rate ratio footnote alone; prose identifies HR. Keep longer horizon out of primary pool; no extra independent study.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "b85a7ac28e85fcfe7f345318d92579a806cd8cb8f43bcfc5f300a738e7463e80"
+  },
+  {
+    "id": "r-followup-mean",
+    "trial": "RESHAPE-HF2 · mortality appraisal",
+    "label": "Follow-up summary statistic",
+    "candidate": "Mean 18.8 ± 8.2 months",
+    "source_data": "Final main report p1802 identifies 18.8 ± 8.2 as mean and SD; ACC summary calls 18.8 a median.",
+    "locator": "Anker 2024 Results / Efficacy endpoints p1802 (visually inspected)",
+    "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=4",
+    "note": "Prefer original source. Do not infer missing mortality from this aggregate measure or compare directly with a median from another report.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://www.acc.org/Latest-in-Cardiology/Clinical-Trials/2024/08/29/19/14/reshape-hf2",
+        "label": "ACC summary: median wording"
+      }
+    ],
+    "field_sha256": "cebc63a2fa8e5c55a2733db68d1fa47d31dca48430cf1800f1047814e3ead534"
+  },
+  {
+    "id": "r-egfr-unit",
+    "trial": "RESHAPE-HF2 · baseline source audit",
+    "label": "eGFR normalization unit discrepancy",
+    "candidate": "Preserve printed unit; expected conventional mL/min/1.73 m², clarification pending",
+    "source_data": "Final NEJM Table 1 prints mL/min/1.72 cm², with arm means 54.9 and 56.7. Earlier baseline report Table 2 uses mL/min/1.73 m².",
+    "locator": "Anker 2024 NEJM p1803 Table 1 (visually checked); EJHF Table 2",
+    "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=5",
+    "note": "Likely typographic unit error; do not numerically rescale values or assume correction status. Confirm intended normalization and current publisher version.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://doi.org/10.1002/ejhf.3286",
+        "label": "Earlier report uses conventional unit"
+      }
+    ],
+    "field_sha256": "800b565f13bd6a7d8406bf5b6b81cecd58d3d55de0ded299eef9591b78f8b68f"
+  },
+  {
+    "id": "r-sglt2-version",
+    "trial": "RESHAPE-HF2 · baseline source audit",
+    "label": "SGLT2 inhibitor exposure differs by source version",
+    "candidate": "36 (7.1%) pre-lock vs 46/504 (9.1%) in later KCCQ analysis",
+    "source_data": "Baseline report Table 2 gives 36; later health-status analysis Table 1 lists 11 + 14 + 21 across three groups of 168.",
+    "locator": "EJHF 2024 Table 2 and Methods baseline export; EHJ health-status analysis Table 1",
+    "url": "https://doi.org/10.1002/ejhf.3286",
+    "note": "Earlier report used blinded export 25 March 2024; subsequent analysis uses 504 patients with baseline KCCQ. Different versions/subsets; exact reconciliation and final full-cohort medication table needed. Not proof of an error.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://academic.oup.com/eurheartj/article/47/19/2290/8384163",
+        "label": "Later subgroup table"
+      }
+    ],
+    "field_sha256": "5be264a4ab7fe50094b0e5f758cde716962b57b4044a0071899c4f7b1dc12b16"
+  },
+  {
+    "id": "gdmt-context",
+    "trial": "GRADE · indirectness",
+    "label": "Historical background therapy",
+    "candidate": "Baseline ARNI 3.6%, 10.2%, 13.7% (COAPT, MITRA-FR, RESHAPE-HF2 pre-lock)",
+    "source_data": "Comparative baseline report Table 2: MRA 50.2%, 54.6%, 82.4%; ARNI 3.6%, 10.2%, 13.7%. SGLT2 inhibitor data not reported for earlier two trials.",
+    "locator": "EJHF 2024 Table 2 comparative baseline report; historical snapshot",
+    "url": "https://doi.org/10.1002/ejhf.3286",
+    "note": "Secondary-source candidate characteristics; verify primary reports. NR is not zero. No causal subgroup inference. Contemporary GDMT applicability requires independent GRADE assessment.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "c1668275b67e5cd5707ac84b4e7dd956673b5fb5a07d333fce6027d8987228cd"
+  },
+  {
+    "id": "r-summary-type",
+    "trial": "RESHAPE-HF2 · baseline source audit",
+    "label": "Mean versus median echocardiographic summaries",
+    "candidate": "Pre-lock mean EROA 0.25 cm²; final arm medians both 0.23 cm²",
+    "source_data": "Earlier baseline report gives mean ± SD 0.25 ± 0.08 cm²; final NEJM Table 1 gives arm medians 0.23 with IQRs 0.20–0.30 and 0.19–0.29.",
+    "locator": "EJHF abstract; NEJM p1803 Table 1 (visually checked)",
+    "url": "https://doi.org/10.1002/ejhf.3286",
+    "note": "Do not treat different summary statistics or source cohorts as contradictory or average medians to obtain a mean.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=5",
+        "label": "Primary final Table 1"
+      }
+    ],
+    "field_sha256": "ad011026e1f3f6dc87231bb26b2c949cd159a01b79b412d9d5b1464c2a5e9278"
+  },
+  {
+    "id": "r-egfr-internal",
+    "trial": "RESHAPE-HF2 · baseline source audit",
+    "label": "Within-report eGFR unit corroboration",
+    "candidate": "Figure 2 uses mL/min/1.73 m²; Table 1 prints 1.72 cm²",
+    "source_data": "Figure 2 p1806 eGFR subgroup cut point 50 mL/min/1.73 m², unlike Table 1 baseline label.",
+    "locator": "Anker NEJM 2024 Figure 2 p1806 (visually checked)",
+    "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=8",
+    "note": "Internal support for typographic unit discrepancy. No numeric rescaling or claim of correction.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "c2588aa13c10014aebf9b0f1daf7e035bea5593cea6c2e03322959c541ac9a36"
+  },
+  {
+    "id": "r-table3-scale",
+    "trial": "RESHAPE-HF2 · source audit",
+    "label": "Possible proportion versus percentage formatting in harms table",
+    "candidate": "Stroke 5 (0.022) vs 2 (0.008); units require clarification",
+    "source_data": "Table 3 footnote describes cumulative incidence in percent for stroke/PCI, but displayed values look like fractions. MI 3 (0.007) and 3 (0.008) uses recurrent-event annualized rates.",
+    "locator": "Anker NEJM 2024 Table 3 p1807 (visually checked)",
+    "url": "https://nmhs.cloud-cme.com/assets/nmhs/pdf/Transcathetervalverepairinheartfailure.pdf#page=9",
+    "note": "Do not convert these values silently. Check source event definitions, follow-up and publisher corrections; harms are outside current mortality pool.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "85fd536cc7d8aa5e2dba3eed0ea13dce995be5cb40284ddf55c3edb774cdf21a"
+  },
+  {
+    "id": "prior-denominator",
+    "trial": "Prior review cross-check",
+    "label": "Published denominators are not interchangeable",
+    "candidate": "1422 vs 1423 vs 1426",
+    "source_data": "Ammirabile 2026 reports 703/719; the primary reporting cohorts sum to 704/719. Mata reports 1426; Schurr reports 1423.",
+    "locator": "PubMed abstracts PMID 41549691, 39918181; Schurr full-text indexed record",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41549691/",
+    "note": "One-person device-arm difference requires original reconstruction methods and denominator reconciliation. May reflect analysis choices, not error; do not modify trial inputs.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/39918181/",
+        "label": "Mata review"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13531607/",
+        "label": "Schurr review"
+      }
+    ],
+    "field_sha256": "b2d73406b8b1dc50c73cfce03719a1b80878bacbe34324e51b8e0948e4619db1"
+  },
+  {
+    "id": "adv-primary-definition",
+    "trial": "MITRADVANCE-HF · registry",
+    "label": "Primary endpoint title versus description",
+    "candidate": "Continuous KCCQ change vs clinical-event-free responder composite; reconcile",
+    "source_data": "The official registry lists a 3-month change in KCCQ-OS as the primary measure, but its description also requires survival without an unplanned HF event and at least a 5-point improvement.",
+    "locator": "ClinicalTrials.gov Study Plan / Primary Outcome Measures; last update posted 2024-08-05. Expected API path protocolSection.outcomesModule.primaryOutcomes[0].measure / description / timeFrame (raw API not retrieved).",
+    "url": "https://clinicaltrials.gov/study/NCT05292716",
+    "note": "These are distinct estimands. Obtain dated protocol/SAP and registry history before extracting a primary outcome. No results or 24-month mortality HR identified.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "65b838064778c9b126bb0516b6a57b18f04b6fd20c82dd0f85ef4a750874c285"
+  },
+  {
+    "id": "adv-eligibility-unit",
+    "trial": "MITRADVANCE-HF · registry",
+    "label": "Eligibility measurement text",
+    "candidate": "EROA threshold malformed; mitral valve area listed in mm²",
+    "source_data": "The inclusion criterion contains an ambiguous EROA cutoff (5 and 30 appear together). The exclusion criterion gives a valve-area threshold of 3 mm².",
+    "locator": "ClinicalTrials.gov Participation Criteria / Eligibility Criteria; last update posted 2024-08-05. Expected API path protocolSection.eligibilityModule.eligibilityCriteria (raw API not retrieved).",
+    "url": "https://clinicaltrials.gov/study/NCT05292716",
+    "note": "Likely transcription/unit issue, but do not assume the intended threshold or convert the numbers. Obtain protocol to verify actual eligibility.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "8564807d3ca2b3ab31ff20412fb2853bc6070882f0dcf5b86352d150b4676f7e"
+  },
+  {
+    "id": "zuin-horizon",
+    "trial": "Prior review integrity · Zuin et al. 2026",
+    "label": "MITRA-FR mortality and HF hospitalization horizon mismatch",
+    "candidate": "12 != 24 months",
+    "source_data": "Review: Mortality 37/152 vs 34/152; HR 1.11; HFH 74/152 vs 72/152; HR 1.13. Cross-check: 12-month report matches these numbers. At 24 months mortality 53/152 vs 52/152, HR 1.02; HFH 85/152 vs 94/152, HR 0.97.",
+    "locator": "JACC Advances 2026;5:103164, Table 1 and Results; primary source if linked",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13520733/",
+    "note": "Do not use mixed horizons. Secondary audit only; primary HR dataset unchanged.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31476260/",
+        "label": "Primary trial report"
+      }
+    ],
+    "field_sha256": "c6ef3afcc02f91978348d1bd2d0704a44b5cb25501309a074502c81129867dd8"
+  },
+  {
+    "id": "zuin-cv-duplicate",
+    "trial": "Prior review integrity · Zuin et al. 2026",
+    "label": "MITRA-FR CV mortality row duplicates HF hospitalization",
+    "candidate": "74 > 37 and 72 > 34",
+    "source_data": "Review: CV mortality row: 74 vs 72; HR 1.13 (0.81–1.56); same as HFH row. Cross-check: Primary 12-month paper identifies 74 vs 72 and HR 1.13 as HF hospitalization. Also, CV deaths cannot exceed all-cause deaths at the same horizon and population.",
+    "locator": "JACC Advances 2026;5:103164, Table 1 and Results; primary source if linked",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13520733/",
+    "note": "Endpoint mapping discrepancy; no substitute CV mortality estimate adopted.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1805374",
+        "label": "Primary trial report"
+      }
+    ],
+    "field_sha256": "77fafd03649c62cf1fd426ee69ba65a010cb124aee947f2811dddf7644eddd80"
+  },
+  {
+    "id": "zuin-pooled-n",
+    "trial": "Prior review integrity · Zuin et al. 2026",
+    "label": "Pooled denominators do not reconcile to displayed trial cohorts",
+    "candidate": "704 vs 719; shortfalls 43 and 15",
+    "source_data": "Review: Pooled mortality: 168/661 vs 236/704. Cross-check: Displayed trial-arm denominators: 302+152+250 and 312+152+255",
+    "locator": "JACC Advances 2026;5:103164, Table 1 and Results; primary source if linked",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13520733/",
+    "note": "Unexplained analysis-specific population possible; request reconciliation, not a corrected pooled estimate.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "fe5002e1b89d6100f7daa8332ed31e7ffbfc538700516b7614eb8308e81e2b38"
+  },
+  {
+    "id": "zuin-pooled-events",
+    "trial": "Prior review integrity · Zuin et al. 2026",
+    "label": "Pooled mortality event numerator does not reconcile",
+    "candidate": "168 vs 222; control difference 14",
+    "source_data": "Review: Pooled mortality: 168 vs 236. Cross-check: Displayed trial mortality counts: 80+37+51 and 121+34+67 (mixed horizons)",
+    "locator": "JACC Advances 2026;5:103164, Table 1 and Results; primary source if linked",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13520733/",
+    "note": "Arithmetic check only on displayed inputs, not a valid 24-month aggregate. Cannot reconstruct hidden analysis.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "30cb6a2bf84112f11be1f9c66c848d11a57658780070f8809e092d9b917528d6"
+  },
+  {
+    "id": "zuin-coapt-hfh",
+    "trial": "Prior review integrity · Zuin et al. 2026",
+    "label": "COAPT first HF hospitalization percentage and upper CI differ",
+    "candidate": "65.7 − 56.7 = 9.0 percentage points",
+    "source_data": "Review: 92 (35.7%) vs 151 (65.7%); HR 0.52 (0.40–0.64). Cross-check: Original Table 3: 92 (35.7%) vs 151 (56.7%); HR 0.52 (0.40–0.67)",
+    "locator": "JACC Advances 2026;5:103164, Table 1 and Results; primary source if linked",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13520733/",
+    "note": "Use original Table 3 for this endpoint; not recurrent HF hospitalizations.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806640",
+        "label": "Primary trial report"
+      }
+    ],
+    "field_sha256": "309c516b87a9b1f462b5c7b5e6b1b014d415236790fc4881d5f6536ed261e150"
+  },
+  {
+    "id": "zuin-arr",
+    "trial": "Prior review integrity · Zuin et al. 2026",
+    "label": "Different risk estimands displayed together",
+    "candidate": "KM 17.0 pp; crude 12.292 pp",
+    "source_data": "Review: COAPT mortality 29.1% vs 46.1%; ARR 12.3%, NNT 8. Cross-check: KM risk difference 17.0 percentage points; observed event fraction difference 121/312 − 80/302.",
+    "locator": "JACC Advances 2026;5:103164, Table 1 and Results; primary source if linked",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13520733/",
+    "note": "12.3 pp is consistent with crude fractions, not subtraction of KM estimates. Distinguish estimand; not necessarily arithmetic error.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa1806640",
+        "label": "Primary trial report"
+      }
+    ],
+    "field_sha256": "38477a411702ce192fa37bf566e3d2160f04daeb24046c5620f694ab7fa2577c"
+  },
+  {
+    "id": "legacy-hra",
+    "trial": "RESHAPE-HF legacy linkage",
+    "label": "Original randomized design",
+    "candidate": "Design compatible in principle; actual randomized N unknown",
+    "source_data": "UK HRA research summary describes functional MR/HF and 1:1 assignment to MitraClip plus medical care or medical care alone. IRAS 129375; favourable ethics opinion 12 July 2013.",
+    "locator": "HRA research summary, trial design and REC opinion",
+    "url": "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/the-reshape-hf-trial-mitraclip/",
+    "note": "Confirms planned randomized comparison, not actual enrollment or outcome completeness.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "35b3887024ce4069e987f8bd436bbe04d2efab4a8e958d054ccce5870a6d13a8"
+  },
+  {
+    "id": "legacy-dates",
+    "trial": "RESHAPE-HF legacy linkage",
+    "label": "Distinct recruitment windows",
+    "candidate": "Separate recruitment appears likely; person-level linkage unproven",
+    "source_data": "Legacy registry mirror: April 2013 start, January 2015 completion and 42 enrolled. HF2 baseline report: March 2015–October 2023 screening/enrollment.",
+    "locator": "Legacy mirror timeline; HF2 baseline report Results",
+    "url": "https://clinicaltrials.gg/study/NCT01772108",
+    "note": "Different windows support distinct recruitment; do not add 42 to any randomized denominator. JACC cites both registrations.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://doi.org/10.1002/ejhf.3286",
+        "label": "Primary HF2 baseline report"
+      },
+      {
+        "url": "https://doi.org/10.1016/j.jacc.2024.08.027",
+        "label": "Both registrations in JACC Methods"
+      }
+    ],
+    "field_sha256": "80929c6d9602e19186fed45db6227f8b1f57965f5e39216ac27178b3113b93bc"
+  },
+  {
+    "id": "legacy-followup",
+    "trial": "RESHAPE-HF legacy linkage",
+    "label": "Previously unmapped follow-up NCT02444286",
+    "candidate": "Observational follow-up; reportedly withdrawn with 0 enrolled",
+    "source_data": "Registry mirrors describe follow-up of former legacy participants, no new randomization, withdrawn with zero actual enrollment; last update 5 January 2024.",
+    "locator": "Secondary registry mirrors, Study and Eligibility; official record content not retrieved",
+    "url": "https://starfile.org/trials/trial/NCT02444286",
+    "note": "Provisionally exclude as independent RCT, retain as linked missing-evidence record. Zero pertains to follow-up only, not the legacy RCT. Mirrors share the registry source.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://clinicaltrials.gov/study/NCT02444286",
+        "label": "Official record (content inaccessible)"
+      },
+      {
+        "url": "https://clinicaltrials.gg/study/NCT02444286",
+        "label": "Second registry mirror"
+      }
+    ],
+    "field_sha256": "e53800adedc1bf9b0589ffc6bc30d2db80b91bd3b6683ae07247f4970d105b86"
+  },
+  {
+    "id": "legacy-2015",
+    "trial": "RESHAPE-HF legacy linkage",
+    "label": "Contemporaneous termination evidence",
+    "candidate": "January 2015 termination; target 800 is not actual N",
+    "source_data": "Obadia and colleagues list the legacy randomized secondary MR study with LVEF 15–40%, NYHA III–IV, and an original recruitment target of 800; their discussion and table footnote report its termination.",
+    "locator": "EuroIntervention 2015, Discussion and Table 3 (PDF text; screenshot retrieval failed)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25798568/",
+    "note": "Original legacy trial disposition and actual randomized count are still unknown. Do not equate target, enrollment and analysis sample.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://doi.org/10.4244/EIJV10I11A232",
+        "label": "Publisher record"
+      }
+    ],
+    "field_sha256": "680c9b1d3be3d2a082eb2cc595a9df063453a2a52b0cf997195b8d9d20c75e56"
+  },
+  {
+    "id": "m-design-2015",
+    "trial": "MITRA-FR",
+    "label": "Original survival analysis plan",
+    "candidate": "Cox model with proportional-hazards check planned",
+    "source_data": "The design paper describes survival analysis by Kaplan–Meier and log-rank methods, Cox regression and a Schoenfeld-residual assessment.",
+    "locator": "Obadia 2015 Statistical analysis, p1358",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25798568/",
+    "note": "Supports an early survival-analysis plan, but does not establish the exact 24-month stratified model or whether PH was checked in the final report.",
+    "status": "open source issue; human appraisal pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "dc7db7dfb45344904c01f18ba873ea097c8699419e16f71cc2077ebb19f6aa2a"
+  },
+  {
+    "id": "nhs-historical-search",
+    "trial": "SEARCH COVERAGE",
+    "label": "Historic independent evidence review",
+    "candidate": "Search performed 28 October 2022; completed January 2023",
+    "source_data": "NHS England review URN 2254 used five literature sources and included nine reports. Its evidence base contained COAPT and MITRA-FR, not the subsequently reported RESHAPE-HF2.",
+    "locator": "NHS England review, section 3 and Appendix B–C, printed pp34–35 (visually checked)",
+    "url": "https://www.england.nhs.uk/wp-content/uploads/2026/01/2254-transcatheter-edge-to-edge-repair-evidence-review.pdf#page=35",
+    "note": "This is a supplementary citation map, not our database search. English and 10-year limits and exclusion of conference abstracts constrain coverage. The NHS counts cannot be transferred to our PRISMA diagram.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "438e8a5edeb9f62d0a52acdb83648e8c5ef23b275199e58f99d8d3650554ec3a"
+  },
+  {
+    "id": "r-hra-hf2",
+    "trial": "RESHAPE-HF2 · administrative provenance",
+    "label": "HRA research summary and arm assignment",
+    "candidate": "IRAS 220456; device 250 / control 255",
+    "source_data": "HRA lists NCT02444338, University of Gottingen and REC 17/WS/0187; favourable opinion 13 October 2017. Its later results summary corroborates the primary report arm sizes.",
+    "locator": "HRA RESHAPE-HF2 v3.4, Research summary, IRAS ID, REC opinion",
+    "url": "https://www.hra.nhs.uk/planning-and-improving-research/application-summaries/research-summaries/reshape-hf2-v-34-dated-15032017/",
+    "note": "Separate administrative record from legacy IRAS 129375. Does not establish participant-level independence or verify mortality outcomes independently.",
+    "status": "source supported; human pending",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "b49f2f7783658fcab51bcc7de254181571a045079c7b3e9fd0202fbe7b651d90"
+  },
+  {
+    "id": "scope-edgefirm",
+    "trial": "SEARCH GAP · severity adjudication",
+    "label": "EDGEFIRM includes some grade II MR",
+    "candidate": "Awaiting classification; no outcome-based exclusion",
+    "source_data": "Official PubMed abstract specifies significant atrial FMR: greater than grade II or grade II with hemodynamic relevance, and 2:1 randomization. This is a design report, not efficacy results.",
+    "locator": "PMID 42503500, Study Design",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42503500/",
+    "note": "Protocol requires moderate-to-severe/severe MR. Assess separable eligible stratum and define grade mapping before seeing results. Do not exclude HFpEF or atrial phenotype alone.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "field_sha256": "31623303a86e4233c18e3560e7869fcc077f2829b92292e41d5dde01484e0e38"
+  },
+  {
+    "id": "scope-stress",
+    "trial": "SEARCH GAP · severity adjudication",
+    "label": "Stress-induced versus resting MR severity",
+    "candidate": "TIMER and MARCER remain awaiting classification",
+    "source_data": "TIMER design describes moderate 2+ MR at rest with 3+ or 4+ at stress. MARCER registry mirror describes nonsevere at rest with exercise-induced severe MR.",
+    "locator": "TIMER design abstract; MARCER registry mirror Study overview",
+    "url": "https://doi.org/10.1093/ehjvshd/xwag090",
+    "note": "Apply same severity rule to both trials; protocol does not specify stress-only inclusion. Do not amend after observing treatment effects; no new pool input.",
+    "status": "open eligibility/missing-evidence issue",
+    "representation": "Source facts transcribed/paraphrased from web retrieval; not a screenshot",
+    "retrieved_date": "2026-12-15",
+    "human_verified": false,
+    "additional_sources": [
+      {
+        "url": "https://trials.publicdato.com/study/NCT07709208",
+        "label": "MARCER registry mirror; official record not confirmed"
+      }
+    ],
+    "field_sha256": "c4a40f8f43011f8d9d8d2077a9a18ad1b8d88da37aba2bcd67705b78910f2780"
+  }
+]
