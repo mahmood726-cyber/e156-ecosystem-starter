@@ -1,0 +1,161 @@
+{
+  "schema": "psx-malaria-source-version-audit-v0.1",
+  "date": "2026-12-16",
+  "status": "HOLD — AI provisional; no independent human decisions; no clinical transfer",
+  "release_allowed": false,
+  "human_decisions": [],
+  "cohort": "EFF",
+  "registry": "NCT04411836",
+  "source_document_sha256": null,
+  "prior_observations": [
+    {
+      "id": "PMID:41484619",
+      "doi": "10.1186/s12936-025-05691-1",
+      "date": "2026-01-03",
+      "values": {
+        "TQ300": 15.6,
+        "PQ14low": 27.3,
+        "PQ7high": 18.4
+      },
+      "ci_level": null,
+      "source_document_sha256": null
+    },
+    {
+      "id": "PMID:41690325",
+      "doi": "10.1016/S1473-3099(25)00729-7",
+      "date": "2026-02-11",
+      "values": {
+        "TQ300": 15.6,
+        "PQ14low": 22.1,
+        "PQ7high": 17.1
+      },
+      "ci_level": 0.9755,
+      "source_document_sha256": null
+    }
+  ],
+  "current_observations": [
+    {
+      "id": "PMID:41484619",
+      "url": "https://link.springer.com/article/10.1186/s12936-025-05691-1",
+      "version_date": "2026-01-03",
+      "meeting_date": "2025-03-27",
+      "locator": "Background, paragraph beginning In Cambodia; reference 32",
+      "values": {
+        "TQ300": 15.6,
+        "PQ14low": 27.3,
+        "PQ7high": 18.4
+      },
+      "ci_level": null,
+      "source_mode": "publisher HTML numerical transcription; CC BY 4.0 indicated; no original bytes",
+      "reference32": "10.2139/ssrn.5409116"
+    },
+    {
+      "id": "DOI:10.2139/ssrn.5409116",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5409116",
+      "posted": "2025-08-30",
+      "locator": "SSRN abstract Findings",
+      "scope": "overall trial, not Cambodia",
+      "values": {
+        "TQ300": 12.6,
+        "PQ14low": 18.5,
+        "PQ7high": 13
+      },
+      "intervals": {
+        "TQ300": [
+          9.2,
+          17.2
+        ],
+        "PQ14low": [
+          14.3,
+          23.8
+        ],
+        "PQ7high": [
+          9.4,
+          17.7
+        ]
+      },
+      "ci_level": 0.95,
+      "source_mode": "indexed preprint abstract; full text not inspected",
+      "cambodia": null
+    },
+    {
+      "id": "PMID:41690325",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/",
+      "version_date": "2026-02-11",
+      "locator": "Results, country-specific recurrence paragraph",
+      "values": {
+        "TQ300": 15.6,
+        "PQ14low": 22.1,
+        "PQ7high": 17.1
+      },
+      "ci_level": 0.9755,
+      "overall": {
+        "values": {
+          "TQ300": 12.6,
+          "PQ14low": 18.5,
+          "PQ7high": 13
+        },
+        "intervals": {
+          "TQ300": [
+            8.8,
+            18
+          ],
+          "PQ14low": [
+            13.8,
+            24.6
+          ],
+          "PQ7high": [
+            9,
+            18.5
+          ]
+        }
+      },
+      "source_mode": "indexed PMC text, not source bytes"
+    }
+  ],
+  "checks_of_versions": {
+    "publisher_notice": "Targeted DOI correction searches returned original reports, no correction located; not proof no correction exists.",
+    "publisher_final": "DOI open inaccessible; no verified Crossmark status",
+    "supplements": "Not retrieved, corrected supplements cannot be assessed",
+    "registry_history": "https://clinicaltrials.gov/study/NCT04411836?tab=history returned navigation only; version dates not retrieved",
+    "original_bytes": "Absent; earlier recorded observations preserved separately, not authenticated originals",
+    "classification": "Unresolved cross-report differences; not proven errors or resolved historical discrepancies.",
+    "preprint_link": "Stakeholder report explicitly cites SSRN 5409116 as reference 32. This establishes a citation relationship, not that the abstract contains the Cambodian numbers or that the full preprint used the same data cut."
+  },
+  "native_probes": [
+    {
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT04411836",
+      "status": "inaccessible"
+    },
+    {
+      "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=tafenoquine&retmode=json",
+      "status": "inaccessible"
+    }
+  ],
+  "formal_search_counts": null,
+  "queries": [
+    "EFFORT tafenoquine primaquine Cambodia stakeholder report 41484619 correction erratum 41690325 supplementary recurrence",
+    "EFFORT tafenoquine primaquine 10.1016/S1473-3099(25)00729-7 correction erratum registry NCT04411836 history",
+    "\"10.1186/s12936-025-05691-1\" correction",
+    "\"10.1016/S1473-3099(25)00729-7\" correction",
+    "Degaga EFFORT tafenoquine Cambodia \"22.1\" recurrence Lancet PMC",
+    "\"5409116\" EFFORT Cambodia recurrence"
+  ],
+  "next": "Retrieve full preprint versions, publisher correction/Crossmark and registry history, appendices and risk sets; preserve originals and reverify with named reviewers.",
+  "validation": {
+    "runtime": "connector V8, structural and numerical assertions",
+    "checks": {
+      "same_meeting_values": true,
+      "same_final_values": true,
+      "preprint_reference": true,
+      "chronology": true,
+      "overall_points_equal": true,
+      "different_CI_levels": true,
+      "final_intervals_wider": true,
+      "no_preprint_country_imputation": true,
+      "no_approval": true,
+      "no_formal_counts": true
+    },
+    "passed": 10
+  }
+}
