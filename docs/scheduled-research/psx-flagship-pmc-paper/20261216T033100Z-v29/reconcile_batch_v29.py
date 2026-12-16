@@ -7,7 +7,7 @@ from reconcile import canonical, digest, normalized_name, reconcile_files, stric
 P = Path(__file__).resolve().parent
 LEDGERS = ('evidence_ledger.json', 'supplement_ledger_v23.json', 'supplement_ledger_v25.json', 'supplement_ledger_v26.json', 'supplement_ledger_v27.json', 'supplement_ledger_v28.json', 'supplement_ledger_v29.json')
 # Historical candidate agreement cannot resolve these later source questions.
-HOLDS = {'r-hr': ('s23-version','s28-version'), 'r-anal': ('s27-labels',), 'r-rand': ('s23-legacy',), 'r-pico': ('s23-hfh-window','s23-lvef-change'), 'c-followup': ('s25-flow','s25-withdraw','s25-deaths'), 'm-followup': ('s26-baseline','s26-24month','s26-duplicate'), 'gap-v04-5': ('s29-achilles',), 's28-attraction': ('s29-attraction',)}
+HOLDS = {'r-hr': ('s23-version','s28-version'), 'r-time': ('s23-version','s28-version'), 'r-anal': ('s27-labels',), 'r-rand': ('s23-legacy',), 'r-pico': ('s23-hfh-window','s23-lvef-change'), 'c-followup': ('s25-flow','s25-withdraw','s25-deaths'), 'm-followup': ('s26-baseline','s26-24month','s26-duplicate'), 'gap-v04-5': ('s29-achilles',), 's28-attraction': ('s29-attraction',)}
 
 def assemble(pairs, root=P):
     """pairs maps ledger filename to [reader1 path, reader2 path]; omit unreviewed ledgers."""
