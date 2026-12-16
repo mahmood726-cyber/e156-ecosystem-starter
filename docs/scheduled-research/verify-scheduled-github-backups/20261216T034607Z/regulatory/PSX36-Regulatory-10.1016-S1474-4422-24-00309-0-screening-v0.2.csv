@@ -1,0 +1,11 @@
+family,trial_id,doi,source,disposition
+ADHERE,NCT04281472,10.1016/S1474-4422(24)00309-0,https://pubmed.ncbi.nlm.nih.gov/39304241/,Core trial
+ADHERE+,NCT04280718,,https://pubmed.ncbi.nlm.nih.gov/42463457/,Dependent extension
+ADHERE China subgroup,NCT04281472,,https://pubmed.ncbi.nlm.nih.gov/41517815/,Dependent subgroup
+ADHERE utility MID,NCT04281472,,https://pubmed.ncbi.nlm.nih.gov/42911306/,Dependent utility report
+ADHERE plain language,NCT04281472,,https://pubmed.ncbi.nlm.nih.gov/41583073/,Dependent report
+ADVANCE-CIDP 1,NCT02549170,10.1111/jns.12573,https://pubmed.ncbi.nlm.nih.gov/37314318/,Comparator; Table 2 seven deterministic contrasts reproduced
+PATH,NCT01545076,,https://pubmed.ncbi.nlm.nih.gov/29122523/,Sensitivity comparator; different composite endpoint
+PIMPA,,,,Identity and eligibility pending
+Katzberg 2013,,,,Identity and eligibility pending
+ICE,,,,Sensitivity comparator; eligibility pending

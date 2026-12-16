@@ -1,0 +1,1258 @@
+{
+  "scope": "Historical research extract, 15 December 2026. Provisional questions are included. Prior classifications are preserved and have not been readjudicated. Independent human verification pending. Hold for source checks.",
+  "records": [
+    {
+      "id": "REG-096",
+      "date": "2026-12-15",
+      "programme": "eXALT3 / ensartinib",
+      "classification": "confirmed internal reporting inconsistency (denominator definition, not numerical error)",
+      "sources": [
+        {
+          "document": "EMA/275141/2026 Corr. 1",
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/gevalka-epar-public-assessment-report_en.pdf",
+          "pdf_pages_1_based": [
+            66,
+            69,
+            75,
+            76
+          ],
+          "visual_inspection": true
+        },
+        {
+          "document": "FDA NDA 218171 integrated review",
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/218171Orig1s000IntegratedR.pdf",
+          "pdf_pages_1_based": [
+            44,
+            54
+          ],
+          "visual_inspection": true
+        },
+        {
+          "document": "Horn et al. 2021 primary trial",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8414368/",
+          "visual_inspection": false
+        }
+      ],
+      "published_ITT": {
+        "events": [
+          106,
+          98
+        ],
+        "denominators": [
+          143,
+          147
+        ],
+        "rates_pct": [
+          74.12587412587412,
+          66.66666666666667
+        ],
+        "exact_95ci_pct": [
+          [
+            66.14241263056728,
+            81.08211260389932
+          ],
+          [
+            58.42731894452231,
+            74.21877767301481
+          ]
+        ],
+        "fisher_p": 0.19849669025123484
+      },
+      "conditional_counterfactual": {
+        "assumption": "same numerator; not an actual subset analysis",
+        "denominators": [
+          137,
+          145
+        ],
+        "rates_pct": [
+          77.37226277372262,
+          67.58620689655173
+        ],
+        "fisher_p": 0.08315405401374165
+      },
+      "correction": "Clarify footnote to match ITT denominator; do not change efficacy rates. EMA amendment 1.0 dated 2017-03-14 removed measurable-disease denominator restriction.",
+      "successful_checks": [
+        "CR + PR reconciles both arms",
+        "response categories including NA and NE reconcile both ITT populations",
+        "ITT rates and rounding",
+        "both Clopper-Pearson intervals",
+        "two-sided Fisher p-value",
+        "ORR exploratory, not multiplicity controlled"
+      ],
+      "allmeta_executed": false,
+      "human_signoff": false,
+      "limitations": [
+        "Full historical register not revalidated",
+        "Original protocol/SAP and registry results not directly retrieved; regulator summaries inspected",
+        "PDF images visually inspected but not embedded due to failed download",
+        "No consultancy attribution or approval impact established"
+      ]
+    },
+    {
+      "id": "REG-097",
+      "date": "2026-12-15",
+      "programme": "Senaparib FLAMES / EU joint clinical assessment",
+      "classification": "provisional cross-table source-transfer inconsistency",
+      "reported_values": {
+        "BICR_PFS_median_senaparib_months": {
+          "table6_page19": 33.4,
+          "table10_page30": 33.3
+        },
+        "PFS2_placebo_median_lower_CI_months": {
+          "table6_page20": 34.3,
+          "table10_page31": 34.1
+        }
+      },
+      "original_page_images_inspected": [
+        19,
+        20,
+        30,
+        31,
+        53
+      ],
+      "source": "https://health.ec.europa.eu/document/download/229e816c-0ba4-4ac0-8e61-fd8479e6c64c_en?filename=hta_jca_mp_202418_senaparib_summary_report_en.pdf",
+      "resolution": "Underlying precision and analysis version not established. No impact on HR or indirect comparison established. Two related discrepancies grouped as one provisional observation.",
+      "independent_Bucher_checks": [
+        {
+          "outcome": "Central-review PFS",
+          "a": 0.44,
+          "al": 0.33,
+          "au": 0.59,
+          "b": 0.47,
+          "bl": 0.36,
+          "bu": 0.63,
+          "pub": 0.94,
+          "pl": 0.63,
+          "pu": 1.4,
+          "log_se_a": 0.14822190878552016,
+          "log_se_b": 0.14275912957536294,
+          "estimate": 0.9361702127659575,
+          "se": 0.20579092137686328,
+          "lo": 0.6254348109003569,
+          "hi": 1.4012885947435485,
+          "p": 0.7485820471649172
+        },
+        {
+          "outcome": "Investigator PFS",
+          "a": 0.44,
+          "al": 0.34,
+          "au": 0.58,
+          "b": 0.52,
+          "bl": 0.4,
+          "bu": 0.68,
+          "pub": 0.85,
+          "pl": 0.58,
+          "pu": 1.23,
+          "log_se_a": 0.13624553212506577,
+          "log_se_b": 0.13536434976075776,
+          "estimate": 0.8461538461538461,
+          "se": 0.19205820005976076,
+          "lo": 0.5807190762060246,
+          "hi": 1.2329134011553224,
+          "p": 0.3844044116766777
+        },
+        {
+          "outcome": "Second progression or death (PFS2)",
+          "a": 0.67,
+          "al": 0.48,
+          "au": 0.94,
+          "b": 0.88,
+          "bl": 0.63,
+          "bu": 1.22,
+          "pub": 0.76,
+          "pl": 0.48,
+          "pu": 1.22,
+          "log_se_a": 0.17145249269441656,
+          "log_se_b": 0.16859344855656222,
+          "estimate": 0.7613636363636364,
+          "se": 0.2404572896531173,
+          "lo": 0.475237555649599,
+          "hi": 1.2197575294412626,
+          "p": 0.2568545122672411
+        }
+      ],
+      "primary_publications": [
+        "https://doi.org/10.1038/s41591-024-03003-9",
+        "https://doi.org/10.1200/JCO.22.01003"
+      ],
+      "allmeta_executed": false,
+      "human_signoff": false,
+      "historical_register_revalidated": false
+    },
+    {
+      "id": "REG-098",
+      "date": "2026-12-15",
+      "programme": "Daraxonrasib RASolute 302 (NCT06625320)",
+      "classification": "provisional analysis-version / population-transfer query; displayed discrepancies visually confirmed; underlying error not established",
+      "source": "https://www.ema.europa.eu/en/documents/assessment-report/rasonque-epar-public-assessment-report_en.pdf",
+      "source_rows": [
+        [
+          "Figure 28 (PDF p131)",
+          248,
+          252,
+          124,
+          170,
+          12.42,
+          6.77,
+          0.49,
+          0.38,
+          0.62,
+          "https://www.ema.europa.eu/en/documents/assessment-report/rasonque-epar-public-assessment-report_en.pdf#page=131"
+        ],
+        [
+          "Table 53 (PDF p131)",
+          248,
+          252,
+          124,
+          169,
+          12.4,
+          6.7,
+          0.49,
+          0.39,
+          0.62,
+          "https://www.ema.europa.eu/en/documents/assessment-report/rasonque-epar-public-assessment-report_en.pdf#page=131"
+        ],
+        [
+          "SmPC Table 4 (PDF p11)",
+          248,
+          252,
+          124,
+          169,
+          12.4,
+          6.7,
+          0.49,
+          0.39,
+          0.62,
+          "https://www.ema.europa.eu/en/documents/product-information/rasonque-epar-product-information_en.pdf#page=11"
+        ]
+      ],
+      "section_9_3": {
+        "deaths": 270,
+        "median_treatment": 12.4,
+        "median_control": 6.8,
+        "HR": 0.49,
+        "CI": [
+          0.38,
+          0.63
+        ]
+      },
+      "section_5_3_discussion": {
+        "G12_deaths": 269,
+        "G12_median_treatment": 12.2,
+        "G12_HR_CI": [
+          0.38,
+          0.63
+        ]
+      },
+      "checks": {
+        "table_deaths": 293,
+        "figure_deaths": 294,
+        "table_control_percent": 67.1,
+        "figure_control_percent": 67.5,
+        "figure_control_median_rounded": 6.8,
+        "table_control_deaths_plus_censored": 252,
+        "original_cutoff_total_deaths": 220,
+        "randomised_total": 500,
+        "treated_total": 455,
+        "G12_total": 459
+      },
+      "page_images_inspected": {
+        "EMA": [
+          131,
+          132,
+          143,
+          195,
+          197
+        ],
+        "SmPC": [
+          11
+        ]
+      },
+      "primary_publication": "https://doi.org/10.1056/NEJMoa2605555",
+      "FDA": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/220910Orig1s000MultidisciplineR.pdf",
+      "limitations": "No updated patient-level data/CSR/SAP; publication and FDA primary cutoff only. Common clinical cutoff may have different data freezes. No causal conclusion or clinical/model impact. No full historical register located. No image bytes: DNS failure.",
+      "allmeta_executed": false,
+      "human_signoff": false
+    },
+    {
+      "id": "REG-099",
+      "date": "2026-12-15",
+      "classification": "confirmed reporting discrepancy",
+      "document": "Norwegian Medical Products Agency ID2024_071, 16 June 2025, printed p41 section 2.7.1 vs Table 14",
+      "published_narrative": {
+        "n": 13,
+        "N": 211,
+        "percent": 6.2
+      },
+      "corroborated_count": {
+        "n": 18,
+        "N": 211,
+        "percent": 8.5
+      },
+      "sources": [
+        {
+          "url": "https://www.nyemetoder.no/49d7f6/contentassets/ca690fd494264d3d9d6a6aec56e220d7/id2024_071_akoramidis-beyontra_attr-cm---metodevurdering---offentlig-versjon.pdf#page=42",
+          "locator": "p41 section 2.7.1 and Table 14",
+          "image_checked": true
+        },
+        {
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/beyonttra-epar-public-assessment-report_en.pdf#page=130",
+          "locator": "Table 22 p130",
+          "image_checked": true
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2024/216540Orig1s000IntegratedR.pdf#page=84",
+          "locator": "Table 27 printed p67",
+          "image_checked": false
+        },
+        {
+          "url": "https://doi.org/10.1016/j.jacc.2024.11.042",
+          "locator": "Safety Outcomes"
+        },
+        {
+          "url": "https://www.nice.org.uk/guidance/ta1121/documents/committee-papers#page=112",
+          "locator": "Bayer submission Table 33 printed p110"
+        }
+      ],
+      "successful_checks": {
+        "Bucher_OR": 1.5064842516413195,
+        "CI95": [
+          0.707154587604149,
+          3.209333348359361
+        ],
+        "safety_n": 632,
+        "mITT_n": 611
+      },
+      "counterfactual_only": {
+        "Bucher_OR": 2.1399401645474945,
+        "CI95": [
+          0.953472972441988,
+          4.8028041068801
+        ]
+      },
+      "impact": "Narrative count differs; published Table 14 indirect OR is reproduced. No decision or model error established.",
+      "allmeta": "not executed; independent Bucher calculation",
+      "human_signoff": false,
+      "limitations": [
+        "Original Norway and EMA pages visually checked; FDA and NICE page images not obtained.",
+        "No screenshot redistribution: factual transcription only.",
+        "No individual records or full model/SAP reviewed.",
+        "CI nominal; assumptions of transitivity not established."
+      ]
+    },
+    {
+      "id": "REG-100",
+      "date": "2026-12-15",
+      "classification": "confirmed reporting discrepancy",
+      "sources": [
+        {
+          "source": "EMA narrative p92",
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/itovebi-epar-public-assessment-report_en.pdf#page=92",
+          "endpoint": "OS",
+          "subgroup": "age >=65",
+          "cutoff": "2024-11-15",
+          "hr": 1.65,
+          "lower": 0.77,
+          "upper": 3.15,
+          "log_hr": 0.5007752879124892,
+          "se_from_ci_width": 0.3593793920846809,
+          "nominal_weight": 7.7427218973387,
+          "midpoint": 1.5574016822900891,
+          "rounded_midpoint_min": 1.551104445226046,
+          "rounded_midpoint_max": 1.5636895471927923,
+          "status": "discrepant"
+        },
+        {
+          "source": "EMA Figure 14 p80",
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/itovebi-epar-public-assessment-report_en.pdf#page=80",
+          "endpoint": "OS",
+          "subgroup": "age >=65",
+          "cutoff": "2024-11-15",
+          "hr": 1.65,
+          "lower": 0.77,
+          "upper": 3.51,
+          "log_hr": 0.5007752879124892,
+          "se_from_ci_width": 0.3869848983704546,
+          "nominal_weight": 6.677470298697267,
+          "midpoint": 1.643989051058431,
+          "rounded_midpoint_min": 1.6374751906517546,
+          "rounded_midpoint_max": 1.650492350785062,
+          "status": "corroborated"
+        },
+        {
+          "source": "G-BA resolution p5",
+          "url": "https://www.g-ba.de/downloads/39-1464-7695/2026-02-19_AM-RL-XII-XIIa_Inavolisib_D-1222_EN.pdf#page=5",
+          "endpoint": "OS",
+          "subgroup": "age >=65",
+          "cutoff": "2024-11-15",
+          "hr": 1.65,
+          "lower": 0.77,
+          "upper": 3.51,
+          "log_hr": 0.5007752879124892,
+          "se_from_ci_width": 0.3869848983704546,
+          "nominal_weight": 6.677470298697267,
+          "midpoint": 1.643989051058431,
+          "rounded_midpoint_min": 1.6374751906517546,
+          "rounded_midpoint_max": 1.650492350785062,
+          "status": "corroborated"
+        }
+      ],
+      "visual_pages_checked": [
+        "EMA p80",
+        "EMA p81",
+        "EMA p91",
+        "EMA p92",
+        "G-BA p5"
+      ],
+      "primary_trial": "https://doi.org/10.1056/NEJMoa2501796",
+      "independent_calculation": "log-Wald symmetry and rounding bounds; no Cox reproduction",
+      "weight_inflation_percent": 15.952921555476717,
+      "successful_checks": {
+        "older_n": 59,
+        "older_deaths": 27,
+        "all_n": 325,
+        "all_deaths": 154,
+        "maturity_pct": 47.38461538461539,
+        "stratified_primary_hr": 0.67,
+        "unstratified_plot_hr": 0.76
+      },
+      "excluded_candidate": "Search snippet paired preceding PFS figure with OS figure heading. Original image shows two separate figures; no endpoint mislabel.",
+      "allmeta": "not executed",
+      "human_signoff": false,
+      "limitations": [
+        "No original CSR/SAP or patient-level data",
+        "Full historic register not retrieved; targeted dedup only",
+        "Transcriptions, no PDF crops redistributed"
+      ]
+    },
+    {
+      "id": "REG-101",
+      "date": "2026-12-15",
+      "classification": "confirmed reporting discrepancy (missing decimal in original EMA Table 20); reclassified from provisional on 2026-12-15",
+      "sources": [
+        {
+          "source": "EMA Table 20 p62",
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/mnexspike-epar-public-assessment-report_en.pdf#page=62",
+          "gmr": 1.24,
+          "lower": 1.128,
+          "upper": 1362,
+          "log_gmr": 0.2151113796169455,
+          "se_from_width": 1.8102712585799976,
+          "weight": 0.30514951745336905,
+          "status": "original page visually verified; printed 1362"
+        },
+        {
+          "source": "EMA Table 11 p51",
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/mnexspike-epar-public-assessment-report_en.pdf#page=51",
+          "gmr": 1.24,
+          "lower": 1.128,
+          "upper": 1.362,
+          "log_gmr": 0.2151113796169455,
+          "se_from_width": 0.048088789451901426,
+          "weight": 432.4265101154247,
+          "status": "original page visually verified; 1.362"
+        },
+        {
+          "source": "EMA Table 36 p112",
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/mnexspike-epar-public-assessment-report_en.pdf#page=112",
+          "gmr": 1.24,
+          "lower": 1.128,
+          "upper": 1.362,
+          "log_gmr": 0.2151113796169455,
+          "se_from_width": 0.048088789451901426,
+          "weight": 432.4265101154247,
+          "status": "visual corroboration"
+        },
+        {
+          "source": "EU trial register",
+          "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2023-000884-30/results",
+          "gmr": 1.24,
+          "lower": 1.128,
+          "upper": 1.362,
+          "log_gmr": 0.2151113796169455,
+          "se_from_width": 0.048088789451901426,
+          "weight": 432.4265101154247,
+          "status": "sponsor-posted results"
+        }
+      ],
+      "external_corroboration": [
+        "https://www.fda.gov/media/187164/download#page=21",
+        "https://doi.org/10.1016/S1473-3099(25)00236-1"
+      ],
+      "analysis": "Approximate normal-quantile log-CI width sensitivity only (not reconstructed ANCOVA SE); corrected midpoint 1.23949, erroneous midpoint 39.19612. Duplicate source reports must not be pooled. No impact on noninferiority conclusion; no downstream misuse shown.",
+      "successful_checks": [
+        "621+568=1189 PPIS",
+        "560+617=1177 PPSE cases",
+        "560/5679=9.9% and 617/5687=10.8%",
+        "560/40778*100=1.373 and 617/40781.7*100=1.513",
+        "rVE lower alpha-adjusted bound -6.58 > -10 NI margin",
+        "519/621=83.6%, 414/568=72.9%; difference 10.6876 percentage points rounds to 10.7",
+        "10631.9/8576.5=1.23965487 rounds to 1.240",
+        "GMR lower 1.128 > noninferiority margin 0.667; efficacy 99.4% interval separately assessed"
+      ],
+      "limitations": [
+        "Original pages 62, 51 and 112 visually inspected in current run; p52 image retrieval failed, footnote text available",
+        "PDF bytes unavailable locally (DNS failure); factual transcription only",
+        "No original SAP/CSR or participant data",
+        "Full historical register unavailable; targeted deduplication only",
+        "AllMeta not executed; independent calculation"
+      ],
+      "human_signoff": false,
+      "reclassified_to_confirmed": 1
+    },
+    {
+      "id": "REG-102",
+      "date": "2026-12-15",
+      "classification": "provisional model provenance query",
+      "sources": [
+        "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219908Orig1s000MultidisciplineR.pdf#page=135",
+        "https://doi.org/10.1200/JCO-25-02643",
+        "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219908Orig1s000MultidisciplineR.pdf#page=138"
+      ],
+      "checks": [
+        {
+          "contrast": "A/C",
+          "log_coefficient": -1.4122,
+          "coefficient_rounding_half_width": 0.00005,
+          "reported_hr": 0.24,
+          "exp_coefficient": 0.24360675832421003,
+          "rounding_low": 0.24359457829079717,
+          "rounding_high": 0.24361893896663978,
+          "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219908Orig1s000MultidisciplineR.pdf#page=135",
+          "interpretation": "same-fit conditional check; not pooled"
+        },
+        {
+          "contrast": "B/C",
+          "log_coefficient": -1.1779,
+          "coefficient_rounding_half_width": 0.00005,
+          "reported_hr": 0.33,
+          "exp_coefficient": 0.3079247019763461,
+          "rounding_low": 0.3079093061261467,
+          "rounding_high": 0.30794009859635724,
+          "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219908Orig1s000MultidisciplineR.pdf#page=135",
+          "interpretation": "same-fit conditional check; not pooled"
+        },
+        {
+          "contrast": "A/B",
+          "log_coefficient": -0.2343,
+          "coefficient_rounding_half_width": 0.0001,
+          "reported_hr": 0.76,
+          "exp_coefficient": 0.791124442958536,
+          "rounding_low": 0.7910453344697306,
+          "rounding_high": 0.791203559358586,
+          "source": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2026/219908Orig1s000MultidisciplineR.pdf#page=135",
+          "interpretation": "same-fit conditional check; not pooled"
+        }
+      ],
+      "successful_checks": [
+        "ITT 392",
+        "PFS disposition sums A=131 B=130 C=131",
+        "OS deaths 99",
+        "primary HRs corroborated",
+        "score CI not assumed Wald",
+        "hierarchical OS and exploratory direct comparison distinguished"
+      ],
+      "limitations": [
+        "original target PDF image unavailable",
+        "separate model fits could explain differences",
+        "CSR and full SAP not reviewed",
+        "historical dedup incomplete"
+      ],
+      "allmeta": "not executed; coefficient identity check, no Cox re-fit",
+      "baseline_reported_observations": 101
+    },
+    {
+      "id": "REG-103",
+      "date": "2026-12-15",
+      "classification": "confirmed reporting discrepancy",
+      "confirmed": "Table 20 p41, 47/107 is 43.9%, not 44.8%; 47/105 gives 44.8%; 47+60=107.",
+      "related_provisional": "p102 text 43/105 (40.9%) vs p41 and SmPC p22 43/107 (40.2%); p102 screenshot failed. 43/105 rounds to 41.0%. Not counted separately.",
+      "sources": [
+        "https://www.ema.europa.eu/en/documents/variation-report/piqray-vr-0000317159-epar-assessment-report-variation_en.pdf#page=41",
+        "https://www.ema.europa.eu/en/documents/variation-report/piqray-vr-0000317159-epar-assessment-report-variation_en.pdf#page=102",
+        "https://www.ema.europa.eu/en/documents/product-information/piqray-epar-product-information_en.pdf#page=22",
+        "https://aacrjournals.org/clincancerres/article/32/4_Supplement/RF7-02/774096"
+      ],
+      "visual_pages": [
+        "assessment PDF p41",
+        "product information PDF p22"
+      ],
+      "checks": [
+        "105+107=212",
+        "47+60=107",
+        "34+71=105",
+        "67+9=76",
+        "87+9=96",
+        "50/107=46.7%",
+        "43/107=40.2%",
+        "OS nominal p distinguished from confirmatory PFS"
+      ],
+      "allmeta": "not executed; independent arithmetic only",
+      "limitations": "No full historical register, CSR, SAP or IPD. No embedded images; download DNS failed."
+    },
+    {
+      "id": "REG-104",
+      "date": "2026-12-15",
+      "programme": "RESMAIN / resminostat / NIHR Innovation Observatory",
+      "classification": "confirmed reporting discrepancy (missing decimal and wrong endpoint confidence interval grouped as one source-transfer case)",
+      "sources": [
+        {
+          "url": "https://www.io.nihr.ac.uk/wp-content/uploads/2024/06/37642-Resminostat-for-Mycosis-Fungoides-or-Sezary-Syndrome-V2.0-JUN2024-NON-CONF.pdf#page=4",
+          "location": "p4",
+          "endpoint": "TTNT",
+          "hr": 594,
+          "ci": [
+            0.424,
+            0.916
+          ]
+        },
+        {
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/kinselby-epar-refusal-public-assessment-report_en.pdf#page=81",
+          "location": "Table 19 p81",
+          "endpoint": "TTNT",
+          "hr": 0.594,
+          "ci": [
+            0.428,
+            0.825
+          ]
+        },
+        {
+          "url": "https://www.4sc.com/news/4sc-landmark-resmain-study-data-presented-at-the-5th-world-congress-of-cutaneous-lymphomas/",
+          "location": "April 2024 release",
+          "endpoint": "TTNT",
+          "hr": 0.594,
+          "ci": [
+            0.428,
+            0.825
+          ]
+        },
+        {
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/kinselby-epar-refusal-public-assessment-report_en.pdf#page=78",
+          "location": "Table 16 p78",
+          "endpoint": "PFS",
+          "hr": 0.623,
+          "ci": [
+            0.424,
+            0.916
+          ]
+        }
+      ],
+      "visual_verification": "NIHR p4 inspected; EMA p81 and p107 image retrieval failed; corroboration by sponsor official release and EMA text",
+      "checks": {
+        "population": "100+101=201",
+        "TTNT_events": "69+31=100; 85+16=101",
+        "control_TTNT_pct": 84.15841584158416,
+        "PFS_median_relative_increase_pct": 97.61904761904762,
+        "TTNT_crossover_pct": 84.70588235294117,
+        "multiplicity": "EMA p107 explicitly exploratory; p=.002 nominal",
+        "weight_ratio_if_only_decimal_fixed": 0.7258578811210691
+      },
+      "limitations": "Referenced Optimum Strategic Communications 2023 release unavailable; later sponsor April 2024 release pre-dates briefing and agrees with EMA. Origin of error unknown. Full CSR/SAP unavailable. No human sign-off or AllMeta run. Historical dedup incomplete. No actual downstream model use established."
+    },
+    {
+      "id": "REG-105",
+      "date": "2026-12-15",
+      "programme": "Mounjaro / SURPASS-CVOT / REWIND target-population ITC",
+      "classification": "confirmed reporting discrepancy (cross-document denominator labels; related table completeness omission)",
+      "sources": [
+        {
+          "url": "https://www.ema.europa.eu/en/documents/variation-report/mounjaro-h-c-005620-vr-0000310637-epar-assessment-report-variation_en.pdf",
+          "pages": [
+            25,
+            44,
+            68,
+            69,
+            70
+          ],
+          "visual_inspection": true
+        },
+        {
+          "url": "https://doi.org/10.2337/dc26-0298",
+          "locator": "Results and Figure 1; article PDF pp4,6 indexed text",
+          "visual_inspection": false
+        },
+        {
+          "url": "https://doi.org/10.1056/NEJMoa2505928",
+          "locator": "primary SURPASS-CVOT publication"
+        }
+      ],
+      "findings": {
+        "header": {
+          "EMA": {
+            "dulaglutide": 1044,
+            "placebo": 1011
+          },
+          "paper": {
+            "dulaglutide": 1011,
+            "placebo": 1044
+          }
+        },
+        "MACE4": "Table 35 p70 omits SURPASS tirzepatide row; Figure 9 p44 reports 1089/6586; weighted incidence rate not inferred"
+      },
+      "impact": "crude RR 0.760878 vs 0.811361 using correct labels; not Cox HR or ITC re-estimate",
+      "successful_checks": [
+        "5 adjusted indirect point estimates compatible with rounded products",
+        "MACE-4 unadjusted event proportions reconcile",
+        "both REWIND target denominators sum to 2055",
+        "SURPASS mITT 13165; 134 exclusions",
+        "primary 95.3% CI vs ordinary 95% ITC intervals distinguished",
+        "SUMMIT CV vs CV/undetermined death definitions distinguished"
+      ],
+      "methodological_concerns": "No new independent methodological error; cross-study transportability and exploratory status not counted",
+      "provisional_queries": [],
+      "allmeta": "Not executed; independent arithmetic and summary-level log-Wald approximation",
+      "limitations": [
+        "Original EMA pages visually inspected; local download DNS failure; factual transcriptions only",
+        "Article page-image retrieval failed; indexed primary article results and figure legend corroborate",
+        "No SAP, CSR, IPD or original adjusted incidence rates for omitted row",
+        "Targeted historical search only; earlier 95 register entries not fully available",
+        "No human reviewer sign-off"
+      ]
+    },
+    {
+      "id": "REG-106",
+      "date": "2026-12-15",
+      "programme": "eXALT3 / ensartinib / intracranial complete response",
+      "classification": "confirmed historical wording discrepancy; later regulatory table and label correct; not a current label error",
+      "related": "REG-096 concerns the systemic ORR denominator footnote, a separate endpoint and document.",
+      "sources": [
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/218171Orig1s000AdminCorres.pdf#page=6",
+          "locator": "printed p4, PDF p6, 10 Nov 2020 meeting minutes",
+          "visual_inspection": true
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/218171Orig1s000IntegratedR.pdf#page=55",
+          "locator": "printed p42, PDF p55, Table 20; cutoff 1 July 2020",
+          "visual_inspection": true
+        },
+        {
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/gevalka-epar-public-assessment-report_en.pdf#page=77",
+          "locator": "p77 Table 26; 17 Sep 2026",
+          "visual_inspection": false
+        },
+        {
+          "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1e1b2f79-678a-472a-b924-66909c8a4b2e",
+          "locator": "Table 7"
+        },
+        {
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8414368/",
+          "locator": "primary paper, different analysis subset"
+        }
+      ],
+      "findings": {
+        "reported_responder_percentage": 24,
+        "correct_responder_percentage": 40,
+        "correct_baseline_percentage": 23.529411764705884,
+        "counts": {
+          "complete": 4,
+          "partial": 6,
+          "responders": 10,
+          "baseline_measurable": 17
+        }
+      },
+      "successful_checks": [
+        "4+6=10",
+        "10/17=58.8%",
+        "2+3=5 comparator responses",
+        "5/24=20.8%",
+        "both ORR exact binomial intervals reproduce FDA Table 20",
+        "primary paper 7/11 and 4/19 distinguished as different subset",
+        "PFS/OS hierarchy distinguished from exploratory CNS response"
+      ],
+      "provisional_queries": [],
+      "methodological_concerns": [],
+      "allmeta": "not executed; independent exact binomial calculations, no meta-analysis",
+      "human_signoff": false,
+      "limitations": [
+        "earlier 95 records unavailable; targeted search only",
+        "EMA image failed, FDA two original pages inspected",
+        "FDA PDF local download DNS failed, no authentic crops embedded",
+        "full original SAP and CSR not retrieved; FDA SAP summary inspected",
+        "no actual downstream misuse or consultancy responsibility established"
+      ],
+      "data": [
+        {
+          "arm": "ensartinib",
+          "endpoint": "CR among baseline measurable CNS",
+          "events": 4,
+          "denominator": 17,
+          "rate": 0.23529411764705882,
+          "exact_95ci_lower": 0.0681077404373539,
+          "exact_95ci_upper": 0.4989932732045801,
+          "source": "https://www.ema.europa.eu/en/documents/assessment-report/gevalka-epar-public-assessment-report_en.pdf#page=77"
+        },
+        {
+          "arm": "ensartinib",
+          "endpoint": "CR among CNS responders",
+          "events": 4,
+          "denominator": 10,
+          "rate": 0.4,
+          "exact_95ci_lower": 0.12155225811982723,
+          "exact_95ci_upper": 0.7376219233930549,
+          "source": "https://www.ema.europa.eu/en/documents/assessment-report/gevalka-epar-public-assessment-report_en.pdf#page=77"
+        },
+        {
+          "arm": "ensartinib",
+          "endpoint": "ORR among baseline measurable CNS",
+          "events": 10,
+          "denominator": 17,
+          "rate": 0.5882352941176471,
+          "exact_95ci_lower": 0.3292471539467574,
+          "exact_95ci_upper": 0.8155630382160534,
+          "source": "https://www.ema.europa.eu/en/documents/assessment-report/gevalka-epar-public-assessment-report_en.pdf#page=77"
+        },
+        {
+          "arm": "crizotinib",
+          "endpoint": "CR among baseline measurable CNS",
+          "events": 2,
+          "denominator": 24,
+          "rate": 0.08333333333333333,
+          "exact_95ci_lower": 0.010256341281364737,
+          "exact_95ci_upper": 0.2699728015576036,
+          "source": "https://www.ema.europa.eu/en/documents/assessment-report/gevalka-epar-public-assessment-report_en.pdf#page=77"
+        },
+        {
+          "arm": "crizotinib",
+          "endpoint": "ORR among baseline measurable CNS",
+          "events": 5,
+          "denominator": 24,
+          "rate": 0.20833333333333334,
+          "exact_95ci_lower": 0.0713186171980547,
+          "exact_95ci_upper": 0.42151284363723296,
+          "source": "https://www.ema.europa.eu/en/documents/assessment-report/gevalka-epar-public-assessment-report_en.pdf#page=77"
+        }
+      ]
+    },
+    {
+      "id": "REG-107",
+      "date": "2026-12-15",
+      "programme": "FLAMES / senaparib / EU JCA MP 202418 v1.0",
+      "classification": "confirmed minor reporting discrepancy (safety percentage); associated footnote cross-reference error",
+      "priority": "low; no established clinical or model impact",
+      "distinct_from": "REG-097 repeated survival summaries Tables 6 and 10; rechecked, not counted again",
+      "source": "https://health.ec.europa.eu/document/download/229e816c-0ba4-4ac0-8e61-fd8479e6c64c_en?filename=hta_jca_mp_202418_senaparib_summary_report_en.pdf",
+      "visual_pages_this_run": [
+        18,
+        20,
+        25,
+        31,
+        36,
+        37,
+        57
+      ],
+      "corroboration": [
+        {
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/sepalna-epar-public-assessment-report_en.pdf#page=127",
+          "cutoff": "2025-12-31",
+          "visual": false
+        },
+        {
+          "url": "https://doi.org/10.1038/s41591-024-03003-9",
+          "cutoff": "earlier interim",
+          "visual": false
+        }
+      ],
+      "published": {
+        "n": 27,
+        "N": 133,
+        "percent": 20.2,
+        "footnote_PICO": 1
+      },
+      "corrected": {
+        "percent": 20.3,
+        "footnote_PICO": 2
+      },
+      "successful_checks": [
+        {
+          "field": "any AE active",
+          "n": 269,
+          "N": 270,
+          "reported_percent": 99.6,
+          "recalculated_percent": 99.62962962962963
+        },
+        {
+          "field": "any AE placebo",
+          "n": 130,
+          "N": 133,
+          "reported_percent": 97.7,
+          "recalculated_percent": 97.74436090225564
+        },
+        {
+          "field": "serious AE active",
+          "n": 77,
+          "N": 270,
+          "reported_percent": 28.5,
+          "recalculated_percent": 28.51851851851852
+        },
+        {
+          "field": "serious AE placebo",
+          "n": 5,
+          "N": 133,
+          "reported_percent": 3.8,
+          "recalculated_percent": 3.7593984962406015
+        },
+        {
+          "field": "grade ≥3 active",
+          "n": 182,
+          "N": 270,
+          "reported_percent": 67.4,
+          "recalculated_percent": 67.4074074074074
+        },
+        {
+          "field": "AE-related death active",
+          "n": 0,
+          "N": 270,
+          "reported_percent": 0,
+          "recalculated_percent": 0
+        },
+        {
+          "field": "AE-related death placebo",
+          "n": 0,
+          "N": 133,
+          "reported_percent": 0,
+          "recalculated_percent": 0
+        },
+        {
+          "field": "discontinuation active",
+          "n": 14,
+          "N": 270,
+          "reported_percent": 5.2,
+          "recalculated_percent": 5.185185185185185
+        },
+        {
+          "field": "discontinuation placebo",
+          "n": 0,
+          "N": 133,
+          "reported_percent": 0,
+          "recalculated_percent": 0
+        },
+        {
+          "field": "interruption active",
+          "n": 207,
+          "N": 270,
+          "reported_percent": 76.7,
+          "recalculated_percent": 76.66666666666667
+        },
+        {
+          "field": "interruption placebo",
+          "n": 26,
+          "N": 133,
+          "reported_percent": 19.5,
+          "recalculated_percent": 19.548872180451127
+        }
+      ],
+      "additional_TFST_Bucher_check": {
+        "inputs": [
+          0.48,
+          0.36,
+          0.62,
+          0.52,
+          0.4,
+          0.67
+        ],
+        "calculated": {
+          "hr": 0.923076923076923,
+          "lo": 0.6346153314702871,
+          "hi": 1.3426574550965664,
+          "p": 0.6754363228765634
+        },
+        "published": [
+          0.92,
+          0.63,
+          1.34,
+          0.675
+        ],
+        "method": "independent trials, approximate log-Wald SE; published p-value not required to match from rounded inputs"
+      },
+      "not_new_errors": [
+        "REG-097 unresolved repeated PFS2 median lower bound 34.3 vs 34.1",
+        "later EMA cutoff has one additional any AE placebo and one additional active discontinuation; not like-for-like",
+        "JCA already flags unequal safety observation periods, nonmultiplicity controlled indirect results, and dossier VAS interval correction; not discovery credit"
+      ],
+      "allmeta_executed": false,
+      "human_signoff": false,
+      "limitations": [
+        "Full historical REG-001–095 register unavailable; targeted library search and local REG-096–106 checked",
+        "EMA page screenshot failed; earlier primary trial text corroborates count, later EMA text corroborates rate; full SAP and CSR not retrieved",
+        "PDF download DNS failure; no embedded screenshots; factual transcription only",
+        "No underlying model or consultancy responsibility established"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "programme": "DeFi / nirogacestat (NCT03785964)",
+      "allmeta_executed": false,
+      "human_signoff": false,
+      "id": "REG-108",
+      "classification": "provisional query — tipping-point threshold definition",
+      "sources": [
+        {
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/ogsiveo-epar-public-assessment-report_en.pdf",
+          "page": 107,
+          "visual_inspection": true
+        },
+        {
+          "url": "https://doi.org/10.1056/NEJMoa2210140",
+          "visual_inspection": false
+        }
+      ],
+      "reported": {
+        "proportion_threshold_percent": 60,
+        "count_threshold": 13,
+        "N": 22,
+        "placebo_potentially_informative_censoring": 12,
+        "worst_case_HR": 0.93,
+        "worst_case_CI": [
+          0.58,
+          1.49
+        ]
+      },
+      "calculation": {
+        "13_of_22_percent": 59.09090909090909,
+        "14_of_22_percent": 63.63636363636363,
+        "minimum_integer_for_exact_60_percent": 14,
+        "maximum_placebo_count_for_equal_or_lower_fraction_at_13": 7
+      },
+      "interpretation": "13/22 rounds to 59% at integer precision but 60% to nearest ten percentage points; a rounded scenario grid could explain this. Ask for underlying tipping-point grid; do not assume 14 is the actual tipping point. Informative censoring already acknowledged, not discovery credit.",
+      "limitations": [
+        "Full tipping-point grid, event times, CSR and SAP unavailable; no refit. Earlier 95 entries not exhaustively checked."
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "programme": "DeFi / nirogacestat (NCT03785964)",
+      "allmeta_executed": false,
+      "human_signoff": false,
+      "id": "REG-109",
+      "classification": "provisional source-transfer query — original page not visually confirmed",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/GID-TA11559/documents/committee-papers",
+          "page": 37,
+          "visual_inspection": false
+        },
+        {
+          "url": "https://doi.org/10.1056/NEJMoa2210140",
+          "location": "Safety section and Table 2",
+          "visual_inspection": false
+        }
+      ],
+      "reported": {
+        "footnote_active": 69,
+        "footnote_placebo": 71,
+        "footnote_total": 141,
+        "row_placebo_numerator": 70,
+        "row_placebo_denominator": 72,
+        "row_placebo_percent": 97,
+        "row_total_numerator": 139,
+        "row_total_denominator": 141,
+        "row_total_percent": 99
+      },
+      "calculation": {
+        "footnote_sum": 140,
+        "corroborated_sum": 141,
+        "70_of_72_percent": 97.22222222222223,
+        "70_of_71_percent": 98.59154929577464,
+        "139_of_141_percent": 98.58156028368795
+      },
+      "interpretation": "Indexed sponsor text has inconsistent footnote; primary paper and table row support placebo N=72. PDF image retrieval failed. No economic model input error established.",
+      "limitations": [
+        "NICE PDF screenshot unavailable; no confirmation of visible printed field; earlier 95 entries not exhaustively checked."
+      ]
+    },
+    {
+      "id": "REG-110",
+      "date": "2026-12-15",
+      "programme": "DeFi / nirogacestat (NCT03785964)",
+      "classification": "provisional source-transfer query, target NICE image unavailable",
+      "sources": [
+        {
+          "url": "https://www.nice.org.uk/guidance/gid-ta11559/documents/committee-papers#page=34",
+          "location": "printed p32, PDF p34",
+          "visual_inspection": false
+        },
+        {
+          "url": "https://www.nice.org.uk/guidance/gid-ta11559/documents/committee-papers#page=35",
+          "location": "printed p33, PDF p35",
+          "visual_inspection": false
+        },
+        {
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/ogsiveo-epar-public-assessment-report_en.pdf#page=78",
+          "location": "Table 18 p78",
+          "visual_inspection": true
+        },
+        {
+          "url": "https://doi.org/10.1056/NEJMoa2210140",
+          "location": "primary publication safety section",
+          "visual_inspection": false
+        }
+      ],
+      "reported_NICE_indexed": {
+        "amenorrhea_active_missing": [
+          3,
+          18
+        ],
+        "irregularity_yes_total": [
+          16,
+          22
+        ],
+        "irregularity_no_total": [
+          54,
+          73
+        ],
+        "irregularity_missing_total": [
+          4,
+          5
+        ]
+      },
+      "corroborated": {
+        "amenorrhea_active_missing": [
+          3,
+          8
+        ],
+        "irregularity_yes_total": [
+          21,
+          28
+        ],
+        "irregularity_no_total": [
+          49,
+          66
+        ],
+        "irregularity_missing_total": [
+          4,
+          5
+        ]
+      },
+      "calculations": {
+        "yes": "11+10=21; 21/74=28.378%",
+        "no": "23+26=49; 49/74=66.216%",
+        "missing": "3+1=4; 4/74=5.405%",
+        "amenorrhea_missing": "3/37=8.108%",
+        "observed_safety": "27/36=75%; separate treated WOCBP population"
+      },
+      "limitations": [
+        "NICE screenshot unavailable; direct download DNS failure",
+        "No patient-level data, CSR, or complete historical register",
+        "No treatment-effect or economic-model error established",
+        "No independent human sign-off"
+      ],
+      "allmeta_executed": false,
+      "human_signoff": false
+    },
+    {
+      "id": "REG-111",
+      "date": "2026-12-15",
+      "programme": "Redemplo / plozasiran / pooled phase 2–3 safety",
+      "classification": "confirmed internal reporting discrepancy; inferred correction, not sponsor-confirmed",
+      "sources": [
+        {
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/redemplo-epar-public-assessment-report_en.pdf",
+          "pages": [
+            108,
+            138,
+            139,
+            140,
+            142
+          ],
+          "visual_inspection": true
+        },
+        {
+          "url": "https://www.accessdata.fda.gov/drugsatfda_docs/nda/2025/219947Orig1s000IntegratedR.pdf",
+          "location": "Table 47, printed p108; Table 43 pancreatitis",
+          "visual_inspection": false
+        },
+        {
+          "url": "https://doi.org/10.1056/NEJMoa2409368",
+          "visual_inspection": false
+        }
+      ],
+      "published": "2 (4.6%) among 481 active patients",
+      "reconstructed": "22 (4.6%) = 3+6+10+3; 19+3",
+      "counterfactual": [
+        {
+          "n": 2,
+          "rate": 0.4158004158004158,
+          "rr": 0.05138105138105138,
+          "ci": [
+            0.011797327233446306,
+            0.22378055544120268
+          ],
+          "rd_pp": -7.6766851333325326,
+          "fisher_p": 3.8977227191599547e-7
+        },
+        {
+          "n": 22,
+          "rate": 4.573804573804574,
+          "rr": 0.5651915651915652,
+          "ci": [
+            0.2958928152447972,
+            1.0795852041875769
+          ],
+          "rd_pp": -3.518680975328374,
+          "fisher_p": 0.11763321350009576
+        }
+      ],
+      "limitations": [
+        "FDA corroborates denominators, not exact pooled severe numerator",
+        "No CSR/SAP or IPD; do not assume crude effects reproduce stratified risk differences",
+        "No source PDF bytes available for crop; factual transcription",
+        "Full historical register unavailable",
+        "Four active patients not accounted for by displayed maximum-severity categories; no imputation; not a confirmed discrepancy"
+      ],
+      "allmeta": "not run; independent arithmetic and approximate log-Wald RR",
+      "human_signoff": false
+    },
+    {
+      "id": "REG-112",
+      "date": "2026-12-15",
+      "programme": "Klygefa / gefurulimab / PREVAIL NCT05556096",
+      "classification": "confirmed reporting discrepancy (two related percentages); minor to moderate relevance to attrition assessment",
+      "sources": [
+        {
+          "url": "https://www.ema.europa.eu/en/documents/assessment-report/klygefa-epar-public-assessment-report_en.pdf",
+          "pages": [
+            95,
+            104
+          ],
+          "visual_inspection": true,
+          "date": "2026-09-17"
+        },
+        {
+          "url": "https://www.ema.europa.eu/en/documents/product-information/klygefa-epar-product-information_en.pdf",
+          "pages": [
+            7,
+            9
+          ],
+          "visual_inspection": false
+        },
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42507440/",
+          "visual_inspection": false
+        },
+        {
+          "url": "https://clinicaltrials.gov/study/NCT05556096",
+          "visual_inspection": false
+        }
+      ],
+      "published": "4 (5.2%) and 7 (9%)",
+      "recalculated": "4/131=3.0534%; 7/129=5.4264%",
+      "independent_descriptive_rr": {
+        "estimate": 0.5627044711014176,
+        "ci": [
+          0.1687731799922415,
+          1.8761056810808563
+        ],
+        "fisher_p": 0.37446976714302604
+      },
+      "allmeta": "not run; independent count-based calculation",
+      "human_signoff": false,
+      "limitations": [
+        "Original EMA page verified; local PDF download failed DNS, no image crop embedded",
+        "Earlier 95 entries not exhaustively deduplicated",
+        "CSR and full SAP not independently retrieved",
+        "No impact on primary model established"
+      ]
+    }
+  ]
+}
