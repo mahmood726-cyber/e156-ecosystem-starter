@@ -1,0 +1,17 @@
+{
+  "js_executed": true,
+  "python_executed": true,
+  "arm_alignment": true,
+  "position_mismatches": 4,
+  "registry_total": 13,
+  "ema_total": 12,
+  "registry_rr": 0.844811753902663,
+  "ci": [
+    0.23730641117389797,
+    3.007533155137094
+  ],
+  "rd_per_1000": -5.060486285782726,
+  "browser_tested": false,
+  "allmeta_executed": false,
+  "human_status": "pending"
+}
