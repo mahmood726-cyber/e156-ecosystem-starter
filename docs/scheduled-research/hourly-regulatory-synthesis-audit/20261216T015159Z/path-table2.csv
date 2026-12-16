@@ -1,0 +1,6 @@
+analysis,placebo_events,placebo_n,low_events,low_n,high_events,high_n
+ITT,36,57,22,57,19,58
+per_protocol,33,52,21,54,12,47
+relapse_only,32,57,19,57,11,58
+mixed_case,34,57,19,57,14,58
+complete_case,32,53,19,54,11,50
