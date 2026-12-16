@@ -1,0 +1,4 @@
+trial,source,location,endpoint,week,fmt_events,fmt_n,control_events,control_n,status,human_review
+Crothers 2021,10.3389/fmed.2026.2008823,Table 2,clinical remission,12,2,6,1,7,published review input,pending
+Crothers 2021,10.1186/s12876-021-01856-9,Results clinical and histologic outcomes,clinical remission,12,2,6,0,6,source aggregate checked,pending
+Crothers 2021,10.1186/s12876-021-01856-9,Results clinical and histologic outcomes,clinical response,12,3,6,1,6,distinct endpoint,pending
