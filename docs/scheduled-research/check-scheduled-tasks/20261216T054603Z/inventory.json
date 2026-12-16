@@ -1,0 +1,122 @@
+{
+  "version": "20261216T054603Z",
+  "checked_at": "2026-12-16T05:50:30Z",
+  "returned_tasks": 25,
+  "aggregate_counts": {
+    "paused": 82,
+    "finished": 3
+  },
+  "returned_status_counts": {
+    "active": 16,
+    "paused": 9
+  },
+  "active_safeguards": {
+    "upload_recovery_v2": 16,
+    "private_gmail_fallback": 16
+  },
+  "latest_run_classification": {
+    "completed": 15,
+    "in_progress": 1,
+    "failed": 0,
+    "requires_user_action": 0,
+    "missed": 0
+  },
+  "active": [
+    [
+      "Automation_45a54322359c81919395d40d9ca27d18",
+      "PSX flagship PMC paper",
+      "completed"
+    ],
+    [
+      "Automation_b662d42328708191ab63bd59bdc48b70",
+      "PSX AF Flagship Paper",
+      "completed"
+    ],
+    [
+      "6b207e932a808191a16b7d82b116d800",
+      "PSX TB Flagship",
+      "completed"
+    ],
+    [
+      "Automation_3a392c7be78c81918b28c347a00e4573",
+      "PSX Malaria Flagship",
+      "completed"
+    ],
+    [
+      "Automation_de5278e6599c819182f60cc630bfaaf4",
+      "Verify scheduled GitHub backups",
+      "completed"
+    ],
+    [
+      "6b1e8db0cce48191974fab8782278c3a",
+      "Hourly Synthesis Observatory",
+      "completed"
+    ],
+    [
+      "6b1f6492b4708191abf01212b4059836",
+      "Hourly Cardiology Synthesis Audit",
+      "completed"
+    ],
+    [
+      "6b1f58c8847081919da8cca0fa80a1b3",
+      "Hourly Lancet Synthesis Audit",
+      "completed"
+    ],
+    [
+      "Automation_bfb45fe1865c8191815660ee84b34545",
+      "Hourly AI Synthesis Audit",
+      "completed"
+    ],
+    [
+      "6b1f5944443c8191a1d22b15280c9c87",
+      "Hourly Regulatory Synthesis Audit",
+      "completed"
+    ],
+    [
+      "6b1f5953cacc8191a19253e620078605",
+      "Hourly Gulf Synthesis Audit",
+      "completed"
+    ],
+    [
+      "6b1f58e379f48191979bc700bfb329f3",
+      "Hourly Google Synthesis Audit",
+      "completed"
+    ],
+    [
+      "Automation_6e3e8816564c81919cc19c03fa8ce26d",
+      "Check scheduled tasks",
+      "in_progress"
+    ],
+    [
+      "Automation_4299ee47cdc081918f8b1ef86052789d",
+      "Improve PSX design",
+      "completed"
+    ],
+    [
+      "6b1f59626cdc81919e270e0d9296d092",
+      "Hourly African Synthesis Audit",
+      "completed"
+    ],
+    [
+      "6b1b7cd0f47c819187aedb677e1b43a1",
+      "UKLFI evidence audit",
+      "completed_after_queue_delay"
+    ]
+  ],
+  "intentionally_paused": [
+    "Synthesis medical writers to 70",
+    "Synthesis Saudi journal review",
+    "Synthesis Qatar author review",
+    "Synthesis Chinese meta-analysis review",
+    "Synthesis Oman journals to 70",
+    "AllMeta LinkedIn stories",
+    "Diamond publishing outreach",
+    "UKLFI correspondence review",
+    "NIHR RSS hundred-issue audit"
+  ],
+  "notes": [
+    "Paused and finished tasks were not edited or restarted.",
+    "No schedules were changed and no recursive monitor was created.",
+    "No latest task result was marked as a failure or required user action."
+  ]
+}

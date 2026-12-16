@@ -1,0 +1,66 @@
+{
+  "version": "20261216T054603Z",
+  "url": "https://mahmood726-cyber.github.io/reconstructions/vericiguat/audits/20261216T050340Z/responsive-matrix.html",
+  "live_recheck": "2026-12-16T05:49Z",
+  "deployment": "live_after_prior_404",
+  "canonical_edition": "0.7",
+  "widths": [
+    {
+      "requested": 360,
+      "viewport": 343,
+      "document_width": 343,
+      "overflow": 0,
+      "small_controls": 0,
+      "missing_landmarks": [],
+      "source_links": 4,
+      "output": "RR 0.897 (0.809–0.994)"
+    },
+    {
+      "requested": 390,
+      "viewport": 373,
+      "document_width": 373,
+      "overflow": 0,
+      "small_controls": 0,
+      "missing_landmarks": [],
+      "source_links": 4,
+      "output": "RR 0.897 (0.809–0.994)"
+    },
+    {
+      "requested": 768,
+      "viewport": 751,
+      "document_width": 751,
+      "overflow": 0,
+      "small_controls": 0,
+      "missing_landmarks": [],
+      "source_links": 4,
+      "output": "RR 0.897 (0.809–0.994)"
+    }
+  ],
+  "keyboard_test": {
+    "width": 360,
+    "fixed_mh": "RR 0.897 (0.816–0.985)",
+    "restored_random": "RR 0.897 (0.809–0.994)",
+    "final_method": "random"
+  },
+  "download_test": {
+    "width": 360,
+    "filename": "inputs.csv",
+    "visible_receipt": "Local export created · inputs.csv · 4108 UTF-8 bytes · SHA-256 55635e17bb52ba5ac99082267ac36d0206a7ffc0f7c048be5003fea1a2a9243d.",
+    "qualification": "Visible receipt explicitly states that it does not sign off or submit the review. The browser download-event hook timed out, so this run did not independently read the downloaded bytes."
+  },
+  "source_link_checked": "https://doi.org/10.1056/NEJMoa1915928",
+  "visual_review": {
+    "360": "Clinical question clear; provenance follows immediately but the yellow trace is not fully visible in the first captured outer viewport because of wrapping.",
+    "390": "Yellow source-to-value traces and provenance appear in the first iframe view.",
+    "768": "Yellow traces, point estimate, uncertainty and human-review states are visible together."
+  },
+  "confirmed_harness_defect": {
+    "status": "reproducible_presentation_bug",
+    "visible_state": "All three cards remain CHECK and say output unavailable.",
+    "cause": "responsive-matrix.html queries #out; canonical output is #result.",
+    "scientific_effect": "none",
+    "routed_to_task": "Automation_4299ee47cdc081918f8b1ef86052789d",
+    "prompt_marker": "Oversight finding 20261216T054603Z"
+  },
+  "human_status": "No independent scientific human sign-off was added."
+}
