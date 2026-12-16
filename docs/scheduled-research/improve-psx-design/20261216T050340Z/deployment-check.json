@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T05:06:47Z",
+  "checked_at": "2026-12-16T05:09:52Z",
   "repo": "mahmood726-cyber/mahmood726-cyber.github.io",
   "branch": "master",
   "commit": "40869d00d1dd79d999cda2cb5057c28c64ea19fc",
@@ -7,7 +7,19 @@
   "blob": "b95b4448d9dda06450918ef8d49ba36aefd7c1f9",
   "remote_blob_verified": true,
   "pages_url": "https://mahmood726-cyber.github.io/reconstructions/vericiguat/audits/20261216T050340Z/responsive-matrix.html",
-  "first_live_result": "HTTP 404 File not found after one reload",
+  "workflow": {
+    "run_id": 49723549798,
+    "run_number": 33,
+    "status": "completed",
+    "conclusion": "success",
+    "tests": "success",
+    "build": "success",
+    "regenerated_index_commit": "success"
+  },
+  "live_results": [
+    "05:06 UTC: HTTP 404 File not found after one reload",
+    "05:09 UTC: HTTP 404 with cache-busted build-commit URL"
+  ],
   "canonical_live_result": "edition 0.7 loaded successfully",
   "classification": "PAGES_PROPAGATION_PENDING",
   "scientific_content_changed": false,
