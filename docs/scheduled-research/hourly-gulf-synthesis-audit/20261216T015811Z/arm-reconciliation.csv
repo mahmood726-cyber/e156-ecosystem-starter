@@ -1,0 +1,6 @@
+arm,n_safety,registry_sae_v1_v2_v3,registry_nonserious_v1_v2_v3,registry_any_teae_v1_v2_v3,published_sae,published_any_ae,upper_bound_union_of_displayed_categories,unaccounted_minimum,human_status
+Placebo,92,30,24,66,36,71,54,12,pending
+1.25 mg,91,26,25,60,31,64,51,9,pending
+2.5 mg,90,26,20,62,35,71,46,16,pending
+Target 5 mg,91,20,23,62,24,67,43,19,pending
+Target 10 mg,91,25,28,56,29,65,53,3,pending

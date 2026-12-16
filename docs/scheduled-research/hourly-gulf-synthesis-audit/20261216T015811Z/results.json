@@ -1,0 +1,63 @@
+{
+  "results": [
+    {
+      "name": "Published SAE",
+      "counts": [
+        119,
+        363,
+        36,
+        92
+      ],
+      "rr": 0.837771655953474,
+      "lo": 0.6241435768506222,
+      "hi": 1.124519058676469,
+      "rd": -6.34806563660319
+    },
+    {
+      "name": "Registry treatment-emergent SAE",
+      "counts": [
+        97,
+        363,
+        30,
+        92
+      ],
+      "rr": 0.819467401285583,
+      "lo": 0.5835182892581249,
+      "hi": 1.1508239486777945,
+      "rd": -5.886932566774466
+    },
+    {
+      "name": "Published any AE",
+      "counts": [
+        267,
+        363,
+        71,
+        92
+      ],
+      "rr": 0.9530904434873705,
+      "lo": 0.8393328893082079,
+      "hi": 1.0822659340987526,
+      "rd": -3.6201940352137973
+    },
+    {
+      "name": "Registry any TEAE",
+      "counts": [
+        240,
+        363,
+        66,
+        92
+      ],
+      "rr": 0.9216128224392688,
+      "lo": 0.7949122431385923,
+      "hi": 1.0685081300683754,
+      "rd": -5.623427955443761
+    }
+  ],
+  "checks": {
+    "python_js_16_max_abs": 2.220446049250313e-16,
+    "v2_label_sae_matches": true,
+    "v2_label_nonserious_matches": true,
+    "union_upper_below_any_teae_all_arms": true,
+    "invalid_rejected": true
+  }
+}
