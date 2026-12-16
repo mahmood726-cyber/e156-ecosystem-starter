@@ -1,0 +1,104 @@
+{
+  "version": "20261216T064520Z",
+  "improve_psx": {
+    "live_url": "https://mahmood726-cyber.github.io/reconstructions/vericiguat/audits/20261216T050340Z/responsive-matrix.html",
+    "cards": [
+      {
+        "target": 360,
+        "viewport": 343,
+        "document": 343,
+        "overflow": 0,
+        "small_controls": 0,
+        "source_links": 4,
+        "status": "PASS"
+      },
+      {
+        "target": 390,
+        "viewport": 373,
+        "document": 373,
+        "overflow": 0,
+        "small_controls": 0,
+        "source_links": 4,
+        "status": "PASS"
+      },
+      {
+        "target": 768,
+        "viewport": 751,
+        "document": 751,
+        "overflow": 0,
+        "small_controls": 0,
+        "source_links": 4,
+        "status": "PASS"
+      }
+    ],
+    "keyboard": {
+      "fixed": "RR 0.897 (0.816–0.985)",
+      "restored_random": "RR 0.897 (0.809–0.994)"
+    },
+    "yellow_trace": {
+      "top": 505.4375,
+      "bottom": 879.21875,
+      "viewport": 1098,
+      "fully_visible": true
+    },
+    "source_href": "https://doi.org/10.1056/NEJMoa1915928",
+    "export_receipt": {
+      "filename": "inputs.csv",
+      "bytes_utf8": 4108,
+      "sha256": "55635e17bb52ba5ac99082267ac36d0206a7ffc0f7c048be5003fea1a2a9243d",
+      "visible": true,
+      "downloaded_bytes_read_back": false
+    },
+    "archive_blob": "f5887b65609243ecd0e4536926ac87ac16d70bd7"
+  },
+  "crosschecks": {
+    "tb": {
+      "inputs": {
+        "experimental": "7/70",
+        "control": "11/65",
+        "reported_rd_per_1000": -69,
+        "reported_interval": [
+          -416,
+          -211
+        ],
+        "reported_rr": 0.59
+      },
+      "independent": {
+        "rd_per_1000": -69.23076923076923,
+        "rr": 0.5909090909090909,
+        "point_inside_reported_interval": false
+      },
+      "scope": "arithmetic conditional on archived transcription; original-source human verification pending"
+    },
+    "ai_parser": {
+      "repository": "hyesunyun/llm-meta-analysis",
+      "commit": "1bc768d4d098c727c9866eeff909297c38a3e84c",
+      "path": "evaluation/utils.py",
+      "blob": "b9f0bcc4008c8169de15ce9ad3849ec98e64f9a0",
+      "finding": "continuous mean regex accepts unsigned digits but not a leading minus",
+      "clinical_records_human_verified": false
+    },
+    "af": {
+      "readme_blob": "579ced54a72065651da106d1f6801f2b060618fc",
+      "checks_blob": "48c5e740d1a936d79939c05b732f055a11d0eba5",
+      "tests": "10/10",
+      "scope": "arithmetic/conflict detection only",
+      "classification": "reconciliation problem; not proven clinical error"
+    },
+    "malaria": {
+      "reconciliation_blob": "afff6d4c1f32634cbf99de2fcf95752bfe8a85b9",
+      "classification": "version differences; cause unknown; no error conclusion"
+    },
+    "recovery": {
+      "payload_files": 41,
+      "index_files": 2,
+      "total": 43
+    }
+  },
+  "limitations": [
+    "Google reconstruction remained in progress at cutoff.",
+    "Regulatory 06:50 occurrence was queued but not started at cutoff.",
+    "Several tasks retain formal database-retrieval and human-verification holds.",
+    "Export receipt was displayed; downloaded bytes were not read back during this oversight run."
+  ]
+}
