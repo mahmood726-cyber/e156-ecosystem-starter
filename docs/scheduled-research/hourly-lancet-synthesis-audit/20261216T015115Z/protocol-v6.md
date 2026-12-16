@@ -1,0 +1,5 @@
+# LATA retrospective reconstruction addendum v6
+
+Recorded 2026-12-16 01:51 UTC, before new calculations in this iteration. DOI 10.1016/S0140-6736(26)01537-0. HOLD; AI-assisted; human review pending. Prior knowledge: published results and v1–v5 reconstruction already known; no prospective registration claimed. Preserve prior protocols and negative checks.
+
+Scope: resolve Figure 3 visual alignment and reproduce a bounded aggregate count audit of injection exposure, pregnancy outcome accounting, and questionnaire response denominators on printed pp 7, 10–11. Verify counted units, rounding, repeated events and missing categories; avoid interpreting descriptive pregnancy counts as independent randomized effects. Reconstruct snapshot crude difference and Wald CI from Figure 3 counts only if not already reproduced; distinguish printed adjusted estimates and tests. No pooling. Record all matching checks and unresolved counts. Seek appendix 1–3 and registry versions through lawful sources; do not claim unavailable material checked. No outreach or release; public archive of factual aggregate research only.
