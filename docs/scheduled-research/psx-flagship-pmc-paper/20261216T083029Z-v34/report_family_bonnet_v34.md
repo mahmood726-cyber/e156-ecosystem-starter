@@ -1,0 +1,6 @@
+# PSX-MTEER v0.34 — supplementary report-family evidence
+Date: 2026-12-16 UTC. Retrospective replication/update workflow pilot. SCIENTIFIC HOLD; AI-assisted source review only, no human approval or article release.
+
+Bonnet G et al., JACC Cardiovasc Interv. 2026;19(9):1087–1104. DOI 10.1016/j.jcin.2026.02.030; PMID 42120116. Published 11 May 2026. Sources: https://pubmed.ncbi.nlm.nih.gov/42120116/ and https://www.jacc.org/doi/full/10.1016/j.jcin.2026.02.030 (indexed abstracts inspected 16 December 2026; full text and supplement not retrieved; raw source hashes unavailable).
+
+The abstract identifies secondary analyses of COAPT (614 participants; phenotype derivation) and MITRA-FR (validation). PubMed indexes the report as a randomized controlled trial, but this is not a new independent randomized cohort. Link the report to both trial families; retain for contextual discussion, do not add participants or a second estimate to the primary mortality pool. The abstract reports differing outcomes across three derived phenotypes; within-subgroup significance does not establish a between-subgroup interaction. Formal interaction estimates, model validation details, missing-data handling and correction/version notices require full-text verification. No new effect estimate extracted. This is supplementary report discovery, not complete database retrieval or screening.
