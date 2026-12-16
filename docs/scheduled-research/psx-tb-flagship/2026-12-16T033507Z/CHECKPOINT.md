@@ -1,0 +1,2 @@
+# PSX-TB-01 iteration 28 — HOLD
+2026-12-16 UTC. Existing protocol-only commit 025b533c87a73e49be40d7bd788bcbe12abfc77e verified, current protocol blob unchanged. Continuation of 7e72a5de6a43f1377b2794a346aefb646b5b6e7f. Plan: dependency-bound BEAT unfavorable outcome arithmetic and accessible offline review. No human verification, pooling, manuscript or release. This is an early checkpoint, not completed work.
