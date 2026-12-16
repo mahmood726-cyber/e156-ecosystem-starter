@@ -1,0 +1,48 @@
+{
+  "version": "20261216T044545Z",
+  "snapshot_at": "2026-12-16T04:48:21Z",
+  "status": "CHECKPOINT_WITH_HOLDS",
+  "returned": {
+    "enabled": 16,
+    "paused": 9,
+    "latest_completed": 15,
+    "current_in_progress": 1,
+    "latest_failed": 0,
+    "latest_requires_user_action": 0
+  },
+  "aggregate_counts": {
+    "paused": 82,
+    "finished": 3
+  },
+  "safeguards": {
+    "upload_recovery_v2_active_prompts": "16/16",
+    "restricted_gmail_fallback_active_prompts": "16/16",
+    "prompt_updates_this_run": 0
+  },
+  "schedule_observation": {
+    "start_pending_or_queue_delayed": 3,
+    "classified_as_missed": 0,
+    "reason": "next-run timestamp was 1-16 minutes in the past without a new run record; preceding runs completed and prior observed queue delay was about 33 minutes"
+  },
+  "improve_psx_design": {
+    "task_id": "Automation_4299ee47cdc081918f8b1ef86052789d",
+    "latest_recorded_status": "completed",
+    "failure_message": false,
+    "requires_user_action": false,
+    "live_page_loaded": true,
+    "live_320_audit_loaded": true,
+    "live_audit_text": "PASS; 305 px viewport; 305 px document; no page-width overflow; audited controls >=44x44 px",
+    "human_scientific_verification": "pending",
+    "complete_search_update": "pending"
+  },
+  "propagation": {
+    "pattern": "versioned UTF-8 byte count and SHA-256 export receipts with explicit non-validation disclaimer",
+    "implemented": ["M-TEER", "TB", "malaria"],
+    "pending": ["AF"],
+    "duplicate_prompt_additions": 0
+  },
+  "gmail_fallback": {
+    "required": false,
+    "sent": false
+  }
+}
