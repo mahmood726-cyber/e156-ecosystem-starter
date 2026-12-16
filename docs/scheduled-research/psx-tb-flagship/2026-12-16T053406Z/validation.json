@@ -1,0 +1,129 @@
+{
+  "environment": "Python Playwright, Chromium 144.0.7559.96, set_content local HTML (about:blank, no network)",
+  "checks": [
+    {
+      "name": "immediate fixed result",
+      "passed": true
+    },
+    {
+      "name": "keyboard focus source",
+      "passed": true
+    },
+    {
+      "name": "fragment target source",
+      "passed": true
+    },
+    {
+      "name": "keyboard focus arithmetic",
+      "passed": true
+    },
+    {
+      "name": "fragment target arithmetic",
+      "passed": true
+    },
+    {
+      "name": "keyboard focus methods",
+      "passed": true
+    },
+    {
+      "name": "fragment target methods",
+      "passed": true
+    },
+    {
+      "name": "keyboard focus review",
+      "passed": true
+    },
+    {
+      "name": "fragment target review",
+      "passed": true
+    },
+    {
+      "name": "external links preserve session",
+      "passed": true
+    },
+    {
+      "name": "165 scenarios independently checked",
+      "passed": true
+    },
+    {
+      "name": "invalid input ''",
+      "passed": true
+    },
+    {
+      "name": "invalid input '-1'",
+      "passed": true
+    },
+    {
+      "name": "invalid input '15'",
+      "passed": true
+    },
+    {
+      "name": "invalid input '1.5'",
+      "passed": true
+    },
+    {
+      "name": "invalid input '1e1'",
+      "passed": true
+    },
+    {
+      "name": "restore",
+      "passed": true
+    },
+    {
+      "name": "psx-tb-scenario-0.1.json actual download name",
+      "passed": true
+    },
+    {
+      "name": "psx-tb-scenario-0.1.json independent SHA and length",
+      "passed": true
+    },
+    {
+      "name": "psx-tb-scenario-0.1.json export holds",
+      "passed": true
+    },
+    {
+      "name": "psx-tb-scenario-0.1.json browser readback",
+      "passed": true
+    },
+    {
+      "name": "scenario counts",
+      "passed": true
+    },
+    {
+      "name": "psx-tb-draft-0.1.json actual download name",
+      "passed": true
+    },
+    {
+      "name": "psx-tb-draft-0.1.json independent SHA and length",
+      "passed": true
+    },
+    {
+      "name": "psx-tb-draft-0.1.json export holds",
+      "passed": true
+    },
+    {
+      "name": "psx-tb-draft-0.1.json browser readback",
+      "passed": true
+    },
+    {
+      "name": "draft separate from scenario",
+      "passed": true
+    },
+    {
+      "name": "tampered file rejected",
+      "passed": true
+    },
+    {
+      "name": "no page errors",
+      "passed": true
+    }
+  ],
+  "passed": 29,
+  "total": 29,
+  "scenarios": 165,
+  "rd_min_pp": -5.138613861386138,
+  "rd_max_pp": 6.79207920792079,
+  "all_reclassified_pp": 1.792079207920791,
+  "humanVerified": false,
+  "analysisAuthorized": false
+}
