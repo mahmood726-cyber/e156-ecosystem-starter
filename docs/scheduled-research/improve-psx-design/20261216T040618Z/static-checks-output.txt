@@ -1,0 +1,12 @@
+PASS\tunique_ids\t33 ids
+PASS\tblank_links_noopener\t22 links
+PASS\tresponsive_viewport
+PASS\tvisible_keyboard_focus
+PASS\tminimum_control_height
+PASS\tmobile_rules_present
+PASS\trelease_hold_visible
+PASS\tedition_consistent\t30 labels/exports
+PASS\tmain_script_compiles
+PASS\tprotected_scientific_block_found\t80753 bytes
+INFO\tprotected_scientific_block_sha256\tb97765e023d45f16449198f0fde34d83ddd03cfa35d268867bbc08f8a5316990
+INFO\tpage_bytes\t123737

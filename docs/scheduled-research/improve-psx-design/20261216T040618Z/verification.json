@@ -1,0 +1,31 @@
+{
+  "run": "20261216T040618Z",
+  "target": "https://mahmood726-cyber.github.io/reconstructions/vericiguat/",
+  "canonical_edition": "0.7",
+  "canonical_changed": false,
+  "canonical_source_commit": "1a25794626184ecda764a0ddfc507d9e0e7c593a",
+  "audit_harness": {
+    "path": "reconstructions/vericiguat/audits/20261216T040618Z/mobile-320.html",
+    "published_branch": "master",
+    "commit": "bace4043bb576487cba1a83c8eec8130054432dc",
+    "blob": "52d69564ccd068a51f4478dc35543dca59dd1fb7",
+    "local_script_compile": "pass",
+    "remote_blob_match": "pass",
+    "deployed_render": "hold_pending_pages_propagation",
+    "branch_correction": "initial_checkpoint_on_main_then_identical_blob_committed_to_master"
+  },
+  "source_link_checks": {
+    "victor_pubmed": "reachable",
+    "pooled_pdf": "reachable_13_page_pdf",
+    "clinicaltrials_gov": "browser_verification_interstitial_in_web_checker",
+    "doi_redirects": "not_adjudicated_by_checker"
+  },
+  "human_status": {
+    "scientific_verification": "pending",
+    "mobile_visual_review": "pending",
+    "keyboard_review": "pending",
+    "author_adjudication": "not_recorded"
+  },
+  "release": "not_authorized",
+  "outreach": "none"
+}

@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vericiguat reconstruction · 320 px layout audit</title>
+<style>
+  :root{color-scheme:light;font:16px/1.45 system-ui,sans-serif;color:#14211f;background:#dfe4e2}
+  *{box-sizing:border-box}
+  body{margin:0;padding:18px}
+  header{max-width:720px;margin:0 auto 16px;background:#fff;padding:16px;border:1px solid #b9c1bd}
+  h1{font:600 24px/1.15 Georgia,serif;margin:0 0 8px}
+  p{margin:7px 0}
+  #result{font-weight:700}
+  .pass{color:#126544}.fail{color:#a43824}.hold{color:#825000}
+  main{width:322px;margin:auto;background:#fff;border:1px solid #84908a}
+  iframe{display:block;width:320px;height:1600px;border:0;background:#fff}
+  code{font-size:13px;overflow-wrap:anywhere}
+</style>
+<header>
+  <h1>Live narrow-layout audit</h1>
+  <p><b>Target:</b> <code>/reconstructions/vericiguat/</code> at a genuine 320 CSS-pixel iframe width.</p>
+  <p id="result" class="hold" aria-live="polite">Waiting for the live page…</p>
+  <p id="detail">This checks document-width overflow and 44×44 px controls in the primary navigation, review queue and download area. Inline text links are not treated as touch controls.</p>
+</header>
+<main><iframe id="page" title="Vericiguat reconstruction at 320 CSS pixels" src="../../?mobile-audit=20261216T040618Z"></iframe></main>
+<script>
+const frame=document.getElementById('page'), result=document.getElementById('result'), detail=document.getElementById('detail');
+frame.addEventListener('load',()=>{
+  try{
+    const d=frame.contentDocument, root=d.documentElement, width=root.clientWidth;
+    const overflow=[...d.querySelectorAll('body *')].map(el=>({el,r:el.getBoundingClientRect()})).filter(x=>x.r.right>width+1||x.r.left<-1);
+    const controls=[...d.querySelectorAll('button,select,input:not([type="checkbox"]),nav a,.statusRail a,#review a')].map(el=>({el,r:el.getBoundingClientRect()})).filter(x=>x.r.width<44||x.r.height<44);
+    const labels=a=>a.slice(0,8).map(x=>(x.el.id?'#'+x.el.id:x.el.tagName.toLowerCase())+' '+Math.round(x.r.width)+'×'+Math.round(x.r.height)).join(', ');
+    const ok=root.scrollWidth<=width+1&&overflow.length===0&&controls.length===0;
+    result.className=ok?'pass':'fail';
+    result.textContent=ok?'PASS · no page-width overflow; audited controls meet 44×44 px.':`CHECK · ${overflow.length} overflowing element(s); ${controls.length} undersized audited control(s).`;
+    detail.textContent=`Viewport ${width}px; document ${root.scrollWidth}px. `+(overflow.length?'Overflow: '+labels(overflow)+'. ':'')+(controls.length?'Small controls: '+labels(controls)+'. ':'')+'Human visual and keyboard checks remain required.';
+  }catch(e){result.className='fail';result.textContent='CHECK · same-origin inspection failed.';detail.textContent=String(e)}
+});
+</script>
+</html>
