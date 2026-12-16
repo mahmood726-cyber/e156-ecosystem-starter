@@ -1,0 +1,4 @@
+pubmed-original failed URLError(gaierror(-3, 'Temporary failure in name resolution'))
+pubmed-expanded failed URLError(gaierror(-3, 'Temporary failure in name resolution'))
+ctgov-original failed URLError(gaierror(-3, 'Temporary failure in name resolution'))
+ctgov-expanded failed URLError(gaierror(-3, 'Temporary failure in name resolution'))
