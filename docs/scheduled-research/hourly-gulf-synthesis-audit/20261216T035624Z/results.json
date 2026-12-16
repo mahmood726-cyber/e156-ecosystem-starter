@@ -1,0 +1,253 @@
+{
+  "edition": "aki-crosswalk-0.1",
+  "human_status": "pending",
+  "series": [
+    {
+      "name": "Archived supplement",
+      "counts": [
+        3,
+        5,
+        2,
+        1,
+        3
+      ],
+      "url": "https://annalsmem.com/files/articles/supplementary/3231/10858/pdf/Supplementary%20Material/show",
+      "loc": "Fig 7; earlier archived transcription; original source scope unresolved"
+    },
+    {
+      "name": "EU registry serious AKI",
+      "counts": [
+        3,
+        4,
+        2,
+        1,
+        3
+      ],
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-002287-11/results",
+      "loc": "v3 Adverse events > Serious > Acute kidney injury; first dose to 5 days after last dose"
+    },
+    {
+      "name": "EMA acute renal injury",
+      "counts": [
+        3,
+        3,
+        2,
+        1,
+        3
+      ],
+      "url": "https://www.ema.europa.eu/en/documents/assessment-report/verquvo-epar-public-assessment-report_en.pdf#page=116",
+      "loc": "p116 visually checked; exact window unresolved; includes one nonserious event"
+    }
+  ],
+  "arms": [
+    "Placebo",
+    "1.25 mg",
+    "2.5 mg",
+    "Target 5 mg",
+    "Target 10 mg"
+  ],
+  "n": [
+    92,
+    91,
+    90,
+    91,
+    91
+  ],
+  "versions": [
+    {
+      "version": 1,
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "counts": [
+        3,
+        4,
+        2,
+        1,
+        3
+      ],
+      "den": [
+        92,
+        91,
+        90,
+        91,
+        91
+      ],
+      "locator": "1095–1098",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-002287-11/results/historical/version/1"
+    },
+    {
+      "version": 2,
+      "order": [
+        1,
+        0,
+        2,
+        4,
+        3
+      ],
+      "counts": [
+        4,
+        3,
+        2,
+        3,
+        1
+      ],
+      "den": [
+        91,
+        92,
+        90,
+        91,
+        91
+      ],
+      "locator": "855,1114–1117",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-002287-11/results/historical/version/2"
+    },
+    {
+      "version": 3,
+      "order": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "counts": [
+        3,
+        4,
+        2,
+        1,
+        3
+      ],
+      "den": [
+        92,
+        91,
+        90,
+        91,
+        91
+      ],
+      "locator": "855,1114–1117",
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/trial/2013-002287-11/results"
+    }
+  ],
+  "results": [
+    {
+      "source": "Archived supplement",
+      "scope": "all active doses",
+      "input": [
+        11,
+        363,
+        3,
+        92
+      ],
+      "output": [
+        0.9292929292929294,
+        0.2646714329422586,
+        3.2628581741280533,
+        -0.0023056653491436083,
+        -0.04265590160742522,
+        0.038044570909138
+      ]
+    },
+    {
+      "source": "EU registry serious AKI",
+      "scope": "all active doses",
+      "input": [
+        10,
+        363,
+        3,
+        92
+      ],
+      "output": [
+        0.844811753902663,
+        0.2373064111738897,
+        3.0075331551371987,
+        -0.005060486285782727,
+        -0.04506892444036235,
+        0.034947951868796893
+      ]
+    },
+    {
+      "source": "EMA acute renal injury",
+      "scope": "all active doses",
+      "input": [
+        9,
+        363,
+        3,
+        92
+      ],
+      "output": [
+        0.7603305785123967,
+        0.21003916582113114,
+        2.7523561444407316,
+        -0.007815307222421845,
+        -0.04747697711373585,
+        0.03184636266889216
+      ]
+    },
+    {
+      "source": "Archived supplement",
+      "scope": "1.25 mg",
+      "input": [
+        5,
+        91,
+        3,
+        92
+      ],
+      "output": [
+        1.684981684981685,
+        0.4147987438277083,
+        6.844676655778397,
+        0.022336359292881032,
+        -0.03690193923409592,
+        0.08157465781985798
+      ]
+    },
+    {
+      "source": "EU registry serious AKI",
+      "scope": "1.25 mg",
+      "input": [
+        4,
+        91,
+        3,
+        92
+      ],
+      "output": [
+        1.347985347985348,
+        0.3103602348128873,
+        5.854694946595422,
+        0.011347348303870047,
+        -0.04425091422166432,
+        0.06694561082940442
+      ]
+    },
+    {
+      "source": "EMA acute renal injury",
+      "scope": "1.25 mg",
+      "input": [
+        3,
+        91,
+        3,
+        92
+      ],
+      "output": [
+        1.010989010989011,
+        0.20952318048175347,
+        4.878213369950009,
+        0.00035833731485905573,
+        -0.05124556014067253,
+        0.05196223477039064
+      ]
+    }
+  ],
+  "tests": {
+    "independent_outputs": 36,
+    "max_abs_difference": 4.2521541843143495e-13,
+    "registry_version_arm_matches": 15,
+    "invalid_inputs_rejected": 5
+  },
+  "hold": true
+}
