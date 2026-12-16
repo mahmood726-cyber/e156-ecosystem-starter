@@ -1,0 +1,27 @@
+{
+  "version": "20261216T020621Z",
+  "edition": "0.6",
+  "canonical_commit": "6182c24bd1820b61f91f77c51e19b8366726bcf6",
+  "canonical_blob": "cd802822f12bdccbcc66326e1c373385e8bcf667",
+  "source_checks": {
+    "status_links": 4,
+    "targets_present": 4,
+    "focus_visible_rule": true,
+    "external_blank_links": 22,
+    "external_noopener_links": 22,
+    "scientific_data_block_bytes": 80752,
+    "scientific_data_block_unchanged": true,
+    "footer_edition": "0.6",
+    "review_export_edition": "0.6",
+    "personal_review_export_edition": "0.6"
+  },
+  "live_checks": {
+    "deployment_verified": false,
+    "desktop_checked": false,
+    "keyboard_checked": false,
+    "downloads_checked": false,
+    "narrow_viewport_checked": false
+  },
+  "human_status": "pending",
+  "release_status": "HOLD"
+}

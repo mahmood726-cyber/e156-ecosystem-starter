@@ -1,0 +1,17 @@
+--- edition-0.5
++++ edition-0.6
+@@ verification rail
+-<li><span>Source links</span><b>Visible</b></li>
++<li><a href="#source" aria-label="Source links visible. Go to source-linked extraction"><span>Source links</span><b>Visible</b><em>View sources →</em></a></li>
+-<li><span>Displayed arithmetic</span><b>Reproduced</b></li>
++<li><a href="#reproduce" aria-label="Displayed arithmetic reproduced. Go to reproduction checks"><span>Displayed arithmetic</span><b>Reproduced</b><em>View checks →</em></a></li>
+-<li class="hold"><span>Search update</span><b>Incomplete</b></li>
++<li class="hold"><a href="#methods" aria-label="Search update incomplete. Go to study selection and search"><span>Search update</span><b>Incomplete</b><em>View search →</em></a></li>
+-<li class="hold"><span>Independent human sign-off</span><b>Pending</b></li>
++<li class="hold"><a href="#review" aria-label="Independent human sign-off pending. Go to personal review queue"><span>Independent human sign-off</span><b>Pending</b><em>Review a record →</em></a></li>
+
+@@ presentation only
++Full-card internal links, explicit accessible names and focus-visible styling.
++Reproduction section anchor.
++Footer and reviewer exports advanced to edition 0.6.
++Embedded scientific data block unchanged.
