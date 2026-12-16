@@ -1,15 +1,32 @@
 {
   "version": "20261216T061206Z",
-  "checked_at": "2026-12-16T06:14:00Z",
-  "source_commit": "f8ea2005f91af0db385da30a941ad6e1092d877b",
-  "source_blob": "4a40eb6551933fc667764e3b4288f652122699c3",
-  "assertions": {
-    "exact_old_selector_count_before": 1,
-    "old_selector_absent_after": true,
-    "exact_new_selector_count_after": 1,
-    "remote_blob_matches": true,
-    "canonical_index_changed": false
+  "status": "PASS",
+  "static": {
+    "old_selector_absent": true,
+    "new_selector_count": 1,
+    "canonical_blob_unchanged": true
   },
-  "deployment_status": "queued",
-  "live_tests": "pending"
+  "deployment": {
+    "build_run_49732919484": "success",
+    "pages_run_49733279713": "success"
+  },
+  "live": {
+    "cards_pass": 3,
+    "cards_total": 3,
+    "outputs_available": 3,
+    "widths": [
+      360,
+      390,
+      768
+    ],
+    "keyboard_fixed_to_random_restored": true,
+    "local_export_receipt_visible": true,
+    "yellow_trace_visible_at_360": true
+  },
+  "public_safe": true,
+  "correspondence_included": false,
+  "private_links_included": false,
+  "sensitive_data_included": false,
+  "patient_data_included": false,
+  "secrets_included": false
 }

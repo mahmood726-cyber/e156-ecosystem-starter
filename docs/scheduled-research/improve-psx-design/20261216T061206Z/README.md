@@ -1,17 +1,47 @@
-# Improve PSX design — 20261216T061206Z
+# Improve PSX design — responsive result-card repair
 
-**Status:** deployment verification pending  
-**Provenance:** live matrix defect reproduced by schedule oversight; source fetched from the public website repository and patched through the GitHub connector  
-**Human status:** independent scientific verification remains pending  
-**Release:** this checkpoint does not authorize submission, outreach or scientific release
+**Version:** 20261216T061206Z  
+**Status:** LIVE_RESPONSIVE_FIX_VERIFIED  
+**Provenance:** scheduled Improve PSX design run; public-safe evidence only  
+**Human status:** scientific screening, extraction, interpretation and release sign-off remain pending  
+**Release status:** public technical demonstration only; no outreach or publication authorization
 
-## Focused change
+## Outcome
 
-The responsive audit matrix used `#out` to locate the calculated result. The canonical reconstruction renders the value in `#result`. The one-line selector was changed to `#result`; the canonical reconstruction file, scientific data, analyses, provenance and release gates were not changed.
+The responsive audit harness read obsolete `#out` while the canonical vericiguat reconstruction renders its result in `#result`. The harness now reads `#result`. No scientific data, calculation, interpretation, provenance, human decision, or release gate changed.
 
-- Website commit: `f8ea2005f91af0db385da30a941ad6e1092d877b`
+- Source repair commit: `f8ea2005f91af0db385da30a941ad6e1092d877b`
+- Generated site commit: `cd8e38c816200b2c67803017b4d9dd8acc58dc8c`
 - Updated harness blob: `4a40eb6551933fc667764e3b4288f652122699c3`
-- Build workflow: queued at checkpoint
-- Live 360/390/768 verification: pending deployment
+- Canonical reconstruction blob preserved: `4dd81a1dbd20595b5f42edcc68f448f065810699`
+- Build workflow `49732919484`: success
+- Pages deployment `49733279713`: success
 
-See `selector-fix.patch`, `static-check.json` and `predeployment-review.md`.
+## Live verification
+
+| Target | Effective viewport | Document | Overflow | Small controls | Source links | Result |
+|---|---:|---:|---:|---:|---:|---|
+| 360 px | 343 px | 343 px | 0 | 0 | 4 | RR 0.897 (0.809–0.994) |
+| 390 px | 373 px | 373 px | 0 | 0 | 4 | RR 0.897 (0.809–0.994) |
+| 768 px | 751 px | 751 px | 0 | 0 | 4 | RR 0.897 (0.809–0.994) |
+
+All three visible cards report **PASS**. At 360 px, keyboard selection of Fixed · Mantel–Haenszel produced `RR 0.897 (0.816–0.985)`; Home restored Random effects · DL and `RR 0.897 (0.809–0.994)`.
+
+The immediate yellow source-to-value trace remains visible at 360 px on the unchanged canonical blob. Its source panel begins at 505 px and ends at 879 px within a 1,098 px frame. The first source link resolves to the VICTORIA publication DOI.
+
+A local `inputs.csv` export produced a visible receipt for 4,108 UTF-8 bytes, SHA-256 `55635e17bb52ba5ac99082267ac36d0206a7ffc0f7c048be5003fea1a2a9243d`. The browser receipt was verified; downloaded bytes were not independently read back.
+
+## Five-perspective review
+
+- **Clinician:** clinical question and model-dependent uncertainty remain immediate.
+- **Author:** the harness reports the canonical result, not a false unavailable state.
+- **Statistician:** random and fixed models remain keyboard-switchable with distinct outputs.
+- **Independent extractor:** yellow source-linked values and DOI provenance remain visible.
+- **Mobile accessibility:** no horizontal overflow, undersized controls or missing source links at tested widths.
+
+## Holds and limits
+
+No search update, screening adjudication, extraction verification, human sign-off, release authorization or outreach occurred. PASS describes only the listed presentation checks. Existing scientific and release holds remain.
+
+- [Live responsive matrix](https://mahmood726-cyber.github.io/reconstructions/vericiguat/audits/20261216T050340Z/responsive-matrix.html)
+- [Live vericiguat reconstruction](https://mahmood726-cyber.github.io/reconstructions/vericiguat/)

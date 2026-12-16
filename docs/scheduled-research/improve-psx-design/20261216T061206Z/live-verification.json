@@ -1,0 +1,102 @@
+{
+  "version": "20261216T061206Z",
+  "status": "LIVE_RESPONSIVE_FIX_VERIFIED",
+  "checked_at_utc": "2026-12-16T06:19:00Z",
+  "provenance": {
+    "task": "Improve PSX design",
+    "source_repair_commit": "f8ea2005f91af0db385da30a941ad6e1092d877b",
+    "generated_site_commit": "cd8e38c816200b2c67803017b4d9dd8acc58dc8c",
+    "harness_blob": "4a40eb6551933fc667764e3b4288f652122699c3",
+    "canonical_blob": "4dd81a1dbd20595b5f42edcc68f448f065810699",
+    "build_run": {
+      "id": 49732919484,
+      "conclusion": "success"
+    },
+    "pages_run": {
+      "id": 49733279713,
+      "conclusion": "success"
+    }
+  },
+  "selector_fix": {
+    "before": "#out",
+    "after": "#result",
+    "scope": "responsive audit harness only"
+  },
+  "cards": [
+    {
+      "target_css_px": 360,
+      "viewport_px": 343,
+      "document_px": 343,
+      "overflow": 0,
+      "small_controls": 0,
+      "source_links": 4,
+      "status": "PASS",
+      "result": "RR 0.897 (0.809–0.994)"
+    },
+    {
+      "target_css_px": 390,
+      "viewport_px": 373,
+      "document_px": 373,
+      "overflow": 0,
+      "small_controls": 0,
+      "source_links": 4,
+      "status": "PASS",
+      "result": "RR 0.897 (0.809–0.994)"
+    },
+    {
+      "target_css_px": 768,
+      "viewport_px": 751,
+      "document_px": 751,
+      "overflow": 0,
+      "small_controls": 0,
+      "source_links": 4,
+      "status": "PASS",
+      "result": "RR 0.897 (0.809–0.994)"
+    }
+  ],
+  "keyboard": {
+    "target_css_px": 360,
+    "fixed": {
+      "label": "Fixed · Mantel–Haenszel",
+      "result": "RR 0.897 (0.816–0.985)"
+    },
+    "restored": {
+      "label": "Random effects · DL",
+      "result": "RR 0.897 (0.809–0.994)"
+    }
+  },
+  "provenance_link": "https://doi.org/10.1056/NEJMoa1915928",
+  "yellow_trace": {
+    "basis": "live geometry inspection of the unchanged canonical blob; harness-only deployment preserved canonical SHA",
+    "frame_height_px": 1098,
+    "top_px": 505.4375,
+    "bottom_px": 879.21875,
+    "fully_visible": true,
+    "highlight_texts": [
+      "414",
+      "441",
+      "292",
+      "346"
+    ]
+  },
+  "export_receipt": {
+    "filename": "inputs.csv",
+    "bytes_utf8": 4108,
+    "sha256": "55635e17bb52ba5ac99082267ac36d0206a7ffc0f7c048be5003fea1a2a9243d",
+    "visible_receipt_verified": true,
+    "downloaded_bytes_read_back": false,
+    "release_or_signoff": false
+  },
+  "holds": {
+    "human_screening": true,
+    "human_extraction": true,
+    "human_interpretation": true,
+    "human_release_signoff": true,
+    "outreach_authorized": false
+  },
+  "limitations": [
+    "PASS is limited to the listed presentation checks.",
+    "Downloaded export bytes were not independently read back.",
+    "No search update or scientific re-adjudication was performed."
+  ]
+}
