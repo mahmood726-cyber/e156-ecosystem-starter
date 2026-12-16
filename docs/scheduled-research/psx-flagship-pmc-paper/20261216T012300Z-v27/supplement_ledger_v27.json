@@ -1,0 +1,32 @@
+[
+  {
+    "id": "s27-labels",
+    "trial": "RESHAPE-HF2",
+    "label": "Arm-denominator labels",
+    "candidate": "Primary report 250 device / 255 control; JACC Results and Tables 3–4 headers 255 device / 250 control.",
+    "source_data": "JACC Table 1 subgroup totals: 165+85 device; 168+87 control.",
+    "locator": "Publisher-indexed Results and Tables 1, 3, 4",
+    "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027",
+    "note": "Confirm definitive article; apparent label transposition, do not invert treatment effects.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "b1f897201aed3ba3f20f59f0b864bb8920ae7697d789cc1f788b1c3b1ba64271"
+  },
+  {
+    "id": "s27-units",
+    "trial": "RESHAPE-HF2",
+    "label": "Event units and arm mapping",
+    "candidate": "Table 3 first HF admission: 68 device / 105 control; Table 4 recurrent HF admissions: 110 device / 178 control.",
+    "source_data": "Primary trial reports 110 and 178 total admissions, corroborating numerical mapping but not the secondary report denominator headers.",
+    "locator": "Publisher-indexed Tables 3–4 and primary trial Table 2",
+    "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.08.027",
+    "note": "Verify final table and primary report; do not use recurrent admissions as binary counts.",
+    "status": "eligibility/missing-evidence; source issue still open",
+    "representation": "Source factual paraphrase; not a screenshot",
+    "retrieved_date": "2026-12-16",
+    "human_verified": false,
+    "field_sha256": "c31ee0ac04f603fa60183dcb575412ecc12fc6e455327b0203807972799a1cc8"
+  }
+]
