@@ -1,0 +1,5 @@
+2026-12-16T07:24:11.907811+00:00 pubmed-original: URLError(gaierror(-3, 'Temporary failure in name resolution')); finished 07:24:11.921885 UTC
+2026-12-16T07:24:11.922605+00:00 pubmed-expanded: URLError(gaierror(-3, 'Temporary failure in name resolution')); finished 07:24:16.926972 UTC
+2026-12-16T07:24:16.928043+00:00 ctgov-original: URLError(gaierror(-3, 'Temporary failure in name resolution')); finished 07:24:16.929100 UTC
+2026-12-16T07:24:16.929833+00:00 ctgov-expanded: URLError(gaierror(-3, 'Temporary failure in name resolution')); finished 07:24:21.936518 UTC
+Exact query strings are the unchanged search.py definitions. All counts and IDs null. Not a completed search.
