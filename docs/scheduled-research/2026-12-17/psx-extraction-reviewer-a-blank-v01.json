@@ -1,0 +1,256 @@
+{
+  "schema": "psx-source-only-fields-v1",
+  "reviewer_slot": "A",
+  "scope": "Five targeted rehearsal examples. These are not full-study extractions or validation of speed.",
+  "instructions": [
+    "Read directly from the linked source; do not use the AI-assisted workbench or answer key during independent review.",
+    "Record one value (or not reported / unclear / source inaccessible) per field. Cite the exact source locator; do not guess a missing number or use zero for missing.",
+    "Record active person-time separately from any wait. Do not inspect the other reviewer's responses. Store any completed copy privately."
+  ],
+  "cards": [
+    {
+      "lane": "tb",
+      "study": "TB-PRACTECAL",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37980911/",
+      "locator": "Abstract, Findings: BPaLM vs standard care, modified intention-to-treat with assessable week-72 composite",
+      "fields": [
+        {
+          "field_id": "tb:TB-PRACTECAL:t_count",
+          "label": "BPaLM arm with unfavourable outcome",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "tb:TB-PRACTECAL:c_count",
+          "label": "Standard care arm with unfavourable outcome",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "tb:TB-PRACTECAL:t_den",
+          "label": "BPaLM arm with assessable outcome",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "tb:TB-PRACTECAL:c_den",
+          "label": "Standard care arm with assessable outcome",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        }
+      ]
+    },
+    {
+      "lane": "m-teer",
+      "study": "MITRA-FR",
+      "source": "https://doi.org/10.1002/ejhf.1616",
+      "locator": "Two-year report, Results, all-cause mortality",
+      "fields": [
+        {
+          "field_id": "m-teer:MITRA-FR:t_count",
+          "label": "Repair arm deaths",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "m-teer:MITRA-FR:c_count",
+          "label": "Medical therapy arm deaths",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "m-teer:MITRA-FR:t_den",
+          "label": "Repair arm denominator for this result",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "m-teer:MITRA-FR:c_den",
+          "label": "Medical therapy arm denominator for this result",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        }
+      ]
+    },
+    {
+      "lane": "vivax",
+      "study": "EFFORT",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13215974/pdf/#page=7",
+      "locator": "Table 2, six-month first recurrence; single-dose tafenoquine versus 14-day low-dose primaquine",
+      "fields": [
+        {
+          "field_id": "vivax:EFFORT:est",
+          "label": "Trial-reported hazard ratio for recurrence",
+          "unit": "ratio",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "vivax:EFFORT:lo",
+          "label": "Lower confidence limit for that hazard ratio",
+          "unit": "ratio",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "vivax:EFFORT:hi",
+          "label": "Upper confidence limit for that hazard ratio",
+          "unit": "ratio",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "vivax:EFFORT:level",
+          "label": "Confidence level of that interval",
+          "unit": "percent",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        }
+      ]
+    },
+    {
+      "lane": "finerenone",
+      "study": "FIGARO-DKD",
+      "source": "https://doi.org/10.1056/NEJMoa2110956",
+      "locator": "Results and Figures 1–2, primary cardiovascular composite, safety outcomes not included",
+      "fields": [
+        {
+          "field_id": "finerenone:FIGARO-DKD:t_count",
+          "label": "Finerenone arm with a first composite event",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "finerenone:FIGARO-DKD:c_count",
+          "label": "Placebo arm with a first composite event",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "finerenone:FIGARO-DKD:t_den",
+          "label": "Finerenone arm analysis denominator",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "finerenone:FIGARO-DKD:c_den",
+          "label": "Placebo arm analysis denominator",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        }
+      ]
+    },
+    {
+      "lane": "af",
+      "study": "OCEAN",
+      "source": "https://doi.org/10.1056/NEJMoa2509688",
+      "locator": "Results, randomized groups and three-year primary outcome (includes qualifying covert embolic stroke)",
+      "fields": [
+        {
+          "field_id": "af:OCEAN:t_count",
+          "label": "Rivaroxaban arm primary outcome events",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "af:OCEAN:c_count",
+          "label": "Aspirin arm primary outcome events",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "af:OCEAN:t_den",
+          "label": "Rivaroxaban arm randomized denominator",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        },
+        {
+          "field_id": "af:OCEAN:c_den",
+          "label": "Aspirin arm randomized denominator",
+          "unit": "participants",
+          "observed_value": null,
+          "status": null,
+          "observed_locator": null,
+          "comment": null,
+          "active_seconds": null
+        }
+      ]
+    }
+  ],
+  "active_retrieval_seconds": null,
+  "wall_seconds": null,
+  "human_completed": false,
+  "final_signoff": false
+}
