@@ -1,0 +1,66 @@
+{
+  "source_sha256": "508a1b816b10f46954b03d93fe8649783e5ec1e787153295e21a1fa6d6c1edac",
+  "scope": "navigation candidates, no rerun of full search, no AI exclusions or human decisions",
+  "lanes": {
+    "mteer": {
+      "unique_pmids": 2230,
+      "unique_ncts": 204,
+      "published_priority_pmids": 220,
+      "protected_nonpriority_pmids": 2010,
+      "proposed_navigation_counts": {
+        "title_abstract_if_unresolved": 2225,
+        "find_full_report": 5,
+        "registry_if_definitive": 204
+      },
+      "human_dispositions": 0
+    },
+    "af": {
+      "unique_pmids": 1523,
+      "unique_ncts": 131,
+      "published_priority_pmids": 154,
+      "protected_nonpriority_pmids": 1369,
+      "proposed_navigation_counts": {
+        "title_abstract_if_unresolved": 1517,
+        "find_full_report": 6,
+        "registry_if_definitive": 131
+      },
+      "human_dispositions": 0
+    },
+    "tb": {
+      "unique_pmids": 2820,
+      "unique_ncts": 193,
+      "published_priority_pmids": 189,
+      "protected_nonpriority_pmids": 2631,
+      "proposed_navigation_counts": {
+        "title_abstract_if_unresolved": 2815,
+        "find_full_report": 5,
+        "registry_if_definitive": 193
+      },
+      "human_dispositions": 0
+    },
+    "vivax": {
+      "unique_pmids": 1342,
+      "unique_ncts": 98,
+      "published_priority_pmids": 173,
+      "protected_nonpriority_pmids": 1169,
+      "proposed_navigation_counts": {
+        "title_abstract_if_unresolved": 1336,
+        "find_full_report": 6,
+        "registry_if_definitive": 98
+      },
+      "human_dispositions": 0
+    },
+    "finerenone": {
+      "unique_pmids": 1002,
+      "unique_ncts": 87,
+      "published_priority_pmids": 219,
+      "protected_nonpriority_pmids": 782,
+      "proposed_navigation_counts": {
+        "title_abstract_if_unresolved": 995,
+        "find_full_report": 7,
+        "registry_if_definitive": 87
+      },
+      "human_dispositions": 0
+    }
+  }
+}
