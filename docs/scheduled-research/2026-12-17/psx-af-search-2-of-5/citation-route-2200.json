@@ -1,0 +1,382 @@
+{
+  "status": "Technical citation route audit; no human eligibility decisions. Adds every returned PubMed citation as a protected route until adjudicated. Non-MED entries retained separately, not excluded or counted as verified PubMed IDs. Journal restrictions respected: only bibliographic citation metadata retrieved; no JAMA article body processed.",
+  "queries": [
+    {
+      "seed": "37921923",
+      "route": "citations",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/37921923/citations?format=json&page=1&pageSize=1000",
+      "rows": 10,
+      "response_sha256": "351dbb7add0178cdcc4698feea5fb7bd6de2cf73dd67fa217a4552c651626ca4"
+    },
+    {
+      "seed": "37921923",
+      "route": "references",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/37921923/references?format=json&page=1&pageSize=1000",
+      "rows": 35,
+      "response_sha256": "bc66c6e300f6592f6f8ae93aabdb37a7119eeecbfc32427851cc4e4fb33bc39b"
+    },
+    {
+      "seed": "39247263",
+      "route": "citations",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/39247263/citations?format=json&page=1&pageSize=1000",
+      "rows": 3,
+      "response_sha256": "2461a7af1a31c1df3e149a03197b7872a7dfba45bd72be2dc005fbd6902ab0f5"
+    },
+    {
+      "seed": "39247263",
+      "route": "references",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/39247263/references?format=json&page=1&pageSize=1000",
+      "rows": 33,
+      "response_sha256": "e5ff9ff7d771adfecc058283710ff09e2c18382dd9a0ef3760ad930337df47f7"
+    },
+    {
+      "seed": "40886309",
+      "route": "citations",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/40886309/citations?format=json&page=1&pageSize=1000",
+      "rows": 99,
+      "response_sha256": "fd85c7cfb672649c264be4c004411cc296e27e670c97e79451776d82e10bd595"
+    },
+    {
+      "seed": "40886309",
+      "route": "references",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/40886309/references?format=json&page=1&pageSize=1000",
+      "rows": 31,
+      "response_sha256": "a4821b51a0645e512b02644c870c0ed9ddb3bdf176b8b170f49b2a8b038d31dc"
+    },
+    {
+      "seed": "41211931",
+      "route": "citations",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/41211931/citations?format=json&page=1&pageSize=1000",
+      "rows": 85,
+      "response_sha256": "7331366fe267f5759026629ba97f01e037629bd3b8bc4846bf5fdf4d0d72b5af"
+    },
+    {
+      "seed": "41211931",
+      "route": "references",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/41211931/references?format=json&page=1&pageSize=1000",
+      "rows": 36,
+      "response_sha256": "0dd61b9802eeb3b466f9804a41e740f0f3c9ef87aad83e6c18cbc2642f7924c0"
+    },
+    {
+      "seed": "41513055",
+      "route": "citations",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/41513055/citations?format=json&page=1&pageSize=1000",
+      "rows": 17,
+      "response_sha256": "25311bd673d0ba0c2b931cbcd9289c91b645dea4506ab12ffe90826a49a7b2ee"
+    },
+    {
+      "seed": "41513055",
+      "route": "references",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/41513055/references?format=json&page=1&pageSize=1000",
+      "rows": 89,
+      "response_sha256": "a4e968d8095670ef5d606186cb6d205e8fb75d48c9b1b02fd0206bc9bf46158c"
+    },
+    {
+      "seed": "42282058",
+      "route": "citations",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/42282058/citations?format=json&page=1&pageSize=1000",
+      "rows": 2,
+      "response_sha256": "8c8f0a84e652c3de901448511dc719456b09e8dd61f4c84ae6b7efaf7141b149"
+    },
+    {
+      "seed": "42282058",
+      "route": "references",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/MED/42282058/references?format=json&page=1&pageSize=1000",
+      "rows": 24,
+      "response_sha256": "c6813a45295da47842f5a2092a2e3b3ee02b461dae3cda340eb13e3244f68d80"
+    }
+  ],
+  "prior_pubmed_count": 2772,
+  "distinct_citation_pmids": 280,
+  "prior_overlap_count": 119,
+  "added_pmid_count": 161,
+  "protected_pubmed_count": 2933,
+  "registry_count_unchanged": 134,
+  "topic_near_title_brief_priority": {
+    "40886311": {
+      "routes": [
+        [
+          "40886309",
+          "citations"
+        ]
+      ],
+      "title": "Lifelong Anticoagulation After AF Ablation-Time to Reconsider?",
+      "authorString": "Gerstenfeld EP, Lee XW.",
+      "pubYear": 2025,
+      "journalAbbreviation": "JAMA",
+      "citationType": "comment; journal article"
+    },
+    "42204744": {
+      "routes": [
+        [
+          "40886309",
+          "citations"
+        ]
+      ],
+      "title": "Redefining Post-Ablation Anticoagulation in Low-Risk Patients: Are Two Months Still Necessary?",
+      "authorString": "Jeong JH, Choi JI.",
+      "pubYear": 2026,
+      "journalAbbreviation": "Korean Circ J",
+      "citationType": "editorial"
+    }
+  },
+  "protected_base": "e72cfdff06ec06a5635d286541b68f0dfd637421: docs/scheduled-research/2026-12-17/psx-af-search-2-of-5/",
+  "new_pmids": [
+    "12111919",
+    "12210632",
+    "12574548",
+    "12690219",
+    "15575053",
+    "15723973",
+    "15842354",
+    "16009793",
+    "16765759",
+    "17161267",
+    "17577005",
+    "18436948",
+    "18483053",
+    "1866765",
+    "19423857",
+    "19717844",
+    "19762550",
+    "19878532",
+    "20122875",
+    "20179720",
+    "20211293",
+    "21160035",
+    "21212395",
+    "21309657",
+    "21830957",
+    "21870978",
+    "21873708",
+    "22297116",
+    "22315269",
+    "22373904",
+    "22664783",
+    "22933567",
+    "22955131",
+    "23266597",
+    "24158253",
+    "24315724",
+    "24345399",
+    "24859362",
+    "25830454",
+    "25940651",
+    "26764429",
+    "26984861",
+    "27502862",
+    "27799272",
+    "27959713",
+    "27980126",
+    "28798016",
+    "29398980",
+    "29666179",
+    "29766772",
+    "29802976",
+    "30224261",
+    "30376678",
+    "30590518",
+    "30626286",
+    "30719655",
+    "30874716",
+    "30874766",
+    "30900222",
+    "31376908",
+    "31422895",
+    "31431051",
+    "31475793",
+    "31563865",
+    "31564126",
+    "31707159",
+    "32101311",
+    "32478838",
+    "32865375",
+    "33227237",
+    "33270526",
+    "33782057",
+    "33952593",
+    "34074267",
+    "34419415",
+    "34469766",
+    "34548541",
+    "34791941",
+    "34816727",
+    "34919155",
+    "35322396",
+    "36268719",
+    "3632164",
+    "36342178",
+    "37622677",
+    "37871631",
+    "37952132",
+    "38254656",
+    "38359877",
+    "38587017",
+    "38597857",
+    "38606837",
+    "38839900",
+    "38848447",
+    "39019530",
+    "39247677",
+    "39521054",
+    "39869342",
+    "40035661",
+    "40262844",
+    "40412595",
+    "40466843",
+    "40587868",
+    "40827049",
+    "40886311",
+    "40924256",
+    "41185088",
+    "41208416",
+    "41294253",
+    "41319732",
+    "41338417",
+    "41472530",
+    "41498722",
+    "41524747",
+    "41657714",
+    "41696875",
+    "41758090",
+    "41793285",
+    "41871749",
+    "41897218",
+    "41935384",
+    "41969679",
+    "42088955",
+    "42092503",
+    "42098580",
+    "42127314",
+    "42148877",
+    "42189455",
+    "42204744",
+    "42210986",
+    "42215007",
+    "42262853",
+    "42283960",
+    "42308650",
+    "42331307",
+    "42337163",
+    "42398566",
+    "42521064",
+    "42524504",
+    "42570204",
+    "42606798",
+    "42646834",
+    "42663303",
+    "42691142",
+    "42693699",
+    "42713747",
+    "42739524",
+    "42769537",
+    "42774403",
+    "42787135",
+    "42838316",
+    "42923076",
+    "42923502",
+    "42930907",
+    "42993435",
+    "43018506",
+    "43032721",
+    "43116479",
+    "43136243",
+    "9310563",
+    "9801175"
+  ],
+  "no_mapped_entries": [
+    {
+      "seed": "40886309",
+      "route": "citations",
+      "citation": {
+        "source": "PPR",
+        "id": "PPR1305095",
+        "citationType": "preprint",
+        "title": "Dynamic BMP10 Release Reflects Atrial Fibrillation Burden in Human Atrial Engineered Heart Tissue"
+      }
+    },
+    {
+      "seed": "40886309",
+      "route": "citations",
+      "citation": {
+        "source": "PPR",
+        "id": "PPR1180839",
+        "citationType": "preprint",
+        "title": "Modelling Coagulation, Heat Transfer and Blood Flow in the Left Atrium during Catheter Ablation for Atrial Fibrillation Patients"
+      }
+    },
+    {
+      "seed": "41513055",
+      "route": "references",
+      "citation": {
+        "title": "Updated guidance for trusted systematic reviews: a new edition of the Cochrane Handbook for Systematic Reviews of Interventions"
+      }
+    },
+    {
+      "seed": "41513055",
+      "route": "references",
+      "citation": {
+        "title": "The PRISMA 2020 statement: an updated guideline for reporting systematic reviews"
+      }
+    },
+    {
+      "seed": "41513055",
+      "route": "references",
+      "citation": {
+        "title": "Proportional hazards tests and diagnostics based on weighted residuals",
+        "doi": "10.1093/biomet/81.3.515"
+      }
+    },
+    {
+      "seed": "41513055",
+      "route": "references",
+      "citation": {
+        "title": "Further development of flexible parametric models for survival analysis",
+        "doi": "10.1177/1536867X0900900206"
+      }
+    },
+    {
+      "seed": "41513055",
+      "route": "references",
+      "citation": {
+        "title": "Bayesian and Markov chain Monte Carlo methods for identifying nonlinear systems in the presence of uncertainty"
+      }
+    },
+    {
+      "seed": "41513055",
+      "route": "references",
+      "citation": {
+        "title": "Bayesian statistics and modelling",
+        "doi": "10.1038/s43586-020-00001-2"
+      }
+    },
+    {
+      "seed": "41513055",
+      "route": "references",
+      "citation": {
+        "title": "Bayesian insights into fractional flow reserve-guided complete revascularization versus culprit-only percutaneous coronary intervention in patients with myocardial infarction"
+      }
+    },
+    {
+      "seed": "41513055",
+      "route": "references",
+      "citation": {
+        "title": "ROBINS-I: a tool for assessing risk of bias in non-randomised studies of interventions"
+      }
+    },
+    {
+      "seed": "41513055",
+      "route": "references",
+      "citation": {
+        "title": "RoB 2: a revised tool for assessing risk of bias in randomised trials"
+      }
+    },
+    {
+      "seed": "41513055",
+      "route": "references",
+      "citation": {
+        "title": "Comparing CHA2DS2-VA and CHA2DS2-VASc scores for stroke risk stratification in patients with atrial fibrillation: a temporal trends analysis from the retrospective Finnish AntiCoagulation in Atrial Fibrillation (FinACAF) cohort"
+      }
+    }
+  ]
+}
