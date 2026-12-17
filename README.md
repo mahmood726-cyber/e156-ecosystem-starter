@@ -1,5 +1,7 @@
 # e156-ecosystem-starter
 
+**Running a systematic review?** Start with the [PSX review playbook](docs/psx-review-playbook.md) and [copyable release checklist](docs/psx-review-release-checklist.md). They cover the search-first gate, independent human checks, source-linked evidence, analysis and publication.
+
 **[Download the latest starter kit (ZIP)](https://github.com/mahmood726-cyber/e156-ecosystem-starter/archive/refs/heads/main.zip)** — includes the harness scripts, tests and guides from `main`. Extract the ZIP, then follow the [local setup instructions](#local-install--windows--macos--linux--wsl) or the [harness setup guide](docs/HARNESS-EXECUTION.md). Downloading the source does not install dependencies.
 
 Research automation: [durable harness setup, budgets, response recovery, portable traces, offline regression replay and isolated workers](docs/HARNESS-EXECUTION.md).
