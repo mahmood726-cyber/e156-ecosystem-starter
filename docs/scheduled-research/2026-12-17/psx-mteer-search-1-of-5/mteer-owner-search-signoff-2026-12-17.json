@@ -1,0 +1,42 @@
+{
+  "review_id": "M-TEER-secondary-MR",
+  "scope": "search snapshot only",
+  "status": "owner_approved_search_snapshot",
+  "owner_approval_utc": "2026-12-17T21:29:59Z",
+  "independent_search_methodologist_review": "not documented separately",
+  "screening_decisions_new": 0,
+  "records": {
+    "pubmed": 5424,
+    "clinicaltrials_gov": 258,
+    "additional_drks": [
+      "DRKS00039479"
+    ],
+    "other_non_pmid_citation_dois": [
+      "10.4081/cardio.2024.33",
+      "10.4081/cardio.2024.40",
+      "10.1093/eurheartj/ehad655.1751",
+      "10.7892/boris.61990"
+    ]
+  },
+  "pubmed_receipt": {
+    "commit": "3a89820ada260007df1cbed748ffca49ecf6ac7c",
+    "path": "docs/scheduled-research/2026-12-17/psx-mteer-search-1-of-5/citation-coverage-2100/epmc-gap-probe.json",
+    "blob_sha": "bfc4f5ec05f85ed576dda7a2a8759654ed677ed8",
+    "ids_key": "pubmed_exact_union"
+  },
+  "registry_receipt": {
+    "commit": "005784b721291e2867b8a67d6458c20e4e7c2dea",
+    "path": "docs/scheduled-research/2026-12-17/psx-mteer-search-1-of-5/efficiency-shadow/registry-shadow.json",
+    "ids_key": "protectedIds"
+  },
+  "priority": {
+    "case_cards": 35,
+    "subset_only": true
+  },
+  "notes": [
+    "OpenAlex/Europe PMC supplement PubMed and ClinicalTrials.gov. A linked DRKS record is not a DRKS-wide search.",
+    "Prior reviews covered additional databases; this update did not rerun CENTRAL, Embase, Scopus or Web of Science. Document these coverage limits independently; don't claim exhaustive recall.",
+    "Do not backfill eligibility, extraction confirmation, independent adjudication or editorial sign-off. Subsequent retrieval changes require a versioned amendment.",
+    "Search activity now advances to AF after ablation; keep OCEAN aspirin and POCKET intermittent strategies distinct from no-anticoagulation vs continuation."
+  ]
+}
