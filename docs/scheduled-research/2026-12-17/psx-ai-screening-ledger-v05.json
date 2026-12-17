@@ -1,0 +1,163 @@
+{
+  "version": "0.5",
+  "date": "2026-12-17",
+  "stage": "Candidate report-family triage only; no consent, independent human eligibility, extraction verification or final study exclusions.",
+  "prior_ledger": "bd2342c05c5f3be524365a8850e54cf4158db921",
+  "frozen_routes": "45a13cd998c9f36ad6424c1386ed6b3c2c2a5da2",
+  "counts": {
+    "new_candidate_proposals": 11,
+    "cumulative_candidate_proposals": 58,
+    "new_by_search_route": {
+      "pubmed_priority": 10,
+      "pubmed_citation_linked_seeds_outside_queries": 1
+    },
+    "records_in_existing_blank_packets": 47,
+    "final_human_eligibility": 0,
+    "adjudications": 0
+  },
+  "records": [
+    {
+      "lane": "mteer",
+      "pmid": "30280640",
+      "family": "COAPT",
+      "nct": "NCT01626079",
+      "role": "primary_candidate",
+      "reason": "Randomized device plus medical therapy versus medical therapy. Link to FDA review for 24-month mortality; do not substitute recurrent hospitalization counts for participant counts.",
+      "source": "https://doi.org/10.1056/NEJMoa1806640",
+      "route": "pubmed_priority",
+      "human_eligibility_a": null,
+      "human_eligibility_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "mteer",
+      "pmid": "30145927",
+      "family": "MITRA-FR",
+      "nct": "NCT01920698",
+      "role": "initial_candidate",
+      "reason": "Initial randomized report; link to 31476260 for 24-month follow-up, not a second study.",
+      "source": "https://doi.org/10.1056/NEJMoa1805374",
+      "route": "pubmed_priority",
+      "human_eligibility_a": null,
+      "human_eligibility_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "mteer",
+      "pmid": "39216093",
+      "family": "MATTERHORN",
+      "nct": "NCT02371512",
+      "role": "comparator_control",
+      "reason": "Randomized repair versus surgery, not the device-versus-medical-management contrast; preserve as comparator control.",
+      "source": "https://www.nejm.org/doi/10.1056/NEJMoa2408739",
+      "route": "pubmed_priority",
+      "human_eligibility_a": null,
+      "human_eligibility_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "af",
+      "pmid": "39247263",
+      "family": "ALONE-AF",
+      "nct": "NCT04432220",
+      "role": "protocol_companion",
+      "reason": "Protocol identifies the randomization and planned eligibility/outcomes; not a clinical effect report.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11379993/",
+      "route": "pubmed_priority",
+      "human_eligibility_a": null,
+      "human_eligibility_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "af",
+      "pmid": "40886309",
+      "family": "ALONE-AF",
+      "nct": "NCT04432220",
+      "role": "manual_only_results",
+      "reason": "Bibliographic identity only. Keep in human-access queue; do not process restricted JAMA full text or infer inclusion, counts or substitutable comparator.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/40886309/",
+      "route": "pubmed_priority",
+      "human_eligibility_a": null,
+      "human_eligibility_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "tb",
+      "pmid": "37980911",
+      "family": "TB-PRACTECAL",
+      "nct": "NCT02589782",
+      "role": "final_report_candidate",
+      "reason": "Final clinical report after interim analysis (36546625); protocol 35698158 is the same family. Treat clinical outcome populations and intervals separately. Do not recombine overlapping trial cohorts.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37980911/",
+      "route": "pubmed_priority",
+      "human_eligibility_a": null,
+      "human_eligibility_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "vivax",
+      "pmid": "30650322",
+      "family": "DETECTIVE phase 3",
+      "nct": "NCT01376167",
+      "role": "phase_specific_primary_candidate",
+      "reason": "The original article identifies this report as phase 3 even though the indexing includes Phase II; the integrated program uses one registry ID. Distinguish single-stage clinical recurrence from dose selection and pooled GATHER.",
+      "source": "https://www.nejm.org/doi/full/10.1056/NEJMoa1710775",
+      "route": "pubmed_priority",
+      "human_eligibility_a": null,
+      "human_eligibility_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "vivax",
+      "pmid": "26500351",
+      "family": "DETECTIVE phase 2b",
+      "nct": "NCT01376167",
+      "role": "same_stage_companion",
+      "reason": "Clinical recurrence-outcome companion to the phase 2b dose-selection trial (24360369); the outcome classification is distinct, but it is not a new independent trial.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/26500351/",
+      "route": "pubmed_priority",
+      "human_eligibility_a": null,
+      "human_eligibility_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "finerenone",
+      "pmid": "33198491",
+      "family": "FIDELIO-DKD",
+      "nct": "NCT02540993",
+      "role": "cardiovascular_companion",
+      "reason": "Cardiovascular trial report from the same FIDELIO cohort as primary kidney report 33264825. The cardiovascular composite was key secondary in the parent trial. Prevent duplicate input.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/33198491/",
+      "route": "pubmed_priority",
+      "human_eligibility_a": null,
+      "human_eligibility_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "finerenone",
+      "pmid": "39225278",
+      "family": "FINEARTS-HF",
+      "nct": "NCT04435626",
+      "role": "separate_scope_hold",
+      "reason": "Primary HF trial uses total worsening HF events and CV death, not the four-component diabetic-CKD benchmark. A priority-query miss that survived the protected search routes.",
+      "source": "https://www.nejm.org/doi/10.1056/NEJMoa2407107",
+      "route": "pubmed_citation_linked_seeds_outside_queries",
+      "human_eligibility_a": null,
+      "human_eligibility_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "finerenone",
+      "pmid": "42246672",
+      "family": "FIND-CKD",
+      "nct": "NCT05047263",
+      "role": "separate_scope_hold",
+      "reason": "Randomized non-diabetic CKD study, with primary kidney function slope; cardiovascular clinical outcomes are not an additional diabetic-CKD benchmark study.",
+      "source": "https://www.nejm.org/doi/abs/10.1056/NEJMoa2604625",
+      "route": "pubmed_priority",
+      "human_eligibility_a": null,
+      "human_eligibility_b": null,
+      "adjudication": null
+    }
+  ]
+}
