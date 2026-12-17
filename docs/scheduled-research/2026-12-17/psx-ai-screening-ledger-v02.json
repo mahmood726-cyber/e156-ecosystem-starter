@@ -1,0 +1,220 @@
+{
+  "version": "0.2",
+  "batch": "selected comparator, follow-up and overlap checks",
+  "date": "2026-12-17",
+  "prior_commit": "2c7b1dd421ce2f0b5f96abac8f4b819addd73df6",
+  "scope": "AI proposals supported by PubMed abstracts. No automatic screening exclusions, no complete full-text eligibility calls, no JAMA Network full text, no independent human decisions. This is not a recall estimate.",
+  "counts": {
+    "new_assistant_candidate_records": 15,
+    "cumulative_assistant_candidate_records": 30,
+    "independent_human_decisions": 0,
+    "adjudications": 0
+  },
+  "lanes": {
+    "mteer": [
+      {
+        "pmid": "36876756",
+        "study_group_candidate": "NCT01626079",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/36876756/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Long-term follow-up",
+        "suggested_route": "link_no_independent_effect",
+        "source_basis": "COAPT five-year follow-up is the same randomization as the initial COAPT report; its five-year recurrent admission result is not the 24-month mortality estimate.",
+        "next": "Keep as a separate time horizon in the same family.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "31476260",
+        "study_group_candidate": "NCT01920698",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/31476260/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "24-month follow-up",
+        "suggested_route": "candidate_endpoint_source",
+        "source_basis": "MITRA-FR 24-month report follows participants from the original randomized study; headline outcome combines mortality and unplanned HF admission.",
+        "next": "Locate the all-cause mortality estimate separately, including its analysis denominator.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "39217574",
+        "study_group_candidate": "NCT02444338",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39217574/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Hospitalization companion",
+        "suggested_route": "link_no_independent_effect",
+        "source_basis": "This report analyzes hospitalization after the same RESHAPE-HF2 randomization, including effects by recent hospitalization history.",
+        "next": "Keep for recurrent events and question-specific heterogeneity, not a second mortality cohort.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ],
+    "af": [
+      {
+        "pmid": "29447772",
+        "study_group_candidate": "NCT02168829",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/29447772/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Design companion",
+        "suggested_route": "link_design_and_comparator",
+        "source_basis": "Randomized open-label multi-centre study with blinded assessment; design compares an OAC with antiplatelet therapy after ablation.",
+        "next": "Link to OCEAN primary report; keep aspirin explicit, not a no-treatment comparator.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "42535555",
+        "study_group_candidate": null,
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42535555/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Prospective observational cohort",
+        "suggested_route": "candidate_wrong_design",
+        "source_basis": "STOP-OAC enrolled consecutive high-stroke-risk patients; the record is observational, not a randomized assignment.",
+        "next": "Retain as context only unless the independent design check overturns the proposal.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "41931079",
+        "study_group_candidate": null,
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41931079/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Retrospective analysis",
+        "suggested_route": "candidate_wrong_design",
+        "source_basis": "The study analyses timing of discontinuation after ablation in a retrospective cohort, rather than randomizing cessation.",
+        "next": "Keep as a difficult design negative in blinded verification; do not import effects.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ],
+    "tb": [
+      {
+        "pmid": "39879593",
+        "study_group_candidate": "NCT02754765",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39879593/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Primary multi-arm report",
+        "suggested_route": "hold_regimen_duration_scope",
+        "source_basis": "endTB randomized five nine-month oral regimens against standard therapy in fluoroquinolone-susceptible RR-TB.",
+        "next": "Check against exact shorter-course eligibility; maintain active shared-control grouping if retained.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "40683298",
+        "study_group_candidate": null,
+        "source": "https://pubmed.ncbi.nlm.nih.gov/40683298/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Primary trial in fluoroquinolone-resistant population",
+        "suggested_route": "hold_population_and_estimand",
+        "source_basis": "endTB-Q explicitly enrolls a fluoroquinolone-resistant population in a distinct randomized trial; it is not an endTB subgroup.",
+        "next": "Verify eligibility boundary and comparator/endpoint before deciding whether to narratively include it.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "41297761",
+        "study_group_candidate": null,
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41297761/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Primary noninferiority report",
+        "suggested_route": "hold_treatment_strategy",
+        "source_basis": "This randomized trial compares a 6–9 month oral strategy with an injectable-containing nine-month control.",
+        "next": "Do not equate a flexible 6–9 month strategy with fixed six months; verify exact protocol and extraction cohort.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ],
+    "vivax": [
+      {
+        "pmid": "41690325",
+        "study_group_candidate": "NCT04411836",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41690325/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Primary EFFORT report",
+        "suggested_route": "candidate_endpoint_source",
+        "source_basis": "Three open-label arms compare seven-day high-dose primaquine and single-dose tafenoquine with 14-day low-dose primaquine.",
+        "next": "Keep both comparisons tied to one shared comparator and carry exact primary testing thresholds.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "31327563",
+        "study_group_candidate": "NCT01814683",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/31327563/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Primary IMPROV report",
+        "suggested_route": "candidate_different_estimand",
+        "source_basis": "Three arms include supervised seven-day and 14-day schedules and placebo; the primary report gives symptomatic recurrence incidence per person-time.",
+        "next": "Retain separately from six-month cumulative risk or time-to-first-event measures.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "42857647",
+        "study_group_candidate": null,
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42857647/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Primary low-dose duration report",
+        "suggested_route": "hold_dose_and_objective",
+        "source_basis": "Open-label noninferiority contrast compares seven and 14 days of low-dose primaquine, with symptomatic parasitaemia by day 180.",
+        "next": "Verify cumulative administered dose and margin; do not group with a high-dose seven-day strategy by duration alone.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ],
+    "finerenone": [
+      {
+        "pmid": "33264825",
+        "study_group_candidate": "NCT02540993",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/33264825/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Primary FIDELIO-DKD report",
+        "suggested_route": "candidate_endpoint_source",
+        "source_basis": "Randomized finerenone versus placebo in T2D with CKD; kidney disease outcome is primary and CV outcome is separately defined.",
+        "next": "Use the cardiovascular secondary outcome only in the named CV benchmark; keep its analysis population and estimator.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "34449181",
+        "study_group_candidate": "NCT02545049",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/34449181/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Primary FIGARO-DKD report",
+        "suggested_route": "candidate_endpoint_source",
+        "source_basis": "Separate finerenone versus placebo trial with a prespecified primary CV composite in CKD and T2D.",
+        "next": "Check endpoint components and exact CI against registry and report before locking.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "35023547",
+        "study_group_candidate": "FIDELIO-DKD + FIGARO-DKD",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/35023547/",
+        "source_locator": "PubMed abstract: objectives/methods/results as applicable",
+        "role": "Pooled participant-level analysis",
+        "suggested_route": "link_overlap_do_not_pool",
+        "source_basis": "Use as a published pooled benchmark with different analysis population, never as a third input.",
+        "next": "Use as an external internal-to-cohort benchmark, never as a third input.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ]
+  }
+}
