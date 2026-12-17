@@ -1,0 +1,129 @@
+{
+  "kind": "Pinned ClinicalTrials.gov parser smoke test, not eligibility or human sign-off",
+  "testedAt": "2026-12-17T08:58:12.794Z",
+  "unit_tests": "15/15 on frozen upstream synthetic suite",
+  "extractorGitBlob": "1828d95f5e6a0b8331476f660891c3e05285d19a",
+  "lanes": {
+    "mteer": {
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT01626079",
+      "sha256": "cc1ffcbb461fa564e8c70678db4e7d58376358f1516dea51dcba8f5189c7305f",
+      "last_update_posted": "2023-11-27",
+      "hasResults": true,
+      "outcomes_preserved": 338,
+      "human_source_verified": false,
+      "count_blocked": {
+        "path": "outcomeMeasures[1].classes[0].categories[0].measurements",
+        "meaning": "recurrent HF admissions, not unique people",
+        "values": [
+          160,
+          283
+        ]
+      },
+      "participant_count_contrast": {
+        "nctId": "NCT01626079",
+        "outcomeIndex": 2,
+        "classIndex": 0,
+        "categoryIndex": 0,
+        "outcomeTitle": "Primary Effectiveness Endpoint",
+        "timeFrame": "24 months",
+        "categoryTitle": null,
+        "denominatorScope": "outcome",
+        "arms": [
+          {
+            "groupId": "OG000",
+            "label": "MitraClip System",
+            "events": 92,
+            "nonEvents": 210,
+            "analyzed": 302
+          },
+          {
+            "groupId": "OG001",
+            "label": "Control Group",
+            "events": 151,
+            "nonEvents": 161,
+            "analyzed": 312
+          }
+        ],
+        "provenance": "ClinicalTrials.gov posted outcome results; explicit group/category selection"
+      },
+      "analysis_status": "Same exact registry outcome title as event-total row, different measure type. Neither is the trial mortality HR or a substitute for a recurrent-event rate ratio."
+    },
+    "af": {
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT02067182",
+      "sha256": "df19c3b01f2d5aba97f93b5340ad71ab28bd4f8cdd9d5d9c5f57145a250226e4",
+      "last_update_posted": "2022-11-07",
+      "hasResults": false,
+      "outcomes_preserved": 0,
+      "human_source_verified": false,
+      "posted_results_error": "No posted outcome results available.",
+      "review_route": "Source trial publication PMID 37921923, not a zero event registry row."
+    },
+    "tb": {
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT02589782",
+      "sha256": "dcaf7dd47ea6dd07003bb58688b921c996b7175f3d523c9d00bf0a0847a627fd",
+      "last_update_posted": "2024-05-01",
+      "hasResults": false,
+      "outcomes_preserved": 0,
+      "human_source_verified": false,
+      "posted_results_error": "No posted outcome results available.",
+      "review_route": "Final trial publication PMID 37980911 and its appendix, not registry-derived clinical estimates."
+    },
+    "vivax": {
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT04411836",
+      "sha256": "0d9b0a4444f2cd873e8fb10adaf1d5d93c35ee2462dea0bc7194c6ad7b30f0d8",
+      "last_update_posted": "2024-10-08",
+      "hasResults": false,
+      "outcomes_preserved": 0,
+      "human_source_verified": false,
+      "posted_results_error": "No posted outcome results available.",
+      "review_route": "Full trial publication PMID 41690325 and its supplement, not a registry-derived recurrence estimate."
+    },
+    "finerenone": {
+      "api": "https://clinicaltrials.gov/api/v2/studies/NCT02545049",
+      "sha256": "3b704ddac302a9f5647444fb954db108f1bf53abe932442bb208e57aa9f93334",
+      "last_update_posted": "2022-04-15",
+      "hasResults": true,
+      "outcomes_preserved": 6,
+      "human_source_verified": false,
+      "participant_count_contrast": {
+        "nctId": "NCT02545049",
+        "outcomeIndex": 0,
+        "classIndex": 0,
+        "categoryIndex": 0,
+        "outcomeTitle": "The First Occurrence of the Composite Endpoint of Cardiovascular Death, Non-fatal Myocardial Infarction, Non Fatal Stroke, or Hospitalization for Heart Failure.",
+        "timeFrame": "From randomization up until the first occurrence of the CV composite endpoint, or censoring at the end of the study, with an average study duration of 41 months.",
+        "categoryTitle": null,
+        "denominatorScope": "outcome",
+        "arms": [
+          {
+            "groupId": "OG000",
+            "label": "Finerenone",
+            "events": 458,
+            "nonEvents": 3228,
+            "analyzed": 3686
+          },
+          {
+            "groupId": "OG001",
+            "label": "Placebo",
+            "events": 519,
+            "nonEvents": 3147,
+            "analyzed": 3666
+          }
+        ],
+        "provenance": "ClinicalTrials.gov posted outcome results; explicit group/category selection"
+      },
+      "reported_model": {
+        "estimate": "0.87",
+        "ciLow": "0.76",
+        "ciHigh": "0.98",
+        "ciPct": "95",
+        "groupIds": [
+          "OG000",
+          "OG001"
+        ],
+        "p": "0.0264"
+      },
+      "analysis_status": "Do not recompute this time-to-event hazard ratio from a 2x2 count table."
+    }
+  }
+}
