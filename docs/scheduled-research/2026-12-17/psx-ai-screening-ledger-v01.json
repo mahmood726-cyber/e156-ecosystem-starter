@@ -1,0 +1,219 @@
+{
+  "version": "0.1",
+  "screened_utc": "2026-12-17",
+  "stage": "AI-assisted source-grounded candidate routing; not human adjudication, not full-text screening, not a recall estimate",
+  "source_license_note": "Bibliographic identifiers and factual paraphrases of publisher-supplied PubMed records; no full text or proprietary figure redistributed. No restricted full-text processing.",
+  "provenance": "Manually prompted ChatGPT assistant (runtime model version not exposed); one selected, nonrandom batch. See attached canonical PubMed links and fields. Preserve immutable original proposals; two human reviewers remain unassigned. No exclusion is final.",
+  "counts": {
+    "assistant_candidate_records": 15,
+    "independent_human_decisions": 0,
+    "adjudications": 0
+  },
+  "lanes": {
+    "mteer": [
+      {
+        "pmid": "38654139",
+        "study_group_candidate": "NCT02444338",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/38654139/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "Design/rationale report",
+        "suggested_route": "linked_design_only",
+        "source_basis": "Methods describe randomized MitraClip plus optimal care versus optimal care; this design report is not an outcome record.",
+        "next": "Carry design evidence to the same RESHAPE-HF2 family; use the primary outcomes and follow-up for effects.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "38847420",
+        "study_group_candidate": "NCT02444338",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/38847420/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "Baseline companion",
+        "suggested_route": "linked_baseline_only",
+        "source_basis": "Methods describe RESHAPE-HF2 patients and baseline comparisons with COAPT and MITRA-FR.",
+        "next": "Do not create a new trial or treat between-trial baseline differences as randomized subgroup effects.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "39216092",
+        "study_group_candidate": "NCT02444338",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39216092/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "Primary trial",
+        "suggested_route": "full_source_needed",
+        "source_basis": "Methods support the study question; abstract highlights admissions and a cardiovascular death composite.",
+        "next": "Verify all-cause mortality separately in Table 3; do not substitute the primary composite.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ],
+    "af": [
+      {
+        "pmid": "26514352",
+        "study_group_candidate": "NCT02067182",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/26514352/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "Protocol/design",
+        "suggested_route": "linked_design_only",
+        "source_basis": "Title and registry link identify ODIn-AF; the stated target includes silent cerebral embolic lesions after pulmonary vein isolation.",
+        "next": "Link to final report and compare prespecified endpoints; no outcome counted from the design report.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "37921923",
+        "study_group_candidate": "NCT02067182",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/37921923/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "Primary trial",
+        "suggested_route": "full_source_needed",
+        "source_basis": "Randomized dabigatran continuation versus no anticoagulation after successful ablation. MRI lesions are the primary endpoint.",
+        "next": "Obtain clinical ischemic stroke and major bleeding separately; document missing MRI and restart rules.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "41211931",
+        "study_group_candidate": "NCT02168829",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41211931/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "Primary trial",
+        "suggested_route": "separate_comparator",
+        "source_basis": "Randomized rivaroxaban versus aspirin after ablation; primary composite includes covert embolic stroke.",
+        "next": "Review as aspirin substitution, not no therapy. Keep covert MRI results separate from clinical endpoint components.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ],
+    "tb": [
+      {
+        "pmid": "35698158",
+        "study_group_candidate": "NCT02589782",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/35698158/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "Protocol",
+        "suggested_route": "linked_design_only",
+        "source_basis": "Trial registration links the clinical study protocol to the final report.",
+        "next": "Use for risk-of-bias and design chronology, not for event counts.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "36546625",
+        "study_group_candidate": "NCT02589782",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/36546625/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "Interim clinical results",
+        "suggested_route": "linked_interim_report",
+        "source_basis": "Interim randomized analysis has the same registration as PMID 37980911.",
+        "next": "Keep for protocol/analysis chronology; do not count randomized participants twice.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "42341301",
+        "study_group_candidate": "NCT04062201",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42341301/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "Primary pragmatic strategy trial",
+        "suggested_route": "separate_strategy_check",
+        "source_basis": "Six-month assigned strategy versus nine-month contemporaneous control; distinct trial and clinical strategy from TB-PRACTECAL.",
+        "next": "Check review eligibility and outcome compatibility in full text rather than pooling automatically.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ],
+    "vivax": [
+      {
+        "pmid": "15486831",
+        "study_group_candidate": null,
+        "source": "https://pubmed.ncbi.nlm.nih.gov/15486831/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "Older randomized clinical comparison",
+        "suggested_route": "full_source_needed",
+        "source_basis": "Five randomized groups include a single-dose tafenoquine arm and a 14-day primaquine arm; dose and control differ from contemporary trials.",
+        "next": "Check historical single-dose/dose-stratum scope, exact follow-up and recurrence definition before any same-estimand analysis.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "24360369",
+        "study_group_candidate": "NCT01376167 phase 2b",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "Dose-selection trial stage",
+        "suggested_route": "separate_stage_check",
+        "source_basis": "Phase 2b dose-selection report shares registration with phase 3 but enrolls patients at a distinct study stage.",
+        "next": "Verify nonoverlapping enrollment and comparability of arms; do not merge cohort records on registry ID alone.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "30650326",
+        "study_group_candidate": "NCT02216123 / pooled overlap with NCT01376167 phase 3",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/30650326/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "Primary report with pooled efficacy",
+        "suggested_route": "linked_multi_trial_report",
+        "source_basis": "GATHER is a randomized comparison, but its six-month per-protocol efficacy analysis also uses participants from the other phase 3 trial.",
+        "next": "Extract only identifiable study-specific estimates when suitable; never count the combined analysis as a third trial.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ],
+    "finerenone": [
+      {
+        "pmid": "34775784",
+        "study_group_candidate": "NCT02545049",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/34775784/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "FIGARO heart-failure secondary analysis",
+        "suggested_route": "linked_secondary_report",
+        "source_basis": "The named trial is FIGARO-DKD and endpoints concentrate on heart failure rather than the first four-component cardiovascular composite.",
+        "next": "Link as a secondary endpoint source, not a separate trial or a substitute primary endpoint.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "35239204",
+        "study_group_candidate": "NCT02540993",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/35239204/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "FIDELIO heart-failure subgroup",
+        "suggested_route": "linked_secondary_report",
+        "source_basis": "Prespecified subgroup by baseline heart failure reuses FIDELIO-DKD participants.",
+        "next": "Keep subgroup data out of the overall parent-trial pool.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "38508632",
+        "study_group_candidate": "NCT02540993 + NCT02545049",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/38508632/",
+        "source_type": "public bibliographic record / title and abstract when supplied",
+        "role": "FIDELITY age/sex analysis",
+        "suggested_route": "linked_multi_trial_report",
+        "source_basis": "Age/sex cardiovascular and kidney analyses derive from the same two randomized parent populations.",
+        "next": "Retain for the limitations and interpretation reference board; never count as an independent study.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ]
+  }
+}
