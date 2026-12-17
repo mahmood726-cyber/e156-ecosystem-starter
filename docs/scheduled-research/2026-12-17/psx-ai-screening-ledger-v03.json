@@ -1,0 +1,184 @@
+{
+  "version": "0.3",
+  "date": "2026-12-17",
+  "frozen_route_commit": "45a13cd998c9f36ad6424c1386ed6b3c2c2a5da2",
+  "prior": "9d8ccb6aa9876b92e7237f6bfb618bb5db14e487",
+  "stage": "Source-grounded candidate labels, not human adjudication, not full-text eligibility, not a recall or specificity estimate.",
+  "selection": "Initially selected first unseen priority and first unseen prior-only record per review. When exact primary records were unavailable, selected different unseen records from the frozen lane. This is not a probability sample or search validation. Five unclassified original selections remain pending below.",
+  "source_rights": "Minimal factual classification and citations. No screenshots, lab details, or copied full text. No JAMA Network full text.",
+  "counts": {
+    "new_assistant_candidate_records": 10,
+    "cumulative_assistant_candidate_records": 40,
+    "final_independent_human_decisions": 0,
+    "adjudications": 0
+  },
+  "unresolved_original_selections": [
+    {
+      "lane": "mteer",
+      "pmid": "43196531",
+      "status": "first selected record not classified in this pass; retained pending exact primary source check"
+    },
+    {
+      "lane": "af",
+      "pmid": "43187242",
+      "status": "first selected record not classified in this pass; retained pending exact primary source check"
+    },
+    {
+      "lane": "tb",
+      "pmid": "43198767",
+      "status": "first selected record not classified in this pass; retained pending exact primary source check"
+    },
+    {
+      "lane": "tb",
+      "pmid": "43190085",
+      "status": "first selected record not classified in this pass; retained pending exact primary source check"
+    },
+    {
+      "lane": "finerenone",
+      "pmid": "43187251",
+      "status": "first selected record not classified in this pass; retained pending exact primary source check"
+    }
+  ],
+  "lanes": {
+    "mteer": [
+      {
+        "pmid": "43175107",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43175107/",
+        "locator": "PubMed title/abstract",
+        "search_route": "pubmed_priority",
+        "role": "Narrative review",
+        "candidate": "context_only",
+        "source_basis": "Record title explicitly identifies a narrative review of valve disease with heart failure; no new M-TEER randomization is established.",
+        "next": "Use as a citation source only.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "43042252",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43042252/",
+        "locator": "PubMed title/abstract",
+        "search_route": "pubmed_priority",
+        "role": "Retrospective single-centre cohort",
+        "candidate": "wrong_design_candidate",
+        "source_basis": "Methods followed 149 consecutive recipients of inpatient M-TEER during decompensated HF; no randomized medical-therapy comparator.",
+        "next": "Keep out of the preliminary randomized comparison pending human eligibility.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ],
+    "af": [
+      {
+        "pmid": "43180945",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43180945/",
+        "locator": "PubMed title/abstract",
+        "search_route": "pubmed_priority",
+        "role": "Narrative review of typical flutter",
+        "candidate": "wrong_population_and_design_candidate",
+        "source_basis": "Abstract covers anticoagulation after cavotricuspid isthmus ablation for typical flutter; this is not a new post-AF-ablation randomized strategy trial.",
+        "next": "Context only; avoid applying the flutter evidence gap to AF.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "43094252",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43094252/",
+        "locator": "PubMed title/abstract",
+        "search_route": "pubmed_priority",
+        "role": "Post-hoc monitoring analysis",
+        "candidate": "context_not_randomized_anticoagulation",
+        "source_basis": "Underlying trials randomized ablation approaches, and this analysis used continuous rhythm data to simulate OCEAN and ALONE-AF screening windows. Anticoagulation strategy was not randomized in this analysis.",
+        "next": "Extract only interpretive context about detecting recurrence; never substitute simulated criteria for RCT eligibility or endpoint data.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ],
+    "tb": [
+      {
+        "pmid": "43160239",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43160239/",
+        "locator": "PubMed title/abstract",
+        "search_route": "pubmed_priority",
+        "role": "Secondary TB-PRACTECAL report",
+        "candidate": "link_no_independent_effect",
+        "source_basis": "The title and abstract identify a secondary analysis of the same TB-PRACTECAL trial, not a new randomized clinical treatment cohort.",
+        "next": "Link to NCT02589782 without using this report to add a clinical treatment-effect row.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "43030416",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43030416/",
+        "locator": "PubMed title/abstract",
+        "search_route": "pubmed_priority",
+        "role": "Systematic review of recurrence",
+        "candidate": "citation_map_only",
+        "source_basis": "The review compares several designs and separates risk ratios and person-time rate ratios, with different results in the RCT subset.",
+        "next": "Trace trial-level clinical recurrence denominators and time origins independently; do not import the pooled estimates.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ],
+    "vivax": [
+      {
+        "pmid": "42259350",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42259350/",
+        "locator": "PubMed title/abstract",
+        "search_route": "pubmed_priority",
+        "role": "Randomized acute-treatment comparison",
+        "candidate": "hold_no_radical_cure_contrast",
+        "source_basis": "In the main clinical cohort both arms receive the same primaquine schedule; the randomized contrast changes the blood-stage treatment. The main clinical endpoint is not the long-term recurrence endpoint in the review.",
+        "next": "Keep as a difficult design/comparator negative for human review; do not import other substudy outcomes.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "43166528",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43166528/",
+        "locator": "PubMed title/abstract",
+        "search_route": "pubmed_prior_only",
+        "role": "Proof-of-concept study in healthy volunteers",
+        "candidate": "wrong_population_and_design_candidate",
+        "source_basis": "Title and eligibility identify a proof-of-concept study in healthy volunteers rather than randomization of radical-cure regimens in patients presenting with uncomplicated vivax.",
+        "next": "No effects or experimental details extracted. Retain a minimal report-type referral only.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ],
+    "finerenone": [
+      {
+        "pmid": "43124145",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43124145/",
+        "locator": "PubMed title/abstract",
+        "search_route": "pubmed_priority",
+        "role": "Routine-practice comparative cohort",
+        "candidate": "wrong_design_and_comparator_candidate",
+        "source_basis": "Both routine-care groups initiated finerenone; comparison is concomitant SGLT2 inhibitor use, without reported randomization and with laboratory rather than clinical CV endpoints.",
+        "next": "Do not add to the named placebo-controlled CV benchmark.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      },
+      {
+        "pmid": "43178536",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43178536/",
+        "locator": "Methods, PMC13856975",
+        "search_route": "pubmed_prior_only",
+        "role": "Retrospective observational study",
+        "candidate": "wrong_design_and_endpoint_candidate",
+        "source_basis": "The full report identifies a retrospective observational design and evaluates serum urate, not the named clinical cardiovascular composite.",
+        "next": "Exclude from the preliminary input list only; human eligibility remains blank.",
+        "reviewer_A": null,
+        "reviewer_B": null,
+        "adjudication": null
+      }
+    ]
+  }
+}
