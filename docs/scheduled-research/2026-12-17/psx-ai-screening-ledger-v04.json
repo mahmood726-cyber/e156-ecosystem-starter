@@ -1,0 +1,142 @@
+{
+  "version": "0.4",
+  "date": "2026-12-17",
+  "stage": "AI-assisted bibliographic triage, not eligibility. All records retained including no-fit suggestions; no human screening, no automatic exclusion, and no recall estimate.",
+  "prior_ledger": "4324dd7acb32356a34a1da1d03fdc900c01d27f1",
+  "frozen_routes": "45a13cd998c9f36ad6424c1386ed6b3c2c2a5da2",
+  "selection": "Five exact IDs previously pending plus two unseen vivax prior-only records; not a probability sample.",
+  "confirmation": {
+    "source": "NLM ESummary and cross-check as noted",
+    "query": "db=pubmed&retmode=json; exact ID batches 43196531,43187242,43198767,43190085,43187251 and 43166528,43164038,43083699",
+    "note": "PubChem identifiers were not considered. The publisher text was used for finerenone preference scope, not efficacy estimates. No restricted article full text or laboratory procedure was processed."
+  },
+  "counts": {
+    "new_ai_triage_labels": 7,
+    "cumulative_ai_triage_labels": 47,
+    "new_priority": 1,
+    "new_prior_only": 6,
+    "final_human_decisions": 0,
+    "adjudications": 0
+  },
+  "records": [
+    {
+      "lane": "mteer",
+      "pmid": "43196531",
+      "doi": "10.1161/JAHA.125.047011",
+      "role": "Registry cohort",
+      "route": "not_independent_randomized_comparison",
+      "source_basis": "The title identifies an analysis of the Transcatheter Valve Therapy Registry and an exposure of race/ethnicity, not an assigned device-versus-medical comparison.",
+      "next": "Context only candidate; confirm report family and design during independent screening.",
+      "search_route": [
+        "pubmed_prior_only"
+      ],
+      "record_source": "https://pubmed.ncbi.nlm.nih.gov/43196531/",
+      "evidence_locator": "NLM exact-ID ESummary metadata corroborated by Europe PMC; not an assessed full text",
+      "reviewer_a": null,
+      "reviewer_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "af",
+      "pmid": "43187242",
+      "doi": "10.1136/heartjnl-2026-327944",
+      "role": "Review",
+      "route": "citation_map_candidate",
+      "source_basis": "NLM and Europe PMC identify this antithrombotic-management article as a review; it discusses multiple scenarios, not a new randomized comparison.",
+      "next": "Use as a potential citation map, not an effect row.",
+      "search_route": [
+        "pubmed_prior_only"
+      ],
+      "record_source": "https://pubmed.ncbi.nlm.nih.gov/43187242/",
+      "evidence_locator": "NLM exact-ID ESummary metadata corroborated by Europe PMC; not an assessed full text",
+      "reviewer_a": null,
+      "reviewer_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "tb",
+      "pmid": "43198767",
+      "doi": "10.1016/j.ijid.2026.109372",
+      "role": "Exploratory clinical study",
+      "route": "hold_endpoint_and_comparator",
+      "source_basis": "NLM metadata identifies an exploratory trial comparing two dose levels, not enough to establish the review's short-course regimen comparator or durable clinical endpoint.",
+      "next": "Retain the priority record for independent review; no intervention details reproduced, no eligibility decision.",
+      "search_route": [
+        "pubmed_priority"
+      ],
+      "record_source": "https://pubmed.ncbi.nlm.nih.gov/43198767/",
+      "evidence_locator": "NLM exact-ID ESummary metadata; not an assessed full text",
+      "reviewer_a": null,
+      "reviewer_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "tb",
+      "pmid": "43190085",
+      "doi": "10.5588/ijtldopen.26.0399",
+      "role": "Clinical counselling review",
+      "route": "background_candidate",
+      "source_basis": "Counselling best-practice report rather than an identified trial of alternate treatment regimens. The article indexing alone does not establish a trial design.",
+      "next": "Potential care-context source, not effect input; human review confirms.",
+      "search_route": [
+        "pubmed_prior_only"
+      ],
+      "record_source": "https://pubmed.ncbi.nlm.nih.gov/43190085/",
+      "evidence_locator": "NLM exact-ID ESummary metadata corroborated by Europe PMC; not an assessed full text",
+      "reviewer_a": null,
+      "reviewer_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "vivax",
+      "pmid": "43164038",
+      "doi": "10.1093/ofid/ofag796",
+      "role": "Early-postpartum lactation pharmacokinetics report",
+      "route": "hold_no_recurrence_comparison_in_metadata",
+      "source_basis": "The NLM title signals lactation pharmacokinetics, not comparative recurrence outcomes in patients with vivax malaria.",
+      "next": "Confirm endpoint and eligibility independently; retain if there is a linked report of relevant outcomes.",
+      "search_route": [
+        "pubmed_prior_only"
+      ],
+      "record_source": "https://pubmed.ncbi.nlm.nih.gov/43164038/",
+      "evidence_locator": "NLM exact-ID ESummary metadata; not an assessed full text",
+      "reviewer_a": null,
+      "reviewer_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "vivax",
+      "pmid": "43083699",
+      "doi": "10.3390/tropicalmed11110332",
+      "role": "Clinical recurrence/characteristics report",
+      "route": "hold_no_assigned_recurrence_strategy_in_metadata",
+      "source_basis": "The NLM title describes characteristics of recurrent cases, not an assigned clinical comparison of recurrence-prevention strategies.",
+      "next": "Keep as separate context candidate; establish assignment/comparator from primary report before any decision.",
+      "search_route": [
+        "pubmed_prior_only"
+      ],
+      "record_source": "https://pubmed.ncbi.nlm.nih.gov/43083699/",
+      "evidence_locator": "NLM exact-ID ESummary metadata; not an assessed full text",
+      "reviewer_a": null,
+      "reviewer_b": null,
+      "adjudication": null
+    },
+    {
+      "lane": "finerenone",
+      "pmid": "43187251",
+      "doi": "10.1136/bmjmed-2026-002780",
+      "role": "Patient preferences systematic review",
+      "route": "context_not_cv_outcome_trial",
+      "source_basis": "Publisher Results (PDF p3) explicitly report no studies assessing finerenone preferences. This review does not contribute a randomized finerenone CV-outcome contrast.",
+      "next": "Background only; no evidence here for patient preferences about finerenone or an extra trial.",
+      "search_route": [
+        "pubmed_prior_only"
+      ],
+      "record_source": "https://pubmed.ncbi.nlm.nih.gov/43187251/",
+      "evidence_locator": "NLM metadata plus BMJ Medicine full text p3, Results",
+      "reviewer_a": null,
+      "reviewer_b": null,
+      "adjudication": null
+    }
+  ]
+}
