@@ -1,0 +1,434 @@
+{
+  "id": "PSX-40-source-only-reviewer-A",
+  "status": "Blank source-only copies; not assigned or completed.",
+  "source_ledgers": [
+    "2c7b1dd421ce2f0b5f96abac8f4b819addd73df6",
+    "9d8ccb6aa9876b92e7237f6bfb618bb5db14e487",
+    "4324dd7acb32356a34a1da1d03fdc900c01d27f1"
+  ],
+  "instructions": "Work from eligibility criteria and the original permitted source before seeing AI proposals or the other reviewer’s answers. Record the stage, locator and a short rationale. No abstention or matching decision implies verification. If abstract is insufficient, use a permitted full-text or registry path and mark clearly; restricted JAMA primary full text requires an authorized human route. Save completed responses privately and independently. Measure review time excluding interruptions, and log blocked retrieval and adjudication separately. This batch is selected, not a timing or recall result.",
+  "decisions": [
+    "full_text_check",
+    "potentially_eligible",
+    "ineligible",
+    "awaiting_source",
+    "linked_report"
+  ],
+  "counts": {
+    "source_records": 40,
+    "completed_decisions": 0,
+    "human_assignments": 0
+  },
+  "records": {
+    "mteer": [
+      {
+        "record_id": "mteer:PMID39217574",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39217574/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "mteer:PMID31476260",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/31476260/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "mteer:PMID43175107",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43175107/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "mteer:PMID38847420",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/38847420/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "mteer:PMID36876756",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/36876756/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "mteer:PMID38654139",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/38654139/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "mteer:PMID39216092",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39216092/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "mteer:PMID43042252",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43042252/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      }
+    ],
+    "af": [
+      {
+        "record_id": "af:PMID37921923",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/37921923/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "af:PMID26514352",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/26514352/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "af:PMID41211931",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41211931/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "af:PMID43094252",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43094252/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "af:PMID43180945",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43180945/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "af:PMID41931079",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41931079/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "af:PMID29447772",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/29447772/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "af:PMID42535555",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42535555/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      }
+    ],
+    "tb": [
+      {
+        "record_id": "tb:PMID41297761",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41297761/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "tb:PMID39879593",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/39879593/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "tb:PMID36546625",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/36546625/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "tb:PMID35698158",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/35698158/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "tb:PMID43160239",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43160239/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "tb:PMID43030416",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43030416/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "tb:PMID40683298",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/40683298/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "tb:PMID42341301",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42341301/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      }
+    ],
+    "vivax": [
+      {
+        "record_id": "vivax:PMID42259350",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42259350/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "vivax:PMID31327563",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/31327563/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "vivax:PMID41690325",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/41690325/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "vivax:PMID24360369",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/24360369/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "vivax:PMID43166528",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43166528/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "vivax:PMID30650326",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/30650326/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "vivax:PMID15486831",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/15486831/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "vivax:PMID42857647",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/42857647/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      }
+    ],
+    "finerenone": [
+      {
+        "record_id": "finerenone:PMID35239204",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/35239204/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "finerenone:PMID38508632",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/38508632/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "finerenone:PMID43124145",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43124145/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "finerenone:PMID34449181",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/34449181/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "finerenone:PMID33264825",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/33264825/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "finerenone:PMID43178536",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/43178536/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "finerenone:PMID35023547",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/35023547/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      },
+      {
+        "record_id": "finerenone:PMID34775784",
+        "source": "https://pubmed.ncbi.nlm.nih.gov/34775784/",
+        "decision": null,
+        "reason": null,
+        "study_family": null,
+        "evidence_locator": null,
+        "active_seconds": null,
+        "blocked_retrieval_seconds": null
+      }
+    ]
+  }
+}
