@@ -1,0 +1,43 @@
+{
+  "scope": "Post-hoc vocabulary check against known anchors only; not validation and not applied to any screening decision.",
+  "topic": "M-TEER",
+  "anchors": [
+    "30145927",
+    "30280640",
+    "31476260",
+    "39216092",
+    "39216093"
+  ],
+  "routes": {
+    "baseline_control": {
+      "term": "((\"Mitral Valve Insufficiency\"[mh] OR \"mitral regurgitation\"[tiab]) AND (MitraClip[tiab] OR PASCAL[tiab] OR \"edge-to-edge\"[tiab] OR TEER[tiab] OR \"transcatheter mitral valve repair\"[tiab])) AND (30145927[uid] OR 30280640[uid] OR 31476260[uid] OR 39216092[uid] OR 39216093[uid])",
+      "requested_utc": "2026-12-17T20:09:54.733155+00:00",
+      "ids": [
+        "39216093",
+        "39216092",
+        "30280640"
+      ],
+      "count": 3,
+      "translation": "(\"Mitral Valve Insufficiency\"[MeSH Terms] OR \"mitral regurgitation\"[Title/Abstract]) AND (\"MitraClip\"[Title/Abstract] OR \"PASCAL\"[Title/Abstract] OR \"edge-to-edge\"[Title/Abstract] OR \"TEER\"[Title/Abstract] OR \"transcatheter mitral valve repair\"[Title/Abstract]) AND (30145927[UID] OR 30280640[UID] OR 31476260[UID] OR 39216092[UID] OR 39216093[UID])",
+      "warnings": {},
+      "errors": {},
+      "response_sha256": "c3ec7ec84fbd24eb0dce79007f2f9dd9fc12a57282f25f74f2c5bbcf7ab87dd5"
+    },
+    "expand_control": {
+      "term": "((\"Mitral Valve Insufficiency\"[mh] OR \"mitral regurgitation\"[tiab]) AND (MitraClip[tiab] OR PASCAL[tiab] OR \"edge-to-edge\"[tiab] OR TEER[tiab] OR \"transcatheter mitral valve repair\"[tiab] OR \"percutaneous repair\"[tiab] OR \"percutaneous mitral valve repair\"[tiab] OR \"MITRA-FR\"[tiab])) AND (30145927[uid] OR 30280640[uid] OR 31476260[uid] OR 39216092[uid] OR 39216093[uid])",
+      "requested_utc": "2026-12-17T20:09:58.789706+00:00",
+      "ids": [
+        "39216093",
+        "39216092",
+        "31476260",
+        "30280640",
+        "30145927"
+      ],
+      "count": 5,
+      "translation": "(\"Mitral Valve Insufficiency\"[MeSH Terms] OR \"mitral regurgitation\"[Title/Abstract]) AND (\"MitraClip\"[Title/Abstract] OR \"PASCAL\"[Title/Abstract] OR \"edge-to-edge\"[Title/Abstract] OR \"TEER\"[Title/Abstract] OR \"transcatheter mitral valve repair\"[Title/Abstract] OR \"percutaneous repair\"[Title/Abstract] OR \"percutaneous mitral valve repair\"[Title/Abstract] OR \"MITRA-FR\"[Title/Abstract]) AND (30145927[UID] OR 30280640[UID] OR 31476260[UID] OR 39216092[UID] OR 39216093[UID])",
+      "warnings": {},
+      "errors": {},
+      "response_sha256": "697dfd461af6a1e213dc3f84edd189ac054a49cc23247fef2aa3abb9a8fdee0c"
+    }
+  }
+}
