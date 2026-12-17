@@ -1,0 +1,9 @@
+# M-TEER search: citation reconciliation at the 21:00 checkpoint
+
+The previously unresolved OpenAlex backward-citation route is now mapped. The bulk request found 153 of 154 original works; a direct lookup resolved the remaining repository version. **150 distinct PubMed accessions** were linked. **61 were not in the previous exact PubMed inventory** and have been added; none was treated as an eligible study. The four remaining works have DOI records but returned no PubMed accession on exact DOI probes. They remain in the separate citation list. No registrations or eligibility decisions changed.
+
+A targeted Europe PMC search of the intervention, indication, medical comparator and trial design returned **83 records**, all with a PMID and already in the updated union. This is a supplementary coverage check, not a systematic CENTRAL/Embase replacement. The current protected inventory is **5,424 PubMed accessions, 258 ClinicalTrials.gov registrations and one linked DRKS registration**. The **35-case first-pass worklist** is unchanged. Citations, registrations and reports do not equal independent trials.
+
+The prior RCT review had CENTRAL, Scopus and Web of Science coverage through 2 September 2024 ([PMID 39918181](https://pubmed.ncbi.nlm.nih.gov/39918181/)); this checkpoint does not claim to have rerun those databases or Embase. Work remaining: establish and justify supplemental database/registry coverage for the update, and obtain independent search review before any formal screening. M-TEER remains the active lane; AF has not been opened.
+
+Files: exact [OpenAlex crosswalk](oa-crosswalk-final.json), [Europe PMC receipt](epmc-gap-probe.json), and [crosswalk request script](cite-crosswalk.py). All queries are bibliographic metadata only. No automatic exclusions or human approvals.
