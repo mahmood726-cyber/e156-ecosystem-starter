@@ -1,0 +1,31 @@
+{
+  "schema": "synthesis-percent-change/v1",
+  "kind": "relative_reduction_percent",
+  "scope_match": "same",
+  "scope_evidence": "Invented fixed-cohort example: the figure rows and stated change refer to the same cohort, timed task and ratio-of-means calculation.",
+  "scope": {
+    "unit": "seconds",
+    "population": "invented comparison cohort",
+    "outcome": "time to complete an identical screening task",
+    "time_window": "one task session",
+    "aggregation": "ratio_of_means"
+  },
+  "before": {
+    "value": "90.1",
+    "precision": "rounded_to_nearest",
+    "version": "synthetic-v1",
+    "locator": "Invented figure: baseline bar"
+  },
+  "after": {
+    "value": "72.1",
+    "precision": "rounded_to_nearest",
+    "version": "synthetic-v1",
+    "locator": "Invented figure: comparison bar"
+  },
+  "reported_percent": {
+    "value": "19.9",
+    "precision": "rounded_to_nearest",
+    "version": "synthetic-v1",
+    "locator": "Invented results caption"
+  }
+}
