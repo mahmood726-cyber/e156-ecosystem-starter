@@ -1,0 +1,17 @@
+# M-TEER: days at home is not event-free survival
+Source check, 18 December 2026. Candidate Discussion evidence only; not independently human verified and not a meta-analysis input.
+
+## Link to the original paper
+Chung M, Almarzooq ZI, Tale A, et al. *Days at Home After Transcatheter Mitral Valve Repair Versus Medical Therapy Alone in Heart Failure*. J Am Heart Assoc. 2025;14:e038401. [DOI](https://doi.org/10.1161/JAHA.124.038401) · [Full text](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054500/) · [Original PDF, license on p.1](https://pmc.ncbi.nlm.nih.gov/articles/PMC12054500/pdf/#page=1). Read Methods (Covariates and Outcomes), Results (End Points at 2 Years; Figure 2F; Table 3, mean row and dagger footnote), and Discussion (opening paragraph). Use original source link, not an annotated reproduction: the article is CC BY-NC-ND, not CC BY. This note paraphrases the methods and reports factual values without reproducing the figure or table as an image.
+
+## Author prompt (deliberately incomplete)
+At two years, the Medicare-linked COAPT substudy counted [define what an at-home day excludes] in [identify the subgroup]; unlike our [identify the estimand], this measure [describe what happens after a first HF admission] …
+
+## Verification data
+- COAPT (NCT01626079) parent: 614 randomized. Medicare fee-for-service linked subset: 271 (136 TEER, 135 control). Table 3, 730-day summary: 129 and 132, respectively. This is not a fourth trial, and 271 is not the Table 3 denominator.
+- Figure 2F/Results: +59.0 days at 730 days, 95% CI +0.07 to +117.9, p=0.0497, comparison of the areas under the cumulative distributions. Table 3 mean-row difference: +59.0 days, 95% CI −0.2 to +118.3. Its p-value carries the dagger referring to the area comparison; keep it with that analysis. Table 3 rounds the control mean to 518.1 days, while the abstract says 518.2; preserve the display with its locator rather than silently adjudicating rounding.
+- Table 3 reports fewer days lost to death as the largest contributor (mean difference −56.2 days, 95% CI −114.1 to 1.8); the authors' explanation is descriptive, not mediation or proof of reduced hospitalization time. At-home days can accumulate again after discharge; time to a first admission cannot. Days at home also subtract covered institutional and acute care, unlike all-cause survival time. Neither their area under an outcome distribution nor their endpoint estimates identify the arm-specific Kaplan–Meier curves needed for event-free RMST.
+- Do not pool this subgroup with its parent trial, substitute this estimate for RESHAPE-HF2's first-death-or-HF-admission contrast, or use the missing linked patient records as zeros.
+
+## Published benchmark version control
+[Ammirabile et al. 2025 congress abstract](https://academic.oup.com/eurheartj/article/46/Supplement_1/ehaf784.3239/8308916) reports 1,423 participants with two-/one-stage composite HRs 0.71 (0.50 to 1.00) and 0.73 (0.56 to 0.94). The [final PubMed record](https://pubmed.ncbi.nlm.nih.gov/41549691/) is the benchmark for the final published estimates; do not mix versions or infer why enrollment counts differ. The congress source does not identify the missing exact RESHAPE-HF2 arm curves or numbers at risk. The different [mixed-design reconstruction review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13528031/) has different eligibility, comparators and endpoints and does not verify that missing exact RCT composite curve.
