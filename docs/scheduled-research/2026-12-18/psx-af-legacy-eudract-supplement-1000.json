@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-18",
+  "legacy_eudract": [
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=atrial+fibrillation+ablation",
+      "reported_hits": 31,
+      "sha256": "88bfa3591f155cf03f2c2e9bd9c685a90d1135f1841558938d083e875852ef4c",
+      "records": [
+        {
+          "accession": "2010-023020-24",
+          "title": "Dexmedetomidin compared with placebo in sedation during radiofrequency catheter ablation of atrial fibrillation"
+        },
+        {
+          "accession": "2010-020782-24",
+          "title": "The effects of dexmedetomidine on cardiac electrophysiology in adults"
+        },
+        {
+          "accession": "2014-002442-45",
+          "title": "Anticoagulation using the direct factor Xa inhibitor apixaban during Atrial Fibrillation catheter Ablation: Comparison to vitamin K antagonist therapy."
+        },
+        {
+          "accession": "2012-001484-79",
+          "title": "A Randomized, Open-label, Active-controlled Multi-center Study to Evaluate the Safety of Rivaroxaban and Vitamin K Antagonists in Subjects Undergoing Catheter Ablation for Atrial Fibrillation"
+        },
+        {
+          "accession": "2014-003890-40",
+          "title": "Randomized Evaluation of dabigatran etexilate Compared to warfarIn in pulmonaRy vein ablation: assessment of an uninterrupted periproCedUral alntIcoagulation sTrategy (The RE-CIRCUIT Trial)"
+        },
+        {
+          "accession": "2006-004415-22",
+          "title": "Utvärdering av två oloika strategier att smärtbehandla patienter som genomgår ablationsbehandling mot hjärtrytmrubbningar i hjärtat"
+        },
+        {
+          "accession": "2014-002333-63",
+          "title": "A randomized, double blind, placebo-controlled, parallel, international multicenter study assessing the efficacy of S066913 in patients with paroxysmal atrial fibrillation Double-blind, Internati..."
+        },
+        {
+          "accession": "2021-001627-40",
+          "title": "A Phase 3, Randomized, Double-Blind, Placebo-Controlled Trial of Flecainide Acetate Inhalation Solution for Cardioversion of Recent-Onset, Symptomatic Atrial Fibrillation to Sinus Rhythm"
+        },
+        {
+          "accession": "2020-000721-11",
+          "title": "Management of Anticoagulant Therapy monitored by an implantable device with telecardiology in patients with Acute Coronary Syndrome associated with de novo atrial Fibrillation Arrhythmia (SCA-FA): ..."
+        },
+        {
+          "accession": "2011-002532-12",
+          "title": "Catheter Ablation Versus Antiarrhythmic Drug Therapy for Atrial Fibrillation Trial (CABANA)"
+        },
+        {
+          "accession": "2012-002338-35",
+          "title": "ATrial FibrillaTion ProgrESsion Trial (ATTEST Trial)"
+        },
+        {
+          "accession": "2007-003455-36",
+          "title": "A Multi-centre, Double-blind, Randomised, Placebo-controlled, Single-dose, Phase II Study to Assess the Effects on Atrial and Ventricular Refractoriness and Haemodynamics of an Intravenous Infusion..."
+        },
+        {
+          "accession": "2015-005043-13",
+          "title": "Evaluating different rate control therapies in permanent atrial fibrillation: A prospective, randomised, open-label, blinded endpoint study comparing digoxin and beta-blockers as initial rate contr..."
+        },
+        {
+          "accession": "2009-011291-29",
+          "title": "Routine versus Aggressive Upstream Rhythm Control for Prevention of Early Atrial Fibrillation in Heart Failure: RACE 3"
+        },
+        {
+          "accession": "2018-002103-33",
+          "title": "Pulmonary vein isolation with versus without continued antiarrhythmic drug treatment in subjects with persistent atrial fibrillation: a prospective multi-centre randomized controlled clinical study..."
+        },
+        {
+          "accession": "2008-001384-11",
+          "title": "Catheter Ablation compared with Pharmacological Therapy for Atrial Fibrillation – the CAPTAF trial"
+        },
+        {
+          "accession": "2016-003069-25",
+          "title": "A Prospective, Randomized, Open-Label, Blinded Endpoint Evaluation (PROBE) Parallel Group Study Comparing Edoxaban vs. VKA in Subjects Undergoing Catheter Ablation of Non-valvular Atrial Fibrillati..."
+        },
+        {
+          "accession": "2015-002516-33",
+          "title": "A Randomized Ablation-based atrial Fibrillation rhythm control versus rate control Trial in patients with heart failure and high burden Atrial Fibrillation"
+        },
+        {
+          "accession": "2005-002809-23",
+          "title": "Electrophysiological effects of Irbesartan in patients with paroxysmal AF Efectos electrofisiológicos del Irbesartán en sujetos con FA paroxística"
+        },
+        {
+          "accession": "2016-002353-38",
+          "title": "The Optimal Anticoagulation for Enhanced Risk Patients Post-Catheter Ablation for Atrial Fibrillation Trial"
+        }
+      ]
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=atrial+fibrillation+ablation&page=2",
+      "reported_hits": 31,
+      "sha256": "96fd9b71d37ea489363d1f8e03e54c0691c29a03ad4a156588b88a2f8c070ee0",
+      "records": [
+        {
+          "accession": "2021-006614-37",
+          "title": "First-line cryoablation for early treatment of Persistent Atrial Fibrillation – a randomized study comparing early trigger isolation using the Cryoballoon versus antiarrhythmic medication."
+        },
+        {
+          "accession": "2013-003492-35",
+          "title": "Prevention of Silent Cerebral Thromboembolism by Oral Anticoagulation with Dabigatran after Pulmonary Vein Isolation for Atrial Fibrillation"
+        },
+        {
+          "accession": "2018-000094-76",
+          "title": "A prospective, randomized, multicenter study of flecainide acetate oral inhalation solution in single and repeat dose regimens for acute conversion to sinus rhythm (SR) in subjects with recent onse..."
+        },
+        {
+          "accession": "2017-004202-18",
+          "title": "CRioablation vs Antiarrhythmic Drugs for Persistent Atrial Fibrillation Trial (CRAFT)"
+        },
+        {
+          "accession": "2008-004500-32",
+          "title": "\"Effekten af Kortvarig Medicinsk Antiarytmisk Behandling på Succesraten og Qol efter Kateterablation for Atrieflimren\" ”The Effect of Short Term Amiodarone Treatment after Catheter Ablation for At..."
+        },
+        {
+          "accession": "2018-001936-23",
+          "title": "A multicenter, randomized, open-label, phase III clinical trial to compare the efficacy and safety of Ivabradine versus Digoxine in the chronic control of heart rate in patients with permanent atri..."
+        },
+        {
+          "accession": "2006-002147-91",
+          "title": "A Phase 3, Active (Warfarin) Controlled, Randomized, Double-Blind, Parallel Arm Study to Evaluate Efficacy and Safety of Apixaban in Preventing Stroke and Systemic Embolism in Subjects with Nonvalv..."
+        },
+        {
+          "accession": "2004-004337-33",
+          "title": "RANDOMIZED COMPARISON OF CIRCUMFERENTIAL PULMONARY VEIN ABLATION VERSUS ANTIARRHYTHMIC THERAPY FOR CURING PATIENTS WITH PAROXYSMAL ATRIAL FIBRILLATION. (APAF STUDY)"
+        },
+        {
+          "accession": "2014-004954-33",
+          "title": "Medical ANtiarrhythmic Treatment or Radiofrequency Ablation in ischemic Ventricular Tachyarrhythmias. A prospective, randomized multicentre study MANTRA-VT"
+        },
+        {
+          "accession": "2019-004319-29",
+          "title": "\" LEVOSIMENDAN to facilitate weaning from ECMO in severe cardiogenic shock patients"
+        },
+        {
+          "accession": "2022-001201-48",
+          "title": "Sequential or up-front triple treatment with durvalumab, tremelimumab and bevacizumab for non-resectable hepatocellular carcinoma (HCC) patients (MONTBLANC)"
+        }
+      ]
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=atrial+fibrillation+ablation+anticoagulation",
+      "reported_hits": 7,
+      "sha256": "7ced5fa28e2d1ffebffe9b2defc2d33e96e864be7df126a6ea6547f8aef1bf43",
+      "records": [
+        {
+          "accession": "2014-002442-45",
+          "title": "Anticoagulation using the direct factor Xa inhibitor apixaban during Atrial Fibrillation catheter Ablation: Comparison to vitamin K antagonist therapy."
+        },
+        {
+          "accession": "2011-002532-12",
+          "title": "Catheter Ablation Versus Antiarrhythmic Drug Therapy for Atrial Fibrillation Trial (CABANA)"
+        },
+        {
+          "accession": "2009-011291-29",
+          "title": "Routine versus Aggressive Upstream Rhythm Control for Prevention of Early Atrial Fibrillation in Heart Failure: RACE 3"
+        },
+        {
+          "accession": "2016-003069-25",
+          "title": "A Prospective, Randomized, Open-Label, Blinded Endpoint Evaluation (PROBE) Parallel Group Study Comparing Edoxaban vs. VKA in Subjects Undergoing Catheter Ablation of Non-valvular Atrial Fibrillati..."
+        },
+        {
+          "accession": "2016-002353-38",
+          "title": "The Optimal Anticoagulation for Enhanced Risk Patients Post-Catheter Ablation for Atrial Fibrillation Trial"
+        },
+        {
+          "accession": "2013-003492-35",
+          "title": "Prevention of Silent Cerebral Thromboembolism by Oral Anticoagulation with Dabigatran after Pulmonary Vein Isolation for Atrial Fibrillation"
+        },
+        {
+          "accession": "2006-002147-91",
+          "title": "A Phase 3, Active (Warfarin) Controlled, Randomized, Double-Blind, Parallel Arm Study to Evaluate Efficacy and Safety of Apixaban in Preventing Stroke and Systemic Embolism in Subjects with Nonvalv..."
+        }
+      ]
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=atrial+fibrillation+ablation+dabigatran",
+      "reported_hits": 2,
+      "sha256": "4d1ce147c93634c39ba68828be9a941ff099fac903acf596482f9f648fd1b05a",
+      "records": [
+        {
+          "accession": "2014-003890-40",
+          "title": "Randomized Evaluation of dabigatran etexilate Compared to warfarIn in pulmonaRy vein ablation: assessment of an uninterrupted periproCedUral alntIcoagulation sTrategy (The RE-CIRCUIT Trial)"
+        },
+        {
+          "accession": "2013-003492-35",
+          "title": "Prevention of Silent Cerebral Thromboembolism by Oral Anticoagulation with Dabigatran after Pulmonary Vein Isolation for Atrial Fibrillation"
+        }
+      ]
+    },
+    {
+      "url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2013-003492-35",
+      "reported_hits": 1,
+      "sha256": "29aa067afddb3716cf873838967bb8f31f7d24d722441fd09f3ba9a78aebfa1e",
+      "records": [
+        {
+          "accession": "2013-003492-35",
+          "title": "Prevention of Silent Cerebral Thromboembolism by Oral Anticoagulation with Dabigatran after Pulmonary Vein Isolation for Atrial Fibrillation"
+        }
+      ]
+    }
+  ],
+  "distinct_eudract": 31,
+  "coverage_note": "Legacy EudraCT portal only. CTIS public interactive form loaded but did not return a verifiable result. No formal eligibility decision. A follow-up report or companion registry ID is not a new trial."
+}
