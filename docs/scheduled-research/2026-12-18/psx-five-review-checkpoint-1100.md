@@ -1,0 +1,38 @@
+# 11:00 GMT · five-review checkpoint · 18 December 2026
+
+These are source-linked working checks, not independent human eligibility, extraction, risk-of-bias or editorial decisions.
+
+## AF anticoagulation after ablation — active search lane
+
+Compared the three native PubMed priority queries (140, 54, 39 hits; exact union 140) and two ClinicalTrials.gov priority queries (75, 37 hits; union 75) to the protected route sets. Every priority accession was already in the corresponding protected set. The wider snapshot is 2,933 PubMed IDs after the documented citation audit, and 134 NCT accessions; 2,793 of those PubMed IDs and 59 of those NCTs are outside the narrow union, not excluded or counted as screened. The existing EU/WHO supplements remain separate and are not whole-study counts.
+
+| Family | Result and supporting report IDs, each a distinct report not a trial | Registry, comparison and routing |
+|---|---|---|
+| ALONE-AF | [40886309](https://pubmed.ncbi.nlm.nih.gov/40886309/) primary; [39247263](https://pubmed.ncbi.nlm.nih.gov/39247263/) protocol outside priority; [42887624](https://pubmed.ncbi.nlm.nih.gov/42887624/) risk-stratified post hoc in priority, same 840 | [NCT04432220](https://clinicaltrials.gov/study/NCT04432220), priority; discontinue vs continue DOAC, 417/423 randomized, clinical net composite not equivalent to stroke-only; no automated JAMA body processed |
+| ODIn-AF | [37921923](https://pubmed.ncbi.nlm.nih.gov/37921923/) primary; [26514352](https://pubmed.ncbi.nlm.nih.gov/26514352/) design outside priority | [NCT02067182](https://clinicaltrials.gov/study/NCT02067182), priority; dabigatran continuation vs no OAC, randomization 6 months post PVI in actual report, 12-month MRI endpoint not clinical stroke |
+| OCEAN | [41211931](https://pubmed.ncbi.nlm.nih.gov/41211931/) primary; [29447772](https://pubmed.ncbi.nlm.nih.gov/29447772/) design outside priority; design planned 1,572 versus 1,284 actually randomized | [NCT02168829](https://clinicaltrials.gov/study/NCT02168829), priority; rivaroxaban versus aspirin, not no therapy; 3-year MRI-inclusive 5/9 primary events; report-specific clinical-only outcomes separate |
+| OAT | Registry-only candidate in this report family table; no primary paper identified by this check | [NCT01959425](https://clinicaltrials.gov/study/NCT01959425), priority; terminated 63 randomized, incomplete follow-up, endpoint split not established |
+| POCKET-OAC | No completed result in checked registry | [NCT06216769](https://clinicaltrials.gov/study/NCT06216769), priority; experimental rhythm-triggered strategy not simple fixed cessation |
+| REACT-AF | Cross-reference/context only, not silently excluded | [NCT05836987](https://clinicaltrials.gov/study/NCT05836987), not in protected/priority NCT snapshots; rhythm-triggered strategy, population not made an ablation-only eligible trial by citation |
+
+All listed primary/design/post hoc PubMed accessions were present in the 2,772 pre-citation protected set, so these links do not enlarge the 2,933. All five tabulated core NCTs already present in the 134 and 75 priority. Because the narrow queries miss three known protocols, do not replace the protected inventory. Next: document treatment of the 12 unresolved non-MED occurrences and manually inspect non-PubMed conference/registry scope before the technical freeze; formal human sign-off, eligibility and adjudication remain open.
+
+## M-TEER — endpoint chronology
+
+[RESHAPE-HF2 trial-design report](https://onlinelibrary.wiley.com/doi/full/10.1002/ejhf.3247), sample size/follow-up and primary/secondary endpoints, says the 2018 sample-size review was blinded, and the February 2024 steering decision restored the recurrent HF-admission/CV-death composite over 24 months and added recurrent HF admissions and 12-month KCCQ as co-primary. Hochberg pertains to the three co-primary outcomes and separately to five listed secondary outcomes if primary testing was met. Design paper says 506 randomized; [final primary report](https://pubmed.ncbi.nlm.nih.gov/39216092/) reports 505, use final for the current population and don't infer cause of difference. The review's fixed-24-month all-cause mortality and time to first all-cause death/HF admission are not the co-primary trial estimands. Unverified exact composite curves still held. The 66-case focused search remains the lead on revised Pages files (35 cards prepared, not screened); current signed-out deployment check still serves previous files. Separate watch will deliver once public build is verified.
+
+## RR-TB — endTB shared-control harms
+
+The [final endTB trial publication, Table 3, PDF p.11](https://scienceportal.msf.org/api/assets/9085/download/15508?filename=Guglielmetti+et+al+2025+Oral+Regimens+for+Rifampin-Resistant%2C+Fluoroquinolone-Susceptible+Tuberculosis.pdf#page=11), NCT02754765, week 73 safety analysis, assigns one control group (N=126) to five trial arms. In Table 3 order (9BLMZ, 9BCLLfxZ, 9BDLLfxZ, 9DCLLfxZ, 9DCMZ, control), participants with ≥1 grade-3+ AE are 69/126, 68/122, 78/127, 75/124, 72/120, 79/126; serious AE 18/126, 16/122, 20/127, 18/124, 20/120, 21/126; grade-3+ hepatotoxic events 23/126, 17/122, 8/127, 18/124, 12/120, 9/126. Counts are people within safety arm; 901 grade-3+ events in the same table are not people. Do not sum grade-3+ and serious AE people or re-use the control as five independent groups. endTB-Q is a distinct fluoroquinolone-resistant population and does not stand in for these results. This is a known-trial outcome check, not opening the next search lane.
+
+## Vivax — EFFORT symptomatic recurrences
+
+[Published Table 2](https://www.sciencedirect.com/science/article/pii/S1473309925007297) in the mITT cohorts 295/305/301 (high-dose short primaquine, tafenoquine, low-dose longer primaquine) reports 6-month first symptomatic recurrence 12.1% (97.55% CI 8.3–17.5), 11.5% (7.9–16.6), 16.6% (12.1–22.6). Versus low-dose: HR 0.70 (0.42–1.19) and 0.66 (0.39–1.11). Repeat symptomatic episodes are 0.28, 0.27, 0.42 per person-year; IRRs 0.65 (0.41–1.05) and 0.64 (0.40–1.02), respectively. Separate [publisher appendix Table S14, p.55 printed/PDF p.56](https://ars.els-cdn.com/content/image/1-s2.0-S1473309925007297-mmc1.pdf#page=56) count sums across seven sites: 38, 38, 58 symptomatic recurrences, not unique participants. Don't use these counts as 6-month cumulative incidence, use nominal p=.043/.032 as proof after adjusted 97.55% intervals, or count the common low-dose arm twice.
+
+## Finerenone — harm outcome crosswalk
+
+Permanent discontinuation due to treatment-emergent hyperkalaemia, randomized parent-trial safety populations: [FIDELIO Table 2](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2025845?articleTools=true#page=9) and [EMA Table 33](https://www.ema.europa.eu/en/documents/assessment-report/kerendia-epar-public-assessment-report_en.pdf#page=126) 64/2827 vs 25/2831; [FIGARO Table 2](https://www.nejm.org/doi/pdf/10.1056/NEJMoa2110956#page=10) 46/3683 vs 13/3658. [FIDELITY Table 3](https://academic.oup.com/eurheartj/article/43/6/474/6433104) exactly sums to 110/6510 vs 38/6489; not an independent third study. Descriptive absolute differences +1.38 pp and +0.89 pp. Unadjusted inverse-variance common-effect log RR = 2.8709 (95% Wald CI 1.9874–4.1471) using variance 1/a−1/n₁+1/c−1/n₀ in each parent; no fixed-time or adjusted estimate, no protocol/human confirmation. Not interchangeable with any laboratory high potassium, any hyperkalaemia, serious events or hospitalization.
+
+## Remaining validation
+
+Retain original outcome records and examples. No new human decisions, claims of completed search, PMC indexing or RAISE certification. No new RR-TB, vivax or finerenone search lanes opened.
