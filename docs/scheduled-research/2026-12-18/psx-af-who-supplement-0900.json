@@ -1,0 +1,1112 @@
+{
+  "run_date": "2026-12-18",
+  "scope": "Supplementary WHO ICTRP sensitivity route; URL query input, ASP.NET postback pages sequentially numbered from observed pagination; raw public result HTML SHA256; no trial exclusions or human decisions",
+  "search_base": "https://trialsearch.who.int/?query=",
+  "pages": [
+    {
+      "q": "atrial+fibrillation",
+      "page": 1,
+      "status": "200",
+      "receipt": {
+        "records": 36,
+        "trials": 34,
+        "ids": [
+          "NCT07705282",
+          "NCT06507839",
+          "NCT06175234",
+          "NCT06072287",
+          "DRKS00031339",
+          "TCTR20230324004",
+          "NCT05690009",
+          "EUCTR2022-003573-32-PL",
+          "CTIS2024-517610-15-00",
+          "NCT05943821",
+          "NCT05565599",
+          "NCT05477147"
+        ],
+        "sha256": "75d4751d7751bb98ff09c17649206be3c5bc49595f8e9c82a85cc192d5502e72"
+      }
+    },
+    {
+      "q": "anticoagulation",
+      "page": 1,
+      "status": "200",
+      "receipt": {
+        "records": 62,
+        "trials": 57,
+        "ids": [
+          "NCT07705282",
+          "ChiCTR2500096260",
+          "NCT06159283",
+          "KCT0009239",
+          "NCT06038682",
+          "ChiCTR2300067943",
+          "IRCT20220815055703N1",
+          "NCT05334654",
+          "NCT05339139",
+          "DRKS00028689",
+          "ISRCTN16703816"
+        ],
+        "sha256": "c28aee3e093ed244ac829b4dc6db4e9c113b30139a89ab1c42b7cc9f242b2c95"
+      }
+    },
+    {
+      "q": "ablation",
+      "page": 1,
+      "status": "200",
+      "receipt": {
+        "records": 33,
+        "trials": 33,
+        "ids": [
+          "NCT07620548",
+          "NCT07214844",
+          "NCT06655428",
+          "NL-OMON57295",
+          "NCT06175234",
+          "NCT06016127",
+          "NCT06105606",
+          "NCT05583188",
+          "NCT05511246",
+          "NCT05477147"
+        ],
+        "sha256": "63692a70957b685abad7407688bc561a0b7cb4738d66dadcc1724d0df4724d32"
+      }
+    },
+    {
+      "q": "atrial+fibrillation",
+      "page": 2,
+      "status": "200",
+      "receipt": {
+        "records": 36,
+        "trials": 34,
+        "ids": [
+          "NCT05443594",
+          "NL-OMON56113",
+          "NCT05418725",
+          "ISRCTN16703816",
+          "NCT05226416",
+          "NCT05224375",
+          "NCT05171985",
+          "NCT05159492",
+          "TCTR20210819001",
+          "ChiCTR2100050037",
+          "NCT05089877"
+        ],
+        "sha256": "4fec7b608aad79dc12609acbea310b9f14d987c50c8582a8bd50bd99c2da98b7"
+      }
+    },
+    {
+      "q": "atrial+fibrillation",
+      "page": 3,
+      "status": "200",
+      "receipt": {
+        "records": 36,
+        "trials": 34,
+        "ids": [
+          "ISRCTN11721294",
+          "NCT05039359",
+          "NCT04945746",
+          "NCT04830774",
+          "NCT04709120",
+          "NCT04702451",
+          "NCT04612244",
+          "NCT04600713",
+          "ACTRN12620000692932",
+          "NCT04437901"
+        ],
+        "sha256": "ac6d6e716f5f5efa37bf40a877ec0d0f27a61a11b64fa52687d606dc78ed37f8"
+      }
+    },
+    {
+      "q": "atrial+fibrillation",
+      "page": 4,
+      "status": "200",
+      "receipt": {
+        "records": 36,
+        "trials": 34,
+        "ids": [
+          "NCT04061603",
+          "NL-OMON56448",
+          "NCT03830320",
+          "EUCTR2017-000058-21-DE",
+          "NCT03463317",
+          "NCT02933697",
+          "EUCTR2015-005503-84-DE"
+        ],
+        "sha256": "7976958b2e27644569c26f7fc23ce9314194f9b822391e50288e880a309cbb90"
+      }
+    },
+    {
+      "q": "anticoagulation",
+      "page": 2,
+      "status": "200",
+      "receipt": {
+        "records": 62,
+        "trials": 57,
+        "ids": [
+          "NCT05143567",
+          "JPRN-UMIN000045800",
+          "NCT04997265",
+          "CTRI/2021/06/034220",
+          "JPRN-jRCT1031210150",
+          "CTRI/2021/05/033871",
+          "CTRI/2021/05/033537",
+          "CTRI/2021/03/032293",
+          "NCT04828772",
+          "NCT04829552"
+        ],
+        "sha256": "ec4af85e48d44aadb2146b94a82a44ba54c1e284ed32e3a71cc3f2db91aa6507"
+      }
+    },
+    {
+      "q": "anticoagulation",
+      "page": 3,
+      "status": "200",
+      "receipt": {
+        "records": 62,
+        "trials": 57,
+        "ids": [
+          "NCT04808882",
+          "JPRN-UMIN000043459",
+          "EUCTR2020-002190-10-IE",
+          "NCT04730856",
+          "EUCTR2020-005763-31-PL",
+          "JPRN-UMIN000042594",
+          "ChiCTR2000039855",
+          "CTRI/2020/11/029038",
+          "ISRCTN15645679",
+          "NCT04727437",
+          "NCT04542408"
+        ],
+        "sha256": "a23837ba3fbd21878aeeba07ad9cb0b0481dc74a027cf6bf4713ed34779a86ee"
+      }
+    },
+    {
+      "q": "anticoagulation",
+      "page": 4,
+      "status": "200",
+      "receipt": {
+        "records": 62,
+        "trials": 57,
+        "ids": [
+          "EUCTR2020-002504-39-DE",
+          "NCT04512079",
+          "EUCTR2020-005763-31-IT",
+          "CTRI/2020/11/029345",
+          "NCT04507282",
+          "NCT04505592",
+          "NCT04487990",
+          "NCT04486508",
+          "RBR-45kf9p",
+          "IRCT20200515047456N1",
+          "NCT04445935",
+          "NCT04444700"
+        ],
+        "sha256": "7e2e32fd40557f68df345c4b3c5307d51427bb13882f855dcee288ccf1129fd5"
+      }
+    },
+    {
+      "q": "anticoagulation",
+      "page": 5,
+      "status": "200",
+      "receipt": {
+        "records": 62,
+        "trials": 57,
+        "ids": [
+          "EUCTR2020-002282-33-DE",
+          "NCT04416048",
+          "NCT04406389",
+          "NCT04405232",
+          "NCT04401293",
+          "RBR-3rdhgm",
+          "NCT04394377",
+          "RBR-949z6v",
+          "NCT04377997",
+          "NCT04367831",
+          "NCT04359277"
+        ],
+        "sha256": "32b6591d751c4dad57ae73c849f65073f3b7bcd1e3d47b2e380be68096628bba"
+      }
+    },
+    {
+      "q": "anticoagulation",
+      "page": 6,
+      "status": "200",
+      "receipt": {
+        "records": 62,
+        "trials": 57,
+        "ids": [
+          "NCT04362085",
+          "NCT04354155",
+          "NCT04360824",
+          "NCT04344756",
+          "NCT04345848",
+          "NCT02933697",
+          "EUCTR2015-005503-84-DE",
+          "NCT02735707",
+          "ISRCTN67000769",
+          "CTIS2023-507889-89-00"
+        ],
+        "sha256": "e351216dfaf4459ba4868ea8a17970083b53d589215b807f8b895f94f3b75ce4"
+      }
+    },
+    {
+      "q": "ablation",
+      "page": 2,
+      "status": "200",
+      "receipt": {
+        "records": 33,
+        "trials": 33,
+        "ids": [
+          "NCT05443594",
+          "NL-OMON56113",
+          "NCT05312970",
+          "NCT05281237",
+          "NCT05169957",
+          "NCT05129956",
+          "NCT05089877",
+          "NCT04945746",
+          "NCT04702451",
+          "IRCT20200404046936N4",
+          "NCT04612244"
+        ],
+        "sha256": "4acd9bef0a98e799111f4b55c6c2436807c3a0beea690cee05b4299bab264f71"
+      }
+    },
+    {
+      "q": "ablation",
+      "page": 3,
+      "status": "200",
+      "receipt": {
+        "records": 33,
+        "trials": 33,
+        "ids": [
+          "NCT04072224",
+          "NCT03870152",
+          "NCT03820947",
+          "NL-OMON52834",
+          "IRCT20180223038837N1",
+          "NCT03465280",
+          "ISRCTN36100560",
+          "NL-OMON50687",
+          "ISRCTN38642364",
+          "ACTRN12616000013460",
+          "NL-OMON24632",
+          "NL-OMON41109"
+        ],
+        "sha256": "3373455bf5684936aaaf10a14f9dd1ce6e3c55b15df37c6fff25e2fe106f7628"
+      }
+    },
+    {
+      "q": "ablation",
+      "page": 4,
+      "status": "200",
+      "receipt": {
+        "records": 33,
+        "trials": 33,
+        "ids": [
+          "NCT02047305",
+          "NCT01520506",
+          "NCT00489268"
+        ],
+        "sha256": "16197ac9543ef8a50f4f3dbbc122fab6b27d424e731b0f3707d46f42f8d604b4"
+      }
+    }
+  ],
+  "distinct_accessions": 129,
+  "prior_ctgov_exact_overlap": [
+    "NCT07705282"
+  ],
+  "candidate_records": [
+    {
+      "accession": "ACTRN12616000013460",
+      "portal_titles": [
+        "A randomised controlled trial of forced air warming for patients undergoing interventional cardiology procedures with sedation"
+      ]
+    },
+    {
+      "accession": "ACTRN12620000692932",
+      "portal_titles": [
+        "Atrial Fibrillation in Patients with an Implantable Cardiac Device during the COVID-19 Pandemic"
+      ]
+    },
+    {
+      "accession": "CTIS2023-507889-89-00",
+      "portal_titles": [
+        "Randomized, Embedded, Multifactorial Adaptive Platform trial for Community-Acquired Pneumonia (REMAP-CAP)"
+      ]
+    },
+    {
+      "accession": "CTIS2024-517610-15-00",
+      "portal_titles": [
+        "Allopurinol as a preventive drug in patients with high and very high cardiovascular risk, taking into account the presence of the long-COVID syndrome."
+      ]
+    },
+    {
+      "accession": "CTRI/2020/11/029038",
+      "portal_titles": [
+        "Can combination of Haldi, Pomegranate and Zinger extract tablets help in reducing duration of hospital stay of mild to moderate COVID-19 patients."
+      ]
+    },
+    {
+      "accession": "CTRI/2020/11/029345",
+      "portal_titles": [
+        "To determine efficacy, safety and optimal dosing of anticoagulant strategies to prevent adverse outcomes in hospitalized COVID-19 patients."
+      ]
+    },
+    {
+      "accession": "CTRI/2021/03/032293",
+      "portal_titles": [
+        "Associated lung condition in viral infection"
+      ]
+    },
+    {
+      "accession": "CTRI/2021/05/033537",
+      "portal_titles": [
+        "Will treatment with a drug named colchicine be useful in treating Corona virus infection in kidney failure patients who are on regular dialysis?"
+      ]
+    },
+    {
+      "accession": "CTRI/2021/05/033871",
+      "portal_titles": [
+        "Oral blood thinners versus injectable blood thinners in preventing clotting disorders associated with COVID 19 infection"
+      ]
+    },
+    {
+      "accession": "CTRI/2021/06/034220",
+      "portal_titles": [
+        "A Phase II/III Clinical Trial to understand the efficacy and safety of Molnupiravir 800mg in the treatment of patients diagnosed with moderate COVID-19"
+      ]
+    },
+    {
+      "accession": "ChiCTR2000039855",
+      "portal_titles": [
+        "The efficacy and safety of systemic anticoagulation in novel coronavirus pneumonia (COVID-19): a medical records based retrospective cohort study"
+      ]
+    },
+    {
+      "accession": "ChiCTR2100050037",
+      "portal_titles": [
+        "Application of oximeter in atrial fibrillation screening among elderly in the community in the context of COVID-19"
+      ]
+    },
+    {
+      "accession": "ChiCTR2300067943",
+      "portal_titles": [
+        "Anticoagulant evaluation of continuous renal replacement therapy in critically ill patients with COVID-19: nafamostat mesylate combined with regional citrate anticoagulation VS. regional citrate anticoagulation"
+      ]
+    },
+    {
+      "accession": "ChiCTR2500096260",
+      "portal_titles": [
+        "Early Intervention of Pulmonary Fibrosis in Severe COVID-19 Pneumonia"
+      ]
+    },
+    {
+      "accession": "DRKS00028689",
+      "portal_titles": [
+        "Observational study of patients under anticoagulation therapy"
+      ]
+    },
+    {
+      "accession": "DRKS00031339",
+      "portal_titles": [
+        "Non-interventional Study with Ozawade® in patients with obstructive sleep apnea syndrome"
+      ]
+    },
+    {
+      "accession": "EUCTR2015-005503-84-DE",
+      "portal_titles": [
+        "A study to demonstrate that a new antikoagulation therapy with apixaban is safe compared to another antikoagulation therapy with phenprocoumon in patients with chronic kidney disease and atrial fibrillation."
+      ]
+    },
+    {
+      "accession": "EUCTR2017-000058-21-DE",
+      "portal_titles": [
+        "Left atrial appendage CLOSURE in patients with heart arrhythmia at high risk of stroke and bleeding compared to medical therapy."
+      ]
+    },
+    {
+      "accession": "EUCTR2020-002190-10-IE",
+      "portal_titles": [
+        "A Trial of Therapeutic Anticoagulation versus Standard Care as a Rapid Response to the COVID-19 Pandemic"
+      ]
+    },
+    {
+      "accession": "EUCTR2020-002282-33-DE",
+      "portal_titles": [
+        "Effect of anticoagulation therapy on clinical outcomes in COVID-19 (COVID-PREVENT)"
+      ]
+    },
+    {
+      "accession": "EUCTR2020-002504-39-DE",
+      "portal_titles": [
+        "Hamburg Edoxaban foR anticoagulation in COvid-19 study"
+      ]
+    },
+    {
+      "accession": "EUCTR2020-005763-31-IT",
+      "portal_titles": [
+        "FREEDOM COVID Anticoagulation Strategy Randomized Trial"
+      ]
+    },
+    {
+      "accession": "EUCTR2020-005763-31-PL",
+      "portal_titles": [
+        "FREEDOM COVID Anticoagulation Strategy Randomized Trial"
+      ]
+    },
+    {
+      "accession": "EUCTR2022-003573-32-PL",
+      "portal_titles": [
+        "Allopurinol as a preventive drug in patients with high and very high cardiovascular risk, taking into account the presence of the long-COVID syndrome."
+      ]
+    },
+    {
+      "accession": "IRCT20180223038837N1",
+      "portal_titles": [
+        "Comparative study of radiofrequency ablation & foam sclerotherapy for treatment patients suffering from varicose veins"
+      ]
+    },
+    {
+      "accession": "IRCT20200404046936N4",
+      "portal_titles": [
+        "RF ablation vs EVLA in lower limb varicosis"
+      ]
+    },
+    {
+      "accession": "IRCT20200515047456N1",
+      "portal_titles": [
+        "The role of anticoagulant and thrombolitic in treatment of COVID patients"
+      ]
+    },
+    {
+      "accession": "IRCT20220815055703N1",
+      "portal_titles": [
+        "Investigating the effect of chest physiotherapy in the treatment of covid-19"
+      ]
+    },
+    {
+      "accession": "ISRCTN11721294",
+      "portal_titles": [
+        "Rehabilitation for cardiac arrhythmia"
+      ]
+    },
+    {
+      "accession": "ISRCTN15645679",
+      "portal_titles": [
+        "A trial to determine if withholding anticoagulation is not worse than standard anticoagulation therapy in the treatment of blood clots in the lungs"
+      ]
+    },
+    {
+      "accession": "ISRCTN16703816",
+      "portal_titles": [
+        "Adaptation and implementation of health Qigong and Tai Chi exercises on quality of life and physical functioning in patients with atrial fibrillation: a feasibility study"
+      ]
+    },
+    {
+      "accession": "ISRCTN36100560",
+      "portal_titles": [
+        "Airway Intervention Registry (AIR) extension: Recurrent Respiratory Papillomatosis"
+      ]
+    },
+    {
+      "accession": "ISRCTN38642364",
+      "portal_titles": [
+        "The efficacy and safety of a new radiofrequency ablation device for the treatment of Barrett's esophagus: a pilot study"
+      ]
+    },
+    {
+      "accession": "ISRCTN67000769",
+      "portal_titles": [
+        "An international platform trial for severely ill patients with community-acquired pneumonia or COVID-19"
+      ]
+    },
+    {
+      "accession": "JPRN-UMIN000042594",
+      "portal_titles": [
+        "A Platform Trial of Optimal Treatment for Pneumonia including (Re-)Emerging Infections"
+      ]
+    },
+    {
+      "accession": "JPRN-UMIN000043459",
+      "portal_titles": [
+        "Anticoagulation, Risk of Bleeding, and Overall mortality in Hospitalized Patients with COVID-19: A Meta-Analysis"
+      ]
+    },
+    {
+      "accession": "JPRN-UMIN000045800",
+      "portal_titles": [
+        "Thrombosis and Anticoagulation Therapy in Patients with COVID-19 in Japan Study"
+      ]
+    },
+    {
+      "accession": "JPRN-jRCT1031210150",
+      "portal_titles": [
+        "A Platform Trial of Optimal Treatment for Pneumonia including (Re-)Emerging Infections"
+      ]
+    },
+    {
+      "accession": "KCT0009239",
+      "portal_titles": [
+        "Intravenous Immunoglobulin replacement therapy for persistent COVID-19 in patients with B-cell impairment: a multicenter randomized controlled trial"
+      ]
+    },
+    {
+      "accession": "NCT00489268",
+      "portal_titles": [
+        "Micro-Layer Ablation of Barrett's Metaplasia- A Two-Phase, Multi-Center Trial - Extension of Follow-up to 5 Years"
+      ]
+    },
+    {
+      "accession": "NCT01520506",
+      "portal_titles": [
+        "Rapid Renal Sympathetic Denervation for Resistant Hypertension"
+      ]
+    },
+    {
+      "accession": "NCT02047305",
+      "portal_titles": [
+        "Radiofrequency Ablation for Patients With Esophageal Squamous Cell Neoplasia"
+      ]
+    },
+    {
+      "accession": "NCT02735707",
+      "portal_titles": [
+        "Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia"
+      ]
+    },
+    {
+      "accession": "NCT02933697",
+      "portal_titles": [
+        "Compare Apixaban and Vitamin-K Antagonists in Patients With Atrial Fibrillation (AF) and End-Stage Kidney Disease (ESKD)"
+      ]
+    },
+    {
+      "accession": "NCT03463317",
+      "portal_titles": [
+        "Left Atrial Appendage CLOSURE in Patients With Atrial Fibrillation Compared to Medical Therapy"
+      ]
+    },
+    {
+      "accession": "NCT03465280",
+      "portal_titles": [
+        "Airway Intervention Registry (AIR): Recurrent Respiratory Papillomatosis (RRP)"
+      ]
+    },
+    {
+      "accession": "NCT03820947",
+      "portal_titles": [
+        "VenaSeal Spectrum: Global Post-Market Randomized Controlled Trial"
+      ]
+    },
+    {
+      "accession": "NCT03830320",
+      "portal_titles": [
+        "Positron Emission Tomography (PET) Imaging of Thrombosis"
+      ]
+    },
+    {
+      "accession": "NCT03870152",
+      "portal_titles": [
+        "Electrocautery Ablation for the Prevention of Lung Cancer"
+      ]
+    },
+    {
+      "accession": "NCT04061603",
+      "portal_titles": [
+        "iCLAS™ for Persistent Atrial Fibrillation"
+      ]
+    },
+    {
+      "accession": "NCT04072224",
+      "portal_titles": [
+        "Evaluation of the Reproducibility of Ablation Volumes at One Month After Microwave Treatment Compared to the Manufacturer's Abacus: on the Kidney, Liver and Lung"
+      ]
+    },
+    {
+      "accession": "NCT04344756",
+      "portal_titles": [
+        "Trial Evaluating Efficacy and Safety of Anticoagulation in Patients With COVID-19 Infection, Nested in the Corimmuno-19 Cohort"
+      ]
+    },
+    {
+      "accession": "NCT04345848",
+      "portal_titles": [
+        "Preventing COVID-19 Complications With Low- and High-dose Anticoagulation"
+      ]
+    },
+    {
+      "accession": "NCT04354155",
+      "portal_titles": [
+        "COVID-19 Anticoagulation in Children - Thromboprophlaxis (COVAC-TP) Trial"
+      ]
+    },
+    {
+      "accession": "NCT04359277",
+      "portal_titles": [
+        "A Randomized Trial of Anticoagulation Strategies in COVID-19"
+      ]
+    },
+    {
+      "accession": "NCT04360824",
+      "portal_titles": [
+        "Covid-19 Associated Coagulopathy"
+      ]
+    },
+    {
+      "accession": "NCT04362085",
+      "portal_titles": [
+        "Coagulopathy of COVID-19: A Pragmatic Randomized Controlled Trial of Therapeutic Anticoagulation Versus Standard Care"
+      ]
+    },
+    {
+      "accession": "NCT04367831",
+      "portal_titles": [
+        "Intermediate or Prophylactic-Dose Anticoagulation for Venous or Arterial Thromboembolism in Severe COVID-19"
+      ]
+    },
+    {
+      "accession": "NCT04377997",
+      "portal_titles": [
+        "Safety and Efficacy of Therapeutic Anticoagulation on Clinical Outcomes in Hospitalized Patients With COVID-19"
+      ]
+    },
+    {
+      "accession": "NCT04394377",
+      "portal_titles": [
+        "Full Anticoagulation Versus Prophylaxis in COVID-19: COALIZAO ACTION Trial"
+      ]
+    },
+    {
+      "accession": "NCT04401293",
+      "portal_titles": [
+        "Full Dose Heparin Vs. Prophylactic Or Intermediate Dose Heparin in High Risk COVID-19 Patients"
+      ]
+    },
+    {
+      "accession": "NCT04405232",
+      "portal_titles": [
+        "Coagulopathy in COVID19 - A Multi-Centre Observational Study in UK"
+      ]
+    },
+    {
+      "accession": "NCT04406389",
+      "portal_titles": [
+        "Anticoagulation in Critically Ill Patients With COVID-19 (The IMPACT Trial)"
+      ]
+    },
+    {
+      "accession": "NCT04416048",
+      "portal_titles": [
+        "Effect of Anticoagulation Therapy on Clinical Outcomes in COVID-19"
+      ]
+    },
+    {
+      "accession": "NCT04437901",
+      "portal_titles": [
+        "COVIDAR - Arrhythmias in COVID-19"
+      ]
+    },
+    {
+      "accession": "NCT04444700",
+      "portal_titles": [
+        "A Pragmatic Randomized Controlled Trial of Therapeutic Anticoagulation Versus Standard Care as a Rapid Response to (SARS-CoV-2) COVID-19 Pandemic"
+      ]
+    },
+    {
+      "accession": "NCT04445935",
+      "portal_titles": [
+        "Anticoagulation in Patients Suffering From COVID-19 Disease The ANTI-CO Trial"
+      ]
+    },
+    {
+      "accession": "NCT04486508",
+      "portal_titles": [
+        "Intermediate-dose vs Standard Prophylactic Anticoagulation and Statin vs Placebo in ICU Patients With COVID-19"
+      ]
+    },
+    {
+      "accession": "NCT04487990",
+      "portal_titles": [
+        "CoV-Hep Study: Regional Anticoagulation Modalities in Continuous Venous Venous Hemodialysis in Patients With COVID-19"
+      ]
+    },
+    {
+      "accession": "NCT04505592",
+      "portal_titles": [
+        "Tenecteplase in Patients With COVID-19"
+      ]
+    },
+    {
+      "accession": "NCT04507282",
+      "portal_titles": [
+        "Eosinophil and Anticoagulation in COVID-19 Patients"
+      ]
+    },
+    {
+      "accession": "NCT04512079",
+      "portal_titles": [
+        "FREEDOM COVID-19 Anticoagulation Strategy"
+      ]
+    },
+    {
+      "accession": "NCT04542408",
+      "portal_titles": [
+        "Hamburg Edoxaban for Anticoagulation in COVID-19 Study"
+      ]
+    },
+    {
+      "accession": "NCT04600713",
+      "portal_titles": [
+        "Physiotherapist-led Exercise Within Cardiac Rehabilitation and Paroxysmal Atrial Fibrillation and COVID-19."
+      ]
+    },
+    {
+      "accession": "NCT04612244",
+      "portal_titles": [
+        "The FARAPULSE ADVENT PIVOTAL Trial PFA System vs SOC Ablation for Paroxysmal Atrial Fibrillation"
+      ]
+    },
+    {
+      "accession": "NCT04702451",
+      "portal_titles": [
+        "Tailored vs. Anatomical Ablation Strategy for Persistent Atrial Fibrillation"
+      ]
+    },
+    {
+      "accession": "NCT04709120",
+      "portal_titles": [
+        "Analysis of Health Status of ?omorbid Adult COVID-19 Patients Hospitalised in Second Wave of SARS-CoV-2 Infection"
+      ]
+    },
+    {
+      "accession": "NCT04727437",
+      "portal_titles": [
+        "STOPping Anticoagulation for Isolated or Incidental Subsegmental Pulmonary Embolism"
+      ]
+    },
+    {
+      "accession": "NCT04730856",
+      "portal_titles": [
+        "Standard vs High Prophylactic Doses or Anticoagulation in Patients With High Risk of Thrombosis Admitted With COVID-19 Pneumonia (PROTHROMCOVID)"
+      ]
+    },
+    {
+      "accession": "NCT04808882",
+      "portal_titles": [
+        "ANTIcoagulation in Severe COVID-19 Patients"
+      ]
+    },
+    {
+      "accession": "NCT04828772",
+      "portal_titles": [
+        "A Study of Anticoagulation Treatment Patterns and Outcomes of Participants Hospitalized With Coronavirus Disease 2019 (COVID-19) in Japan"
+      ]
+    },
+    {
+      "accession": "NCT04829552",
+      "portal_titles": [
+        "Prophylactic Versus Therapeutic Dose Anticoagulation In COVID-19 Infection at the Time of Admission To Critical Care Units"
+      ]
+    },
+    {
+      "accession": "NCT04830774",
+      "portal_titles": [
+        "Natural History of COVID-19-Related Atrial Fibrillation"
+      ]
+    },
+    {
+      "accession": "NCT04945746",
+      "portal_titles": [
+        "Dispersion Stability"
+      ]
+    },
+    {
+      "accession": "NCT04997265",
+      "portal_titles": [
+        "Strategies for Anticoagulation During Venovenous ECMO"
+      ]
+    },
+    {
+      "accession": "NCT05039359",
+      "portal_titles": [
+        "Flecainide Acetate Inhalation Solution for Cardioversion of Recent-Onset, Symptomatic Atrial Fibrillation"
+      ]
+    },
+    {
+      "accession": "NCT05089877",
+      "portal_titles": [
+        "FREEZE-AFIB Post-Market Study"
+      ]
+    },
+    {
+      "accession": "NCT05129956",
+      "portal_titles": [
+        "Sonoguided-microwave Uterine Myoma"
+      ]
+    },
+    {
+      "accession": "NCT05143567",
+      "portal_titles": [
+        "Hemostasis and Inflammation in COVID-19 Patients With Venous and Arterial Thrombotic Complications"
+      ]
+    },
+    {
+      "accession": "NCT05159492",
+      "portal_titles": [
+        "Ground-Breaking Electroporation-based Intervention for PAROXysmal Atrial Fibrillation Treatment (BEAT PAROX-AF)"
+      ]
+    },
+    {
+      "accession": "NCT05169957",
+      "portal_titles": [
+        "Hepatic Ablation of Melanoma Metastases to Enhance Immunotherapy Response, a Phase I Clinical Trial (HAMMER I)"
+      ]
+    },
+    {
+      "accession": "NCT05171985",
+      "portal_titles": [
+        "Dexmedetomidine Reduces Atrial Fibrillation in Mechanically Ventilated Patients With COVID-19 Pneumonia"
+      ]
+    },
+    {
+      "accession": "NCT05224375",
+      "portal_titles": [
+        "A Trial Evaluating the Safety and Effectiveness of the Laminar Left Atrial Appendage Closure System in Subjects With Non-Valvular Atrial Fibrillation"
+      ]
+    },
+    {
+      "accession": "NCT05226416",
+      "portal_titles": [
+        "Analysis of Health Status of ?omorbid Adult Patients With COVID-19 Hospitalised in Fourth Wave of SARS-CoV-2 Infection"
+      ]
+    },
+    {
+      "accession": "NCT05281237",
+      "portal_titles": [
+        "Avecure Flexible Microwave Ablation Probe For Lung Nodules"
+      ]
+    },
+    {
+      "accession": "NCT05312970",
+      "portal_titles": [
+        "Varithena Versus Endothermal Ablation of the Great Saphenous Vein (VERITAS)"
+      ]
+    },
+    {
+      "accession": "NCT05334654",
+      "portal_titles": [
+        "Bivalirudin Versus Enoxaparin in Critically Ill COVID-19 Patients"
+      ]
+    },
+    {
+      "accession": "NCT05339139",
+      "portal_titles": [
+        "SAfety of Regional Citrate Anticoagulation (SARCA Study)"
+      ]
+    },
+    {
+      "accession": "NCT05418725",
+      "portal_titles": [
+        "Ground-Breaking Electroporation-based Intervention for PERSistent Atrial Fibrillation Treatment (BEAT PERS-AF)"
+      ]
+    },
+    {
+      "accession": "NCT05443594",
+      "portal_titles": [
+        "A Prospective Single Arm Open Label Study of the FARAPULSE Pulsed Field Ablation System in Subjects with Persistent Atrial Fibrillation"
+      ]
+    },
+    {
+      "accession": "NCT05477147",
+      "portal_titles": [
+        "Re-Ablation Using a Tailored Approach Targeting EGM-Dispersion"
+      ]
+    },
+    {
+      "accession": "NCT05511246",
+      "portal_titles": [
+        "Venous Ethanol for Ventricular Tachycardia"
+      ]
+    },
+    {
+      "accession": "NCT05565599",
+      "portal_titles": [
+        "An Early Feasibility Study Evaluating the Safety and Efficacy of the Laminar Left Atrial Appendage Closure System in Subjects With Non-Valvular Atrial Fibrillation"
+      ]
+    },
+    {
+      "accession": "NCT05583188",
+      "portal_titles": [
+        "Neoadjuvant Aliya™ PEF Soft Tissue Ablation With Systemic Therapy in Early-Stage Resectable NSCLC"
+      ]
+    },
+    {
+      "accession": "NCT05690009",
+      "portal_titles": [
+        "Real Clinical Practice Register of AlbUminuRia Detection in Patients With Previously undiAgnosed Chronic Kidney Disease"
+      ]
+    },
+    {
+      "accession": "NCT05943821",
+      "portal_titles": [
+        "The Effect of Allopurinol on the Risk of Cardiovascular Events in Patients With Cardiovascular Risk"
+      ]
+    },
+    {
+      "accession": "NCT06016127",
+      "portal_titles": [
+        "Cryoneurolysis for Facet Mediated Chronic Low Back Pain"
+      ]
+    },
+    {
+      "accession": "NCT06038682",
+      "portal_titles": [
+        "Monitoring Anticoagulation in Patients on ECMO for Severe Lung Failure"
+      ]
+    },
+    {
+      "accession": "NCT06072287",
+      "portal_titles": [
+        "The Living With a Long-Term Condition Study"
+      ]
+    },
+    {
+      "accession": "NCT06105606",
+      "portal_titles": [
+        "Feasibility of the AveCure Microwave Ablation Technology for the Bronchoscopic Treatment of Malignant Central Airway Obstructions"
+      ]
+    },
+    {
+      "accession": "NCT06159283",
+      "portal_titles": [
+        "Intravenous Immunoglobulin Replacement Therapy for Persistent COVID-19 in Patients With B-cell Impairment"
+      ]
+    },
+    {
+      "accession": "NCT06175234",
+      "portal_titles": [
+        "Feasibility Study on the FARAVIEW Technology"
+      ]
+    },
+    {
+      "accession": "NCT06507839",
+      "portal_titles": [
+        "Study to Assess the Safety, Tolerability, Pharmacokinetic of Thrv-1268"
+      ]
+    },
+    {
+      "accession": "NCT06655428",
+      "portal_titles": [
+        "The REDUCE EU Study - Endobronchial Thermal Liquid Ablation (ETLA) for the Treatment of Emphysema"
+      ]
+    },
+    {
+      "accession": "NCT07214844",
+      "portal_titles": [
+        "A Prospective Study to Evaluate the Efficacy of Iovera Lumbar Medial Branch Cryoneurolysis Versus Radiofrequency Ablation for the Treatment of Chronic Low Back Pain"
+      ]
+    },
+    {
+      "accession": "NCT07620548",
+      "portal_titles": [
+        "Laser Interstitial Thermal Therapy (LiTT) With Cemiplimab or Other Chemotherapy in Recurrent Glioblastomas"
+      ]
+    },
+    {
+      "accession": "NCT07705282",
+      "portal_titles": [
+        "Standalone Thoracoscopic Left Atrial Appendage Closure Versus Medical Therapy in Atrial Fibrillation"
+      ]
+    },
+    {
+      "accession": "NL-OMON24632",
+      "portal_titles": [
+        "Self-sizing Radiofrequency Ablation balloon for eradication of Barrett's esophagus: a randomized trial comparing three different treatment regimens"
+      ]
+    },
+    {
+      "accession": "NL-OMON41109",
+      "portal_titles": [
+        "Safety and Efficacy of the Self Sizing Radiofrequency ablation balloon for eradication of Barrett's esophagus: an uncontrolled multicenter feasibility study"
+      ]
+    },
+    {
+      "accession": "NL-OMON50687",
+      "portal_titles": [
+        "HOlmium radioembolization as adjuvant treatment to Radiofrequency Ablation for Early STage Hepatocellular carcinoma (HORA EST HCC): a dose-finding study"
+      ]
+    },
+    {
+      "accession": "NL-OMON52834",
+      "portal_titles": [
+        "VenaSeal Spectrum: Global, Post-Market, Prospective, Multi-Center, Randomized Controlled Trial of the VenaSeal* Closure System vs. Surgical Stripping or Endothermal Ablation (ETA) for the Treatment of Early and Advanced Stage Superficial Venous Disease."
+      ]
+    },
+    {
+      "accession": "NL-OMON56113",
+      "portal_titles": [
+        "A prospective Single Arm Open Label Study of the FARAPULSE Pulsed Field Ablation System in Subjects with Persistent Atrial Fibrillation"
+      ]
+    },
+    {
+      "accession": "NL-OMON56448",
+      "portal_titles": [
+        "iCLAS* for Persistent Atrial Fibrillation"
+      ]
+    },
+    {
+      "accession": "NL-OMON57295",
+      "portal_titles": [
+        "The REDUCE EU Study - Endobronchial Thermal Liquid Ablation (ETLA) for the Treatment of Emphysema - A Pilot Study (CSP-12123)"
+      ]
+    },
+    {
+      "accession": "RBR-3rdhgm",
+      "portal_titles": [
+        "The role of early dialysis in the evolution of patients with COVID19"
+      ]
+    },
+    {
+      "accession": "RBR-45kf9p",
+      "portal_titles": [
+        "CoV-Hep study : Comparative study between different anti-coagulation strategies in continuous hemodialysis in COVID-19 patients"
+      ]
+    },
+    {
+      "accession": "RBR-949z6v",
+      "portal_titles": [
+        "Full versus prophylactic anticoagulation for the treatment of severe forms of Covid-19:"
+      ]
+    },
+    {
+      "accession": "TCTR20210819001",
+      "portal_titles": [
+        "A Bioequivalence Study of Dabigatran Etexilate Capsules under Fasting Conditions"
+      ]
+    },
+    {
+      "accession": "TCTR20230324004",
+      "portal_titles": [
+        "Risk of subclinical atrial fibrillation in patients with cardiac implantable electronic devices after COVID-19 infection"
+      ]
+    }
+  ],
+  "known_id_hits": [],
+  "known_id_checks": [
+    "NCT01959425",
+    "NCT02168829",
+    "NCT04432220",
+    "NCT02067182",
+    "2013-003492-35",
+    "NCT06216769",
+    "NCT05836987"
+  ],
+  "limitations": [
+    "Portal trial and record header counts differ from the count of IDs linked from rendered result rows; exact linked accessions, not included studies.",
+    "None of the seven known identifier controls above appeared in the route; no inference of absence.",
+    "The quoted ODIn-AF and three-concept AND query returned no results.",
+    "WHO accession family links and non-NCT record scope still need verification; no additions to the frozen PubMed list."
+  ]
+}
