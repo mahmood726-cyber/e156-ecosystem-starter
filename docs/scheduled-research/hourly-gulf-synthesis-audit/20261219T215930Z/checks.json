@@ -1,0 +1,24 @@
+{
+  "checks": [
+    {
+      "endpoint": "Sudden cardiac death",
+      "panel": "C",
+      "full_minus_28m": [
+        5,
+        3
+      ],
+      "nonnegative": true
+    },
+    {
+      "endpoint": "HF-related death",
+      "panel": "D",
+      "full_minus_28m": [
+        3,
+        1
+      ],
+      "nonnegative": true
+    }
+  ],
+  "method": "Independent JS arithmetic in this run; Python script supplied, not executed; no AllMeta",
+  "human": "pending"
+}

@@ -1,0 +1,3 @@
+endpoint,panel,vericiguat_n,placebo_n,vericiguat_full_events,placebo_full_events,vericiguat_28m_cumulative,placebo_28m_cumulative,published_hr,hr_lo,hr_hi,human_status
+Sudden cardiac death,C,3053,3052,83,110,78,107,0.75,0.56,0.99,pending
+HF-related death,D,3053,3052,88,121,85,120,0.71,0.54,0.94,pending
