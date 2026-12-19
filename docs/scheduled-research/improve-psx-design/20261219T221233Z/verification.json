@@ -1,0 +1,44 @@
+{
+  "version": "20261219T221233Z",
+  "task": "improve-psx-design",
+  "status": "CANONICAL_ROUTE_RESTORED_AND_LIVE_VERIFIED",
+  "provenance": {
+    "site_repository": "mahmood726-cyber/mahmood726-cyber.github.io",
+    "site_branch": "main",
+    "pre_recovery_head": "03c3ed271af6e8ef2fb4f798be675c456d2e6abb",
+    "recovery_commit": "403d67e11241f3ddf990f915138e1ed697a46a3c",
+    "canonical_path": "reconstructions/vericiguat/index.html",
+    "canonical_blob": "4dd81a1dbd20595b5f42edcc68f448f065810699",
+    "recovery_method": "exact last-verified blob restoration"
+  },
+  "live_checks": {
+    "canonical_page_loaded": true,
+    "title": "Vericiguat · Which deaths count? | Synthesis 01",
+    "responsive_cards": {
+      "360": "PASS",
+      "390": "PASS",
+      "768": "PASS"
+    },
+    "yellow_trace_visible_in_initial_360_viewport": true,
+    "yellow_trace_provenance_present": true,
+    "fixed_mh_result": "RR 0.897 (0.816–0.985)",
+    "restored_random_result": "RR 0.897 (0.809–0.994)",
+    "external_source_links_768": 23,
+    "local_export_controls_768": 11,
+    "results_export": {
+      "verified": true,
+      "bytes": 4475,
+      "sha256": "1fa836d622a0e3f1b2cd1efd31b7d9eef33eb743393561fa672d0a7838f9d9f1"
+    }
+  },
+  "scientific_content_changed": false,
+  "human_scientific_signoff": false,
+  "holds": [
+    "human screening pending",
+    "human extraction pending",
+    "human interpretation pending",
+    "human release sign-off pending",
+    "no outreach authorised"
+  ]
+}
+
