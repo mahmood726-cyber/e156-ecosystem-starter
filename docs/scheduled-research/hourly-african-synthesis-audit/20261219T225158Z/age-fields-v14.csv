@@ -1,0 +1,16 @@
+endpoint,age,R3R_events,R3R_N,R3C_events,R3C_N,C3C_events,C3C_N
+any SAE,all,47,51,46,54,42,48
+any SAE,5-17 months,22,24,24,29,27,32
+any SAE,6-12 weeks,25,27,22,25,15,16
+SAE excluding HIV codes,all,43,51,44,54,40,48
+SAE excluding HIV codes,5-17 months,21,24,23,29,27,32
+SAE excluding HIV codes,6-12 weeks,22,27,21,25,13,16
+death,all,15,51,15,54,15,48
+death,5-17 months,6,24,6,29,11,32
+death,6-12 weeks,9,27,9,25,4,16
+SAE within 30 days of first three doses,all,14,51,16,54,12,48
+SAE within 30 days of first three doses,5-17 months,7,24,6,29,10,32
+SAE within 30 days of first three doses,6-12 weeks,7,27,10,25,2,16
+SAE within 30 days of dose 4,all,4,33,3,35,1,28
+SAE within 30 days of dose 4,5-17 months,2,17,2,22,1,20
+SAE within 30 days of dose 4,6-12 weeks,2,16,1,13,0,8

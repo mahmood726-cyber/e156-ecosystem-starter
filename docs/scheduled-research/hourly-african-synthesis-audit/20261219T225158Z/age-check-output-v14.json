@@ -1,0 +1,109 @@
+{
+  "checks": 30,
+  "results": [
+    {
+      "endpoint": "any SAE",
+      "age": "all",
+      "arm": "R3R",
+      "events": 47,
+      "total": 51,
+      "controlEvents": 42,
+      "controlTotal": 48,
+      "rr": 1.0532212885154062,
+      "lo": 0.9215224643031269,
+      "hi": 1.203741770333193,
+      "rd": 0.04656862745098034
+    },
+    {
+      "endpoint": "any SAE",
+      "age": "all",
+      "arm": "R3C",
+      "events": 46,
+      "total": 54,
+      "controlEvents": 42,
+      "controlTotal": 48,
+      "rr": 0.9735449735449735,
+      "lo": 0.8343502429659975,
+      "hi": 1.1359615742969331,
+      "rd": -0.02314814814814814
+    },
+    {
+      "endpoint": "any SAE",
+      "age": "5-17 months",
+      "arm": "R3R",
+      "events": 22,
+      "total": 24,
+      "controlEvents": 27,
+      "controlTotal": 32,
+      "rr": 1.0864197530864197,
+      "lo": 0.8968189489624786,
+      "hi": 1.3161049744341868,
+      "rd": 0.07291666666666663
+    },
+    {
+      "endpoint": "any SAE",
+      "age": "5-17 months",
+      "arm": "R3C",
+      "events": 24,
+      "total": 29,
+      "controlEvents": 27,
+      "controlTotal": 32,
+      "rr": 0.9808429118773946,
+      "lo": 0.7846108045243576,
+      "hi": 1.2261529056604525,
+      "rd": -0.016163793103448287
+    },
+    {
+      "endpoint": "death",
+      "age": "all",
+      "arm": "R3R",
+      "events": 15,
+      "total": 51,
+      "controlEvents": 15,
+      "controlTotal": 48,
+      "rr": 0.9411764705882353,
+      "lo": 0.5178872994221163,
+      "hi": 1.7104361311377216,
+      "rd": -0.01838235294117646
+    },
+    {
+      "endpoint": "death",
+      "age": "all",
+      "arm": "R3C",
+      "events": 15,
+      "total": 54,
+      "controlEvents": 15,
+      "controlTotal": 48,
+      "rr": 0.8888888888888888,
+      "lo": 0.4874105654287403,
+      "hi": 1.621063458267689,
+      "rd": -0.03472222222222221
+    },
+    {
+      "endpoint": "death",
+      "age": "5-17 months",
+      "arm": "R3R",
+      "events": 6,
+      "total": 24,
+      "controlEvents": 11,
+      "controlTotal": 32,
+      "rr": 0.7272727272727273,
+      "lo": 0.3132654065372416,
+      "hi": 1.6884265188465075,
+      "rd": -0.09375
+    },
+    {
+      "endpoint": "death",
+      "age": "5-17 months",
+      "arm": "R3C",
+      "events": 6,
+      "total": 29,
+      "controlEvents": 11,
+      "controlTotal": 32,
+      "rr": 0.6018808777429467,
+      "lo": 0.25508116484124954,
+      "hi": 1.420177735263495,
+      "rd": -0.13685344827586207
+    }
+  ]
+}
