@@ -13,7 +13,7 @@
     {"title":"Verify scheduled GitHub backups","latest":"no_update","note":"canonical-route invariant added once"},
     {"title":"Hourly Synthesis Observatory","latest":"completed","note":"own registry mapping corrected; no pooled result change"},
     {"title":"Hourly Cardiology Synthesis Audit","latest":"completed","note":"no new verified discrepancy or email"},
-    {"title":"Hourly Lancet Synthesis Audit","latest":"in_progress","note":"preceding v14 preserved registry limitations as non-errors"},
+    {"title":"Hourly Lancet Synthesis Audit","latest":"completed","note":"v15 added source comparisons and reviewer controls; no confirmed new error; release held"},
     {"title":"Hourly AI Synthesis Audit","latest":"no_update","note":"CI-versus-SD and crossover issues remain under verification"},
     {"title":"Hourly Regulatory Synthesis Audit","latest":"no_update","note":"ADHERE p-value inconsistency remains provisional"},
     {"title":"Hourly Gulf Synthesis Audit","latest":"completed","note":"28-month versus full-follow-up mortality window reconciled"},

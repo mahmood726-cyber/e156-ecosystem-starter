@@ -6,7 +6,7 @@ Reviewed all 25 returned scheduled tasks and their latest recorded runs.
 
 | State | Count | Interpretation |
 |---|---:|---|
-| Active | 12 | 10 completed or quiet; Lancet and this oversight run in progress at the final snapshot |
+| Active | 12 | 11 completed or quiet; only this oversight run remained in progress at the final snapshot |
 | Intentionally paused | 9 | left unchanged |
 | Finished | 4 | left unchanged |
 | Latest result marked failed | 0 | no failure escalation required |
@@ -42,7 +42,7 @@ This was not appended to every scientific audit and was not added to paused or f
 - Synthesis Observatory corrected two identifiers in its own ulcerative-colitis reconstruction; it explicitly did not attribute that internal correction to the published meta-analysis.
 - Gulf audit separated 28-month corrected VICTOR mortality figures from full-follow-up totals; it correctly treats the distinction as a source-window reconciliation rather than a new confirmed meta-analysis error.
 - Cardiology audit selected intravenous iron during an acute-heart-failure admission as a possible future small reconstruction, but reported no new verified discrepancy and sent no email.
-- Lancet audit is still running; its preceding v14 result describes registry metadata limitations rather than confirmed Lancet errors.
+- Lancet audit completed version 15 with six source comparisons and 14 additional reviewer controls. It found no new confirmed errors, sent no email and retained the scientific-release hold because the signed protocol, authenticated documentation, supplements, exact adjusted-model inputs, browser regression and independent human verification remain outstanding.
 - Regulatory ADHERE p-value work remains provisional.
 - AI crossover dependency, African trial age eligibility and the historical backup queue remain under their existing human or source-resolution holds.
 
