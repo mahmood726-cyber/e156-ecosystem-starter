@@ -1,0 +1,41 @@
+{
+  "version": "20261219T224323Z",
+  "status": "COMPLETED_WITH_LANCET_AND_CURRENT_RUN_IN_PROGRESS",
+  "improve_psx": {
+    "site_head": "403d67e11241f3ddf990f915138e1ed697a46a3c",
+    "canonical_path": "reconstructions/vericiguat/index.html",
+    "canonical_blob": "4dd81a1dbd20595b5f42edcc68f448f065810699",
+    "live_canonical_page": true,
+    "responsive_pass_widths": [360,390,768],
+    "yellow_trace_visible_360": true,
+    "yellow_trace_provenance_360": true,
+    "fixed_mh": "RR 0.897 (0.816–0.985)",
+    "restored_random": "RR 0.897 (0.809–0.994)",
+    "external_links_768": 23,
+    "export_controls_768": 11,
+    "export_readback": {
+      "name": "results.json",
+      "bytes": 4475,
+      "sha256": "1fa836d622a0e3f1b2cd1efd31b7d9eef33eb743393561fa672d0a7838f9d9f1",
+      "receipt_match": true
+    },
+    "scientific_content_changed_by_oversight": false,
+    "human_scientific_signoff": false
+  },
+  "propagation": {
+    "target": "Verify scheduled GitHub backups",
+    "marker": "Shared canonical-route deployment invariant (oversight 20261219T224323Z)",
+    "marker_count": 1,
+    "schedule_unchanged": true,
+    "upload_recovery_preserved": true,
+    "gmail_fallback_preserved": true
+  },
+  "holds": [
+    "project-specific human screening",
+    "project-specific human extraction",
+    "project-specific human interpretation",
+    "project-specific release ownership",
+    "no outreach authorised by archive"
+  ]
+}
+
