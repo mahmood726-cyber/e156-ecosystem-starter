@@ -1,0 +1,3 @@
+# Observatory checkpoint — HOLD
+19 December 2026, 22:20 UTC. AI-assisted; human review pending. Existing reconstruction: https://doi.org/10.3389/fmed.2026.2008823. Resume from 16 December network sensitivity checkpoint; no corrected synthesis or release claimed.
+Discovery: publisher lists https://doi.org/10.1186/s12889-026-29326-5 (multimorbidity self-management component NMA) as 18 December 2026, open access, early peer-reviewed accepted version. Hold separately pending final version and deduplication; not selected for reconstruction. Europe PMC rolling query (20 November–19 December) inaccessible. Indexed web discovery is not comprehensive. No JAMA Network article processed. No new confirmed scientific error or human adjudication. Public draft archive only.
