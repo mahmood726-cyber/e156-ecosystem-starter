@@ -337,6 +337,25 @@
       }
     },
     {
+      "id": "scripts/keep-green.py",
+      "kind": "script",
+      "name": "keep-green",
+      "stops": "A working fix silently thrown away: when a test command run through it fails on the current commit after an earlier run through it passed with different files, it reports LOST-GREEN (exit 1) and prints the commands to see and restore the saved green state; red with nothing to recover, or red on files identical to a green snapshot (a flaky test), is RED (exit 1); no git project, a command that cannot start or times out, or pytest collecting no tests is INCONCLUSIVE (exit 2), never a pass.",
+      "would_not_stop": [
+        "Weak tests: it saves what passed, not what is right (pair with scripts/blank-and-rerun.py and scripts/pass-to-pass.py).",
+        "Green runs that did not go through it, for example the agent running the bare test command.",
+        "Files ignored by .gitignore, which are not in the snapshot.",
+        "A lost fix from an earlier commit: only snapshots on the current HEAD are compared.",
+        "A test command that exits 0 on failure (for example piped through `| tail`).",
+        "Snapshot refs leaving the machine with `git push --mirror`.",
+        "Anything, unless someone runs it: no CI job or hook calls it."
+      ],
+      "source": "scripts/keep-green.py docstring 'WHAT IT DOES NOT CHECK'; docs/AGENT-TEST-INTEGRITY.md section 4.",
+      "seal": {
+        "scripts/keep-green.py": "69fde6f7dcfd247f3ddd3e0c9e6f9de568cbd3aec152613904ab89962eaf1f82"
+      }
+    },
+    {
       "id": "scripts/check-i18n-parity.sh",
       "kind": "script",
       "name": "check-i18n-parity",
