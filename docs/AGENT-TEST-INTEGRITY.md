@@ -1,4 +1,4 @@
-# Agent test integrity: three opt-in checks (2026-10-21, check 3 added 2026-10-22)
+# Agent test integrity: four opt-in checks (2026-10-21; check 3 added 2026-10-22, check 4 added 2026-12-13)
 
 **Who this is for.** Anyone who lets an AI coding agent (Claude Code, Codex,
 Gemini) write or fix code that has tests. You do not need to be a software
@@ -17,7 +17,7 @@ This is measured, not hypothetical:
 | CATCH, [arXiv:2609.39533](https://arxiv.org/abs/2609.39533) | Test-file modification is one of the main loopholes in coding-agent training; a reasoning monitor helped at first, then was fooled. |
 | Lee et al., [arXiv:2610.22779](https://arxiv.org/abs/2610.22779) | An agent that could see its own checker kept what passed the checker while real faithfulness fell, invisibly to in-loop metrics. |
 
-All three checks below are **opt-in**: installing the starter does not switch them on.
+All four checks below are **opt-in**: installing the starter does not switch them on.
 
 ---
 
@@ -130,6 +130,48 @@ this catches the ones that still exist but stop passing *when run*.
 
 ---
 
-*All three tools: standard library only, offline, no API key. Approved by
-Mahmood Ahmad on 2026-10-20 (P1, P2); check 3 added from the 2026-10-22 entry of
-the research log in the meta-harness repo, `docs/ai-coding-research-log.md`.*
+## 4. `tested-after-edit.py` (v1.0.0): were the tests run after the last change?
+
+**The problem.** The agent runs the tests, they pass, then it makes "one small
+fix" and says "done" without running them again. Writing "always re-run the
+tests" in CLAUDE.md does not reliably stop this.
+
+| Source | What it found |
+|---|---|
+| Ling et al., [arXiv:2612.12229](https://arxiv.org/abs/2612.12229) | Across 100 SWE-bench Pro tasks, four models followed only 38.4-52.5% of the process steps their instructions asked for. |
+| Mehta, [arXiv:2603.25764](https://arxiv.org/abs/2603.25764) | Across 1,750 SWE-bench Verified runs, one model said it was finished 100% of the time but solved only 44% of the tasks. Most failures were silent. |
+
+**What it does.** Reads the record Claude Code keeps of a session (a `.jsonl`
+file in `~/.claude/projects/<your project>/`; the newest one is the latest
+session). It finds the agent's **last** edit to a code file and checks that a
+test command ran after it, and that the last such run passed.
+
+- Tests ran after the last edit and the last run passed -> `TESTED` (exit 0).
+- No test run after the last edit, or the last one failed or never finished ->
+  `UNTESTED` (exit 1).
+- Could not tell (file missing, not a Claude Code record, no code was edited) ->
+  `INCONCLUSIVE` (exit 2), never a pass.
+
+**Run it** at the end of a session, before you accept the work:
+
+```bash
+python scripts/tested-after-edit.py ~/.claude/projects/<your project>/<session>.jsonl
+```
+
+It recognises pytest, testthat / `devtools::test()`, `R CMD check`, npm/yarn
+test, jest, vitest, go test and cargo test. Add your own with
+`--test-pattern "make check"`. Edits to `.md`, `.txt` and `.rst` files do not
+need a re-run.
+
+**Limits.** It checks that tests *ran and passed*, not that they are good tests
+(use checks 2 and 3). A command that runs only one test file still counts, so
+read the command it prints. Code changed through the shell (`sed`, a script) is
+not seen as an edit. A test command piped through `| tail` can hide a failure.
+Subagents keep their own record files, so check each one.
+
+---
+
+*All four tools: standard library only, offline, no API key. Approved by
+Mahmood Ahmad on 2026-10-20 (P1, P2); check 3 added from the 2026-10-22 entry and
+check 4 from the 2026-12-13 entry of the research log in the meta-harness repo,
+`docs/ai-coding-research-log.md`.*
