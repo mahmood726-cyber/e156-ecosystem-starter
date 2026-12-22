@@ -33,6 +33,7 @@ Repeat after changes to data, populations, models, units, labels, tables, number
 4. Recalculate affected results from the authorised source. Distinguish a presentation edit from a change to inputs, analysis or interpretation. Do not infer unchanged conclusions without checking the affected claims.
 5. Check a nearby unaffected result to detect unintended changes. Review the rendered final files where available.
 6. Record each location as checked, intentionally different with a reason, or unresolved. A blocked location keeps that part of the sweep incomplete.
+7. For changes to study eligibility, freeze the final study-ID ledger and each outcome-specific eligible/available analysis set. Reconcile the identifiers (not only row counts) against the included-study table, source-data sheet, forest plot and narrative citations. Check the version of separately submitted tables, manuscript-embedded tables and rendered proofs against the final release. Explicitly labelled excluded-study tables or citations providing background are not inclusion claims. A stale display can disagree with the final dataset without affecting a pooled result; establish analytical impact separately using verified outcome-specific data/output, or leave it undetermined. Where an artifact or mapping is incomplete, HOLD. The experimental `scripts/synthesis_revision_membership.py` helper compares caller-verified same-scope ID sets; it does not extract or authenticate those IDs.
 
 Copy one row per affected occurrence. Keep this log private when it concerns a manuscript.
 
