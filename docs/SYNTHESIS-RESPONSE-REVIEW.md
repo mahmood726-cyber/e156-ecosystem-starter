@@ -42,6 +42,21 @@ wording is not necessarily an admission that the numerical analysis was wrong.
 Equally, correct numerical output does not resolve an incorrect method label,
 wrong comparator attribution or inconsistent presentation.
 
+
+### Equivalence wording versus a formal statistical claim
+
+A term such as “equivalent” or “similar” can describe a nonsignificant superiority comparison, or assert formal equivalence. Preserve the exact term, outcome, comparator and interval/test; distinguish these meanings before contacting anyone. A confidence interval crossing the null establishes neither equivalence nor noninferiority. A formal claim requires a prespecified clinically justified margin, correct direction, compatible test/interval and analysis population. If the source shows only a superiority analysis, classify ambiguous wording as an interpretation/wording clarification, not an alleged numerical or fitted-model error. Ask whether the intended meaning was “no statistically significant difference”; do not treat an explanation of intent as a confirmed correction. If an explanation resolves the original clarification and a source recheck supports it, record RESOLVED_ENQUIRY; if a formal claim remains unsupported after source recheck, retain the specific concern, not a blanket verdict on the calculation. Keep author confirmation of an actual issue, agreement to revise wording and independently verified published correction as separate stages. A source-limited explanation remains UNRESOLVED.
+
+Synthetic examples (not real cases):
+
+| Source/reply state | Record |
+|---|---|
+| Superiority CI spans null; descriptive wording clarified and source confirms original request was clarification | RESOLVED_ENQUIRY; no confirmed correction |
+| Formal equivalence explicitly claimed; prespecified margin absent and supporting sources insufficient | UNRESOLVED; HOLD |
+| Formal equivalence claim verified; complete recheck contradicts it | CONCERN_PERSISTS; independent adjudication |
+| Formal equivalence supported under the prespecified margin and test; original allegation refuted by source inspection | FALSE_POSITIVE_ALLEGATION; no confirmed correction |
+| Author offers wording change without acknowledging incorrect model or publishing revised article | Record wording-revision agreement only; no numerical error or published correction |
+
 ## Specific alternatives to test
 
 | Apparent mismatch | Check before alleging an error |
