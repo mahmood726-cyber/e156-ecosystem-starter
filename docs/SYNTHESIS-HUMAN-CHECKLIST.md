@@ -23,6 +23,8 @@ Record the sections and claims reviewed, missing materials and remaining checks.
 
 **Next:** Use the relevant detailed checks below, the [worked public examples](SYNTHESIS-WORKED-EXAMPLES.md), or the [optional AI prompt](SYNTHESIS-COPY-PASTE-AI-PROMPT.md). The [methods guide](SYNTHESIS-METHODS.md) explains the evidence labels and software limits.
 
+**New supplemental checks (24 December 2026):** [Source-to-result integrity and revision checks](SYNTHESIS-REVISION-INTEGRITY-CHECKS.md) cover exact cohort contributions, stable table keys, league-table direction, interval/claim consistency, complete rank and model reconciliation, and estimable inconsistency tests. Use alongside the existing checks; experimental, not independently validated.
+
 ## Sweep after revisions and before submission
 
 Repeat after changes to data, populations, models, units, labels, tables, numbering or wording, including editorial and proof changes.
