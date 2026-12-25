@@ -13,7 +13,7 @@ Copy this file into each review repository. Enter a link or record ID for each c
 - [ ] Broad-only and registry-only records retained. Known missed records resolved; independent search check documented.
 - [ ] Frozen record inventory and search counts reconciled; independent reviewer packets prepared.
 
-## Evidence usability and reviewer packet gate (v1.2)
+## Evidence usability and reviewer packet gate (v1.3)
 
 - [ ] One arm terminology throughout questions, source markers, export and analysis; explicit original-to-normalized mapping and contrast direction.
 - [ ] Every marked source shows the full relevant table header (including group Ns) and affected row/column labels, complete applicable footnotes and precise connectors; exact PDF version/location and rights recorded, separately if page split. No fabricated/recreated screenshot.
@@ -27,6 +27,11 @@ Copy this file into each review repository. Enter a link or record ID for each c
 - [ ] For any reported HR used in synthesis, HR, lower CI, and upper CI are distinct individually source-linked and independently verified fields (confidence level, direction, comparator, model, outcome, follow-up and population recorded). Derived/reconstructed inputs are marked separately.
 - [ ] Verified one-based PDF page number visibly shown beside source link and marked evidence; printed page if available. If a PDF link downloads rather than jumps to the page, instructions explain how to open the file and navigate to that exact page; no guessed page number.
 - [ ] Reviewer usability feedback about labels, context, notes and accessibility recorded in the pack revision and tested without exposing correspondence, identities or raw answers. Usability feedback is not scientific sign-off.
+
+- [ ] Worksheet explicitly says Download answers JSON, attach the resulting JSON or paste export; saving/forwarding HTML transmits no choices. Browser-local draft, locally generated export, received file and validated return independently labeled; storage failure and selectable copy fallback tested.
+- [ ] New answer filename scopes trial/packet and version (no reviewer name by default). Immutable previous schemas/exports/field IDs retained; notes-only export separate and never counted as a decision.
+- [ ] Receiver validates against exact issued manifest: schema, packet ID/version/source, stable known field IDs, allowed values and duplicate keys/IDs, required coverage; wrong-trial, HTML worksheet, malformed/truncated, partial and notes-only returns handled distinctly without treating them as complete. Receipt status/time recorded privately; structural validity not scientific sign-off.
+- [ ] Synthetic two-question return passes export and fresh-profile validation/re-import, wrong/partial/HTML/duplicate/invalid return tests, download failure copy fallback, mobile keyboard/control visibility and nonintrusive status messaging. No unsupported claim that historical packs or untested schemas validate.
 
 ## Before running or releasing a final analysis
 
