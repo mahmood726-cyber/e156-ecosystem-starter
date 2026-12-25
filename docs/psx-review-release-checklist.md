@@ -13,7 +13,7 @@ Copy this file into each review repository. Enter a link or record ID for each c
 - [ ] Broad-only and registry-only records retained. Known missed records resolved; independent search check documented.
 - [ ] Frozen record inventory and search counts reconciled; independent reviewer packets prepared.
 
-## Evidence usability and reviewer packet gate (v1.1)
+## Evidence usability and reviewer packet gate (v1.2)
 
 - [ ] One arm terminology throughout questions, source markers, export and analysis; explicit original-to-normalized mapping and contrast direction.
 - [ ] Every marked source shows the full relevant table header (including group Ns) and affected row/column labels, complete applicable footnotes and precise connectors; exact PDF version/location and rights recorded, separately if page split. No fabricated/recreated screenshot.
@@ -21,6 +21,12 @@ Copy this file into each review repository. Enter a link or record ID for each c
 - [ ] Randomized N, observed/evaluable N, missing, numerator, published denominator, population, sensitivity and crossovers are explicit as applicable; reported versus calculated and conflicting source statements are retained separately.
 - [ ] Every question has optional discrepancy notes even on Confirm; local save/restore, clear and download/copy export tested using synthetic blank-input trials. Notes-only entries are not confirmations; old receipts unchanged and revised packs versioned.
 - [ ] All figure names/alt/ARIA are plain text without raw link markup; check accessible reader output and visible source connectors at narrow and desktop widths. Record reviewer feedback and unresolved holds.
+
+- [ ] Compare arm identities independently across curve legends, risk rows and tables; explicitly flag unlabeled rows or changed order. Cross-check time-zero at-risk N against the correct analysis population/group size (not automatically randomized N). If the mapping remains ambiguous, record a source hold; no inference from ordering or expected effect, reconstruction or pooling that depends on it.
+- [ ] Distinct wording statements retain exact locators; short exact quotations are used only when source rights permit, otherwise labeled factual summaries plus precise source links. Neither unavailable text nor quotation marks are invented.
+- [ ] For any reported HR used in synthesis, HR, lower CI, and upper CI are distinct individually source-linked and independently verified fields (confidence level, direction, comparator, model, outcome, follow-up and population recorded). Derived/reconstructed inputs are marked separately.
+- [ ] Verified one-based PDF page number visibly shown beside source link and marked evidence; printed page if available. If a PDF link downloads rather than jumps to the page, instructions explain how to open the file and navigate to that exact page; no guessed page number.
+- [ ] Reviewer usability feedback about labels, context, notes and accessibility recorded in the pack revision and tested without exposing correspondence, identities or raw answers. Usability feedback is not scientific sign-off.
 
 ## Before running or releasing a final analysis
 
