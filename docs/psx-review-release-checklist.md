@@ -13,6 +13,15 @@ Copy this file into each review repository. Enter a link or record ID for each c
 - [ ] Broad-only and registry-only records retained. Known missed records resolved; independent search check documented.
 - [ ] Frozen record inventory and search counts reconciled; independent reviewer packets prepared.
 
+## Evidence usability and reviewer packet gate (v1.1)
+
+- [ ] One arm terminology throughout questions, source markers, export and analysis; explicit original-to-normalized mapping and contrast direction.
+- [ ] Every marked source shows the full relevant table header (including group Ns) and affected row/column labels, complete applicable footnotes and precise connectors; exact PDF version/location and rights recorded, separately if page split. No fabricated/recreated screenshot.
+- [ ] Complete relevant source sentences/cells are selectable and copyable; test copied result contains the quantitative result and notes. Clipboard fallback works. Distinguish verbatim from factual transcription/summary.
+- [ ] Randomized N, observed/evaluable N, missing, numerator, published denominator, population, sensitivity and crossovers are explicit as applicable; reported versus calculated and conflicting source statements are retained separately.
+- [ ] Every question has optional discrepancy notes even on Confirm; local save/restore, clear and download/copy export tested using synthetic blank-input trials. Notes-only entries are not confirmations; old receipts unchanged and revised packs versioned.
+- [ ] All figure names/alt/ARIA are plain text without raw link markup; check accessible reader output and visible source connectors at narrow and desktop widths. Record reviewer feedback and unresolved holds.
+
 ## Before running or releasing a final analysis
 
 - [ ] Eligibility decisions independently recorded and reconciled. PRISMA counts and reasons trace to ledger.

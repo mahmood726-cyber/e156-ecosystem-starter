@@ -1,6 +1,6 @@
 # PSX review playbook
 
-**Version 1.0 · 17 December 2026**
+**Version 1.1 · 25 December 2026 (reviewer usability and evidence-context amendment; prior version remains in Git history)**
 
 Paper-based Search, Screening and Extraction (PSX) makes each eligibility decision and data point traceable to the original evidence. These are workflow requirements for new reviews, not a claim that an existing review has cleared them.
 
@@ -28,6 +28,13 @@ Start a new review with the [review release checklist](psx-review-release-checkl
 - ClinicalTrials.gov data can be rendered directly from the official structured record in a screenshot-style panel, explicitly labelled as registry data, not a screenshot. Show the record/version, outcome, group, time, units and exact record location. For PDFs, mark the relevant row and column with a page/table locator.
 - Give each value and source marker the same ID. Connect them with visible, differently coloured and patterned lines that do not merge; retain labels and source links on small screens. Forest-plot points open that evidence on hover, focus and tap. Show inputs and calculation separately when a result is derived.
 - Two humans independently verify all extracted outcome fields against primary sources and reconcile differences. One verifier plus AI is not two independent human reviewers. Include arm, outcome definition, estimand, time window, unit, denominator, analysis population, effect and interval. Distinguish unavailable data from zeros. Reviewer controls must actually work: Confirm requires source inspection, Correct requires a corrected value and locator, Unsure requires a reason, and Clear removes stale input. Export reviewer decisions privately with provenance; propose no public reviewer data.
+
+- Use the original publication's treatment names consistently in question wording, figure labels, answer choices and exports. If a review uses a normalized contrast, show the mapping once, explicitly; never switch directions or use an unclear arm A/B alone.
+- For every marked source, display enough surrounding context to verify the result: the row/column labels and complete header including group sizes, endpoint unit and time, and the pertinent table or figure footnotes. Show an additional complete, marked image where a footnote sits on a different page. Exact field arrows can supplement, but not replace, this context. Check that endpoints of connectors actually reach the relevant source glyph at desktop and phone widths.
+- Also provide selectable, copyable source text comprising complete relevant sentences or table cells with headers and footnotes, not fragments that stop before a numerical result. Verbatim text and factual transcription/summary are labeled separately; if unavailable, state why and link the exact authorized source. Check copied output itself and retain an accessible fallback if clipboard permissions fail.
+- Separate each arm's randomized N, outcome-evaluable N, observed events, reported denominator, missing outcomes, and sensitivity/imputation result where relevant. Record whether denominators are explicitly reported or calculated, their basis, changes from randomization to analysis, crossovers and assignment versus receipt; never silently replace a reported denominator with a derived one. Keep conflicting Methods, table, figure and Results claims as separate source facts, not one inferred correction.
+- Give every question an optional discrepancy/notes box even on Confirm, and include it in the private export with stable question ID. Notes alone do not mean a reviewer confirmed a value. Persistent drafts, corrected values and previous verified decisions must remain separate; preserve frozen reviewer-pack IDs and original exports, issue a new version for revised questions, and never backfill responses.
+- Screen reader figure names use plain human-readable text with arm, measure, source location and key values; no raw HTML/Markdown/URL markup in alt or ARIA labels. Test actual visible evidence and copied text, keyboard/touch and note save/export/clear on desktop and mobile; turn unresolved source context or accessibility into an explicit hold rather than assuming all packs pass.
 
 ## 5. Preserve evidence for reuse without inheriting conclusions
 
