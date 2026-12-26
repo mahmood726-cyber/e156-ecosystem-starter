@@ -13,8 +13,9 @@ Copy this file into each review repository. Enter a link or record ID for each c
 - [ ] Broad-only and registry-only records retained. Known missed records resolved; independent search check documented.
 - [ ] Frozen record inventory and search counts reconciled; independent reviewer packets prepared.
 
-## Evidence usability and reviewer packet gate (v1.3)
+## Evidence usability and reviewer packet gate (v1.4)
 
+- [ ] No-code reviewer start card contains task, protocol and registration status, estimated effort, explicit deadline or flexible return, and return instructions; fee and authorship arrangements agreed. Reviewer source checking is not represented as statistical model re-analysis or programming.
 - [ ] One arm terminology throughout questions, source markers, export and analysis; explicit original-to-normalized mapping and contrast direction.
 - [ ] Every marked source shows the full relevant table header (including group Ns) and affected row/column labels, complete applicable footnotes and precise connectors; exact PDF version/location and rights recorded, separately if page split. No fabricated/recreated screenshot.
 - [ ] Complete relevant source sentences/cells are selectable and copyable; test copied result contains the quantitative result and notes. Clipboard fallback works. Distinguish verbatim from factual transcription/summary.
@@ -26,6 +27,7 @@ Copy this file into each review repository. Enter a link or record ID for each c
 - [ ] Distinct wording statements retain exact locators; short exact quotations are used only when source rights permit, otherwise labeled factual summaries plus precise source links. Neither unavailable text nor quotation marks are invented.
 - [ ] For any reported HR used in synthesis, HR, lower CI, and upper CI are distinct individually source-linked and independently verified fields (confidence level, direction, comparator, model, outcome, follow-up and population recorded). Derived/reconstructed inputs are marked separately.
 - [ ] Verified one-based PDF page number visibly shown beside source link and marked evidence; printed page if available. If a PDF link downloads rather than jumps to the page, instructions explain how to open the file and navigate to that exact page; no guessed page number.
+- [ ] Field-level source access route distinguishes directly reopened authoritative original, supplied original crop without reopening, structured registry/other supplied text, and inaccessible/insufficient evidence; mixed or limited routes are retained, not upgraded to full independent source retrieval. Old exports unchanged; source limitations kept in existing legacy notes rather than inferred from a checkbox.
 - [ ] Reviewer usability feedback about labels, context, notes and accessibility recorded in the pack revision and tested without exposing correspondence, identities or raw answers. Usability feedback is not scientific sign-off.
 
 - [ ] Worksheet explicitly says Download answers JSON, attach the resulting JSON or paste export; saving/forwarding HTML transmits no choices. Browser-local draft, locally generated export, received file and validated return independently labeled; storage failure and selectable copy fallback tested.
@@ -40,6 +42,8 @@ Copy this file into each review repository. Enter a link or record ID for each c
 - [ ] Every included field independently verified by two people, or marked pending, with no provisional field treated as final.
 - [ ] Each field has exact source/version, visible authorized evidence or a marked verification hold, and a stable fingerprint.
 - [ ] Analyses independently replayed; clinical/statistical review, risk of bias and certainty completed. No incompatible or duplicate contributions.
+
+- [ ] Survival/RMST horizons have numbers at risk and a justified common support/truncation rule where relevant. Sparse late tails and any extrapolation are explicitly flagged; a flat late curve is not treated as no further events/equivalence.
 
 ## Before calling it ready
 
