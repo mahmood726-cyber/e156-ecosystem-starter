@@ -40,6 +40,7 @@ Copy this file into each review repository. Enter a link or record ID for each c
 - [ ] Eligibility decisions independently recorded and reconciled. PRISMA counts and reasons trace to ledger.
 - [ ] Study/report families mapped; all prespecified outcomes accounted for.
 - [ ] Every included field independently verified by two people, or marked pending, with no provisional field treated as final.
+- [ ] Separate exact source-mark/context, calculated-exhibit replay, and independent RoB/GRADE judgement/reconciliation receipts are complete for the declared applicable inventory; image count alone is insufficient. A GRADE rating without the relevant analysis input and clinical threshold (unless justified as not applicable) stays held. Automated receipt-contract checks are not automatic source-pixel or scientific judgement verification.
 - [ ] Each field has exact source/version, visible authorized evidence or a marked verification hold, and a stable fingerprint.
 - [ ] Analyses independently replayed; clinical/statistical review, risk of bias and certainty completed. No incompatible or duplicate contributions.
 
