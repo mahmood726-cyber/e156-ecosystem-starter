@@ -1,5 +1,9 @@
 # e156-ecosystem-starter
 
+## Ahmad Meta-analysis System (AMS)
+
+AMS is the umbrella name for the systematic review and meta-analysis workflow: PSX (Paper-based Search, Screening and Extraction) for source verification, and Ahmad Meta (formerly AllMeta) for statistical analysis. The components, protocol history, prior versions, and reviewer receipts retain their original identifiers.
+
 **Running a systematic review?** Start with the [PSX review playbook](docs/psx-review-playbook.md) and [copyable release checklist](docs/psx-review-release-checklist.md). They cover the search-first gate, independent human checks, source-linked evidence, analysis and publication.
 
 **[Download the latest starter kit (ZIP)](https://github.com/mahmood726-cyber/e156-ecosystem-starter/archive/refs/heads/main.zip)** — includes the harness scripts, tests and guides from `main`. Extract the ZIP, then follow the [local setup instructions](#local-install--windows--macos--linux--wsl) or the [harness setup guide](docs/HARNESS-EXECUTION.md). Downloading the source does not install dependencies.

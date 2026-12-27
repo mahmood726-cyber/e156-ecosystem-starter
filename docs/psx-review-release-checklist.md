@@ -1,5 +1,7 @@
 # PSX review release checklist
 
+Part of the **Ahmad Meta-analysis System (AMS)**: PSX for source verification, Ahmad Meta (formerly AllMeta) for statistical analysis. This naming update does not alter any release gate, prior protocol, or reviewer result.
+
 Copy this file into each review repository. Enter a link or record ID for each completion; leave unchecked if unverified. See [PSX playbook](psx-review-playbook.md).
 
 - Review ID / public review URL:

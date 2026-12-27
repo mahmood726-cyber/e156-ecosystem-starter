@@ -2,6 +2,8 @@
 
 **Version 1.4 · 26 December 2026 (reviewer onboarding and source-access provenance amendment; prior versions remain in Git history)**
 
+**Branding note (27 December 2026):** Ahmad Meta-analysis System (AMS) is the umbrella methodology. PSX remains its source-verification workflow and Ahmad Meta (formerly AllMeta) its statistical analysis engine. The branding note does not amend the review methods, protocol versions, or past receipts.
+
 Paper-based Search, Screening and Extraction (PSX) makes each eligibility decision and data point traceable to the original evidence. These are workflow requirements for new reviews, not a claim that an existing review has cleared them.
 
 Start a new review with the [review release checklist](psx-review-release-checklist.md). This file is the canonical source for the GitHub Pages playbook; update both from the same revision.
